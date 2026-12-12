@@ -481,15 +481,21 @@ class CampaignOrchestrator:
         raw_bundle = self.data_store.build_raw_case_bundle(request)
         dossier = build_evidence_dossier(request, raw_bundle)
 
-        # 2. Relevance-gated native VLM multimodal inspection (with disk cache)
-        media_by_ad_id, media_trace, media_gating_reason = (
+        # 2. Relevance-gated native VLM multimodal inspection (+ VideoMetadata clipping for handoff videos)
+        handoff_sids = _handoff_scopes(dossier)
+        media_by_ad_id, media_by_delivery_id, media_trace, media_gating_reason = (
             self.media_inspector.inspect_case_media(
-                request.case_id, dossier, question=request.question
+                request.case_id,
+                dossier,
+                question=request.question,
+                handoff_scope_ids=handoff_sids,
             )
         )
 
         # 2b. Build structured per-delivery creative & played-window facts in code
-        delivery_creative_facts = build_delivery_creative_facts(dossier, media_by_ad_id)
+        delivery_creative_facts = build_delivery_creative_facts(
+            dossier, media_by_ad_id, media_by_delivery_id=media_by_delivery_id
+        )
 
         # 3. Stage 1: LLM compliance & hidden-rule extraction (triggered on question OR ad_limits.reason)
         extracted_rules = ExtractedCaseRules()
@@ -584,7 +590,9 @@ class CampaignOrchestrator:
                 dossier = build_evidence_dossier(
                     request, raw_bundle, extra_ad_unit_values=extra_vals
                 )
-                delivery_creative_facts = build_delivery_creative_facts(dossier, media_by_ad_id)
+                delivery_creative_facts = build_delivery_creative_facts(
+                    dossier, media_by_ad_id, media_by_delivery_id=media_by_delivery_id
+                )
 
         # 4. Tool-assisted binding allocation & test feasibility math + concrete A/B arm diffs
         tool_math = compute_tool_allocation_and_test_math(request, dossier, extracted_rules)

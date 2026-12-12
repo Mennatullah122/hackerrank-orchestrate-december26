@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import json
+import math
 import mimetypes
 import random
 import re
@@ -121,11 +122,23 @@ MEDIA_INSPECTION_PROMPT = """You are inspecting a marketing ad creative asset (i
 Be strictly factual, literal, and thorough—do not speculate beyond what is visibly or audibly present.
 
 Focus on details that affect trafficking approval, marketing decisions, A/B comparisons, and creative edits:
-1. Visual elements: people, products, exact colors/colorways (e.g., white shoe upper with contrasting Swoosh vs dark shoe; dark phone hero vs silver front-and-back render; green-topped matcha cups vs single oolong cup), exact item counts, framing, background, and device/app UI screens.
-2. On-screen text: transcribe EVERY visible headline, caption, UI label (e.g., "Quick Share", "Same phones"), offer, price/dollar figure (note clearly if prices ARE or ARE NOT shown!), discount, badge, or disclaimer verbatim.
+1. Visual elements: people, actions/activities, products, exact colors/colorways, exact item counts, framing, setting/background, and device/app UI screens.
+2. Verbatim on-screen text & captions (CRITICAL): transcribe EVERY visible headline, subtitle/caption, UI label, edition/title name, offer, price/dollar figure (note clearly if prices ARE or ARE NOT shown!), discount, badge, or disclaimer word-for-word without paraphrasing.
 3. Call to action (CTA): any visible button, prompt, or interactive UI element.
-4. For videos ONLY: provide a fine-grained chronological `video_scenes` breakdown from 0.0s to the end of the video (splitting every ~1.5-2.0s or whenever the shot or on-screen text changes!) with accurate `start_sec`, `end_sec`, `timestamp_range` (`MM:SS–MM:SS` or `MM:SS–MM:SS.t`), describing each shot, UI label, and exact verbatim `on_screen_text` visible during THAT specific window.
-5. Notable creative details: flag product colorways, whether pricing appears on screen, specific UI screen labels, demonstration-only tilt visuals vs written safety headlines, bundled incentives, or delayed demos.
+4. For videos ONLY: provide a fine-grained chronological `video_scenes` breakdown from 0.0s to the end of the video (splitting every ~1.5-2.0s or whenever the shot or on-screen text changes!) with accurate `start_sec`, `end_sec`, `timestamp_range` (`MM:SS–MM:SS` or `MM:SS–MM:SS.t`), describing each shot and transcribing the EXACT verbatim `on_screen_text` / captions visible during THAT specific segment.
+5. Notable creative details: flag product colorways, whether pricing appears on screen, verbatim caption/subtitle text, specific UI screen labels, or delayed demos.
+
+Return ONLY valid JSON matching the requested schema."""
+
+WINDOW_VIDEO_PROMPT = """You are inspecting a short, pre-clipped marketing video segment (already trimmed to the exact played delivery window) for an agency trafficking-compliance review.
+Be strictly factual, literal, and thorough—describe ONLY what is visibly or audibly present in this clipped segment.
+
+Focus carefully on:
+1. People, poses, and camera framing/angles: describe whether subjects are facing toward the camera (front/forward-facing) vs side-on/profile vs over-the-shoulder, what actions they perform (e.g., running, speaking to camera, applying/wearing a product), and the setting/background.
+2. Visible products and visual details: exact product type, colorway/color, how it is worn or held (e.g., close-up/side-on view of an ear clip, screen UI, colorway details), and exact item counts.
+3. Verbatim on-screen text & captions (CRITICAL): transcribe EVERY visible headline, subtitle/caption, badge, label, edition name, price, or disclaimer word-for-word without paraphrasing.
+4. Chronological `video_scenes`: provide fine-grained shot-by-shot entries across this clipped segment with exact verbatim `on_screen_text`.
+5. `notable_creative_details`: explicitly note camera angle/framing, product visibility/color, and exact verbatim captions or badges shown.
 
 Return ONLY valid JSON matching the requested schema."""
 
@@ -433,6 +446,135 @@ class MediaInspector:
                 self._save_cache_locked()
             return analysis_dict, False
 
+    def inspect_video_window(
+        self,
+        media_path: str,
+        start_sec: float,
+        end_sec: float,
+        case_id: str,
+        ad_context: Optional[dict[str, Any]] = None,
+    ) -> tuple[dict[str, Any], bool]:
+        """Inspect a clipped video window natively via types.VideoMetadata(start_offset, end_offset).
+
+        Cached in media_index.json under `{norm_path}#{start_sec:.1f}-{end_sec:.1f}`.
+        """
+        norm_path = media_path.replace("\\", "/").strip()
+        if not norm_path:
+            return {}, True
+        cache_key = f"{norm_path}#{start_sec:.1f}-{end_sec:.1f}"
+
+        with self._cache_lock:
+            if cache_key in self._cache:
+                return self._cache[cache_key]["analysis"], True
+
+        path_lock = self._get_path_lock(cache_key)
+        with path_lock:
+            with self._cache_lock:
+                if cache_key in self._cache:
+                    return self._cache[cache_key]["analysis"], True
+
+            abs_path = (self.dataset_dir / norm_path).resolve()
+            if not abs_path.exists():
+                return {"error": f"Media file not found: {norm_path}"}, False
+
+            raw_bytes = abs_path.read_bytes()
+            context_note = ""
+            if ad_context:
+                context_note = (
+                    f"\nAsset path: {norm_path}\n"
+                    f"Brand: {ad_context.get('brand', '')} | Source: {ad_context.get('ad_source', '')}\n"
+                    f"Media type: video (clipped segment)\n"
+                )
+            prompt_text = WINDOW_VIDEO_PROMPT + context_note
+
+            start_offset = f"{start_sec:.1f}s"
+            end_offset = f"{end_sec:.1f}s"
+            used_integer_fallback = False
+            analysis_dict: Optional[dict[str, Any]] = None
+            last_err: Optional[Exception] = None
+
+            for attempt in range(1, MAX_API_RETRIES + 1):
+                part_media = types.Part(
+                    inline_data=types.Blob(data=raw_bytes, mime_type="video/mp4"),
+                    video_metadata=types.VideoMetadata(
+                        start_offset=start_offset,
+                        end_offset=end_offset,
+                        fps=2.0,
+                    ),
+                )
+                self._pace_gemini_call()
+                t0 = time.monotonic()
+                try:
+                    cfg_kwargs: dict[str, Any] = {
+                        "temperature": 0.0,
+                        "response_mime_type": "application/json",
+                        "response_schema": MediaInspectionResult,
+                    }
+                    if "lite" not in self.model.lower():
+                        cfg_kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=512)
+                    response = self.client.models.generate_content(
+                        model=self.model,
+                        contents=[part_media, prompt_text],
+                        config=types.GenerateContentConfig(**cfg_kwargs),
+                    )
+                    latency = time.monotonic() - t0
+                    in_tok, out_tok, cached_tok = _extract_tokens(response)
+                    self.usage_tracker.record_call(
+                        case_id=case_id,
+                        stage="media_window_inspection",
+                        model=self.model,
+                        input_tokens=in_tok,
+                        output_tokens=out_tok,
+                        cached_tokens=cached_tok,
+                        latency_s=latency,
+                        provider=GEMINI_PROVIDER_NAME,
+                    )
+                    parsed = response.parsed
+                    if parsed is None:
+                        parsed = MediaInspectionResult.model_validate_json(response.text)
+                    analysis_dict = parsed.model_dump()
+                    break
+                except Exception as exc:
+                    last_err = exc
+                    msg_low = str(exc).lower()
+                    if (
+                        not used_integer_fallback
+                        and ("invalid_argument" in msg_low or "400" in msg_low or "offset" in msg_low)
+                    ):
+                        used_integer_fallback = True
+                        s_int = max(0, int(math.floor(start_sec)))
+                        e_int = max(s_int + 1, int(math.ceil(end_sec)))
+                        start_offset = f"{s_int}s"
+                        end_offset = f"{e_int}s"
+                        continue
+                    if _is_daily_quota_error(exc):
+                        self._gemini_daily_exhausted = True
+                        raise
+                    if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
+                        time.sleep(_media_retry_delay(exc, attempt))
+                        continue
+                    raise
+
+            assert analysis_dict is not None, (
+                f"Failed clipped video inspection for {cache_key}: {last_err}"
+            )
+
+            entry = {
+                "media_path": norm_path,
+                "cache_key": cache_key,
+                "window_start_sec": start_sec,
+                "window_end_sec": end_sec,
+                "video_metadata_offsets": {"start_offset": start_offset, "end_offset": end_offset, "fps": 2.0},
+                "model": self.model,
+                "file_size_bytes": len(raw_bytes),
+                "inspected_at_utc": datetime.now(timezone.utc).isoformat(),
+                "analysis": analysis_dict,
+            }
+            with self._cache_lock:
+                self._cache[cache_key] = entry
+                self._save_cache_locked()
+            return analysis_dict, False
+
     def get_cached_asset(self, media_path: str) -> Optional[dict[str, Any]]:
         """Return cached media analysis if already present in media_index.json (0 API calls)."""
         norm_path = media_path.replace("\\", "/").strip()
@@ -446,23 +588,29 @@ class MediaInspector:
         dossier: dict[str, Any],
         *,
         question: str = "",
-    ) -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]], str]:
+        handoff_scope_ids: Optional[set[str]] = None,
+    ) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]], list[dict[str, Any]], str]:
         """Relevance-gated multimodal inspection with free disk-cache reuse.
 
         - Only triggers fresh VLM API calls when visual/video/creative/peer details can affect
           the decision (per decide_media_inspection).
         - Reuses already-cached entries from code/cache/media_index.json at 0 API cost whenever
           available for case ads.
+        - For handoff video deliveries (`scope_id in handoff_scope_ids` with video_segment_metrics),
+          additionally inspects the delivery's exact played `[min_start_sec, max_end_sec]` clip
+          natively via `types.VideoMetadata(start_offset, end_offset)`.
 
         Returns:
-            (media_by_ad_id, trace_log_entries, gating_reason)
+            (media_by_ad_id, media_by_delivery_id, trace_log_entries, gating_reason)
         """
         should_inspect, target_ad_ids, gating_reason = decide_media_inspection(
             question or dossier.get("request", {}).get("question", ""), dossier
         )
         media_by_ad_id: dict[str, dict[str, Any]] = {}
+        media_by_delivery_id: dict[str, dict[str, Any]] = {}
         trace_entries: list[dict[str, Any]] = []
         seen_paths: dict[str, tuple[dict[str, Any], bool]] = {}
+        ads_by_id = {a["ad_id"]: a for a in dossier.get("ads_catalog", [])}
 
         for ad in dossier.get("ads_catalog", []):
             raw_mpath = (ad.get("media_path") or "").strip()
@@ -510,4 +658,63 @@ class MediaInspector:
                     "carousel_asset_count": len(ad_assets),
                     "assets": ad_assets,
                 }
-        return media_by_ad_id, trace_entries, gating_reason
+
+        # Native VideoMetadata window clipping LIMITED strictly to handoff video deliveries
+        if handoff_scope_ids:
+            vsm_by_delivery = {
+                v["delivery_id"]: v["segments"]
+                for v in dossier.get("video_segment_metrics", [])
+            }
+            seen_windows: dict[tuple[str, float, float], tuple[dict[str, Any], bool]] = {}
+            for d in dossier.get("client_deliveries", []):
+                if d.get("scope_eligible") != 1 or d.get("ad_source") != "campaign":
+                    continue
+                if d.get("scope_id") not in handoff_scope_ids:
+                    continue
+                did = d["delivery_id"]
+                segs = vsm_by_delivery.get(did)
+                if not segs:
+                    continue
+                ad = ads_by_id.get(d["ad_id"], {})
+                raw_mpath = (ad.get("media_path") or "").strip()
+                mp4_paths = [
+                    p.strip().replace("\\", "/")
+                    for p in raw_mpath.splitlines()
+                    if p.strip().lower().endswith(".mp4")
+                ]
+                if not mp4_paths:
+                    continue
+                mp4_path = mp4_paths[0]
+                start_sec = round(min(s["segment_start_ms"] for s in segs) / 1000.0, 2)
+                end_sec = round(max(s["segment_end_ms"] for s in segs) / 1000.0, 2)
+                win_key = (mp4_path, start_sec, end_sec)
+                if win_key in seen_windows:
+                    analysis, cache_hit = seen_windows[win_key]
+                else:
+                    analysis, cache_hit = self.inspect_video_window(
+                        mp4_path,
+                        start_sec,
+                        end_sec,
+                        case_id=case_id,
+                        ad_context=ad,
+                    )
+                    seen_windows[win_key] = (analysis, cache_hit)
+
+                media_by_delivery_id[did] = {
+                    "media_path": mp4_path,
+                    "window_start_sec": start_sec,
+                    "window_end_sec": end_sec,
+                    **analysis,
+                }
+                trace_entries.append(
+                    {
+                        "ad_id": d["ad_id"],
+                        "delivery_id": did,
+                        "ad_source": ad.get("ad_source"),
+                        "media_path": f"{mp4_path}#{start_sec:.1f}-{end_sec:.1f}",
+                        "cache_hit": cache_hit,
+                        "clipped_window": True,
+                    }
+                )
+
+        return media_by_ad_id, media_by_delivery_id, trace_entries, gating_reason

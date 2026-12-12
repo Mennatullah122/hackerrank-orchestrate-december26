@@ -13,8 +13,10 @@ Read `request.question`, `active_ad_limits` (ESPECIALLY every `reason` field —
 1. **`ad_verdicts` (MANDATORY FOR EVERY ELIGIBLE CAMPAIGN AD IN `delivery_creative_facts`):**
    - Return ONE explicit `AdComplianceVerdict(ad_variant_id, verdict="pass"|"fail", reason)` for EVERY distinct eligible campaign `ad_variant_id` present in `delivery_creative_facts`.
    - Check each ad strictly against BOTH `request.question` AND `active_ad_limits.reason` (trafficking handoffs, required colorway/SKU visual, required device hero render, required copy language in `copy_language`, required written headline vs banned demonstration-only visual, required product card, required unpriced proposition, or required UI label in played video footage).
-   - **STRICT EXCLUSION RULE:** Any ad matching explicit negative or exclusion wording in an active handoff note (e.g., `"outside this slot"`, `"outside its clearance"`, `"outside clearance"`, `"cannot substitute"`, `"cannot fill"`, `"does not satisfy"`, `"excluded"`, `"not approved"`, `"do not ship"`, `"cleared only for..."`) **MUST receive `verdict="fail"`**, even if the positive wording looks loosely or partially met!
-   - **CRITICAL FOR VIDEO ADS WITH `played_window_scenes`:** When two ads share the same `.mp4` file (or run distinct video clips), `delivery_creative_facts` slices each video strictly to `played_window_timestamp` (`played_window_scenes` and `played_window_on_screen_text`). Judge each video ad ONLY by what actually appeared inside ITS OWN `played_window_scenes`! If the required cue (e.g., "Quick Share", unpriced "Same phones", train rider visibly holding bar, presenter at open laptop, shared meal table, or original group-chat problem) does NOT visibly appear in that delivery's `played_window_scenes`, mark that ad `verdict="fail"`.
+   - **STRICT EXCLUSION & EVIDENCE PRIORITY RULE:**
+     - Any ad matching explicit negative or exclusion wording in an active handoff note (e.g., `"outside this slot"`, `"outside its clearance"`, `"outside clearance"`, `"cannot substitute"`, `"cannot fill"`, `"does not satisfy"`, `"excluded"`, `"not approved"`, `"do not ship"`, `"cleared only for..."`) **MUST receive `verdict="fail"`**, even if the positive wording looks loosely or partially met!
+     - **PRIORITIZE VERBATIM ON-SCREEN TEXT & CAPTIONS:** When evaluating requirements for specific text, captions, headlines, edition titles, or UI labels, weigh exact verbatim `on_screen_text` / `played_window_on_screen_text` and `ad_copy` above paraphrased scene descriptions. Never waive an explicitly named caption, UI label, or language requirement.
+   - **CRITICAL FOR VIDEO ADS WITH `played_window_scenes`:** When two ads share the same `.mp4` file (or run distinct video clips), `delivery_creative_facts` slices each video strictly to `played_window_timestamp` (`played_window_scenes` and `played_window_on_screen_text`). Judge each video ad ONLY by what actually appeared inside ITS OWN `played_window_scenes`! If a required visual, UI label, or on-screen caption does NOT visibly appear in that delivery's `played_window_scenes`, mark that ad `verdict="fail"`.
    - **CRITICAL FOR LANGUAGE RULES:** Check `copy_language` and `ad_copy` directly—an English button or shared image NEVER satisfies a body-copy language requirement (e.g., Telugu).
    - Do NOT mark an ad `fail` solely for failing secondary performance metrics or budget caps (tools handle performance guardrails separately). Mark `verdict="pass"` if no creative/handoff/brand rule disqualifies it.
    - Mirror EVERY `verdict="fail"` ad ID into `excluded_ad_ids` as well.
@@ -74,16 +76,17 @@ STRICT RULES:
    - Write a tight, high-signal **2–3 sentence** single-line rationale (no line breaks, no fluff) directly answering EVERY sub-question and numerical check asked in `request.question` (including handoff pass/fail verdicts, exact timestamps/visual details, A/B findings, and what to preserve if blocked) with exact numbers."""
 
 
-HANDOFF_TIEBREAK_SYSTEM = """You are performing a strict side-by-side trafficking handoff tie-break review.
+HANDOFF_TIEBREAK_SYSTEM = """You are performing an independent, strict side-by-side trafficking handoff tie-break review.
 
 An active Signed Trafficking Handoff / placement clearance applies to multiple eligible trial variants in the SAME placement, yet the initial pass marked ALL candidates identically (either all `pass` or all `fail`).
-Compare the candidate variants side by side against BOTH the positive handoff intent AND every negative/exclusion phrase (`"outside this slot"`, `"outside its clearance"`, `"cannot fill"`, `"cannot substitute"`, `"does not satisfy"`, `"excluded"`, `"not approved"`, `"do not ship"`, `"cleared only"`).
+Compare the candidate variants fresh and side by side against EVERY named requirement and EVERY negative/exclusion phrase (`"outside this slot"`, `"outside its clearance"`, `"cannot fill"`, `"cannot substitute"`, `"does not satisfy"`, `"excluded"`, `"not approved"`, `"do not ship"`, `"cleared only"`).
 
-For each candidate:
-1. Identify the concrete visual, copy-language, or played-window-footage difference between the candidates.
-2. When all candidates were marked `pass`: mark any variant that matches an explicit exclusion criterion OR lacks the exact required visual/text/UI cue inside its played window as `verdict="fail"` (and add it to `excluded_ad_ids`).
-3. When all candidates were marked `fail`: check carefully whether one variant was over-excluded due to overly literal wording (e.g., someone biting/eating a product inside a subway car IS a commuter/train rider holding it, whereas an isolated pack/hand shot matches the explicit exclusion `"isolated pack shot cannot fill"`). Mark the variant that satisfies the handoff intent `verdict="pass"` and keep the excluded variant `verdict="fail"`. Only keep BOTH `fail` if neither variant genuinely satisfies the handoff criteria.
-4. Preserve all other extracted rules (`min_confirmed_outcomes`, `ad_unit_values`, test terms, etc.) from the initial pass."""
+STRICT TIE-BREAK RULES:
+1. Identify the concrete visual, verbatim on-screen text/caption, copy-language, or played-window-footage difference between the candidates.
+2. **Evidence priority:** Weigh verbatim `on_screen_text`, `played_window_on_screen_text`, and `ad_copy` above paraphrased visual descriptions whenever a specific caption, headline, edition title, or UI label is named.
+3. **When `tiebreak_mode == "all_passed"`:** Mark any variant that matches an explicit exclusion criterion OR lacks any explicitly named visual/caption/UI/language requirement inside its played window as `verdict="fail"` (and add it to `excluded_ad_ids`).
+4. **When `tiebreak_mode == "all_failed"`:** **NEVER waive any explicitly named handoff requirement** (such as a required on-screen caption, UI label, edition name, or copy language). You may rescue a variant to `verdict="pass"` ONLY if the raw facts clearly show the first pass misread the scene (for example, rejecting a clear synonym of the depicted action when the variant genuinely satisfies EVERY named positive requirement and avoids EVERY exclusion). If neither variant genuinely meets every named requirement, **BOTH MUST REMAIN `fail`** (`$0` allocated is a valid outcome).
+5. Preserve all other extracted rules (`min_confirmed_outcomes`, `ad_unit_values`, test terms, etc.)."""
 
 
 def build_handoff_tiebreak_prompt(
@@ -93,7 +96,7 @@ def build_handoff_tiebreak_prompt(
     initial_rules: dict[str, Any],
     tiebreak_mode: str = "all_passed",
 ) -> str:
-    """Build a focused side-by-side tie-break prompt when all handoff candidates received the same verdict."""
+    """Build a focused, de-anchored side-by-side tie-break prompt when all handoff candidates got the same verdict."""
     scope_limits = [
         lim
         for lim in dossier.get("active_ad_limits", [])
@@ -110,18 +113,19 @@ def build_handoff_tiebreak_prompt(
     }
     if tiebreak_mode == "all_failed":
         lead = (
-            "Independent fresh side-by-side review (the initial pass over-excluded all variants). "
-            "Read `side_by_side_candidate_facts` word by word against `active_handoff_limits`. "
-            "Identify which variant genuinely depicts the positive handoff requirement (e.g., a person/commuter "
-            "holding or interacting with the product in the required setting) versus which variant matches the "
-            "explicit exclusion (e.g., an isolated close-up pack/hand shot). Mark the compliant variant `pass` "
-            "and the excluded variant `fail` (keep both `fail` ONLY if neither genuinely satisfies the handoff).\n\n"
+            "Independent fresh side-by-side review (the initial pass marked all variants `fail`). "
+            "Read `side_by_side_candidate_facts` carefully against `active_handoff_limits`, weighing verbatim "
+            "on-screen text/captions and `ad_copy` above paraphrased scene descriptions. "
+            "NEVER waive any explicitly named requirement; rescue a variant to `pass` ONLY if the raw evidence "
+            "genuinely satisfies EVERY named requirement and avoids EVERY exclusion. If neither variant truly "
+            "satisfies every named requirement, keep BOTH `fail`.\n\n"
         )
     else:
         lead = (
             "Independent fresh side-by-side review (the initial pass marked all variants `pass`). "
-            "Read `side_by_side_candidate_facts` word by word against `active_handoff_limits` and determine "
-            "strictly which variant(s) PASS and which variant(s) match an exclusion or lack the required cue (`fail`).\n\n"
+            "Read `side_by_side_candidate_facts` carefully against `active_handoff_limits`, weighing verbatim "
+            "on-screen text/captions and `ad_copy` above paraphrased descriptions, and mark any variant that "
+            "matches an exclusion or lacks a named requirement as `fail`.\n\n"
         )
     return lead + json.dumps(payload, ensure_ascii=False, indent=2)
 

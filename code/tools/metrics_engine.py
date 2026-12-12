@@ -1169,16 +1169,19 @@ def detect_copy_language(text: Optional[str]) -> str:
 def build_delivery_creative_facts(
     dossier: dict[str, Any],
     media_by_ad_id: dict[str, dict[str, Any]],
+    media_by_delivery_id: Optional[dict[str, dict[str, Any]]] = None,
 ) -> list[dict[str, Any]]:
     """Build per-delivery creative & played-window facts BEFORE Stage-1 rule extraction.
 
-    For video deliveries with video_segment_metrics, computes the exact played window
-    [min_start_sec, max_end_sec] and slices cached video scenes strictly to that window.
+    For handoff video deliveries inspected with native VideoMetadata clipping
+    (`media_by_delivery_id`), uses the exact clipped-window inspection directly; otherwise
+    slices cached whole-video scenes strictly to `[min_start_sec, max_end_sec]`.
     """
     ads_by_id = {a["ad_id"]: a for a in dossier.get("ads_catalog", [])}
     vsm_by_delivery = {
         v["delivery_id"]: v["segments"] for v in dossier.get("video_segment_metrics", [])
     }
+    by_deliv_media = media_by_delivery_id or {}
     facts: list[dict[str, Any]] = []
 
     for d in dossier.get("client_deliveries", []):
@@ -1189,6 +1192,7 @@ def build_delivery_creative_facts(
         did = d["delivery_id"]
         ad = ads_by_id.get(aid, {})
         media_info = media_by_ad_id.get(aid, {})
+        clipped_info = by_deliv_media.get(did)
         segs = vsm_by_delivery.get(did, [])
         lim = d.get("active_ad_limit")
 
@@ -1203,7 +1207,37 @@ def build_delivery_creative_facts(
             "active_ad_limit_reason": lim.get("reason") if lim else None,
         }
 
-        if media_info:
+        if clipped_info and segs:
+            min_ms = min(s["segment_start_ms"] for s in segs)
+            max_ms = max(s["segment_end_ms"] for s in segs)
+            start_sec = round(min_ms / 1000.0, 2)
+            end_sec = round(max_ms / 1000.0, 2)
+            played_ts = f"{format_ms_timestamp(min_ms)}–{format_ms_timestamp(max_ms)}"
+            entry["media_type"] = "video"
+            entry["played_window_start_sec"] = start_sec
+            entry["played_window_end_sec"] = end_sec
+            entry["played_window_timestamp"] = played_ts
+            entry["clipped_window_inspection"] = True
+            entry["video_segments"] = [
+                {
+                    "segment_report_id": s["segment_report_id"],
+                    "timestamp_range": s["timestamp_range"],
+                    "playbacks_at_start": s["playbacks_at_start"],
+                    "cta_clicks": s["cta_clicks"],
+                    "cta_clicks_per_100_playbacks": s["cta_clicks_per_100_playbacks"],
+                }
+                for s in segs
+            ]
+            entry["played_window_summary"] = clipped_info.get("summary")
+            entry["played_window_visual_elements"] = clipped_info.get("visual_elements", [])
+            entry["played_window_on_screen_text"] = clipped_info.get("on_screen_text", [])
+            entry["played_window_scenes"] = clipped_info.get("video_scenes", [])
+            entry["played_window_notable_details"] = clipped_info.get("notable_creative_details", [])
+            entry["played_window_note"] = (
+                f"Direct native video-clip inspection of ONLY {played_ts} ({start_sec}s–{end_sec}s) "
+                f"actually played for {aid} ({did}). Judge compliance strictly on this clipped footage."
+            )
+        elif media_info:
             if "assets" in media_info:
                 entry["media_type"] = "carousel"
                 entry["visual_summary"] = [
