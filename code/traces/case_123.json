@@ -1,0 +1,371 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "question": "The account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:05.144321+00:00",
+  "duration_s": 5.781,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 38,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_176",
+          "scope": {
+            "scope_id": "scope_217"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:05.142295+00:00",
+        "case_id": "case_123",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16355,
+        "output_tokens": 420,
+        "total_tokens": 16775,
+        "cached_tokens": 1920,
+        "latency_s": 5.781,
+        "estimated_cost_usd": 0.006638
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_123",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_176",
+            "scope": {
+              "scope_id": "scope_217"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_123",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: added opening line 'Picking up one tiramisu tea? Check which drinks your shop have available.' vs none",
+              "CTA label: 'Learn More' vs none"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_176) outperformed Arm 01 (ad_102) with a confirmed cost_per_outcome of $3.74 vs $7.77 and a paid_pickup_cancellation_rate of 7.5% vs 6.6%, both meeting the secondary guardrail of <=8%. The change included adding the opening line and a 'Learn More' CTA, with no confounding elements.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit adding the opening line 'Picking up one tiramisu tea? Check which drinks your shop has available.' plus the 'Learn More' CTA in ad_176 halved the cost per fulfilled paid featured tiramisu drink order to $3.74 from $7.77 while maintaining a paid pickup cancellation rate under 8%. This improvement is confirmed by the analyzed A/B test ab-test_123 comparing ad_176 to ad_102 in scope_217. The entire $135 budget is allocated to ad_176 as recommended, with no unallocated funds."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_123",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 424
+        }
+      },
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 480
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_123",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: added opening line 'Picking up one tiramisu tea? Check which drinks your shop have available.' vs none",
+          "CTA label: 'Learn More' vs none"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_176) outperformed Arm 01 (ad_102) with a confirmed cost_per_outcome of $3.74 vs $7.77 and a paid_pickup_cancellation_rate of 7.5% vs 6.6%, both meeting the secondary guardrail of <=8%. The change included adding the opening line and a 'Learn More' CTA, with no confounding elements.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_123",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-07-25, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_217",
+        "detail": "Eligible placement in Los Angeles (Instagram). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_1376",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 78 confirmed outcomes on $606.06 spend."
+      },
+      {
+        "source_id": "secondary-report_755",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 28 of 424 over 3 days (6.6%)."
+      },
+      {
+        "source_id": "outcome-report_1378",
+        "detail": "Los Angeles qualifying outcome report for ad_176: 162 confirmed outcomes on $606.06 spend."
+      },
+      {
+        "source_id": "secondary-report_756",
+        "detail": "paid_pickup_cancellation_rate for ad_176 in Los Angeles: 36 of 480 over 3 days (7.5%)."
+      },
+      {
+        "source_id": "ab-test_123",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-21."
+      },
+      {
+        "source_id": "delivery_661",
+        "detail": "ad_176 ran in scope_217 on 2026-07-12: $606.06 spend, 39277 impressions, 1566 clicks."
+      }
+    ],
+    "rationale": "The single creative edit adding the opening line 'Picking up one tiramisu tea? Check which drinks your shop has available.' plus the 'Learn More' CTA in ad_176 halved the cost per fulfilled paid featured tiramisu drink order to $3.74 from $7.77 while maintaining a paid pickup cancellation rate under 8%. This improvement is confirmed by the analyzed A/B test ab-test_123 comparing ad_176 to ad_102 in scope_217. The entire $135 budget is allocated to ad_176 as recommended, with no unallocated funds."
+  }
+}

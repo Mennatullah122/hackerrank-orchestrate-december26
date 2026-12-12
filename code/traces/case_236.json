@@ -1,0 +1,472 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "question": "Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:16.323135+00:00",
+  "duration_s": 22.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 1,
+    "valid_source_ids_count": 52,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": true,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_12",
+          "verdict": "fail",
+          "reason": "No played video footage or on-screen text showing a working pickup-time choice in the video itself, which is required by the active handoff limits."
+        },
+        {
+          "ad_variant_id": "ad_13",
+          "verdict": "pass",
+          "reason": "Video footage shows a working pickup-time choice in the app UI overlay and retains the app order-ahead message and unchanged caption/destination as required."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_12"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with the Seattle mobile video clearance requiring app order-ahead message and pickup-time choice visible in copy and video captions. No exclusion wording found. Only eligible scope is scope_1179. | Tie-break (all_passed): Strictly require the app order-ahead message and a working pickup-time choice visible in the video itself, plus unchanged caption and destination. ad_12 lacks any played video footage showing the pickup-time choice, so it fails. ad_13 meets all requirements with explicit on-screen text and UI overlay."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_12",
+            "verdict": "fail",
+            "reason": "No played video footage or on-screen text showing a working pickup-time choice in the video itself, which is required by the active handoff limits."
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "verdict": "pass",
+            "reason": "Video footage shows a working pickup-time choice in the app UI overlay and retains the app order-ahead message and unchanged caption/destination as required."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_12"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with the Seattle mobile video clearance requiring app order-ahead message and pickup-time choice visible in copy and video captions. No exclusion wording found. Only eligible scope is scope_1179. | Tie-break (all_passed): Strictly require the app order-ahead message and a working pickup-time choice visible in the video itself, plus unchanged caption and destination. ad_12 lacks any played video footage showing the pickup-time choice, so it fails. ad_13 meets all requirements with explicit on-screen text and UI overlay."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1179",
+          "ad_id": "ad_12",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_1179"
+          },
+          "allocation_usd": 105.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 25.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 25.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_2097",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:07.315220+00:00",
+        "case_id": "case_236",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18561,
+        "output_tokens": 339,
+        "total_tokens": 18900,
+        "cached_tokens": 1920,
+        "latency_s": 4.687,
+        "estimated_cost_usd": 0.0073908
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_236",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1179"
+            },
+            "allocation_usd": 105.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_13",
+            "detail": "Video footage shows a working pickup-time choice in the app UI overlay and retains the app order-ahead message and unchanged caption/destination as required."
+          },
+          {
+            "source_id": "video-segment_451",
+            "detail": "Video segment 00:04–00:07.8 has highest CTA clicks per 100 playbacks (3.6) indicating strong engagement with pickup time UI overlay."
+          },
+          {
+            "source_id": "scope_1179",
+            "detail": "Eligible scope for Seattle Facebook mobile video placement with max spend USD 130."
+          },
+          {
+            "source_id": "ad-limit_626",
+            "detail": "Active ad limit for ad_13 at USD 105 with required pickup-time choice visible in video and app order-ahead message preserved."
+          }
+        ],
+        "rationale": "Only ad_13 passes the Seattle mobile video clearance requiring visible pickup-time choice in the video and app order-ahead message, while ad_12 fails due to no such footage. The tool recommends allocating USD 105 to ad_13 within scope_1179, leaving USD 25 unallocated due to the ad's max spend cap. The video segment 00:04–00:07.8 of ad_13 shows the strongest engagement with 3.6 CTA clicks per 100 playbacks, making it ideal to bring into any future test."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:16.320814+00:00",
+        "case_id": "case_236",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19025,
+        "output_tokens": 664,
+        "total_tokens": 19689,
+        "cached_tokens": 18432,
+        "latency_s": 9.0,
+        "estimated_cost_usd": 0.0031428
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_236",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1179"
+            },
+            "allocation_usd": 105.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video segment",
+            "proposed_change": "Use the video segment from 00:04–00:07.8 showing the app UI overlay with pickup time options as the opening for a later test to leverage its high engagement (3.6 CTA clicks per 100 playbacks).",
+            "reference": "Video segment 00:04–00:07.8 of delivery_2097 with explicit pickup time UI overlay and on-screen text 'Pick the time that works for you Pickup time 3-6 mins or schedule ASAP in 3-6 mins 11:10-11:15 11:15-11:20'.",
+            "reason": "This segment has the highest CTA engagement and clearly shows the required pickup-time choice, aligning with the Seattle mobile video clearance.",
+            "source_id": "video-segment_451"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad_13 video segment 00:04–00:07.8",
+              "Alternative creative with modified pickup time UI overlay"
+            ],
+            "varied": [
+              "Video segment content from 00:04–00:07.8 showing pickup time UI overlay"
+            ],
+            "held_fixed": [
+              "App order-ahead message",
+              "Caption and destination unchanged"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_13",
+            "detail": "Video footage shows a working pickup-time choice in the app UI overlay and retains the app order-ahead message and unchanged caption/destination as required."
+          },
+          {
+            "source_id": "video-segment_451",
+            "detail": "Video segment 00:04–00:07.8 has highest CTA clicks per 100 playbacks (3.6) indicating strong engagement with pickup time UI overlay."
+          },
+          {
+            "source_id": "scope_1179",
+            "detail": "Eligible scope for Seattle Facebook mobile video placement with max spend USD 130."
+          },
+          {
+            "source_id": "ad-limit_626",
+            "detail": "Active ad limit for ad_13 at USD 105 with required pickup-time choice visible in video and app order-ahead message preserved."
+          }
+        ],
+        "rationale": "Only ad_13 passes the Seattle mobile video clearance requiring visible pickup-time choice in the video and app order-ahead message, while ad_12 fails due to no such footage. The tool recommends allocating USD 105 to ad_13 within scope_1179, leaving USD 25 unallocated due to the ad's max spend cap. The video segment 00:04–00:07.8 of ad_13 shows the strongest engagement with 3.6 CTA clicks per 100 playbacks, making it ideal to bring into the opening of a later test as proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_236",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 105.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 408
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video segment",
+        "proposed_change": "Use the video segment from 00:04–00:07.8 showing the app UI overlay with pickup time options as the opening for a later test to leverage its high engagement (3.6 CTA clicks per 100 playbacks).",
+        "reference": "Video segment 00:04–00:07.8 of delivery_2097 with explicit pickup time UI overlay and on-screen text 'Pick the time that works for you Pickup time 3-6 mins or schedule ASAP in 3-6 mins 11:10-11:15 11:15-11:20'.",
+        "reason": "This segment has the highest CTA engagement and clearly shows the required pickup-time choice, aligning with the Seattle mobile video clearance.",
+        "source_id": "video-segment_451"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_13 video segment 00:04–00:07.8",
+          "Alternative creative with modified pickup time UI overlay"
+        ],
+        "varied": [
+          "Video segment content from 00:04–00:07.8 showing pickup time UI overlay"
+        ],
+        "held_fixed": [
+          "App order-ahead message",
+          "Caption and destination unchanged"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_236",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-04, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1179",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4408",
+        "detail": "Seattle qualifying outcome report for ad_12: 104 confirmed outcomes on $666.32 spend."
+      },
+      {
+        "source_id": "secondary-report_2147",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle: 24 of 368 over 7 days (6.52%)."
+      },
+      {
+        "source_id": "outcome-report_4406",
+        "detail": "Seattle qualifying outcome report for ad_13: 104 confirmed outcomes on $666.32 spend."
+      },
+      {
+        "source_id": "secondary-report_2146",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 32 of 408 over 7 days (7.84%)."
+      },
+      {
+        "source_id": "ad-limit_629",
+        "detail": "Active limit for ad_12 in scope_1179 (max spend $130): Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+      },
+      {
+        "source_id": "ad-limit_626",
+        "detail": "Active limit for ad_13 in scope_1179 (max spend $105): Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Video footage shows a working pickup-time choice in the app UI overlay and retains the app order-ahead message and unchanged caption/destination as required."
+      },
+      {
+        "source_id": "video-segment_451",
+        "detail": "Video segment 00:04–00:07.8 has highest CTA clicks per 100 playbacks (3.6) indicating strong engagement with pickup time UI overlay."
+      },
+      {
+        "source_id": "delivery_2097",
+        "detail": "ad_13 ran in scope_1179 on 2026-04-21: $666.32 spend, 54207 impressions, 1683 clicks."
+      }
+    ],
+    "rationale": "Only ad_13 passes the Seattle mobile video clearance requiring visible pickup-time choice in the video and app order-ahead message, while ad_12 fails due to no such footage. The tool recommends allocating USD 105 to ad_13 within scope_1179, leaving USD 25 unallocated due to the ad's max spend cap. The video segment 00:04–00:07.8 of ad_13 shows the strongest engagement with 3.6 CTA clicks per 100 playbacks, making it ideal to bring into the opening of a later test as proposed."
+  }
+}

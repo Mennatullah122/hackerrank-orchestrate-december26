@@ -1,0 +1,311 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "question": "Review the A/B report for net fulfilled featured Apple units. Can the team apply the proposed creative edit in Twin Cities before the next flight? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:09.349351+00:00",
+  "duration_s": 6.36,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-19",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 45,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_145",
+          "scope": {
+            "scope_id": "scope_131"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:09.344860+00:00",
+        "case_id": "case_550",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13482,
+        "output_tokens": 425,
+        "total_tokens": 13907,
+        "cached_tokens": 1920,
+        "latency_s": 6.344,
+        "estimated_cost_usd": 0.0054968
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_550",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_145",
+            "scope": {
+              "scope_id": "scope_131"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_550",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A control copy 'Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target' vs Arm B treatment added opening line 'Check holiday pickup availability for this Apple Watch before you order.'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_145) outperformed Arm A (ad_09) with 154 vs 91 net fulfilled featured Apple units, both meeting the late gift fulfillment guardrail (5.36% vs 5.49%, both <= 6.0%). No confounding changes besides ad copy wording.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test (ab-test_550) shows the treatment ad_145 with the added opening line achieved 154 net fulfilled featured Apple units versus 91 for control ad_09, both meeting the late gift fulfillment guardrail under 6.0%. The entire $125 budget is allocated to ad_145 in Twin Cities per tool-assisted math, and no test pricing or deadline was provided, so no new test is proposed. The team can apply the proposed creative edit in Twin Cities before the next flight as the test results are confirmed and within the 3-day decision deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_550",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A control copy 'Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target' vs Arm B treatment added opening line 'Check holiday pickup availability for this Apple Watch before you order.'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_145) outperformed Arm A (ad_09) with 154 vs 91 net fulfilled featured Apple units, both meeting the late gift fulfillment guardrail (5.36% vs 5.49%, both <= 6.0%). No confounding changes besides ad copy wording.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_550",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-19, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "Eligible placement in Twin Cities (Facebook). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_1114",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 91 confirmed outcomes on $864.64 spend."
+      },
+      {
+        "source_id": "secondary-report_618",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 35 of 637 over 3 days (5.49%)."
+      },
+      {
+        "source_id": "outcome-report_1116",
+        "detail": "Twin Cities qualifying outcome report for ad_145: 154 confirmed outcomes on $864.64 spend."
+      },
+      {
+        "source_id": "secondary-report_619",
+        "detail": "late_gift_fulfillment_rate for ad_145 in Twin Cities: 42 of 784 over 3 days (5.36%)."
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-12-16."
+      },
+      {
+        "source_id": "delivery_530",
+        "detail": "ad_145 ran in scope_131 on 2026-12-07: $864.64 spend, 57641 impressions, 2013 clicks."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_550) shows the treatment ad_145 with the added opening line achieved 154 net fulfilled featured Apple units versus 91 for control ad_09, both meeting the late gift fulfillment guardrail under 6.0%. The entire $125 budget is allocated to ad_145 in Twin Cities per tool-assisted math, and no test pricing or deadline was provided, so no new test is proposed. The team can apply the proposed creative edit in Twin Cities before the next flight as the test results are confirmed and within the 3-day decision deadline."
+  }
+}

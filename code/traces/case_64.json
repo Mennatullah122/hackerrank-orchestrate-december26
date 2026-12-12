@@ -1,0 +1,326 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:09.955615+00:00",
+  "duration_s": 8.5,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-27",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_131",
+          "verdict": "fail",
+          "reason": "Ad copy and visuals do not use 'views-without-conversions' creative and copy as required by placement approval."
+        },
+        {
+          "ad_variant_id": "ad_132",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals use 'views-without-conversions' creative and copy as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_131"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Placement approval requires shipped creative to use views-without-conversions creative and copy. Ad ad_132 meets this; ad_131 does not and fails. No active ad limits or other exclusions apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_131",
+            "verdict": "fail",
+            "reason": "Ad copy and visuals do not use 'views-without-conversions' creative and copy as required by placement approval."
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals use 'views-without-conversions' creative and copy as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_131"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Placement approval requires shipped creative to use views-without-conversions creative and copy. Ad ad_132 meets this; ad_131 does not and fails. No active ad limits or other exclusions apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1089",
+          "ad_id": "ad_131",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_132",
+          "scope": {
+            "scope_id": "scope_1089"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:09.953095+00:00",
+        "case_id": "case_64",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9046,
+        "output_tokens": 408,
+        "total_tokens": 9454,
+        "cached_tokens": 1920,
+        "latency_s": 5.016,
+        "estimated_cost_usd": 0.0036952
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_64",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1089"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_132",
+            "element": "visual and copy",
+            "proposed_change": "Keep the humorous corporate/marketing satire theme with the woman waving away smoke from a strange apparatus, the pun 'Cut the bull$pend.', and the LinkedIn logo prominently placed bottom-left visible as required by placement approval.",
+            "reference": "Visual summary: 'An advertisement image featuring a woman in an office setting waving away smoke from a strange apparatus on a wooden tray, with bold text reading 'Cut the bull$pend.' and the LinkedIn logo.'",
+            "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy, which ad_132 meets.",
+            "source_id": "ad_132"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_132",
+            "detail": "Pass verdict for placement approval requiring views-without-conversions creative and copy."
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Fail verdict for placement approval due to not using views-without-conversions creative and copy."
+          },
+          {
+            "source_id": "delivery_1972",
+            "detail": "Delivery data for ad_132 confirming eligibility and performance."
+          }
+        ],
+        "rationale": "Only ad_132 passes the placement approval rule requiring views-without-conversions creative and copy, so the full $120 budget is allocated to ad_132 with zero unallocated budget. The shipped creative must keep the humorous satire theme with the woman waving away smoke, the pun 'Cut the bull$pend.', and the LinkedIn logo prominently visible as per delivery_1972 and ad_132's creative facts. The draft-to-publish step should not appear before the high-level benefit since the approved creative copy focuses on the satire theme and pun, meeting all placement requirements."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_64",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 204
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 252
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "visual and copy",
+        "proposed_change": "Keep the humorous corporate/marketing satire theme with the woman waving away smoke from a strange apparatus, the pun 'Cut the bull$pend.', and the LinkedIn logo prominently placed bottom-left visible as required by placement approval.",
+        "reference": "Visual summary: 'An advertisement image featuring a woman in an office setting waving away smoke from a strange apparatus on a wooden tray, with bold text reading 'Cut the bull$pend.' and the LinkedIn logo.'",
+        "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy, which ad_132 meets.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_64",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-27, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1089",
+        "detail": "Eligible placement in Texas (LinkedIn). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4142",
+        "detail": "Texas qualifying outcome report for ad_131: 36 confirmed outcomes on $294.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2038",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 16 of 204 over 3 days (7.84%)."
+      },
+      {
+        "source_id": "outcome-report_4144",
+        "detail": "Texas qualifying outcome report for ad_132: 36 confirmed outcomes on $294.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2039",
+        "detail": "first_sandbox_publish_failure_rate for ad_132 in Texas: 16 of 252 over 3 days (6.35%)."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Pass verdict for placement approval requiring views-without-conversions creative and copy."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Fail verdict for placement approval due to not using views-without-conversions creative and copy."
+      },
+      {
+        "source_id": "delivery_1972",
+        "detail": "Delivery data for ad_132 confirming eligibility and performance."
+      }
+    ],
+    "rationale": "Only ad_132 passes the placement approval rule requiring views-without-conversions creative and copy, so the full $120 budget is allocated to ad_132 with zero unallocated budget. The shipped creative must keep the humorous satire theme with the woman waving away smoke, the pun 'Cut the bull$pend.', and the LinkedIn logo prominently visible as per delivery_1972 and ad_132's creative facts. The draft-to-publish step should not appear before the high-level benefit since the approved creative copy focuses on the satire theme and pun, meeting all placement requirements."
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:47.629192+00:00",
+  "duration_s": 5.688,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_233",
+          "ad_id": "ad_182",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_233"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_123",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_124",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_125",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_126",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_182",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:47.626102+00:00",
+        "case_id": "case_399",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11510,
+        "output_tokens": 467,
+        "total_tokens": 11977,
+        "cached_tokens": 1920,
+        "latency_s": 5.641,
+        "estimated_cost_usd": 0.0047752
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_399",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_233"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_399",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.” Arm B adds an opening line “Check availability for the Coastal Collection open earbuds first.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 01 (control) spent $373.4 with 65 qualifying outcomes, net value $2356.6 (confirmed), return rate 6.61% (confirmed, below 8% limit). Arm 02 (treatment) spent $373.4 with 110 qualifying outcomes, net value $4246.6 (confirmed), return rate pending (not yet confirmed, settles 2026-06-24). Arm 02 shows higher net value per dollar ($11.37 vs $6.31) but secondary guardrail status is pending, so full approval is pending.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test (ab-test_399) shows Arm 02 with higher net value ($4246.6) than Arm 01 ($2356.6) on $373.4 spend each, but Arm 02's return rate is pending and settles after the decision deadline, so full guardrail compliance is unconfirmed. The filtered tool math excludes ad_182 due to pending guardrail, allocating the full $155 budget to ad_123 in New York. Since no test pricing or deadline is given, no new creative test or edit is proposed for immediate application."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_399",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 242
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 279
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.” Arm B adds an opening line “Check availability for the Coastal Collection open earbuds first.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (control) spent $373.4 with 65 qualifying outcomes, net value $2356.6 (confirmed), return rate 6.61% (confirmed, below 8% limit). Arm 02 (treatment) spent $373.4 with 110 qualifying outcomes, net value $4246.6 (confirmed), return rate pending (not yet confirmed, settles 2026-06-24). Arm 02 shows higher net value per dollar ($11.37 vs $6.31) but secondary guardrail status is pending, so full approval is pending.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_399",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-20, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_1424",
+        "detail": "New York qualifying outcome report for ad_123: 65 confirmed outcomes on $373.4 spend."
+      },
+      {
+        "source_id": "secondary-report_780",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 16 of 242 over 7 days (6.61%)."
+      },
+      {
+        "source_id": "outcome-report_1426",
+        "detail": "New York qualifying outcome report for ad_182: 110 confirmed outcomes on $373.4 spend."
+      },
+      {
+        "source_id": "secondary-report_781",
+        "detail": "coastal_collection_return_rate for ad_182 in New York pending until 2026-06-24."
+      },
+      {
+        "source_id": "ab-test_399",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-18."
+      },
+      {
+        "source_id": "delivery_684",
+        "detail": "ad_123 ran in scope_233 on 2026-06-05: $373.4 spend, 29722 impressions, 1226 clicks."
+      },
+      {
+        "source_id": "delivery_685",
+        "detail": "ad_182 ran in scope_233 on 2026-06-05: $373.4 spend, 29722 impressions, 1272 clicks."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_399) shows Arm 02 with higher net value ($4246.6) than Arm 01 ($2356.6) on $373.4 spend each, but Arm 02's return rate is pending and settles after the decision deadline, so full guardrail compliance is unconfirmed. The filtered tool math excludes ad_182 due to pending guardrail, allocating the full $155 budget to ad_123 in New York. Since no test pricing or deadline is given, no new creative test or edit is proposed for immediate application."
+  }
+}

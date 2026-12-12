@@ -1,0 +1,278 @@
+{
+  "case_id": "case_483",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2282 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:11.331110+00:00",
+  "duration_s": 4.563,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-20",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_67",
+          "scope": {
+            "scope_id": "scope_1312"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_166",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_67",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_68",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_69",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_70",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:11.326531+00:00",
+        "case_id": "case_483",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11420,
+        "output_tokens": 283,
+        "total_tokens": 11703,
+        "cached_tokens": 0,
+        "latency_s": 4.563,
+        "estimated_cost_usd": 0.0050208
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_483",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_1312"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2282",
+            "detail": "Reference delivery for past campaign report requested"
+          },
+          {
+            "source_id": "delivery_2279",
+            "detail": "Delivery data for ad_67 in eligible scope with confirmed cost_per_outcome 5.55 USD and secondary metric 4.44%"
+          },
+          {
+            "source_id": "ad_67",
+            "detail": "Creative details for ad_67 with festive Christmas animation and product shot"
+          },
+          {
+            "source_id": "secondary-report_2302",
+            "detail": "Secondary metric report confirming stock_related_cancellation_rate 4.44% within limit"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2282 is unavailable for primary and secondary metrics, so it cannot serve as a usable benchmark. The best eligible current delivery is ad_67 in scope_1312 with a confirmed cost_per_outcome of $5.55 and a stock_related_cancellation_rate of 4.44%, both meeting the secondary guardrail of ≤8%. Therefore, allocate the full $145 budget to ad_67 in scope_1312 for fulfilled featured multipack orders."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_483",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "spend_usd": 999.8,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1312"
+        },
+        "spend_usd": 999.8,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_483",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-20, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1312",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_4787",
+        "detail": "Greater London qualifying outcome report for ad_67: 180 confirmed outcomes on $999.8 spend."
+      },
+      {
+        "source_id": "secondary-report_2302",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 20 of 450 over 3 days (4.44%)."
+      },
+      {
+        "source_id": "outcome-report_4789",
+        "detail": "Greater London qualifying outcome report for ad_68: 140 confirmed outcomes on $999.8 spend."
+      },
+      {
+        "source_id": "secondary-report_2303",
+        "detail": "stock_related_cancellation_rate for ad_68 in Greater London: 30 of 470 over 3 days (6.38%)."
+      },
+      {
+        "source_id": "delivery_2282",
+        "detail": "Reference delivery for past campaign report requested"
+      },
+      {
+        "source_id": "delivery_2279",
+        "detail": "Delivery data for ad_67 in eligible scope with confirmed cost_per_outcome 5.55 USD and secondary metric 4.44%"
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Creative details for ad_67 with festive Christmas animation and product shot"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2282 is unavailable for primary and secondary metrics, so it cannot serve as a usable benchmark. The best eligible current delivery is ad_67 in scope_1312 with a confirmed cost_per_outcome of $5.55 and a stock_related_cancellation_rate of 4.44%, both meeting the secondary guardrail of ≤8%. Therefore, allocate the full $145 budget to ad_67 in scope_1312 for fulfilled featured multipack orders."
+  }
+}

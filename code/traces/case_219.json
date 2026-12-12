@@ -1,0 +1,325 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "question": "Seattle needs one version of the Starbucks pickup ad for the next booking. Review the two delivery blocks behind the reported caption lift. Can we credit the new opening and promote it, or does the next test need a different assignment? Count the first paid app order from an attributed new install only when a participating store fulfills it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:41.380274+00:00",
+  "duration_s": 6.641,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-05",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 52,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_137"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:41.377244+00:00",
+        "case_id": "case_219",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19559,
+        "output_tokens": 450,
+        "total_tokens": 20009,
+        "cached_tokens": 1920,
+        "latency_s": 6.61,
+        "estimated_cost_usd": 0.0079676
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_219",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_137"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_219",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.', arm_02 adds 'Choose a pickup time in the Starbucks app before you leave.' before the original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy",
+              "same market, channel and delivery dates"
+            ],
+            "finding": "Arm 01 (ad_13) had a cost_per_outcome of $8.46 with 104 outcomes and a 7-day uninstall rate of 8.73% (meets 10% guardrail). Arm 02 (ad_146 + ad_146 in expanded scope) had a pooled cost_per_outcome of $4.58 with 192 outcomes and a 7-day uninstall rate of 8.89% (meets guardrail). The caption addition in arm 02 improved cost efficiency significantly while maintaining uninstall guardrail compliance.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $130 budget is allocated to ad_13 in Seattle Facebook as per tool-assisted math. The AB test comparing ad_13 (original caption) versus ad_146 (caption with added opening sentence) shows arm_02 with a significantly better cost_per_outcome of $4.58 versus $8.46 for arm_01, both meeting the 10% uninstall guardrail. Since the new opening in ad_146 improves efficiency and meets guardrails, it can be credited and promoted without needing a different test assignment."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_219",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 528.08,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.', arm_02 adds 'Choose a pickup time in the Starbucks app before you leave.' before the original first sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_13) had a cost_per_outcome of $8.46 with 104 outcomes and a 7-day uninstall rate of 8.73% (meets 10% guardrail). Arm 02 (ad_146 + ad_146 in expanded scope) had a pooled cost_per_outcome of $4.58 with 192 outcomes and a 7-day uninstall rate of 8.89% (meets guardrail). The caption addition in arm 02 improved cost efficiency significantly while maintaining uninstall guardrail compliance.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_219",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_137",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1134",
+        "detail": "Seattle qualifying outcome report for ad_13: 104 confirmed outcomes on $880.16 spend."
+      },
+      {
+        "source_id": "secondary-report_629",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 88 of 1008 over 7 days (8.73%)."
+      },
+      {
+        "source_id": "outcome-report_1136",
+        "detail": "Seattle qualifying outcome report for ad_146: 48 confirmed outcomes on $528.08 spend."
+      },
+      {
+        "source_id": "secondary-report_630",
+        "detail": "seven_day_uninstall_rate for ad_146 in Seattle: 32 of 400 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "ab-test_219",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-05."
+      },
+      {
+        "source_id": "delivery_539",
+        "detail": "ad_13 ran in scope_137 on 2025-12-04: $880.16 spend, 65041 impressions, 3190 clicks."
+      }
+    ],
+    "rationale": "The entire $130 budget is allocated to ad_13 in Seattle Facebook as per tool-assisted math. The AB test comparing ad_13 (original caption) versus ad_146 (caption with added opening sentence) shows arm_02 with a significantly better cost_per_outcome of $4.58 versus $8.46 for arm_01, both meeting the 10% uninstall guardrail. Since the new opening in ad_146 improves efficiency and meets guardrails, it can be credited and promoted without needing a different test assignment."
+  }
+}

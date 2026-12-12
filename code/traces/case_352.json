@@ -1,0 +1,585 @@
+{
+  "case_id": "case_352",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "question": "AT&T is seeing interest from households that may have fewer than four eligible phones. Recommend a test that could qualify them earlier. Use the mature evidence to fund the approved rollout placements in Dallas–Fort Worth and Houston up to their applicable caps. Assess a separate test slot in Dallas–Fort Worth using the balance after those rollout allocations. A useful comparison requires at least $32 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:08.713311+00:00",
+  "duration_s": 20.579,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "Image ad features 4 distinct colorful phones and English copy matching rollout clearance; no exclusion noted."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "Video ad in both scopes shows required English copy and on-screen text with 4 phones; no exclusion or language mismatch."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 32.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits exclude or restrict ads; all ads use English copy as required; video ads show required on-screen text within their played windows; test requires at least $32 media per arm as stated in question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "Image ad features 4 distinct colorful phones and English copy matching rollout clearance; no exclusion noted."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "Video ad in both scopes shows required English copy and on-screen text with 4 phones; no exclusion or language mismatch."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 32.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits exclude or restrict ads; all ads use English copy as required; video ads show required on-screen text within their played windows; test requires at least $32 media per arm as stated in question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_299",
+          "ad_id": "ad_29",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_28",
+          "scope": {
+            "scope_id": "scope_299"
+          },
+          "allocation_usd": 69.0
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "scope": {
+            "scope_id": "scope_300"
+          },
+          "allocation_usd": 75.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 71.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 71.0,
+        "secondary_window_days": 8,
+        "per_arm_cost_usd": 32.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 0.0,
+        "estimated_cost_usd": 64.0,
+        "fits_budget": true,
+        "surplus_or_shortfall_usd": 7.0,
+        "affordable_per_arm_usd": 35.5
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:59.189020+00:00",
+        "case_id": "case_352",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13862,
+        "output_tokens": 641,
+        "total_tokens": 14503,
+        "cached_tokens": 1920,
+        "latency_s": 7.547,
+        "estimated_cost_usd": 0.0059944
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_352",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_299"
+            },
+            "allocation_usd": 69.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_300"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 71.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout allocation in Dallas–Fort Worth with ad_28 image",
+              "Test slot in Dallas–Fort Worth with ad_29 video"
+            ],
+            "varied": [
+              "Creative format: image with 4 colorful phones vs. video showing 4 smartphones with colorful cases and on-screen text 'Same phones. New plan.' from 00:06–00:11"
+            ],
+            "held_fixed": [
+              "Market: Dallas–Fort Worth",
+              "Platform: Facebook",
+              "Language: English",
+              "Objective: cost_per_outcome",
+              "Secondary guardrail: number_transfer_failure_rate <= 10%"
+            ],
+            "finding": null,
+            "decision_rule": "Select the arm with lower cost_per_outcome and secondary metric number_transfer_failure_rate <= 10%",
+            "estimated_cost_usd": 64.0,
+            "available_for_test_usd": 71.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_28",
+            "detail": "Signed placement clearance for rollout allocation in Dallas–Fort Worth with ad_28 image"
+          },
+          {
+            "source_id": "delivery_768",
+            "detail": "Delivery of ad_28 image in Dallas–Fort Worth with confirmed cost_per_outcome $3.58 and secondary metric 7.55%"
+          },
+          {
+            "source_id": "delivery_769",
+            "detail": "Delivery of ad_29 video in Houston with confirmed cost_per_outcome $4.43 and secondary metric 7.84%"
+          },
+          {
+            "source_id": "delivery_770",
+            "detail": "Delivery of ad_29 video in Dallas–Fort Worth with cost_per_outcome $2.82 but failed secondary guardrail at 13.11% transfer failure rate"
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Image ad features 4 distinct colorful phones and English copy matching rollout clearance"
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Video ad shows required English copy and on-screen text with 4 phones from 00:06–00:11"
+          }
+        ],
+        "rationale": "Allocations fund rollout placements with ad_28 image in Dallas–Fort Worth at $69 and ad_29 video in Houston at $75, totaling $144, leaving $71 unallocated for a test slot in Dallas–Fort Worth. The proposed test compares the current rollout image ad versus the video ad segment from 00:06–00:11, requiring at least $32 per arm; the $71 test budget covers this with $64 estimated cost and fits budget but no deadline is set. Both ads pass handoff rules with English copy and visuals showing 4 phones; the test decision rule prioritizes lower cost_per_outcome and meeting the secondary guardrail of transfer failure rate ≤10%."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:08.710678+00:00",
+        "case_id": "case_352",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14646,
+        "output_tokens": 805,
+        "total_tokens": 15451,
+        "cached_tokens": 13696,
+        "latency_s": 9.516,
+        "estimated_cost_usd": 0.0030376
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_352",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_299"
+            },
+            "allocation_usd": 69.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_300"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 71.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_29",
+            "element": "Video segment",
+            "proposed_change": "Test the video ad segment from 00:06–00:11 showing AT&T logo and headline offer text with multiple hands holding smartphones in colorful patterned cases to qualify households earlier.",
+            "reference": "On-screen text: 'AT&T\\nLearn how to get AT&T unlimited starting at\\n$25 mo per line\\nfor 4 lines\\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.\\nTerms & rest's apply'",
+            "reason": "This segment clearly shows the required English copy and visual cues of 4 phones, matching the handoff requirements for the test.",
+            "source_id": "ad_29"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout allocation in Dallas–Fort Worth with ad_28 image",
+              "Test slot in Dallas–Fort Worth with ad_29 video segment 00:06–00:11"
+            ],
+            "varied": [
+              "Creative format: image featuring 4 distinct colorful phones vs. video segment showing AT&T logo and headline offer text with multiple hands holding smartphones in colorful patterned cases and on-screen text from 00:06–00:11"
+            ],
+            "held_fixed": [
+              "Market: Dallas–Fort Worth",
+              "Platform: Facebook",
+              "Language: English",
+              "Objective: cost_per_outcome",
+              "Secondary guardrail: number_transfer_failure_rate <= 10%"
+            ],
+            "finding": null,
+            "decision_rule": "Select the arm with lower cost_per_outcome and secondary metric number_transfer_failure_rate <= 10%",
+            "estimated_cost_usd": 64.0,
+            "available_for_test_usd": 71.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_28",
+            "detail": "Signed placement clearance for rollout allocation in Dallas–Fort Worth with ad_28 image"
+          },
+          {
+            "source_id": "delivery_768",
+            "detail": "Delivery of ad_28 image in Dallas–Fort Worth with confirmed cost_per_outcome $3.58 and secondary metric 7.55%"
+          },
+          {
+            "source_id": "delivery_769",
+            "detail": "Delivery of ad_29 video in Houston with confirmed cost_per_outcome $4.43 and secondary metric 7.84%"
+          },
+          {
+            "source_id": "delivery_770",
+            "detail": "Delivery of ad_29 video in Dallas–Fort Worth with cost_per_outcome $2.82 but failed secondary guardrail at 13.11% transfer failure rate"
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Image ad features 4 distinct colorful phones and English copy matching rollout clearance"
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Video ad shows required English copy and on-screen text with 4 phones from 00:06–00:11"
+          }
+        ],
+        "rationale": "Allocations fund rollout placements with ad_28 image in Dallas–Fort Worth at $69 and ad_29 video in Houston at $75, totaling $144, leaving $71 unallocated for a test slot in Dallas–Fort Worth. The proposed test compares the current rollout image ad versus the video ad segment from 00:06–00:11, requiring at least $32 per arm; the $71 test budget covers this with $64 estimated cost and fits budget but no deadline is set. Both ads pass handoff rules with English copy and visuals showing 4 phones; the test decision rule prioritizes lower cost_per_outcome and meeting the secondary guardrail of transfer failure rate ≤10%."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_352",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "allocation_usd": 69.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 71.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_29",
+        "element": "Video segment",
+        "proposed_change": "Test the video ad segment from 00:06–00:11 showing AT&T logo and headline offer text with multiple hands holding smartphones in colorful patterned cases to qualify households earlier.",
+        "reference": "On-screen text: 'AT&T\\nLearn how to get AT&T unlimited starting at\\n$25 mo per line\\nfor 4 lines\\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.\\nTerms & rest's apply'",
+        "reason": "This segment clearly shows the required English copy and visual cues of 4 phones, matching the handoff requirements for the test.",
+        "source_id": "ad_29"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout allocation in Dallas–Fort Worth with ad_28 image",
+          "Test slot in Dallas–Fort Worth with ad_29 video segment 00:06–00:11"
+        ],
+        "varied": [
+          "Creative format: image featuring 4 distinct colorful phones vs. video segment showing AT&T logo and headline offer text with multiple hands holding smartphones in colorful patterned cases and on-screen text from 00:06–00:11"
+        ],
+        "held_fixed": [
+          "Market: Dallas–Fort Worth",
+          "Platform: Facebook",
+          "Language: English",
+          "Objective: cost_per_outcome",
+          "Secondary guardrail: number_transfer_failure_rate <= 10%"
+        ],
+        "finding": null,
+        "decision_rule": "Select the arm with lower cost_per_outcome and secondary metric number_transfer_failure_rate <= 10%",
+        "estimated_cost_usd": 64.0,
+        "available_for_test_usd": 71.0,
+        "fits_budget": true,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_352",
+        "detail": "Budget $215, objective cost_per_outcome, cutoff 2026-03-11, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_299",
+        "detail": "Eligible placement in Dallas–Fort Worth (Facebook). Spend cap $114."
+      },
+      {
+        "source_id": "scope_300",
+        "detail": "Eligible placement in Houston (Facebook). Spend cap $75."
+      },
+      {
+        "source_id": "outcome-report_1535",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 26 confirmed outcomes on $93 spend."
+      },
+      {
+        "source_id": "secondary-report_837",
+        "detail": "number_transfer_failure_rate for ad_28 in Dallas–Fort Worth: 4 of 53 over 8 days (7.55%)."
+      },
+      {
+        "source_id": "outcome-report_1539",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_29: 33 confirmed outcomes on $93 spend."
+      },
+      {
+        "source_id": "secondary-report_839",
+        "detail": "number_transfer_failure_rate for ad_29 in Dallas–Fort Worth: 8 of 61 over 8 days (13.11%)."
+      },
+      {
+        "source_id": "outcome-report_1537",
+        "detail": "Houston qualifying outcome report for ad_29: 21 confirmed outcomes on $93 spend."
+      },
+      {
+        "source_id": "secondary-report_838",
+        "detail": "number_transfer_failure_rate for ad_29 in Houston: 4 of 51 over 8 days (7.84%)."
+      },
+      {
+        "source_id": "ad-limit_28",
+        "detail": "Active limit for ad_28 in scope_299 (max spend $69): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_768",
+        "detail": "Delivery of ad_28 image in Dallas–Fort Worth with confirmed cost_per_outcome $3.58 and secondary metric 7.55%"
+      },
+      {
+        "source_id": "delivery_769",
+        "detail": "Delivery of ad_29 video in Houston with confirmed cost_per_outcome $4.43 and secondary metric 7.84%"
+      },
+      {
+        "source_id": "delivery_770",
+        "detail": "Delivery of ad_29 video in Dallas–Fort Worth with cost_per_outcome $2.82 but failed secondary guardrail at 13.11% transfer failure rate"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Image ad features 4 distinct colorful phones and English copy matching rollout clearance"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Video ad shows required English copy and on-screen text with 4 phones from 00:06–00:11"
+      }
+    ],
+    "rationale": "Allocations fund rollout placements with ad_28 image in Dallas–Fort Worth at $69 and ad_29 video in Houston at $75, totaling $144, leaving $71 unallocated for a test slot in Dallas–Fort Worth. The proposed test compares the current rollout image ad versus the video ad segment from 00:06–00:11, requiring at least $32 per arm; the $71 test budget covers this with $64 estimated cost and fits budget but no deadline is set. Both ads pass handoff rules with English copy and visuals showing 4 phones; the test decision rule prioritizes lower cost_per_outcome and meeting the secondary guardrail of transfer failure rate ≤10%."
+  }
+}

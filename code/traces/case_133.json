@@ -1,0 +1,280 @@
+{
+  "case_id": "case_133",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for attended qualified demos? Use delivery_2031 as the reference extract for this review. Count one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:19.446096+00:00",
+  "duration_s": 3.531,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-17",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_54",
+          "scope": {
+            "scope_id": "scope_1130"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:19.443578+00:00",
+        "case_id": "case_133",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10897,
+        "output_tokens": 267,
+        "total_tokens": 11164,
+        "cached_tokens": 1920,
+        "latency_s": 3.515,
+        "estimated_cost_usd": 0.00421
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_133",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_1130"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2031",
+            "detail": "Past campaign report used as reference extract"
+          },
+          {
+            "source_id": "delivery_2028",
+            "detail": "Delivery with confirmed cost_per_outcome $4.6 and no-show rate 18.42%"
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Creative with headline 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2031 is unavailable for cost_per_outcome but provides a useful benchmark context. Among eligible options, ad_54 in scope_1130 shows a confirmed cost_per_outcome of $4.60 with a qualified demo no-show rate of 18.42%, meeting the secondary guardrail of ≤20%. Therefore, the full $130 budget is allocated to ad_54 in scope_1130 as recommended by tool-assisted math, with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_133",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 102
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_133",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-17, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_1130",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4261",
+        "detail": "Northeast qualifying outcome report for ad_54: 60 confirmed outcomes on $276.24 spend."
+      },
+      {
+        "source_id": "secondary-report_2089",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 21 of 114 over 3 days (18.42%)."
+      },
+      {
+        "source_id": "outcome-report_4263",
+        "detail": "Northeast qualifying outcome report for ad_55: 48 confirmed outcomes on $276.24 spend."
+      },
+      {
+        "source_id": "secondary-report_2090",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 16 of 102 over 3 days (15.69%)."
+      },
+      {
+        "source_id": "delivery_2031",
+        "detail": "Past campaign report used as reference extract"
+      },
+      {
+        "source_id": "delivery_2028",
+        "detail": "Delivery with confirmed cost_per_outcome $4.6 and no-show rate 18.42%"
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Creative with headline 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2031 is unavailable for cost_per_outcome but provides a useful benchmark context. Among eligible options, ad_54 in scope_1130 shows a confirmed cost_per_outcome of $4.60 with a qualified demo no-show rate of 18.42%, meeting the secondary guardrail of ≤20%. Therefore, the full $130 budget is allocated to ad_54 in scope_1130 as recommended by tool-assisted math, with zero unallocated budget."
+  }
+}

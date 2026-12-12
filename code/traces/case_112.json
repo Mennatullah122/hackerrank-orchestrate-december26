@@ -1,0 +1,392 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "question": "The account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:56.603271+00:00",
+  "duration_s": 7.094,
+  "evidence_summary": {
+    "campaign_id": "campaign_19",
+    "brief_file": "flipkart.md",
+    "as_of": "2026-11-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 61,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_172",
+          "scope": {
+            "scope_id": "scope_204"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_171",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_172",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_189",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_190",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_216",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_217",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_85",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_87",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_88",
+      "ad_source": "peer",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_89",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_91",
+      "ad_source": "peer",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:56.596527+00:00",
+        "case_id": "case_112",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16543,
+        "output_tokens": 597,
+        "total_tokens": 17140,
+        "cached_tokens": 1920,
+        "latency_s": 7.047,
+        "estimated_cost_usd": 0.0069964
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_112",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_172",
+            "scope": {
+              "scope_id": "scope_204"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_172",
+            "element": "copy and CTA",
+            "proposed_change": "Repeat the added opening line 'Check delivery for your PIN code before browsing the first-order offer.' and use the CTA 'Learn More' in other eligible creatives to replicate the improved cost per first paid delivered eligible app order.",
+            "reference": "Ad copy and CTA from ad_172 delivery_641",
+            "reason": "This creative edit halved the cost per outcome from $7.71 to $3.85 and maintained a delivery failure rate below 10%.",
+            "source_id": "delivery_641"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_112",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: added opening line 'Check delivery for your PIN code before browsing the first-order offer.'",
+              "CTA label changed from 'Shop Now' to 'Learn More'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_172) achieved a confirmed cost per outcome of $3.85 with 224 outcomes and a delivery failure rate of 8.85%, outperforming Arm 01 (ad_85) which had a cost per outcome of $7.71 with 112 outcomes and a failure rate of 9.09%. Both arms met the secondary guardrail of delivery failure rate <=10%.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_641",
+            "detail": "Delivery with improved creative showing added opening line and 'Learn More' CTA"
+          },
+          {
+            "source_id": "ab-test_112",
+            "detail": "A/B test comparing ad_85 control vs ad_172 treatment with added opening line and CTA change"
+          }
+        ],
+        "rationale": "The single creative edit adding the opening line 'Check delivery for your PIN code before browsing the first-order offer.' and changing the CTA to 'Learn More' in ad_172 halved the cost per first paid delivered eligible app order from $7.71 to $3.85 while keeping the delivery failure rate under 10%. This improvement was confirmed in A/B test ab-test_112 comparing ad_172 to ad_85 with identical conditions. We recommend repeating this creative edit in other eligible creatives to replicate the success, allocating the full $120 budget to ad_172 as per tool recommendations with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_112",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 605
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_172",
+        "element": "copy and CTA",
+        "proposed_change": "Repeat the added opening line 'Check delivery for your PIN code before browsing the first-order offer.' and use the CTA 'Learn More' in other eligible creatives to replicate the improved cost per first paid delivered eligible app order.",
+        "reference": "Ad copy and CTA from ad_172 delivery_641",
+        "reason": "This creative edit halved the cost per outcome from $7.71 to $3.85 and maintained a delivery failure rate below 10%.",
+        "source_id": "delivery_641"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_112",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: added opening line 'Check delivery for your PIN code before browsing the first-order offer.'",
+          "CTA label changed from 'Shop Now' to 'Learn More'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_172) achieved a confirmed cost per outcome of $3.85 with 224 outcomes and a delivery failure rate of 8.85%, outperforming Arm 01 (ad_85) which had a cost per outcome of $7.71 with 112 outcomes and a failure rate of 9.09%. Both arms met the secondary guardrail of delivery failure rate <=10%.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_112",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-11-20, limit first_order_delivery_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_204",
+        "detail": "Eligible placement in Hyderabad (Google Ads). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_1338",
+        "detail": "Hyderabad qualifying outcome report for ad_172: 224 confirmed outcomes on $863.12 spend."
+      },
+      {
+        "source_id": "secondary-report_735",
+        "detail": "first_order_delivery_failure_rate for ad_172 in Hyderabad: 80 of 904 over 3 days (8.85%)."
+      },
+      {
+        "source_id": "outcome-report_1336",
+        "detail": "Hyderabad qualifying outcome report for ad_85: 112 confirmed outcomes on $863.12 spend."
+      },
+      {
+        "source_id": "secondary-report_734",
+        "detail": "first_order_delivery_failure_rate for ad_85 in Hyderabad: 55 of 605 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "ab-test_112",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-08-03."
+      },
+      {
+        "source_id": "delivery_641",
+        "detail": "Delivery with improved creative showing added opening line and 'Learn More' CTA"
+      }
+    ],
+    "rationale": "The single creative edit adding the opening line 'Check delivery for your PIN code before browsing the first-order offer.' and changing the CTA to 'Learn More' in ad_172 halved the cost per first paid delivered eligible app order from $7.71 to $3.85 while keeping the delivery failure rate under 10%. This improvement was confirmed in A/B test ab-test_112 comparing ad_172 to ad_85 with identical conditions. We recommend repeating this creative edit in other eligible creatives to replicate the success, allocating the full $120 budget to ad_172 as per tool recommendations with zero unallocated budget."
+  }
+}

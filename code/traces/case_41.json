@@ -1,0 +1,354 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "question": "The account team credits a single creative edit for the improvement in confirmed free-gift claims. What can we claim and where could we repeat it? A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:50.278863+00:00",
+  "duration_s": 8.484,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-12",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 46,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_147",
+          "scope": {
+            "scope_id": "scope_140"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:50.277384+00:00",
+        "case_id": "case_41",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16476,
+        "output_tokens": 621,
+        "total_tokens": 17097,
+        "cached_tokens": 1920,
+        "latency_s": 8.437,
+        "estimated_cost_usd": 0.007008
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_41",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_147",
+            "scope": {
+              "scope_id": "scope_140"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_147",
+            "element": "copy",
+            "proposed_change": "Repeat the added opening line 'Find a participating Secret Santa poster to start your gift claim.' from ad_147 in future creatives to replicate the confirmed improvement in free-gift claims.",
+            "reference": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+            "reason": "This opening line addition in ad_147 correlated with a confirmed cost_per_outcome improvement from $8.64 to $3.80 and a lower rejected claim rate of 6.86%.",
+            "source_id": "ad_147"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_41",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…”; arm_02 adds opening line “Find a participating Secret Santa poster to start your gift claim.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy except opening line",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_147) outperformed Arm 01 (ad_21) with a confirmed cost_per_outcome of $3.80 vs $8.64 and a lower rejected claim rate of 6.86% vs 7.27%, both meeting the secondary guardrail of ≤8%. The added opening line in Arm 02 is credited for the improvement.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_147",
+            "detail": "Creative with added opening line credited for improved confirmed free-gift claims and lower cost per outcome."
+          },
+          {
+            "source_id": "ab-test_41",
+            "detail": "A/B test confirming the added opening line in ad_147 improved cost_per_outcome and maintained secondary guardrail."
+          }
+        ],
+        "rationale": "The confirmed A/B test (ab-test_41) shows the added opening line in ad_147 reduced cost_per_outcome from $8.64 to $3.80 and lowered rejected claim rate to 6.86%, meeting the ≤8% guardrail. The entire $135 budget is allocated to ad_147 per tool recommendations. Repeating the opening line 'Find a participating Secret Santa poster to start your gift claim.' in future creatives is advised to replicate this improvement."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_41",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 714
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 770
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "copy",
+        "proposed_change": "Repeat the added opening line 'Find a participating Secret Santa poster to start your gift claim.' from ad_147 in future creatives to replicate the confirmed improvement in free-gift claims.",
+        "reference": "Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "reason": "This opening line addition in ad_147 correlated with a confirmed cost_per_outcome improvement from $8.64 to $3.80 and a lower rejected claim rate of 6.86%.",
+        "source_id": "ad_147"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…”; arm_02 adds opening line “Find a participating Secret Santa poster to start your gift claim.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy except opening line",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_147) outperformed Arm 01 (ad_21) with a confirmed cost_per_outcome of $3.80 vs $8.64 and a lower rejected claim rate of 6.86% vs 7.27%, both meeting the secondary guardrail of ≤8%. The added opening line in Arm 02 is credited for the improvement.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_41",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-12, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_140",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_1144",
+        "detail": "Greater London qualifying outcome report for ad_147: 175 confirmed outcomes on $665.35 spend."
+      },
+      {
+        "source_id": "secondary-report_634",
+        "detail": "rejected_eligible_area_claim_rate for ad_147 in Greater London: 49 of 714 over 3 days (6.86%)."
+      },
+      {
+        "source_id": "outcome-report_1142",
+        "detail": "Greater London qualifying outcome report for ad_21: 77 confirmed outcomes on $665.35 spend."
+      },
+      {
+        "source_id": "secondary-report_633",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 56 of 770 over 3 days (7.27%)."
+      },
+      {
+        "source_id": "ab-test_41",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-12-02."
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Creative with added opening line credited for improved confirmed free-gift claims and lower cost per outcome."
+      },
+      {
+        "source_id": "delivery_544",
+        "detail": "ad_147 ran in scope_140 on 2026-11-23: $665.35 spend, 54681 impressions, 3533 clicks."
+      }
+    ],
+    "rationale": "The confirmed A/B test (ab-test_41) shows the added opening line in ad_147 reduced cost_per_outcome from $8.64 to $3.80 and lowered rejected claim rate to 6.86%, meeting the ≤8% guardrail. The entire $135 budget is allocated to ad_147 per tool recommendations. Repeating the opening line 'Find a participating Secret Santa poster to start your gift claim.' in future creatives is advised to replicate this improvement."
+  }
+}

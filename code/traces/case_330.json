@@ -1,0 +1,368 @@
+{
+  "case_id": "case_330",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "question": "The latest performance deck credits one creative for confirmed free-gift claims. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:34.686727+00:00",
+  "duration_s": 6.578,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-10",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 46,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_848"
+          },
+          "allocation_usd": 67.0
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "scope": {
+            "scope_id": "scope_849"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 33.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 33.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_20",
+      "ad_source": "peer",
+      "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:34.685653+00:00",
+        "case_id": "case_330",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17155,
+        "output_tokens": 415,
+        "total_tokens": 17570,
+        "cached_tokens": 1920,
+        "latency_s": 6.562,
+        "estimated_cost_usd": 0.00695
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_330",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_848"
+            },
+            "allocation_usd": 67.0
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "scope": {
+              "scope_id": "scope_849"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 33.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_278",
+            "detail": "Placement approval for ad_21 in scope_848 with max spend USD 67.0"
+          },
+          {
+            "source_id": "ad-limit_279",
+            "detail": "Placement approval for ad_23 in scope_848 with max spend USD 67.0"
+          },
+          {
+            "source_id": "ad_21",
+            "detail": "Video ad featuring a postal worker holding a purple sign 'Send a free gift secretly' in scope_848"
+          },
+          {
+            "source_id": "ad_23",
+            "detail": "Video ad featuring cartoon Santa sliding in to shush the viewer in scopes 848 and 849"
+          },
+          {
+            "source_id": "delivery_1613",
+            "detail": "Delivery of ad_21 in scope_848 with cost per outcome USD 6.47 and secondary metric 4.08%"
+          },
+          {
+            "source_id": "delivery_1615",
+            "detail": "Delivery of ad_23 in scope_849 with cost per outcome USD 19.24 and secondary metric 6.12%"
+          }
+        ],
+        "rationale": "Fund ad_21 with USD 67 in Greater London (scope_848) and ad_23 with USD 35 in West Midlands (scope_849) as these allocations match the exact caps and deliver confirmed cost per outcome of USD 6.47 and 19.24 respectively, both meeting the secondary guardrail under 8%. The remaining USD 33 remains unallocated due to budget constraints and active caps. The latest performance deck credits ad_21 for confirmed free-gift claims, so prioritize it in Greater London; ad_23 is funded only in West Midlands where it shows acceptable performance."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_330",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "allocation_usd": 67.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 33.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 490
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_848"
+        },
+        "spend_usd": 905.5,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 760
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_849"
+        },
+        "spend_usd": 962.1,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_330",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-10, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_848",
+        "detail": "Eligible placement in Greater London (Instagram). Spend cap $67."
+      },
+      {
+        "source_id": "scope_849",
+        "detail": "Eligible placement in West Midlands (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3392",
+        "detail": "Greater London qualifying outcome report for ad_21: 140 confirmed outcomes on $905.5 spend."
+      },
+      {
+        "source_id": "secondary-report_1682",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 20 of 490 over 3 days (4.08%)."
+      },
+      {
+        "source_id": "outcome-report_3394",
+        "detail": "Greater London qualifying outcome report for ad_23: 80 confirmed outcomes on $905.5 spend."
+      },
+      {
+        "source_id": "secondary-report_1683",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 40 of 760 over 3 days (5.26%)."
+      },
+      {
+        "source_id": "outcome-report_3396",
+        "detail": "West Midlands qualifying outcome report for ad_23: 50 confirmed outcomes on $962.1 spend."
+      },
+      {
+        "source_id": "secondary-report_1684",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in West Midlands: 30 of 490 over 3 days (6.12%)."
+      },
+      {
+        "source_id": "ad-limit_278",
+        "detail": "Active limit for ad_21 in scope_848 (max spend $67): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_279",
+        "detail": "Active limit for ad_23 in scope_848 (max spend $67): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Video ad featuring a postal worker holding a purple sign 'Send a free gift secretly' in scope_848"
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Video ad featuring cartoon Santa sliding in to shush the viewer in scopes 848 and 849"
+      },
+      {
+        "source_id": "delivery_1613",
+        "detail": "Delivery of ad_21 in scope_848 with cost per outcome USD 6.47 and secondary metric 4.08%"
+      },
+      {
+        "source_id": "delivery_1615",
+        "detail": "Delivery of ad_23 in scope_849 with cost per outcome USD 19.24 and secondary metric 6.12%"
+      }
+    ],
+    "rationale": "Fund ad_21 with USD 67 in Greater London (scope_848) and ad_23 with USD 35 in West Midlands (scope_849) as these allocations match the exact caps and deliver confirmed cost per outcome of USD 6.47 and 19.24 respectively, both meeting the secondary guardrail under 8%. The remaining USD 33 remains unallocated due to budget constraints and active caps. The latest performance deck credits ad_21 for confirmed free-gift claims, so prioritize it in Greater London; ad_23 is funded only in West Midlands where it shows acceptable performance."
+  }
+}

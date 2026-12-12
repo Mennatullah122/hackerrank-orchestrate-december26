@@ -1,0 +1,280 @@
+{
+  "case_id": "case_325",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-23",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2180 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:30.420344+00:00",
+  "duration_s": 3.578,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-23",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_46",
+          "scope": {
+            "scope_id": "scope_1238"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_47",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_48",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:30.414035+00:00",
+        "case_id": "case_325",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9706,
+        "output_tokens": 262,
+        "total_tokens": 9968,
+        "cached_tokens": 1920,
+        "latency_s": 3.562,
+        "estimated_cost_usd": 0.0037256
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_325",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_46",
+            "scope": {
+              "scope_id": "scope_1238"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2180",
+            "detail": "Past campaign report used as reference for benchmark"
+          },
+          {
+            "source_id": "delivery_2177",
+            "detail": "Confirmed delivery with 60 unique confirmed AI factory guide downloads at $4.86 cost per outcome and 4.08% failed guide delivery rate"
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Creative with NVIDIA logo vertically along server handle bezel, no prices or discounts, industrial data center setting"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2180 is unavailable for confirmed outcomes and thus not a usable benchmark. The best current eligible scope_1238 delivery_2177 with ad_46 shows a confirmed cost per outcome of $4.86 and a failed guide delivery rate of 4.08%, meeting the secondary guardrail of <=8%. Therefore, allocate the full $120 budget to ad_46 in scope_1238 as recommended by tool-assisted math with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_325",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 98
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_325",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-23, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1238",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4573",
+        "detail": "Northeast qualifying outcome report for ad_46: 60 confirmed outcomes on $291.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2215",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 4 of 98 over 3 days (4.08%)."
+      },
+      {
+        "source_id": "outcome-report_4575",
+        "detail": "Northeast qualifying outcome report for ad_47: 48 confirmed outcomes on $291.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2216",
+        "detail": "failed_guide_delivery_rate for ad_47 in Northeast: 9 of 147 over 3 days (6.12%)."
+      },
+      {
+        "source_id": "delivery_2180",
+        "detail": "Past campaign report used as reference for benchmark"
+      },
+      {
+        "source_id": "delivery_2177",
+        "detail": "Confirmed delivery with 60 unique confirmed AI factory guide downloads at $4.86 cost per outcome and 4.08% failed guide delivery rate"
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Creative with NVIDIA logo vertically along server handle bezel, no prices or discounts, industrial data center setting"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2180 is unavailable for confirmed outcomes and thus not a usable benchmark. The best current eligible scope_1238 delivery_2177 with ad_46 shows a confirmed cost per outcome of $4.86 and a failed guide delivery rate of 4.08%, meeting the secondary guardrail of <=8%. Therefore, allocate the full $120 budget to ad_46 in scope_1238 as recommended by tool-assisted math with zero unallocated budget."
+  }
+}

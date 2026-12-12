@@ -1,0 +1,306 @@
+{
+  "case_id": "case_296",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $18 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:07.933428+00:00",
+  "duration_s": 8.765,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-17",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 17,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_123",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals comply; no active handoff restrictions; English language; product is Coastal Collection as required."
+        },
+        {
+          "ad_variant_id": "ad_124",
+          "verdict": "pass",
+          "reason": "Ad copy and media comply; no active handoff restrictions; English language; product is Coastal Collection as required."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_123",
+          "unit_value_usd": 18.0,
+          "effective_on": "2026-06-16",
+          "source_note": "question"
+        },
+        {
+          "ad_id": "ad_124",
+          "unit_value_usd": 25.0,
+          "effective_on": "2026-06-16",
+          "source_note": "question"
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads meet language and product requirements. Contribution values per unit are from question effective 2026-06-16."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_123",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals comply; no active handoff restrictions; English language; product is Coastal Collection as required."
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "verdict": "pass",
+            "reason": "Ad copy and media comply; no active handoff restrictions; English language; product is Coastal Collection as required."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_123",
+            "unit_value_usd": 18.0,
+            "effective_on": "2026-06-16",
+            "source_note": "question"
+          },
+          {
+            "ad_id": "ad_124",
+            "unit_value_usd": 25.0,
+            "effective_on": "2026-06-16",
+            "source_note": "question"
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads meet language and product requirements. Contribution values per unit are from question effective 2026-06-16."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_1402"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_123",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_125",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_182",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:07.931541+00:00",
+        "case_id": "case_296",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8063,
+        "output_tokens": 267,
+        "total_tokens": 8330,
+        "cached_tokens": 1920,
+        "latency_s": 3.718,
+        "estimated_cost_usd": 0.0030764
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_296",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1402"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_124",
+            "detail": "Ad copy: QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection"
+          },
+          {
+            "source_id": "delivery_2403",
+            "detail": "Delivery with confirmed net value $3709.92 and return rate 4.17% meeting guardrail"
+          },
+          {
+            "source_id": "scope_1402",
+            "detail": "Scope with max spend USD 155.0 and eligible for Coastal Collection orders"
+          }
+        ],
+        "rationale": "Both ads pass all handoff and eligibility rules with English language and Coastal Collection product compliance. Ad_124 has a higher signed contribution per qualifying unit ($25) versus ad_123 ($18) and a better net value per dollar spend (3.4033 vs 2.963), so the full $155 budget should be allocated to ad_124 to maximize net value while preserving the return rate guardrail (4.17% ≤ 8.0%). No budget remains unallocated."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_296",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": 3229.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 936
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 3709.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_296",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-17, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1402",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_5040",
+        "detail": "New York qualifying outcome report for ad_123: 240 confirmed outcomes on $1090.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2413",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 48 of 936 over 7 days (5.13%)."
+      },
+      {
+        "source_id": "outcome-report_5042",
+        "detail": "New York qualifying outcome report for ad_124: 192 confirmed outcomes on $1090.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2414",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 28 of 672 over 7 days (4.17%)."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Ad copy: QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection"
+      },
+      {
+        "source_id": "delivery_2403",
+        "detail": "Delivery with confirmed net value $3709.92 and return rate 4.17% meeting guardrail"
+      }
+    ],
+    "rationale": "Both ads pass all handoff and eligibility rules with English language and Coastal Collection product compliance. Ad_124 has a higher signed contribution per qualifying unit ($25) versus ad_123 ($18) and a better net value per dollar spend (3.4033 vs 2.963), so the full $155 budget should be allocated to ad_124 to maximize net value while preserving the return rate guardrail (4.17% ≤ 8.0%). No budget remains unallocated."
+  }
+}

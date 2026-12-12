@@ -1,0 +1,332 @@
+{
+  "case_id": "case_61",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:08.492687+00:00",
+  "duration_s": 9.515,
+  "evidence_summary": {
+    "campaign_id": "campaign_14",
+    "brief_file": "draftkings.md",
+    "as_of": "2026-09-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_63",
+          "verdict": "fail",
+          "reason": "Missing required football-season first-app-session explainer visual or text."
+        },
+        {
+          "ad_variant_id": "ad_64",
+          "verdict": "pass",
+          "reason": "Includes football-season first-app-session explainer visual and text as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_63"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Placement approval requires shipped creative to use football-season first-app-session explainer; ad_64 meets this with football field background and app UI showing first session, ad_63 lacks this and fails."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_63",
+            "verdict": "fail",
+            "reason": "Missing required football-season first-app-session explainer visual or text."
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "verdict": "pass",
+            "reason": "Includes football-season first-app-session explainer visual and text as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_63"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Placement approval requires shipped creative to use football-season first-app-session explainer; ad_64 meets this with football field background and app UI showing first session, ad_63 lacks this and fails."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1087",
+          "ad_id": "ad_63",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_64",
+          "scope": {
+            "scope_id": "scope_1087"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_164",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_165",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_63",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_64",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_65",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_66",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:08.492687+00:00",
+        "case_id": "case_61",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11196,
+        "output_tokens": 421,
+        "total_tokens": 11617,
+        "cached_tokens": 1920,
+        "latency_s": 6.047,
+        "estimated_cost_usd": 0.004576
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_61",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_64",
+            "scope": {
+              "scope_id": "scope_1087"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_64",
+            "element": "visual",
+            "proposed_change": "Preserve the football field turf background with yard lines, the smartphone UI showing the fantasy lineup, and the orange 'WINNING LINEUP!' badge to maintain the required football-season first-app-session explainer visual.",
+            "reference": "DraftKings marketing ad image showing a football field background, the DraftKings and NFL logos, and a mobile app screenshot displaying a winning fantasy lineup that won $50,000 from a $3 lineup, accompanied by mandatory gambling problem helpline text and disclaimers.",
+            "reason": "Placement approval requires the shipped creative to use football-season first-app-session explainer visual and text, which ad_64 includes.",
+            "source_id": "ad_64"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_64",
+            "detail": "Includes football field background, smartphone UI showing first session, and orange 'WINNING LINEUP!' badge as required for placement approval."
+          },
+          {
+            "source_id": "ad_63",
+            "detail": "Fails placement approval due to missing football-season first-app-session explainer visual or text."
+          },
+          {
+            "source_id": "delivery_1969",
+            "detail": "Delivery data for ad_64 confirming eligibility and performance metrics."
+          }
+        ],
+        "rationale": "Only ad_64 passes the placement approval rule requiring football-season first-app-session explainer visual and text, so the full $140 budget is allocated to ad_64 with zero unallocated budget. The recommendation is to keep visible the football field turf background, smartphone UI showing the fantasy lineup, and the orange 'WINNING LINEUP!' badge from ad_64 to comply with placement requirements. Explaining the first session more plainly is not needed as ad_64 already includes clear visual and textual explanation, and ad_63 is excluded for missing these elements."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_61",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "visual",
+        "proposed_change": "Preserve the football field turf background with yard lines, the smartphone UI showing the fantasy lineup, and the orange 'WINNING LINEUP!' badge to maintain the required football-season first-app-session explainer visual.",
+        "reference": "DraftKings marketing ad image showing a football field background, the DraftKings and NFL logos, and a mobile app screenshot displaying a winning fantasy lineup that won $50,000 from a $3 lineup, accompanied by mandatory gambling problem helpline text and disclaimers.",
+        "reason": "Placement approval requires the shipped creative to use football-season first-app-session explainer visual and text, which ad_64 includes.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_61",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-09-17, limit install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Eligible placement in designated area A (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_4136",
+        "detail": "designated area A qualifying outcome report for ad_63: 78 confirmed outcomes on $635.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2035",
+        "detail": "install_eligibility_rejection_rate for ad_63 in designated area A: 6 of 360 over 3 days (1.67%)."
+      },
+      {
+        "source_id": "outcome-report_4138",
+        "detail": "designated area A qualifying outcome report for ad_64: 78 confirmed outcomes on $635.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2036",
+        "detail": "install_eligibility_rejection_rate for ad_64 in designated area A: 6 of 264 over 3 days (2.27%)."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Includes football field background, smartphone UI showing first session, and orange 'WINNING LINEUP!' badge as required for placement approval."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Fails placement approval due to missing football-season first-app-session explainer visual or text."
+      },
+      {
+        "source_id": "delivery_1969",
+        "detail": "Delivery data for ad_64 confirming eligibility and performance metrics."
+      }
+    ],
+    "rationale": "Only ad_64 passes the placement approval rule requiring football-season first-app-session explainer visual and text, so the full $140 budget is allocated to ad_64 with zero unallocated budget. The recommendation is to keep visible the football field turf background, smartphone UI showing the fantasy lineup, and the orange 'WINNING LINEUP!' badge from ad_64 to comply with placement requirements. Explaining the first session more plainly is not needed as ad_64 already includes clear visual and textual explanation, and ad_63 is excluded for missing these elements."
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "question": "Seattle has two fixed Starbucks pickup bookings and can reserve only one. Pick the block expected to support the most fulfilled first app orders, within the uninstall ceiling. Count the first paid app order per new customer after an attributed install once a participating store fulfills it. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:11.297043+00:00",
+  "duration_s": 8.828,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 47,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_12",
+          "verdict": "pass",
+          "reason": "Ad copy and language meet requirements; no exclusion or substitution noted in handoff."
+        },
+        {
+          "ad_variant_id": "ad_13",
+          "verdict": "pass",
+          "reason": "Video ad shows required Starbucks app UI and pickup time visuals within played window; copy language English matches requirement; no exclusion in handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_12",
+          "unit_value_usd": 116.0,
+          "effective_on": "2026-06-03",
+          "source_note": "Signed indivisible booking full block price from active_ad_limits."
+        },
+        {
+          "ad_id": "ad_13",
+          "unit_value_usd": 57.0,
+          "effective_on": "2026-06-03",
+          "source_note": "Signed indivisible booking full block price from active_ad_limits."
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Two indivisible signed bookings for Seattle market with no partial placement allowed. Both ads comply with copy language and visual requirements. No exclusions or substitutions noted. Budget caps per ad are full block prices."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_12",
+            "verdict": "pass",
+            "reason": "Ad copy and language meet requirements; no exclusion or substitution noted in handoff."
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "verdict": "pass",
+            "reason": "Video ad shows required Starbucks app UI and pickup time visuals within played window; copy language English matches requirement; no exclusion in handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_12",
+            "unit_value_usd": 116.0,
+            "effective_on": "2026-06-03",
+            "source_note": "Signed indivisible booking full block price from active_ad_limits."
+          },
+          {
+            "ad_id": "ad_13",
+            "unit_value_usd": 57.0,
+            "effective_on": "2026-06-03",
+            "source_note": "Signed indivisible booking full block price from active_ad_limits."
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Two indivisible signed bookings for Seattle market with no partial placement allowed. Both ads comply with copy language and visual requirements. No exclusions or substitutions noted. Budget caps per ad are full block prices."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_568"
+          },
+          "allocation_usd": 57.0
+        },
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_568"
+          },
+          "allocation_usd": 73.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:11.284496+00:00",
+        "case_id": "case_477",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17632,
+        "output_tokens": 237,
+        "total_tokens": 17869,
+        "cached_tokens": 1920,
+        "latency_s": 3.781,
+        "estimated_cost_usd": 0.006856
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_477",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_568"
+            },
+            "allocation_usd": 57.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_568"
+            },
+            "allocation_usd": 73.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Both Starbucks pickup bookings in Seattle pass the uninstall ceiling guardrail with rates of 7.89% (ad_13) and 7.14% (ad_12). Calculating projected outcomes by scaling qualifying outcomes by the ratio of block budget to historical spend yields approximately 12 outcomes for ad_13 (floor(57/1183.49*253)) and 11 for ad_12 (floor(73/1183.49*187)). Since only one full block can be booked and ad_13 supports more projected fulfilled first app orders (12 vs 11), the recommended booking is the $57 block for ad_13 with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_477",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 57.0
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 73.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 187.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 253.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1254
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_477",
+        "detail": "Budget $130, objective max_confirmed_outcomes, cutoff 2026-06-04, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_568",
+        "detail": "Eligible placement in Seattle (Facebook). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2464",
+        "detail": "Seattle qualifying outcome report for ad_12: 187 confirmed outcomes on $1183.49 spend."
+      },
+      {
+        "source_id": "secondary-report_1248",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle: 55 of 770 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_2462",
+        "detail": "Seattle qualifying outcome report for ad_13: 253 confirmed outcomes on $1183.49 spend."
+      },
+      {
+        "source_id": "secondary-report_1247",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 99 of 1254 over 7 days (7.89%)."
+      },
+      {
+        "source_id": "ad-limit_719",
+        "detail": "Active limit for ad_12 in scope_568 (max spend $116): Signed indivisible booking for the next flight: $116 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "ad-limit_721",
+        "detail": "Active limit for ad_13 in scope_568 (max spend $57): Signed indivisible booking for the next flight: $57 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "delivery_1179",
+        "detail": "ad_12 ran in scope_568 on 2026-05-22: $1183.49 spend, 86355 impressions, 4379 clicks."
+      },
+      {
+        "source_id": "delivery_1178",
+        "detail": "ad_13 ran in scope_568 on 2026-05-22: $1183.49 spend, 79243 impressions, 3149 clicks."
+      }
+    ],
+    "rationale": "Both Starbucks pickup bookings in Seattle pass the uninstall ceiling guardrail with rates of 7.89% (ad_13) and 7.14% (ad_12). Calculating projected outcomes by scaling qualifying outcomes by the ratio of block budget to historical spend yields approximately 12 outcomes for ad_13 (floor(57/1183.49*253)) and 11 for ad_12 (floor(73/1183.49*187)). Since only one full block can be booked and ad_13 supports more projected fulfilled first app orders (12 vs 11), the recommended booking is the $57 block for ad_13 with zero unallocated budget."
+  }
+}

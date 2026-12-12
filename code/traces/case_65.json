@@ -1,0 +1,222 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "question": "The client asks why announcements scheduled and the final result disagree. Where should the next $135 go? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:04.462563+00:00",
+  "duration_s": 2.891,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-09",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_58",
+          "scope": {
+            "scope_id": "scope_347"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:04.460502+00:00",
+        "case_id": "case_65",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 6948,
+        "output_tokens": 187,
+        "total_tokens": 7135,
+        "cached_tokens": 1920,
+        "latency_s": 2.875,
+        "estimated_cost_usd": 0.0025024
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_65",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_347"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The client’s question about the disagreement between announcements scheduled and final results is explained by the funnel event counts: delivery_840 had 288 announcements scheduled with 69 confirmed outcomes, while delivery_841 had 258 scheduled with 51 confirmed outcomes, showing a difference in funnel drop-off. The entire $135 budget should be allocated to ad_58 in scope_347 as per the tool-assisted math recommendation, which aligns with the better cost_per_outcome of $4.36 and a secondary failure rate of 9.38%, both confirmed and within limits."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_65",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 288
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 258
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_65",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-09, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_347",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_1686",
+        "detail": "US Eastern qualifying outcome report for ad_58: 69 confirmed outcomes on $300.72 spend."
+      },
+      {
+        "source_id": "secondary-report_909",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 27 of 288 over 3 days (9.38%)."
+      },
+      {
+        "source_id": "outcome-report_1688",
+        "detail": "US Eastern qualifying outcome report for ad_61: 51 confirmed outcomes on $300.72 spend."
+      },
+      {
+        "source_id": "secondary-report_910",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Eastern: 24 of 258 over 3 days (9.3%)."
+      },
+      {
+        "source_id": "delivery_840",
+        "detail": "ad_58 ran in scope_347 on 2026-03-27: $300.72 spend, 25174 impressions, 703 clicks."
+      }
+    ],
+    "rationale": "The client’s question about the disagreement between announcements scheduled and final results is explained by the funnel event counts: delivery_840 had 288 announcements scheduled with 69 confirmed outcomes, while delivery_841 had 258 scheduled with 51 confirmed outcomes, showing a difference in funnel drop-off. The entire $135 budget should be allocated to ad_58 in scope_347 as per the tool-assisted math recommendation, which aligns with the better cost_per_outcome of $4.36 and a secondary failure rate of 9.38%, both confirmed and within limits."
+  }
+}

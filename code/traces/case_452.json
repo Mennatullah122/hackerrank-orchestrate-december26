@@ -1,0 +1,336 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would showing the correct parlour name first reduce location errors? Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:42.412222+00:00",
+  "duration_s": 9.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-21",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_71",
+          "verdict": "fail",
+          "reason": "Missing required Parbhani parlour wording and storefront; ad shows Nashik location instead."
+        },
+        {
+          "ad_variant_id": "ad_72",
+          "verdict": "pass",
+          "reason": "Contains correct Parbhani parlour wording and storefront as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_71"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Placement approval requires use of Parbhani participating parlour wording and storefront. Ad ad_71 shows Nashik location, failing this requirement. Ad ad_72 correctly shows Parbhani parlour and wording, passing compliance."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_71",
+            "verdict": "fail",
+            "reason": "Missing required Parbhani parlour wording and storefront; ad shows Nashik location instead."
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "verdict": "pass",
+            "reason": "Contains correct Parbhani parlour wording and storefront as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_71"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Placement approval requires use of Parbhani participating parlour wording and storefront. Ad ad_71 shows Nashik location, failing this requirement. Ad ad_72 correctly shows Parbhani parlour and wording, passing compliance."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1296",
+          "ad_id": "ad_71",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_72",
+          "scope": {
+            "scope_id": "scope_1297"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:42.408736+00:00",
+        "case_id": "case_452",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10733,
+        "output_tokens": 395,
+        "total_tokens": 11128,
+        "cached_tokens": 1920,
+        "latency_s": 5.312,
+        "estimated_cost_usd": 0.0043492
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_452",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1297"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_72",
+            "element": "visual and copy",
+            "proposed_change": "Preserve the correct Parbhani parlour wording and storefront visuals exactly as shown, including the text 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' and the Amul girl mascot.",
+            "reference": "On-screen text and visual elements from delivery_2260",
+            "reason": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront to reduce location errors and meet compliance.",
+            "source_id": "delivery_2260"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_71",
+            "detail": "Excluded for missing required Parbhani parlour wording and storefront; shows Nashik location instead."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Passes placement approval with correct Parbhani parlour wording and storefront."
+          },
+          {
+            "source_id": "delivery_2260",
+            "detail": "Delivery with correct Parbhani parlour creative approved for funding."
+          }
+        ],
+        "rationale": "Only ad_72 passes the placement approval requirement showing the correct Parbhani parlour wording and storefront, so 100% of the $150 budget is allocated to ad_72 with zero unallocated. Preserving the exact on-screen text 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' and the Amul girl mascot is essential to reduce location errors and meet placement compliance. Ad_71 is excluded due to showing Nashik location, failing the requirement."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_452",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_72",
+        "element": "visual and copy",
+        "proposed_change": "Preserve the correct Parbhani parlour wording and storefront visuals exactly as shown, including the text 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' and the Amul girl mascot.",
+        "reference": "On-screen text and visual elements from delivery_2260",
+        "reason": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront to reduce location errors and meet compliance.",
+        "source_id": "delivery_2260"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_452",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-21, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1296",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1297",
+        "detail": "Eligible placement in Parbhani (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4747",
+        "detail": "Nashik qualifying outcome report for ad_71: 96 confirmed outcomes on $488.52 spend."
+      },
+      {
+        "source_id": "secondary-report_2284",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 24 of 312 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_4749",
+        "detail": "Parbhani qualifying outcome report for ad_72: 96 confirmed outcomes on $488.52 spend."
+      },
+      {
+        "source_id": "secondary-report_2285",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 24 of 300 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Excluded for missing required Parbhani parlour wording and storefront; shows Nashik location instead."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Passes placement approval with correct Parbhani parlour wording and storefront."
+      },
+      {
+        "source_id": "delivery_2260",
+        "detail": "Delivery with correct Parbhani parlour creative approved for funding."
+      }
+    ],
+    "rationale": "Only ad_72 passes the placement approval requirement showing the correct Parbhani parlour wording and storefront, so 100% of the $150 budget is allocated to ad_72 with zero unallocated. Preserving the exact on-screen text 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401' and the Amul girl mascot is essential to reduce location errors and meet placement compliance. Ad_71 is excluded due to showing Nashik location, failing the requirement."
+  }
+}

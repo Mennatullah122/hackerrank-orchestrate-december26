@@ -1,0 +1,332 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "question": "Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_1984 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:13.522642+00:00",
+  "duration_s": 5.031,
+  "evidence_summary": {
+    "campaign_id": "campaign_19",
+    "brief_file": "flipkart.md",
+    "as_of": "2026-11-21",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 59,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_85",
+          "scope": {
+            "scope_id": "scope_1097"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_171",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_172",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_189",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_190",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_216",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_217",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_85",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_87",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_88",
+      "ad_source": "peer",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_89",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_91",
+      "ad_source": "peer",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:13.519846+00:00",
+        "case_id": "case_72",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15023,
+        "output_tokens": 367,
+        "total_tokens": 15390,
+        "cached_tokens": 1920,
+        "latency_s": 5.015,
+        "estimated_cost_usd": 0.0060204
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_72",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_1097"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_91",
+            "element": "creative concept",
+            "proposed_change": "Test a Meesho-inspired creative featuring a clean catalog style product photography of a traditional Indian girl's ethnic wear set with a clear first order offer and free delivery highlight.",
+            "reference": "Clean catalog style product photography against a plain white background; Display of a complete traditional three-piece children's ethnic outfit set",
+            "reason": "Inspired by peer delivery_1984's ad_91 which achieved 154 confirmed first paid delivered eligible app orders with 2.27% CTR, suggesting strong engagement potential.",
+            "source_id": "ad_91"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1984",
+            "detail": "Reference delivery for Meesho creative test inspiration with 154 confirmed first paid delivered eligible app orders and 2.27% CTR."
+          }
+        ],
+        "rationale": "The entire $120 budget is allocated to ad_85 in scope_1097 per tool-assisted math with zero unallocated budget. Delivery_1981 (ad_85) shows a confirmed cost per first paid delivered eligible app order of $5.23 and a delivery failure rate of 6.25%, meeting the secondary guardrail. Meesho's peer delivery_1984 (ad_91) is recommended as a creative test inspiration due to its strong engagement metrics (7,098 interactions, 2.27% CTR) and 154 confirmed outcomes, suitable for setting an engagement target despite a higher cost per outcome of $9.01."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_72",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_91",
+        "element": "creative concept",
+        "proposed_change": "Test a Meesho-inspired creative featuring a clean catalog style product photography of a traditional Indian girl's ethnic wear set with a clear first order offer and free delivery highlight.",
+        "reference": "Clean catalog style product photography against a plain white background; Display of a complete traditional three-piece children's ethnic outfit set",
+        "reason": "Inspired by peer delivery_1984's ad_91 which achieved 154 confirmed first paid delivered eligible app orders with 2.27% CTR, suggesting strong engagement potential.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_72",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-11-21, limit first_order_delivery_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1097",
+        "detail": "Eligible placement in Hyderabad (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4163",
+        "detail": "Hyderabad qualifying outcome report for ad_85: 147 confirmed outcomes on $768.74 spend."
+      },
+      {
+        "source_id": "secondary-report_2047",
+        "detail": "first_order_delivery_failure_rate for ad_85 in Hyderabad: 14 of 224 over 3 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_4165",
+        "detail": "Hyderabad qualifying outcome report for ad_86: 119 confirmed outcomes on $768.74 spend."
+      },
+      {
+        "source_id": "secondary-report_2048",
+        "detail": "first_order_delivery_failure_rate for ad_86 in Hyderabad: 28 of 406 over 3 days (6.9%)."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Reference delivery for Meesho creative test inspiration with 154 confirmed first paid delivered eligible app orders and 2.27% CTR."
+      },
+      {
+        "source_id": "delivery_1981",
+        "detail": "ad_85 ran in scope_1097 on 2026-11-10: $768.74 spend, 134162 impressions, 2191 clicks."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Creative reference (creative concept): Clean catalog style product photography against a plain white background; Display of a complete traditional three-piece children's ethnic outfit set"
+      }
+    ],
+    "rationale": "The entire $120 budget is allocated to ad_85 in scope_1097 per tool-assisted math with zero unallocated budget. Delivery_1981 (ad_85) shows a confirmed cost per first paid delivered eligible app order of $5.23 and a delivery failure rate of 6.25%, meeting the secondary guardrail. Meesho's peer delivery_1984 (ad_91) is recommended as a creative test inspiration due to its strong engagement metrics (7,098 interactions, 2.27% CTR) and 154 confirmed outcomes, suitable for setting an engagement target despite a higher cost per outcome of $9.01."
+  }
+}

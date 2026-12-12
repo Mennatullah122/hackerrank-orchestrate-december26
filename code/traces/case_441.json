@@ -1,0 +1,329 @@
+{
+  "case_id": "case_441",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "question": "The latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:26.148522+00:00",
+  "duration_s": 3.14,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_921"
+          },
+          "allocation_usd": 60.0
+        },
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_922"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 25.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 25.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_47",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_48",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:26.146959+00:00",
+        "case_id": "case_441",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10135,
+        "output_tokens": 200,
+        "total_tokens": 10335,
+        "cached_tokens": 1920,
+        "latency_s": 3.125,
+        "estimated_cost_usd": 0.003798
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_441",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_921"
+            },
+            "allocation_usd": 60.0
+          },
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_922"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund ad_47 exclusively in US Northeast LinkedIn with $60 and US West Coast LinkedIn with $35, as these allocations match the approved market caps and show confirmed cost_per_outcome of $3.62 and $7.30 respectively, both meeting the secondary guardrail of failed_guide_delivery_rate under 8%. The remaining $25 remains unallocated due to budget constraints and market caps. No other ad variants or markets meet the criteria for funding based on confirmed delivery-level results."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_441",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_922"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "spend_usd": 206.07,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "spend_usd": 206.07,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 137
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_922"
+        },
+        "spend_usd": 218.94,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 124
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_441",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-20, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_921",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $60."
+      },
+      {
+        "source_id": "scope_922",
+        "detail": "Eligible placement in West Coast (LinkedIn). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3619",
+        "detail": "Northeast qualifying outcome report for ad_46: 39 confirmed outcomes on $206.07 spend."
+      },
+      {
+        "source_id": "secondary-report_1791",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 6 of 99 over 3 days (6.06%)."
+      },
+      {
+        "source_id": "outcome-report_3621",
+        "detail": "Northeast qualifying outcome report for ad_47: 57 confirmed outcomes on $206.07 spend."
+      },
+      {
+        "source_id": "secondary-report_1792",
+        "detail": "failed_guide_delivery_rate for ad_47 in Northeast: 8 of 137 over 3 days (5.84%)."
+      },
+      {
+        "source_id": "outcome-report_3623",
+        "detail": "West Coast qualifying outcome report for ad_47: 30 confirmed outcomes on $218.94 spend."
+      },
+      {
+        "source_id": "secondary-report_1793",
+        "detail": "failed_guide_delivery_rate for ad_47 in West Coast: 6 of 124 over 3 days (4.84%)."
+      },
+      {
+        "source_id": "ad-limit_344",
+        "detail": "Active limit for ad_46 in scope_921 (max spend $60): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_345",
+        "detail": "Active limit for ad_47 in scope_921 (max spend $60): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1723",
+        "detail": "ad_47 ran in scope_921 on 2026-08-04: $206.07 spend, 16483 impressions, 411 clicks."
+      },
+      {
+        "source_id": "delivery_1724",
+        "detail": "ad_47 ran in scope_922 on 2026-08-04: $218.94 spend, 15668 impressions, 292 clicks."
+      }
+    ],
+    "rationale": "Fund ad_47 exclusively in US Northeast LinkedIn with $60 and US West Coast LinkedIn with $35, as these allocations match the approved market caps and show confirmed cost_per_outcome of $3.62 and $7.30 respectively, both meeting the secondary guardrail of failed_guide_delivery_rate under 8%. The remaining $25 remains unallocated due to budget constraints and market caps. No other ad variants or markets meet the criteria for funding based on confirmed delivery-level results."
+  }
+}

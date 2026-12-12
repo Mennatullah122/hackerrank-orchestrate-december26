@@ -1,0 +1,243 @@
+{
+  "case_id": "case_46",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:49.048600+00:00",
+  "duration_s": 3.922,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-11",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_58",
+          "scope": {
+            "scope_id": "scope_1082"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:49.046578+00:00",
+        "case_id": "case_46",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7661,
+        "output_tokens": 260,
+        "total_tokens": 7921,
+        "cached_tokens": 1920,
+        "latency_s": 3.907,
+        "estimated_cost_usd": 0.0029044
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_46",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1082"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1963",
+            "detail": "Client past campaign report referenced for benchmark review"
+          },
+          {
+            "source_id": "delivery_1960",
+            "detail": "Delivery with ad_58 showing cost_per_outcome $4.14 and secondary metric 10.42% failure rate"
+          },
+          {
+            "source_id": "delivery_1961",
+            "detail": "Delivery with ad_61 showing cost_per_outcome $5.64 and secondary metric 9.8% failure rate"
+          }
+        ],
+        "rationale": "The past campaign report delivery_1963 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best verified benchmark is delivery_1960 with ad_58 at $4.14 cost_per_outcome and 10.42% failure rate, meeting the secondary guardrail of ≤12%. The entire $135 budget is allocated to ad_58 in scope_1082 for first verified two-channel cross-posts as recommended by tool-assisted math."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_46",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 255
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_46",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-11, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1082",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4120",
+        "detail": "US Eastern qualifying outcome report for ad_58: 75 confirmed outcomes on $310.15 spend."
+      },
+      {
+        "source_id": "secondary-report_2029",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 25 of 240 over 3 days (10.42%)."
+      },
+      {
+        "source_id": "outcome-report_4122",
+        "detail": "US Eastern qualifying outcome report for ad_61: 55 confirmed outcomes on $310.15 spend."
+      },
+      {
+        "source_id": "secondary-report_2030",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Eastern: 25 of 255 over 3 days (9.8%)."
+      },
+      {
+        "source_id": "delivery_1963",
+        "detail": "Client past campaign report referenced for benchmark review"
+      },
+      {
+        "source_id": "delivery_1960",
+        "detail": "Delivery with ad_58 showing cost_per_outcome $4.14 and secondary metric 10.42% failure rate"
+      },
+      {
+        "source_id": "delivery_1961",
+        "detail": "Delivery with ad_61 showing cost_per_outcome $5.64 and secondary metric 9.8% failure rate"
+      }
+    ],
+    "rationale": "The past campaign report delivery_1963 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best verified benchmark is delivery_1960 with ad_58 at $4.14 cost_per_outcome and 10.42% failure rate, meeting the secondary guardrail of ≤12%. The entire $135 budget is allocated to ad_58 in scope_1082 for first verified two-channel cross-posts as recommended by tool-assisted math."
+  }
+}

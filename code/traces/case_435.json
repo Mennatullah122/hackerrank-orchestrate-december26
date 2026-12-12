@@ -1,0 +1,500 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:34.629844+00:00",
+  "duration_s": 15.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-03",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_220",
+          "verdict": "pass",
+          "reason": "Complies with trafficking handoff requiring solo kitchen-counter sequence; footage from 00:04.9–00:10.5 shows woman at kitchen counter holding white mug as required."
+        },
+        {
+          "ad_variant_id": "ad_221",
+          "verdict": "fail",
+          "reason": "Fails trafficking handoff: family table version is booked separately and cannot substitute; footage shows family table scene, violating handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_221"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "The signed trafficking handoff explicitly requires the solo kitchen-counter sequence for this placement and excludes the family table version as a substitute. Ad_220's clipped footage matches the required solo kitchen-counter scene and passes compliance. Ad_221 shows the family table scene and thus fails compliance and is excluded. No other language or copy restrictions apply. No minimum confirmed outcomes or unit values specified."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_220",
+            "verdict": "pass",
+            "reason": "Complies with trafficking handoff requiring solo kitchen-counter sequence; footage from 00:04.9–00:10.5 shows woman at kitchen counter holding white mug as required."
+          },
+          {
+            "ad_variant_id": "ad_221",
+            "verdict": "fail",
+            "reason": "Fails trafficking handoff: family table version is booked separately and cannot substitute; footage shows family table scene, violating handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_221"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "The signed trafficking handoff explicitly requires the solo kitchen-counter sequence for this placement and excludes the family table version as a substitute. Ad_220's clipped footage matches the required solo kitchen-counter scene and passes compliance. Ad_221 shows the family table scene and thus fails compliance and is excluded. No other language or copy restrictions apply. No minimum confirmed outcomes or unit values specified."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1289",
+          "ad_id": "ad_221",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_220",
+          "scope": {
+            "scope_id": "scope_1289"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_221",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_81",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_82",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_83",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_84",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "delivery_id": "delivery_2250",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4#4.9-10.5",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_221",
+      "delivery_id": "delivery_2249",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4#4.9-10.5",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:34.626812+00:00",
+        "case_id": "case_435",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17827,
+        "output_tokens": 906,
+        "total_tokens": 18733,
+        "cached_tokens": 1920,
+        "latency_s": 10.438,
+        "estimated_cost_usd": 0.0080044
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_435",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_220",
+            "scope": {
+              "scope_id": "scope_1289"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_220",
+            "element": "video clip",
+            "proposed_change": "Use the approved solo kitchen-counter sequence footage from 00:04.9–00:10.5 showing the woman holding a white mug at the kitchen counter as the first-basket creative.",
+            "reference": "00:04.9–00:10.5 footage showing woman at kitchen counter holding white mug",
+            "reason": "This clip complies with the trafficking handoff requiring the solo kitchen-counter sequence and passed compliance.",
+            "source_id": "ad_220"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_435",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (grocery-feeding-a-household-1075967455322605.mp4 vs grocery-fiber-staples-1651592216504856.mp4)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_221) had a cost_per_outcome of $8.10 with substitution_rate 6.38% passing guardrail; Arm 02 (ad_220) had a cost_per_outcome of $6.04 with substitution_rate 7.41% passing guardrail; only the visual creative changed between arms; ad_220 outperformed ad_221 on cost efficiency and meets trafficking handoff requirements.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved solo kitchen-counter sequence (ad_220)",
+              "New variant with same cue but alternate video cut or copy tweak"
+            ],
+            "varied": [
+              "video cut or copy tweak preserving solo kitchen-counter sequence and woman holding white mug"
+            ],
+            "held_fixed": [
+              "approved cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: substitution_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_220",
+            "detail": "Approved solo kitchen-counter footage from 00:04.9–00:10.5 showing woman holding white mug."
+          },
+          {
+            "source_id": "delivery_2250",
+            "detail": "Delivery with approved footage and metrics for ad_220."
+          },
+          {
+            "source_id": "ab-test_435",
+            "detail": "Completed A/B test comparing ad_220 vs ad_221 with cost_per_outcome and substitution_rate metrics."
+          },
+          {
+            "source_id": "ad-limit_946",
+            "detail": "Active ad limit enforcing trafficking handoff for ad_220."
+          },
+          {
+            "source_id": "video-segment_624",
+            "detail": "Video segment 00:04.9–00:06.7 for ad_220 with engagement metrics."
+          },
+          {
+            "source_id": "video-segment_625",
+            "detail": "Video segment 00:06.7–00:08.9 for ad_220 with engagement metrics."
+          },
+          {
+            "source_id": "video-segment_626",
+            "detail": "Video segment 00:08.9–00:10.5 for ad_220 with engagement metrics."
+          }
+        ],
+        "rationale": "Only ad_220 passes the trafficking handoff requiring the solo kitchen-counter sequence with footage from 00:04.9–00:10.5 showing the woman holding a white mug; ad_221 is excluded for showing a family table scene. The completed A/B test (ab-test_435) showed ad_220 outperforms ad_221 with a cost_per_outcome of $6.04 vs $8.10 and both meet the substitution_rate guardrail under 10%. Allocate the full $160 budget to ad_220 today and propose a follow-up A/B test varying only the video cut or copy while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_435",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video clip",
+        "proposed_change": "Use the approved solo kitchen-counter sequence footage from 00:04.9–00:10.5 showing the woman holding a white mug at the kitchen counter as the first-basket creative.",
+        "reference": "00:04.9–00:10.5 footage showing woman at kitchen counter holding white mug",
+        "reason": "This clip complies with the trafficking handoff requiring the solo kitchen-counter sequence and passed compliance.",
+        "source_id": "ad_220"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "visual creative / product render (grocery-feeding-a-household-1075967455322605.mp4 vs grocery-fiber-staples-1651592216504856.mp4)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_221) had a cost_per_outcome of $8.10 with substitution_rate 6.38% passing guardrail; Arm 02 (ad_220) had a cost_per_outcome of $6.04 with substitution_rate 7.41% passing guardrail; only the visual creative changed between arms; ad_220 outperformed ad_221 on cost efficiency and meets trafficking handoff requirements.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current approved solo kitchen-counter sequence (ad_220)",
+          "New variant with same cue but alternate video cut or copy tweak"
+        ],
+        "varied": [
+          "video cut or copy tweak preserving solo kitchen-counter sequence and woman holding white mug"
+        ],
+        "held_fixed": [
+          "approved cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: substitution_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_435",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-07-03, limit substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1289",
+        "detail": "Eligible placement in Atlanta (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_5277",
+        "detail": "Atlanta qualifying outcome report for ad_220: 110 confirmed outcomes on $664.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2276",
+        "detail": "substitution_rate for ad_220 in Atlanta: 32 of 432 over 3 days (7.41%)."
+      },
+      {
+        "source_id": "outcome-report_5276",
+        "detail": "Atlanta qualifying outcome report for ad_221: 82 confirmed outcomes on $664.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2275",
+        "detail": "substitution_rate for ad_221 in Atlanta: 24 of 376 over 3 days (6.38%)."
+      },
+      {
+        "source_id": "ad-limit_946",
+        "detail": "Active limit for ad_220 in scope_1289 (max spend $160): Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_945",
+        "detail": "Active limit for ad_221 in scope_1289 (max spend $160): Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-02."
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Approved solo kitchen-counter footage from 00:04.9–00:10.5 showing woman holding white mug."
+      },
+      {
+        "source_id": "delivery_2250",
+        "detail": "Delivery with approved footage and metrics for ad_220."
+      },
+      {
+        "source_id": "video-segment_624",
+        "detail": "Video segment 00:04.9–00:06.7 for ad_220 with engagement metrics."
+      },
+      {
+        "source_id": "video-segment_625",
+        "detail": "Video segment 00:06.7–00:08.9 for ad_220 with engagement metrics."
+      },
+      {
+        "source_id": "video-segment_626",
+        "detail": "Video segment 00:08.9–00:10.5 for ad_220 with engagement metrics."
+      }
+    ],
+    "rationale": "Only ad_220 passes the trafficking handoff requiring the solo kitchen-counter sequence with footage from 00:04.9–00:10.5 showing the woman holding a white mug; ad_221 is excluded for showing a family table scene. The completed A/B test (ab-test_435) showed ad_220 outperforms ad_221 with a cost_per_outcome of $6.04 vs $8.10 and both meet the substitution_rate guardrail under 10%. Allocate the full $160 budget to ad_220 today and propose a follow-up A/B test varying only the video cut or copy while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "case_id": "case_37",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:46.627974+00:00",
+  "duration_s": 4.828,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_98",
+          "scope": {
+            "scope_id": "scope_655"
+          },
+          "allocation_usd": 65.0
+        },
+        {
+          "ad_variant_id": "ad_98",
+          "scope": {
+            "scope_id": "scope_656"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 30.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 30.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:46.624832+00:00",
+        "case_id": "case_37",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7986,
+        "output_tokens": 340,
+        "total_tokens": 8326,
+        "cached_tokens": 1920,
+        "latency_s": 4.797,
+        "estimated_cost_usd": 0.0031624
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_37",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_655"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_656"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1314",
+            "detail": "Delivery with ad_98 in US/Colorado with cost_per_outcome $6.79 and 7.91% uninstall rate"
+          },
+          {
+            "source_id": "delivery_1316",
+            "detail": "Delivery with ad_98 in US/Texas with cost_per_outcome $20.19 and 6.25% uninstall rate"
+          },
+          {
+            "source_id": "ad-limit_131",
+            "detail": "Active ad limit for ad_98 in scope_655"
+          },
+          {
+            "source_id": "ad-limit_132",
+            "detail": "Active ad limit for ad_97 in scope_655"
+          }
+        ],
+        "rationale": "The recommended funding is 65 USD for ad_98 in Colorado (scope_655) and 35 USD for ad_98 in Texas (scope_656), matching the tool-assisted math allocations and respecting active caps. Ad_98 has the best cost per outcome in Colorado at $6.79 with a 7.91% uninstall rate and meets the secondary guardrail; in Texas, it also meets the guardrail with a $20.19 cost. The remaining 30 USD is unallocated due to budget constraints and scope caps, and no creative changes or tests are proposed as the question focuses on funding allocation."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_37",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045.0,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1112
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "spend_usd": 1110.34,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_37",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-15, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_655",
+        "detail": "Eligible placement in Colorado (Facebook). Spend cap $65."
+      },
+      {
+        "source_id": "scope_656",
+        "detail": "Eligible placement in Texas (Facebook). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_2770",
+        "detail": "Colorado qualifying outcome report for ad_97: 88 confirmed outcomes on $1045 spend."
+      },
+      {
+        "source_id": "secondary-report_1384",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 33 of 561 over 7 days (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_2768",
+        "detail": "Colorado qualifying outcome report for ad_98: 154 confirmed outcomes on $1045 spend."
+      },
+      {
+        "source_id": "secondary-report_1383",
+        "detail": "seven_day_uninstall_rate for ad_98 in Colorado: 88 of 1112 over 7 days (7.91%)."
+      },
+      {
+        "source_id": "outcome-report_2772",
+        "detail": "Texas qualifying outcome report for ad_98: 55 confirmed outcomes on $1110.34 spend."
+      },
+      {
+        "source_id": "secondary-report_1385",
+        "detail": "seven_day_uninstall_rate for ad_98 in Texas: 22 of 352 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "ad-limit_132",
+        "detail": "Active limit for ad_97 in scope_655 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_131",
+        "detail": "Active limit for ad_98 in scope_655 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1314",
+        "detail": "Delivery with ad_98 in US/Colorado with cost_per_outcome $6.79 and 7.91% uninstall rate"
+      },
+      {
+        "source_id": "delivery_1316",
+        "detail": "Delivery with ad_98 in US/Texas with cost_per_outcome $20.19 and 6.25% uninstall rate"
+      }
+    ],
+    "rationale": "The recommended funding is 65 USD for ad_98 in Colorado (scope_655) and 35 USD for ad_98 in Texas (scope_656), matching the tool-assisted math allocations and respecting active caps. Ad_98 has the best cost per outcome in Colorado at $6.79 with a 7.91% uninstall rate and meets the secondary guardrail; in Texas, it also meets the guardrail with a $20.19 cost. The remaining 30 USD is unallocated due to budget constraints and scope caps, and no creative changes or tests are proposed as the question focuses on funding allocation."
+  }
+}

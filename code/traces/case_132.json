@@ -1,0 +1,256 @@
+{
+  "case_id": "case_132",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use Apple Watch close-up. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:15.909202+00:00",
+  "duration_s": 5.187,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 42,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_09",
+          "verdict": "fail",
+          "reason": "Missing required Apple Watch close-up visual per placement approval requirement."
+        },
+        {
+          "ad_variant_id": "ad_11",
+          "verdict": "fail",
+          "reason": "Does not feature Apple Watch close-up as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_09",
+        "ad_11"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Placement approval explicitly requires the shipped creative to use Apple Watch close-up. Neither ad_09 nor ad_11 shows an Apple Watch close-up visual. Both ads fail compliance and are excluded."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_09",
+            "verdict": "fail",
+            "reason": "Missing required Apple Watch close-up visual per placement approval requirement."
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "verdict": "fail",
+            "reason": "Does not feature Apple Watch close-up as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_09",
+          "ad_11"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Placement approval explicitly requires the shipped creative to use Apple Watch close-up. Neither ad_09 nor ad_11 shows an Apple Watch close-up visual. Both ads fail compliance and are excluded."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1127",
+          "ad_id": "ad_09",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        },
+        {
+          "scope_id": "scope_1127",
+          "ad_id": "ad_11",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [],
+      "tool_unallocated_budget_usd": 125.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 125.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:15.906576+00:00",
+        "case_id": "case_132",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11940,
+        "output_tokens": 108,
+        "total_tokens": 12048,
+        "cached_tokens": 1920,
+        "latency_s": 2.016,
+        "estimated_cost_usd": 0.0043728
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_132",
+        "allocations": [],
+        "unallocated_budget_usd": 125.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Both existing ads ad_09 and ad_11 fail the placement approval due to missing the required Apple Watch close-up visual, so neither can be funded. The entire $125 budget remains unallocated. Since no eligible ad meets the Apple Watch close-up requirement, no creative recommendations or allocations are possible."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_132",
+    "allocations": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_132",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-18, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_1127",
+        "detail": "Eligible placement in Twin Cities (Google Ads). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4255",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 170 confirmed outcomes on $790.8 spend."
+      },
+      {
+        "source_id": "secondary-report_2086",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 20 of 480 over 3 days (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_4257",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 170 confirmed outcomes on $790.8 spend."
+      },
+      {
+        "source_id": "secondary-report_2087",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 9 of 306 over 3 days (2.94%)."
+      }
+    ],
+    "rationale": "Both existing ads ad_09 and ad_11 fail the placement approval due to missing the required Apple Watch close-up visual, so neither can be funded. The entire $125 budget remains unallocated. Since no eligible ad meets the Apple Watch close-up requirement, no creative recommendations or allocations are possible."
+  }
+}

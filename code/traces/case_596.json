@@ -1,0 +1,327 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:54.045199+00:00",
+  "duration_s": 7.11,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-27",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 51,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_162"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_156",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_41",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_43",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_44",
+      "ad_source": "peer",
+      "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:54.031539+00:00",
+        "case_id": "case_596",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 22807,
+        "output_tokens": 515,
+        "total_tokens": 23322,
+        "cached_tokens": 1920,
+        "latency_s": 7.078,
+        "estimated_cost_usd": 0.0093708
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_596",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_162"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_596",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.'; arm_02 adds caption 'See what happens to your group chats when you switch to the Fold8.' before original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy",
+              "same market",
+              "channel and delivery dates"
+            ],
+            "finding": "Arm 01 (ad_41) achieved a confirmed cost_per_outcome of $7.28 with 80 outcomes and a secondary eligible_fold8_return_rate of 8.7%, meeting the ≤10% guardrail. Arm 02 (ad_156 + ad_156 in scope_164) had a confirmed cost_per_outcome of $3.47 with 168 outcomes and a secondary return rate of 8.55%, also within guardrail. Both arms passed guardrails; arm 02 shows a lower cost but includes two deliveries and a caption change.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The tool math allocates the full $160 budget to ad_41 in scope_162, which has a confirmed cost_per_outcome of $7.28 and a return rate of 8.7%, both passing guardrails. The A/B test comparing ad_41 (arm_01) versus ad_156 with added caption (arm_02) shows arm_02 has a lower cost_per_outcome of $3.47 and a return rate of 8.55%, also passing guardrails, indicating the caption addition improves efficiency. Given the strong challenger result, the next California booking should use ad_41 as per tool math, and the gain from the caption addition can be considered for a rerun test, but no new test is proposed now due to no test budget or deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_596",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 349.44,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 600
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.'; arm_02 adds caption 'See what happens to your group chats when you switch to the Fold8.' before original first sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market",
+          "channel and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_41) achieved a confirmed cost_per_outcome of $7.28 with 80 outcomes and a secondary eligible_fold8_return_rate of 8.7%, meeting the ≤10% guardrail. Arm 02 (ad_156 + ad_156 in scope_164) had a confirmed cost_per_outcome of $3.47 with 168 outcomes and a secondary return rate of 8.55%, also within guardrail. Both arms passed guardrails; arm 02 shows a lower cost but includes two deliveries and a caption change.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_596",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-27, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_162",
+        "detail": "Eligible placement in California (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1212",
+        "detail": "California qualifying outcome report for ad_156: 40 confirmed outcomes on $349.44 spend."
+      },
+      {
+        "source_id": "secondary-report_669",
+        "detail": "eligible_fold8_return_rate for ad_156 in California: 48 of 600 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_1210",
+        "detail": "California qualifying outcome report for ad_41: 80 confirmed outcomes on $582.48 spend."
+      },
+      {
+        "source_id": "secondary-report_668",
+        "detail": "eligible_fold8_return_rate for ad_41 in California: 48 of 552 over 7 days (8.7%)."
+      },
+      {
+        "source_id": "ab-test_596",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-27."
+      },
+      {
+        "source_id": "delivery_577",
+        "detail": "ad_41 ran in scope_162 on 2026-03-06: $582.48 spend, 42497 impressions, 1642 clicks."
+      }
+    ],
+    "rationale": "The tool math allocates the full $160 budget to ad_41 in scope_162, which has a confirmed cost_per_outcome of $7.28 and a return rate of 8.7%, both passing guardrails. The A/B test comparing ad_41 (arm_01) versus ad_156 with added caption (arm_02) shows arm_02 has a lower cost_per_outcome of $3.47 and a return rate of 8.55%, also passing guardrails, indicating the caption addition improves efficiency. Given the strong challenger result, the next California booking should use ad_41 as per tool math, and the gain from the caption addition can be considered for a rerun test, but no new test is proposed now due to no test budget or deadline."
+  }
+}

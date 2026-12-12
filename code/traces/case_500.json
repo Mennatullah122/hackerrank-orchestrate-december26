@@ -1,0 +1,545 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "question": "The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $130. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:38.219094+00:00",
+  "duration_s": 18.735,
+  "evidence_summary": {
+    "campaign_id": "campaign_30",
+    "brief_file": "github.md",
+    "as_of": "2026-11-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_139",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements violated; English copy and video scenes fully compliant."
+        },
+        {
+          "ad_variant_id": "ad_140",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements violated; English copy and video scenes fully compliant."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_139",
+          "unit_value_usd": 75.0,
+          "effective_on": "2026-11-10",
+          "source_note": "Current signed spend clearance for this placement."
+        },
+        {
+          "ad_id": "ad_140",
+          "unit_value_usd": 55.0,
+          "effective_on": "2026-11-10",
+          "source_note": "Current signed spend clearance for this placement."
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with active signed trafficking handoffs and no exclusionary language found. Budget caps per ad are respected and no language or visual requirements are unmet. No minimum confirmed outcomes or zero rollout hold specified. Test terms partially stated with 2 arms and zero one-time fee."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_139",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements violated; English copy and video scenes fully compliant."
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements violated; English copy and video scenes fully compliant."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_139",
+            "unit_value_usd": 75.0,
+            "effective_on": "2026-11-10",
+            "source_note": "Current signed spend clearance for this placement."
+          },
+          {
+            "ad_id": "ad_140",
+            "unit_value_usd": 55.0,
+            "effective_on": "2026-11-10",
+            "source_note": "Current signed spend clearance for this placement."
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with active signed trafficking handoffs and no exclusionary language found. Budget caps per ad are respected and no language or visual requirements are unmet. No minimum confirmed outcomes or zero rollout hold specified. Test terms partially stated with 2 arms and zero one-time fee."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_1435"
+          },
+          "allocation_usd": 75.0
+        },
+        {
+          "ad_variant_id": "ad_140",
+          "scope": {
+            "scope_id": "scope_1436"
+          },
+          "allocation_usd": 55.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_139",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_140",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_141",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_142",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_187",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_203",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:31.056862+00:00",
+        "case_id": "case_500",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15700,
+        "output_tokens": 543,
+        "total_tokens": 16243,
+        "cached_tokens": 1920,
+        "latency_s": 6.64,
+        "estimated_cost_usd": 0.0065728
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_500",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1435"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1436"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "current variant (ad_140)",
+              "variant with result verification cue added"
+            ],
+            "varied": [
+              "ad_copy change to add explicit verification step: 'Verify the assigned workflow result before finishing the exercise.'"
+            ],
+            "held_fixed": [
+              "all other creative elements including video scenes and CTA remain fixed"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 12%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_594",
+            "detail": "Current signed spend clearance for ad_139 at $75 cap effective 2026-11-10."
+          },
+          {
+            "source_id": "ad-limit_595",
+            "detail": "Current signed spend clearance for ad_140 at $55 cap effective 2026-11-10."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Ad copy and video fully compliant with no exclusionary issues."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Ad copy and video fully compliant with no exclusionary issues."
+          },
+          {
+            "source_id": "delivery_2443",
+            "detail": "Delivery data for ad_139 with confirmed cost_per_outcome $5.21 and secondary metric 9.15% failure rate."
+          },
+          {
+            "source_id": "delivery_2444",
+            "detail": "Delivery data for ad_140 with confirmed cost_per_outcome $6.95 and secondary metric 8.93% failure rate."
+          }
+        ],
+        "rationale": "The full $130 budget is allocated as $75 to ad_139 and $55 to ad_140 respecting the shared cap effective 2026-11-10 and verified handoff passes for both ads. The proposed test for ad_140 adds a result verification cue in the copy to address the client's draft question, holding all other creative elements fixed; no test pricing or deadline is given so cost and timing fields are null. Both ads meet the secondary guardrail with failure rates under 12%, supporting the primary objective of cost_per_outcome minimization with no unallocated budget."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:38.219094+00:00",
+        "case_id": "case_500",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16378,
+        "output_tokens": 630,
+        "total_tokens": 17008,
+        "cached_tokens": 15488,
+        "latency_s": 7.157,
+        "estimated_cost_usd": 0.0029128
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_500",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_1435"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_1436"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_140",
+            "element": "ad_copy",
+            "proposed_change": "Add explicit verification step: 'Verify the assigned workflow result before finishing the exercise.'",
+            "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+            "reason": "To test if adding a result verification cue improves completed practice runs as per the client's draft question.",
+            "source_id": "ad_140"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "current variant (ad_140)",
+              "variant with result verification cue added"
+            ],
+            "varied": [
+              "ad_copy change to add explicit verification step: 'Verify the assigned workflow result before finishing the exercise.'"
+            ],
+            "held_fixed": [
+              "all other creative elements including video scenes and CTA remain fixed"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 12%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_594",
+            "detail": "Current signed spend clearance for ad_139 at $75 cap effective 2026-11-10."
+          },
+          {
+            "source_id": "ad-limit_595",
+            "detail": "Current signed spend clearance for ad_140 at $55 cap effective 2026-11-10."
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Ad copy and video fully compliant with no exclusionary issues."
+          },
+          {
+            "source_id": "ad_140",
+            "detail": "Ad copy and video fully compliant with no exclusionary issues."
+          },
+          {
+            "source_id": "delivery_2443",
+            "detail": "Delivery data for ad_139 with confirmed cost_per_outcome $5.21 and secondary metric 9.15% failure rate."
+          },
+          {
+            "source_id": "delivery_2444",
+            "detail": "Delivery data for ad_140 with confirmed cost_per_outcome $6.95 and secondary metric 8.93% failure rate."
+          }
+        ],
+        "rationale": "The entire $130 budget is allocated as $75 to ad_139 and $55 to ad_140 respecting the shared cap effective 2026-11-10 with both ads passing handoff compliance. The proposed test for ad_140 adds a result verification cue in the ad copy, holding all other creative elements fixed, directly addressing the client's draft question. No test pricing or deadline is provided, so cost and timing fields remain null; both ads meet the secondary guardrail with failure rates below 12%, supporting the primary objective of minimizing cost per outcome with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_500",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "allocation_usd": 55.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 392
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "ad_copy",
+        "proposed_change": "Add explicit verification step: 'Verify the assigned workflow result before finishing the exercise.'",
+        "reference": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+        "reason": "To test if adding a result verification cue improves completed practice runs as per the client's draft question.",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current variant (ad_140)",
+          "variant with result verification cue added"
+        ],
+        "varied": [
+          "ad_copy change to add explicit verification step: 'Verify the assigned workflow result before finishing the exercise.'"
+        ],
+        "held_fixed": [
+          "all other creative elements including video scenes and CTA remain fixed"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 12%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_500",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-11-11, limit workflow_verification_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1435",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $90."
+      },
+      {
+        "source_id": "scope_1436",
+        "detail": "Eligible placement in West Coast (YouTube). Spend cap $75."
+      },
+      {
+        "source_id": "outcome-report_5122",
+        "detail": "Northeast qualifying outcome report for ad_139: 168 confirmed outcomes on $875.84 spend."
+      },
+      {
+        "source_id": "secondary-report_2454",
+        "detail": "workflow_verification_failure_rate for ad_139 in Northeast: 70 of 765 over 3 days (9.15%)."
+      },
+      {
+        "source_id": "outcome-report_5124",
+        "detail": "West Coast qualifying outcome report for ad_140: 126 confirmed outcomes on $875.84 spend."
+      },
+      {
+        "source_id": "secondary-report_2455",
+        "detail": "workflow_verification_failure_rate for ad_140 in West Coast: 35 of 392 over 3 days (8.93%)."
+      },
+      {
+        "source_id": "ad-limit_594",
+        "detail": "Active limit for ad_139 in scope_1435 (max spend $75): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_595",
+        "detail": "Active limit for ad_140 in scope_1436 (max spend $55): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad copy and video fully compliant with no exclusionary issues."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad copy and video fully compliant with no exclusionary issues."
+      },
+      {
+        "source_id": "delivery_2443",
+        "detail": "Delivery data for ad_139 with confirmed cost_per_outcome $5.21 and secondary metric 9.15% failure rate."
+      },
+      {
+        "source_id": "delivery_2444",
+        "detail": "Delivery data for ad_140 with confirmed cost_per_outcome $6.95 and secondary metric 8.93% failure rate."
+      }
+    ],
+    "rationale": "The entire $130 budget is allocated as $75 to ad_139 and $55 to ad_140 respecting the shared cap effective 2026-11-10 with both ads passing handoff compliance. The proposed test for ad_140 adds a result verification cue in the ad copy, holding all other creative elements fixed, directly addressing the client's draft question. No test pricing or deadline is provided, so cost and timing fields remain null; both ads meet the secondary guardrail with failure rates below 12%, supporting the primary objective of minimizing cost per outcome with zero unallocated budget."
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "question": "Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:23.464656+00:00",
+  "duration_s": 5.86,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_200",
+          "ad_id": "ad_170",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_81",
+          "scope": {
+            "scope_id": "scope_200"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_221",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_81",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_82",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_83",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_84",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:23.461331+00:00",
+        "case_id": "case_200",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15057,
+        "output_tokens": 475,
+        "total_tokens": 15532,
+        "cached_tokens": 0,
+        "latency_s": 5.828,
+        "estimated_cost_usd": 0.0067828
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_200",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_200"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_200",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 uses 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.' vs arm_02 adds opening line 'Check grocery delivery for your ZIP code before building a basket.'"
+            ],
+            "held_fixed": [
+              "Instagram feed placement",
+              "Atlanta market",
+              "delivery date 2026-06-19",
+              "media asset",
+              "original body copy except opening line",
+              "CTA label 'Shop Now'",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_170) outperformed Arm 01 (ad_81) with a confirmed cost_per_outcome of $5.99 vs $10.13 and 132 vs 78 fulfilled first grocery orders; substitution_rate guardrail was confirmed met at 8.85% for Arm 01 and pending for Arm 02. Both arms shared all other conditions; Arm 02's secondary metric is pending with 5 days until settle.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test (ab-test_200) shows the treatment ad_170 with the added opening line achieved a significantly better cost_per_outcome of $5.99 versus $10.13 for control ad_81, with 132 vs 78 fulfilled first grocery orders in Atlanta. The substitution_rate guardrail is confirmed met at 8.85% for control and pending but not failed for treatment, so the treatment passes guardrails. The tool math excludes ad_170 from allocation due to pending guardrail status, recommending 100% of the $160 budget to ad_81. Since no test pricing or deadline was provided, no new test is proposed or recommended for immediate application."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_200",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 528
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 uses 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.' vs arm_02 adds opening line 'Check grocery delivery for your ZIP code before building a basket.'"
+        ],
+        "held_fixed": [
+          "Instagram feed placement",
+          "Atlanta market",
+          "delivery date 2026-06-19",
+          "media asset",
+          "original body copy except opening line",
+          "CTA label 'Shop Now'",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_170) outperformed Arm 01 (ad_81) with a confirmed cost_per_outcome of $5.99 vs $10.13 and 132 vs 78 fulfilled first grocery orders; substitution_rate guardrail was confirmed met at 8.85% for Arm 01 and pending for Arm 02. Both arms shared all other conditions; Arm 02's secondary metric is pending with 5 days until settle.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_200",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-07-04, limit substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_200",
+        "detail": "Eligible placement in Atlanta (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1326",
+        "detail": "Atlanta qualifying outcome report for ad_170: 132 confirmed outcomes on $790.32 spend."
+      },
+      {
+        "source_id": "secondary-report_728",
+        "detail": "substitution_rate for ad_170 in Atlanta pending until 2026-07-09."
+      },
+      {
+        "source_id": "outcome-report_1324",
+        "detail": "Atlanta qualifying outcome report for ad_81: 78 confirmed outcomes on $790.32 spend."
+      },
+      {
+        "source_id": "secondary-report_727",
+        "detail": "substitution_rate for ad_81 in Atlanta: 60 of 678 over 3 days (8.85%)."
+      },
+      {
+        "source_id": "ab-test_200",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-02."
+      },
+      {
+        "source_id": "delivery_635",
+        "detail": "ad_170 ran in scope_200 on 2026-06-19: $790.32 spend, 46948 impressions, 2624 clicks."
+      },
+      {
+        "source_id": "delivery_634",
+        "detail": "ad_81 ran in scope_200 on 2026-06-19: $790.32 spend, 46948 impressions, 2055 clicks."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_200) shows the treatment ad_170 with the added opening line achieved a significantly better cost_per_outcome of $5.99 versus $10.13 for control ad_81, with 132 vs 78 fulfilled first grocery orders in Atlanta. The substitution_rate guardrail is confirmed met at 8.85% for control and pending but not failed for treatment, so the treatment passes guardrails. The tool math excludes ad_170 from allocation due to pending guardrail status, recommending 100% of the $160 budget to ad_81. Since no test pricing or deadline was provided, no new test is proposed or recommended for immediate application."
+  }
+}

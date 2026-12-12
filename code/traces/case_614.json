@@ -1,0 +1,358 @@
+{
+  "case_id": "case_614",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "question": "A Secret Santa placement has opened in Greater London. Use the live production sign-off and the actual footage to decide which current cut can run. Explain what you would keep in a shorter version. Count only eligible gift claims confirmed for dispatch.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:20.111030+00:00",
+  "duration_s": 9.515,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 54,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_21",
+          "verdict": "pass",
+          "reason": "Video shows physical Postal Service sign and presenter’s purple gift message board visible as required in active handoff; no animated-only card present."
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "verdict": "fail",
+          "reason": "Ad is animated-only with no physical Postal Service sign or presenter’s purple gift message board visible, violating active handoff requirement."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_23"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active handoff requires physical Postal Service sign and purple gift message board visible; animated-only card excluded. Ad_21 meets this; ad_23 fails due to animation-only content."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_21",
+            "verdict": "pass",
+            "reason": "Video shows physical Postal Service sign and presenter’s purple gift message board visible as required in active handoff; no animated-only card present."
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "verdict": "fail",
+            "reason": "Ad is animated-only with no physical Postal Service sign or presenter’s purple gift message board visible, violating active handoff requirement."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_23"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active handoff requires physical Postal Service sign and purple gift message board visible; animated-only card excluded. Ad_21 meets this; ad_23 fails due to animation-only content."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1373",
+          "ad_id": "ad_23",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_1373"
+          },
+          "allocation_usd": 116.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 19.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 19.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_20",
+      "ad_source": "peer",
+      "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "delivery_id": "delivery_2363",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4#0.0-6.1",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2364",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:20.106676+00:00",
+        "case_id": "case_614",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18398,
+        "output_tokens": 439,
+        "total_tokens": 18837,
+        "cached_tokens": 1920,
+        "latency_s": 5.328,
+        "estimated_cost_usd": 0.0074856
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_614",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1373"
+            },
+            "allocation_usd": 116.0
+          }
+        ],
+        "unallocated_budget_usd": 19.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_21",
+            "element": "video cut",
+            "proposed_change": "Create a shorter version preserving the full 00:00–00:06.1 clip showing the physical Postal Service sign and presenter’s purple gift message board, ensuring the postal worker opening the window and holding the purple sign remain visible.",
+            "reference": "Direct native video-clip inspection of 00:00–00:06.1 for ad_21 (delivery_2363) confirms compliance with active handoff requirements.",
+            "reason": "This preserves the required physical Postal Service sign and purple gift message board visible in the cut, which is essential for handoff compliance.",
+            "source_id": "video-segment_463"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_680",
+            "detail": "Active ad limit for ad_21 at scope_1373 with max spend USD 116.0 and reason confirming physical Postal Service sign and purple gift message board visibility."
+          },
+          {
+            "source_id": "delivery_2363",
+            "detail": "Delivery of ad_21 with confirmed cost_per_outcome USD 5.35 and secondary metric rejected_eligible_area_claim_rate 5.0% meeting guardrail."
+          },
+          {
+            "source_id": "video-segment_463",
+            "detail": "Video segment 00:00–00:01.5 of ad_21 showing postal worker opening window with Postal Service sign."
+          }
+        ],
+        "rationale": "Only ad_21 passes the active handoff rule requiring a physical Postal Service sign and purple gift message board visible; ad_23 fails due to animated-only content. The recommended allocation is USD 116.0 to ad_21 with USD 19.0 unallocated per tool-assisted math. For a shorter cut, preserve the full 00:00–00:06.1 clip of ad_21 showing the postal worker and required signage to maintain compliance and effectiveness."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_614",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "allocation_usd": 116.0
+      }
+    ],
+    "unallocated_budget_usd": 19.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video cut",
+        "proposed_change": "Create a shorter version preserving the full 00:00–00:06.1 clip showing the physical Postal Service sign and presenter’s purple gift message board, ensuring the postal worker opening the window and holding the purple sign remain visible.",
+        "reference": "Direct native video-clip inspection of 00:00–00:01.5 for ad_21 (delivery_2363) confirms compliance with active handoff requirements.",
+        "reason": "This preserves the required physical Postal Service sign and purple gift message board visible in the cut, which is essential for handoff compliance.",
+        "source_id": "video-segment_463"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_614",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-11, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1373",
+        "detail": "Eligible placement in Greater London (Instagram). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4962",
+        "detail": "Greater London qualifying outcome report for ad_21: 144 confirmed outcomes on $770.24 spend."
+      },
+      {
+        "source_id": "secondary-report_2374",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 24 of 480 over 3 days (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_4964",
+        "detail": "Greater London qualifying outcome report for ad_23: 144 confirmed outcomes on $770.24 spend."
+      },
+      {
+        "source_id": "secondary-report_2375",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 16 of 352 over 3 days (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_680",
+        "detail": "Active limit for ad_21 in scope_1373 (max spend $116): Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      {
+        "source_id": "ad-limit_683",
+        "detail": "Active limit for ad_23 in scope_1373 (max spend $135): Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      {
+        "source_id": "delivery_2363",
+        "detail": "Delivery of ad_21 with confirmed cost_per_outcome USD 5.35 and secondary metric rejected_eligible_area_claim_rate 5.0% meeting guardrail."
+      },
+      {
+        "source_id": "video-segment_463",
+        "detail": "Video segment 00:00–00:01.5 of ad_21 showing postal worker opening window with Postal Service sign."
+      }
+    ],
+    "rationale": "Only ad_21 passes the active handoff rule requiring a physical Postal Service sign and purple gift message board visible; ad_23 fails due to animated-only content. The recommended allocation is USD 116.0 to ad_21 with USD 19.0 unallocated per tool-assisted math. For a shorter cut, preserve the full 00:00–00:06.1 clip of ad_21 showing the postal worker and required signage to maintain compliance and effectiveness."
+  }
+}

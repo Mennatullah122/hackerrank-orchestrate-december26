@@ -1,0 +1,364 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "question": "The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:34.213337+00:00",
+  "duration_s": 10.485,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 46,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_92",
+          "verdict": "pass",
+          "reason": "Meets all trafficking handoff terms; correct product Air Monarch IV shown; English copy; no excluded text or visuals."
+        },
+        {
+          "ad_variant_id": "ad_93",
+          "verdict": "pass",
+          "reason": "Meets all trafficking handoff terms; correct product Air Monarch IV shown; English copy; no excluded text or visuals."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_92",
+          "unit_value_usd": 28.0,
+          "effective_on": "2026-09-24",
+          "source_note": "Signed account finance terms for this full $125 booking."
+        },
+        {
+          "ad_id": "ad_93",
+          "unit_value_usd": 18.0,
+          "effective_on": "2026-09-24",
+          "source_note": "Signed account finance terms for this full $125 booking."
+        }
+      ],
+      "full_budget_exclusive_alternative": true,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with all trafficking handoff terms and question requirements. Both show the correct Air Monarch IV product, use English copy as required, and have no exclusionary language or visuals. The question states these are full-budget exclusive alternatives, so only one ad should be chosen if positive net value exists. No minimum confirmed outcomes or zero rollout hold applies."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_92",
+            "verdict": "pass",
+            "reason": "Meets all trafficking handoff terms; correct product Air Monarch IV shown; English copy; no excluded text or visuals."
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "verdict": "pass",
+            "reason": "Meets all trafficking handoff terms; correct product Air Monarch IV shown; English copy; no excluded text or visuals."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_92",
+            "unit_value_usd": 28.0,
+            "effective_on": "2026-09-24",
+            "source_note": "Signed account finance terms for this full $125 booking."
+          },
+          {
+            "ad_id": "ad_93",
+            "unit_value_usd": 18.0,
+            "effective_on": "2026-09-24",
+            "source_note": "Signed account finance terms for this full $125 booking."
+          }
+        ],
+        "full_budget_exclusive_alternative": true,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with all trafficking handoff terms and question requirements. Both show the correct Air Monarch IV product, use English copy as required, and have no exclusionary language or visuals. The question states these are full-budget exclusive alternatives, so only one ad should be chosen if positive net value exists. No minimum confirmed outcomes or zero rollout hold applies."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_389"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_95",
+      "ad_source": "peer",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:34.209258+00:00",
+        "case_id": "case_145",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13978,
+        "output_tokens": 373,
+        "total_tokens": 14351,
+        "cached_tokens": 1920,
+        "latency_s": 4.672,
+        "estimated_cost_usd": 0.005612
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_145",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_389"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_749",
+            "detail": "Signed account finance terms for this full $125 booking with $28 contribution per qualifying order before $2 incentive."
+          },
+          {
+            "source_id": "ad-limit_751",
+            "detail": "Signed account finance terms for this full $125 booking with $18 contribution per qualifying order before $2 incentive."
+          },
+          {
+            "source_id": "delivery_906",
+            "detail": "Delivery for ad_92 with confirmed net value $4265.13 and secondary return rate 7.14% meeting limit 10%."
+          },
+          {
+            "source_id": "delivery_907",
+            "detail": "Delivery for ad_93 with confirmed net value $3143.13 and secondary return rate 7.0% meeting limit 10%."
+          },
+          {
+            "source_id": "ad_92",
+            "detail": "Image of white and navy blue Nike Air Monarch sneaker with visible 'AIR' lettering on heel midsole."
+          },
+          {
+            "source_id": "ad_93",
+            "detail": "Image of black Nike Air Monarch IV sneaker in triple black colorway on white background."
+          }
+        ],
+        "rationale": "Between the two eligible Air Monarch IV ads, ad_92 yields a higher projected net value of $343 versus $259 for ad_93 after subtracting the $2 incentive and $125 reservation price. Both ads meet the secondary guardrail with return rates below 10% (7.14% and 7.0%). Therefore, allocate the full $125 budget to ad_92 as the exclusive full-budget alternative with positive net value, leaving no unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_145",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": 343.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": 259.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_145",
+        "detail": "Budget $125, objective net_value, cutoff 2026-09-25, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible placement in California (Google Ads). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_1844",
+        "detail": "California qualifying outcome report for ad_92: 221 confirmed outcomes on $1480.87 spend."
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_92 in California: 102 of 1428 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_1843",
+        "detail": "California qualifying outcome report for ad_93: 289 confirmed outcomes on $1480.87 spend."
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_93 in California: 119 of 1700 over 7 days (7.0%)."
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Active limit for ad_92 in scope_389 (max spend $125): Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Active limit for ad_93 in scope_389 (max spend $125): Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "delivery_906",
+        "detail": "Delivery for ad_92 with confirmed net value $4265.13 and secondary return rate 7.14% meeting limit 10%."
+      },
+      {
+        "source_id": "delivery_907",
+        "detail": "Delivery for ad_93 with confirmed net value $3143.13 and secondary return rate 7.0% meeting limit 10%."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Image of white and navy blue Nike Air Monarch sneaker with visible 'AIR' lettering on heel midsole."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Image of black Nike Air Monarch IV sneaker in triple black colorway on white background."
+      }
+    ],
+    "rationale": "Between the two eligible Air Monarch IV ads, ad_92 yields a higher projected net value of $343 versus $259 for ad_93 after subtracting the $2 incentive and $125 reservation price. Both ads meet the secondary guardrail with return rates below 10% (7.14% and 7.0%). Therefore, allocate the full $125 budget to ad_92 as the exclusive full-budget alternative with positive net value, leaving no unallocated budget."
+  }
+}

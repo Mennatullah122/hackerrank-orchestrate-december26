@@ -1,0 +1,474 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "question": "Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually establish? Check what played in the placement and the current creative handoff. Credit one first paid app order after an attributed new install, once a participating store fulfills it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:28.920602+00:00",
+  "duration_s": 15.235,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-05",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 72,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_192",
+          "verdict": "pass",
+          "reason": "Played video fits 4-second slot and shows required order-ahead message 'Order ahead in the app' verbatim in on-screen text."
+        },
+        {
+          "ad_variant_id": "ad_193",
+          "verdict": "fail",
+          "reason": "Played video exceeds 4-second slot limit (played 10s vs max 4s) violating trafficking handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_193"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads must comply with a signed trafficking handoff limiting video slot to max 4 seconds and requiring visible order-ahead message. Ad_192 complies with slot length and shows required text. Ad_193 fails due to playing 10 seconds, exceeding the 4-second slot limit."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_192",
+            "verdict": "pass",
+            "reason": "Played video fits 4-second slot and shows required order-ahead message 'Order ahead in the app' verbatim in on-screen text."
+          },
+          {
+            "ad_variant_id": "ad_193",
+            "verdict": "fail",
+            "reason": "Played video exceeds 4-second slot limit (played 10s vs max 4s) violating trafficking handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_193"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads must comply with a signed trafficking handoff limiting video slot to max 4 seconds and requiring visible order-ahead message. Ad_192 complies with slot length and shows required text. Ad_193 fails due to playing 10 seconds, exceeding the 4-second slot limit."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_792",
+          "ad_id": "ad_193",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_192",
+          "scope": {
+            "scope_id": "scope_792"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "delivery_id": "delivery_1531",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-3.9",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_193",
+      "delivery_id": "delivery_1532",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:28.920602+00:00",
+        "case_id": "case_249",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 23329,
+        "output_tokens": 845,
+        "total_tokens": 24174,
+        "cached_tokens": 1920,
+        "latency_s": 10.078,
+        "estimated_cost_usd": 0.0101076
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_249",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_192",
+            "scope": {
+              "scope_id": "scope_792"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_192",
+            "element": "video segment",
+            "proposed_change": "Test a slightly longer cut extending to 00:03.9 to explore if retention and CTA clicks improve while preserving the approved order-ahead message and 4-second slot compliance.",
+            "reference": "Played video segment timestamp 00:00–00:03.9 showing on-screen text 'Order ahead in the app' and visual elements including a smiling woman holding a green iced beverage and smartphone with car keys outdoors.",
+            "reason": "Current video fits the 4-second slot and shows the required order-ahead message verbatim, so extending to the full 3.9 seconds may enhance engagement without violating trafficking handoff.",
+            "source_id": "video-segment_509"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_249",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Learn More' vs 'Install Now')",
+              "played video segment window (arm_01 00:00–00:03.9 vs arm_02 00:00–00:10.0 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_192) spent $593.44 with 28 outcomes at $21.19 cost_per_outcome and 5.13% uninstall rate; Arm_02 (ad_193) spent $593.44 with 38 outcomes at $15.62 cost_per_outcome and 6.54% uninstall rate. Arm_01 complies with trafficking handoff (4-second max slot, visible order-ahead message), Arm_02 fails due to 10-second video exceeding slot limit. Both arms meet secondary uninstall guardrail.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved cut 00:00–00:03.9 with 'Learn More' CTA",
+              "Extended cut to full 3.9 seconds preserving order-ahead message and 'Learn More' CTA"
+            ],
+            "varied": [
+              "Video segment length (00:00–00:03.9 vs extended 00:00–00:03.9)",
+              "CTA label fixed as 'Learn More'"
+            ],
+            "held_fixed": [
+              "approved order-ahead message cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_509",
+            "detail": "Exact played video segment 00:02.8–00:03.9 for ad_192 showing key visual and on-screen text compliance."
+          }
+        ],
+        "rationale": "Only ad_192 passes the trafficking handoff with a 3.9-second video fitting the 4-second slot and showing the required 'Order ahead in the app' text; ad_193 fails due to a 10-second video exceeding the slot limit. The completed A/B test (ab-test_249) shows ad_193 outperforms ad_192 on cost_per_outcome ($15.62 vs $21.19) but fails handoff compliance. Recommend running ad_192 fully allocated at $130 today and propose testing a slightly longer cut up to 00:03.9 with the same 'Learn More' CTA to optimize engagement while preserving the approved cue and compliance."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_249",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_192",
+        "element": "video segment",
+        "proposed_change": "Test a slightly longer cut extending to 00:03.9 to explore if retention and CTA clicks improve while preserving the approved order-ahead message and 4-second slot compliance.",
+        "reference": "Played video segment timestamp 00:02.8–00:03.9 showing on-screen text 'Order ahead in the app' and visual elements including a smiling woman holding a green iced beverage and smartphone with car keys outdoors.",
+        "reason": "Current video fits the 4-second slot and shows the required order-ahead message verbatim, so extending to the full 3.9 seconds may enhance engagement without violating trafficking handoff.",
+        "source_id": "video-segment_509"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA label ('Learn More' vs 'Install Now')",
+          "played video segment window (arm_01 00:00–00:03.9 vs arm_02 00:00–00:10.0 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_192) spent $593.44 with 28 outcomes at $21.19 cost_per_outcome and 5.13% uninstall rate; Arm_02 (ad_193) spent $593.44 with 38 outcomes at $15.62 cost_per_outcome and 6.54% uninstall rate. Arm_01 complies with trafficking handoff (4-second max slot, visible order-ahead message), Arm_02 fails due to 10-second video exceeding slot limit. Both arms meet secondary uninstall guardrail.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current approved cut 00:00–00:03.9 with 'Learn More' CTA",
+          "Extended cut to full 3.9 seconds preserving order-ahead message and 'Learn More' CTA"
+        ],
+        "varied": [
+          "Video segment length (00:00–00:03.9 vs extended 00:00–00:03.9)",
+          "CTA label fixed as 'Learn More'"
+        ],
+        "held_fixed": [
+          "approved order-ahead message cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_249",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_792",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_5218",
+        "detail": "Seattle qualifying outcome report for ad_192: 28 confirmed outcomes on $593.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1600",
+        "detail": "seven_day_uninstall_rate for ad_192 in Seattle: 16 of 312 over 7 days (5.13%)."
+      },
+      {
+        "source_id": "outcome-report_5219",
+        "detail": "Seattle qualifying outcome report for ad_193: 38 confirmed outcomes on $593.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1601",
+        "detail": "seven_day_uninstall_rate for ad_193 in Seattle: 35 of 535 over 7 days (6.54%)."
+      },
+      {
+        "source_id": "ad-limit_771",
+        "detail": "Active limit for ad_192 in scope_792 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_772",
+        "detail": "Active limit for ad_193 in scope_792 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_249",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-04."
+      },
+      {
+        "source_id": "video-segment_509",
+        "detail": "Exact played video segment 00:02.8–00:03.9 for ad_192 showing key visual and on-screen text compliance."
+      },
+      {
+        "source_id": "delivery_1531",
+        "detail": "ad_192 ran in scope_792 on 2026-05-18: $593.44 spend, 43178 impressions, 1149 clicks."
+      }
+    ],
+    "rationale": "Only ad_192 passes the trafficking handoff with a 3.9-second video fitting the 4-second slot and showing the required 'Order ahead in the app' text; ad_193 fails due to a 10-second video exceeding the slot limit. The completed A/B test (ab-test_249) shows ad_193 outperforms ad_192 on cost_per_outcome ($15.62 vs $21.19) but fails handoff compliance. Recommend running ad_192 fully allocated at $130 today and propose testing a slightly longer cut up to 00:03.9 with the same 'Learn More' CTA to optimize engagement while preserving the approved cue and compliance."
+  }
+}

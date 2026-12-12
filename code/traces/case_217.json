@@ -1,0 +1,274 @@
+{
+  "case_id": "case_217",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2089 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:36.331890+00:00",
+  "duration_s": 4.063,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-29",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_131",
+          "scope": {
+            "scope_id": "scope_1172"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:36.327187+00:00",
+        "case_id": "case_217",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9347,
+        "output_tokens": 259,
+        "total_tokens": 9606,
+        "cached_tokens": 1920,
+        "latency_s": 4.063,
+        "estimated_cost_usd": 0.0035772
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_217",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1172"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2089",
+            "detail": "Reference delivery for past campaign report benchmark"
+          },
+          {
+            "source_id": "delivery_2086",
+            "detail": "Verified first sandbox campaign published with cost_per_outcome $7.18 and failure rate 8.33%"
+          },
+          {
+            "source_id": "ad_131",
+            "detail": "Ad with punchy headline 'Cut the bull$pend.' and LinkedIn logo in office setting"
+          }
+        ],
+        "rationale": "The past campaign report from delivery_2089 is unavailable for primary and secondary metrics, so it cannot serve as a usable benchmark. The verified first sandbox campaign published in scope_1172 with ad_131 shows a confirmed cost_per_outcome of $7.18 and a failure rate of 8.33%, meeting the secondary guardrail of <=10%. Therefore, allocate the full $120 budget to ad_131 in scope_1172 as recommended by tool-assisted math, with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_217",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 192
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 208
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_217",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-29, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1172",
+        "detail": "Eligible placement in Texas (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4383",
+        "detail": "Texas qualifying outcome report for ad_131: 72 confirmed outcomes on $516.88 spend."
+      },
+      {
+        "source_id": "secondary-report_2137",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 16 of 192 over 3 days (8.33%)."
+      },
+      {
+        "source_id": "outcome-report_4385",
+        "detail": "Texas qualifying outcome report for ad_132: 56 confirmed outcomes on $516.88 spend."
+      },
+      {
+        "source_id": "secondary-report_2138",
+        "detail": "first_sandbox_publish_failure_rate for ad_132 in Texas: 16 of 208 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "delivery_2089",
+        "detail": "Reference delivery for past campaign report benchmark"
+      },
+      {
+        "source_id": "delivery_2086",
+        "detail": "Verified first sandbox campaign published with cost_per_outcome $7.18 and failure rate 8.33%"
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Ad with punchy headline 'Cut the bull$pend.' and LinkedIn logo in office setting"
+      }
+    ],
+    "rationale": "The past campaign report from delivery_2089 is unavailable for primary and secondary metrics, so it cannot serve as a usable benchmark. The verified first sandbox campaign published in scope_1172 with ad_131 shows a confirmed cost_per_outcome of $7.18 and a failure rate of 8.33%, meeting the secondary guardrail of <=10%. Therefore, allocate the full $120 budget to ad_131 in scope_1172 as recommended by tool-assisted math, with zero unallocated budget."
+  }
+}

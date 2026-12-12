@@ -1,0 +1,344 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:39.178515+00:00",
+  "duration_s": 6.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-22",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 31,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_188",
+          "scope": {
+            "scope_id": "scope_1455"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:39.175478+00:00",
+        "case_id": "case_639",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13878,
+        "output_tokens": 555,
+        "total_tokens": 14433,
+        "cached_tokens": 1920,
+        "latency_s": 6.313,
+        "estimated_cost_usd": 0.0058632
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_639",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_188",
+            "scope": {
+              "scope_id": "scope_1455"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_639",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "body copy language (English vs Hindi (Devanagari))"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "destination",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 01 (ad_71, English copy) had a cost_per_outcome of $7.23 with 16 confirmed outcomes and an invalid_campaign_code_rate of 9.17%, meeting the 10% guardrail. Arm 02 (ad_188, Hindi copy) had a superior cost_per_outcome of $4.28 with 27 confirmed outcomes and an invalid_campaign_code_rate of 8.41%, also within guardrail limits. Both arms used the same storefront image showing the address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136'. The test isolated the effect of copy language while holding all else constant.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_188",
+            "detail": "Storefront image with address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136' visible in full, matching production rule."
+          }
+        ],
+        "rationale": "Only ad_188 is authorized for rollout with full spend of $150 as it uses the confirmed Panchvati copy in Hindi and shows the correct storefront address fully visible, complying with the production lock. The historical A/B test (ab-test_639) isolated copy language as the varied element, showing ad_188 (Hindi) outperformed ad_71 (English) with a cost_per_outcome of $4.28 vs $7.23 and both met the secondary guardrail of invalid campaign code rate under 10%. The storefront image is identical across arms and includes the exact required address, meeting the client's production and copy requirements."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_639",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "body copy language (English vs Hindi (Devanagari))"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "destination",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (ad_71, English copy) had a cost_per_outcome of $7.23 with 16 confirmed outcomes and an invalid_campaign_code_rate of 9.17%, meeting the 10% guardrail. Arm 02 (ad_188, Hindi copy) had a superior cost_per_outcome of $4.28 with 27 confirmed outcomes and an invalid_campaign_code_rate of 8.41%, also within guardrail limits. Both arms used the same storefront image showing the address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136'. The test isolated the effect of copy language while holding all else constant.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_639",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-22, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_5182",
+        "detail": "Nashik qualifying outcome report for ad_188: 8 confirmed outcomes on $69.37 spend."
+      },
+      {
+        "source_id": "secondary-report_2484",
+        "detail": "invalid_campaign_code_rate for ad_188 in Nashik: 5 of 60 over 3 days (8.33%)."
+      },
+      {
+        "source_id": "outcome-report_5186",
+        "detail": "Nashik qualifying outcome report for ad_188: 19 confirmed outcomes on $46.25 spend."
+      },
+      {
+        "source_id": "secondary-report_2486",
+        "detail": "invalid_campaign_code_rate for ad_188 in Nashik: 4 of 47 over 3 days (8.51%)."
+      },
+      {
+        "source_id": "outcome-report_5180",
+        "detail": "Nashik qualifying outcome report for ad_71: 16 confirmed outcomes on $115.62 spend."
+      },
+      {
+        "source_id": "secondary-report_2483",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 10 of 109 over 3 days (9.17%)."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-05-20."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "Storefront image with address 'PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136' visible in full, matching production rule."
+      },
+      {
+        "source_id": "delivery_2473",
+        "detail": "ad_188 ran in scope_1455 on 2026-05-11: $69.37 spend, 8874 impressions, 488 clicks."
+      },
+      {
+        "source_id": "delivery_2475",
+        "detail": "ad_188 ran in scope_1455 on 2026-05-11: $46.25 spend, 5916 impressions, 407 clicks."
+      }
+    ],
+    "rationale": "Only ad_188 is authorized for rollout with full spend of $150 as it uses the confirmed Panchvati copy in Hindi and shows the correct storefront address fully visible, complying with the production lock. The historical A/B test (ab-test_639) isolated copy language as the varied element, showing ad_188 (Hindi) outperformed ad_71 (English) with a cost_per_outcome of $4.28 vs $7.23 and both met the secondary guardrail of invalid campaign code rate under 10%. The storefront image is identical across arms and includes the exact required address, meeting the client's production and copy requirements."
+  }
+}

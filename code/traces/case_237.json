@@ -1,0 +1,411 @@
+{
+  "case_id": "case_237",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "question": "We need a London Cadbury Secret Santa placement that works without sound. Check the signed production note against what is actually visible in the first seconds. Which version is bookable, and which on-screen wording must be retained? A claim counts after an eligible participant receives confirmation that their bar will be sent.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:12.306383+00:00",
+  "duration_s": 14.781,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 54,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_21",
+          "verdict": "pass",
+          "reason": "Complies with silent graphic cut; first seconds show gift promise and Cadbury Secret Santa search line; no live performer opening visible."
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "verdict": "fail",
+          "reason": "Contains live performer opening (animated Santa) which is explicitly outside this booking per trafficking handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_23"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Strictly enforced trafficking handoff forbids live performer opening; ad_21 uses silent graphic cut with required on-screen text and visuals in first seconds and passes; ad_23 fails due to live performer presence despite other compliance."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_21",
+            "verdict": "pass",
+            "reason": "Complies with silent graphic cut; first seconds show gift promise and Cadbury Secret Santa search line; no live performer opening visible."
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "verdict": "fail",
+            "reason": "Contains live performer opening (animated Santa) which is explicitly outside this booking per trafficking handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_23"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Strictly enforced trafficking handoff forbids live performer opening; ad_21 uses silent graphic cut with required on-screen text and visuals in first seconds and passes; ad_23 fails due to live performer presence despite other compliance."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1181",
+          "ad_id": "ad_23",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_1181"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_20",
+      "ad_source": "peer",
+      "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "delivery_id": "delivery_2100",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4#0.0-6.1",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_23",
+      "delivery_id": "delivery_2101",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:07.266909+00:00",
+        "case_id": "case_237",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18367,
+        "output_tokens": 344,
+        "total_tokens": 18711,
+        "cached_tokens": 1920,
+        "latency_s": 5.015,
+        "estimated_cost_usd": 0.0073212
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "creative_recommendations timestamp '00:00–00:04.0' for ad_21 must use exact video_segment_metrics bounds (['00:00–00:01.5', '00:01.5–00:03.3', '00:03.3–00:04.8', '00:04.8–00:06.1'])."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_237",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1181"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_21",
+            "element": "on-screen wording",
+            "proposed_change": "Retain the on-screen text 'Cadbury Secret Santa Postal Service' and 'Send a free gift secretly to someone special' visible in the first 4 seconds.",
+            "reference": "Played window timestamp 00:00–00:04.0 in delivery_2100 shows these exact texts.",
+            "reason": "These on-screen texts comply with the silent graphic cut requirement and are essential for the gift claim message.",
+            "source_id": "delivery_2100"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2100",
+            "detail": "Verified delivery of ad_21 with silent graphic cut and required on-screen text in first seconds."
+          },
+          {
+            "source_id": "ad-limit_677",
+            "detail": "Active ad limit enforcing silent graphic cut and forbidding live performer opening for ad_21."
+          }
+        ],
+        "rationale": "Only ad_21 passes the strict trafficking handoff forbidding live performer openings, showing the required gift promise and Cadbury Secret Santa search line in the first seconds. The entire budget of $135 is allocated to ad_21 in scope_1181 with zero unallocated budget. The on-screen wording 'Cadbury Secret Santa Postal Service' and 'Send a free gift secretly to someone special' visible from 00:00 to 00:04 must be retained as per delivery_2100 inspection."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:12.303889+00:00",
+        "case_id": "case_237",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18879,
+        "output_tokens": 438,
+        "total_tokens": 19317,
+        "cached_tokens": 1920,
+        "latency_s": 5.032,
+        "estimated_cost_usd": 0.0076764
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_237",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_1181"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_21",
+            "element": "on-screen wording",
+            "proposed_change": "Retain the on-screen texts 'Cadbury Secret Santa Postal Service' visible from 00:00–00:01.5, 'Send a free gift secretly to someone special' visible from 00:01.5–00:03.3 and 00:03.3–00:04.8 in delivery_2100.",
+            "reference": "Video segments video-segment_452 (00:00–00:01.5), video-segment_453 (00:01.5–00:03.3), and video-segment_454 (00:03.3–00:04.8) in delivery_2100 show these exact texts.",
+            "reason": "These on-screen texts comply with the silent graphic cut requirement and are essential for the gift claim message.",
+            "source_id": "delivery_2100"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2100",
+            "detail": "Verified delivery of ad_21 with silent graphic cut and required on-screen text in first seconds."
+          },
+          {
+            "source_id": "ad-limit_677",
+            "detail": "Active ad limit enforcing silent graphic cut and forbidding live performer opening for ad_21."
+          }
+        ],
+        "rationale": "Ad_21 passes the strict trafficking handoff forbidding live performer openings, showing the required gift promise and Cadbury Secret Santa search line in the first seconds. The full $135 budget is allocated to ad_21 in scope_1181 with zero unallocated budget. The on-screen wording 'Cadbury Secret Santa Postal Service' from 00:00–00:01.5, and 'Send a free gift secretly to someone special' from 00:01.5–00:04.8 must be retained as per exact video segments in delivery_2100."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_237",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "on-screen wording",
+        "proposed_change": "Retain the on-screen texts 'Cadbury Secret Santa Postal Service' visible from 00:00–00:01.5, 'Send a free gift secretly to someone special' visible from 00:01.5–00:03.3 and 00:03.3–00:04.8 in delivery_2100.",
+        "reference": "Video segments video-segment_452 (00:00–00:01.5), video-segment_453 (00:01.5–00:03.3), and video-segment_454 (00:03.3–00:04.8) in delivery_2100 show these exact texts.",
+        "reason": "These on-screen texts comply with the silent graphic cut requirement and are essential for the gift claim message.",
+        "source_id": "delivery_2100"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_237",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-11, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1181",
+        "detail": "Eligible placement in Greater London (Instagram). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4412",
+        "detail": "Greater London qualifying outcome report for ad_21: 108 confirmed outcomes on $554.64 spend."
+      },
+      {
+        "source_id": "secondary-report_2149",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 18 of 360 over 3 days (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_4414",
+        "detail": "Greater London qualifying outcome report for ad_23: 108 confirmed outcomes on $554.64 spend."
+      },
+      {
+        "source_id": "secondary-report_2150",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 12 of 264 over 3 days (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_677",
+        "detail": "Active limit for ad_21 in scope_1181 (max spend $135): Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "source_id": "ad-limit_674",
+        "detail": "Active limit for ad_23 in scope_1181 (max spend $135): Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "source_id": "delivery_2100",
+        "detail": "Verified delivery of ad_21 with silent graphic cut and required on-screen text in first seconds."
+      }
+    ],
+    "rationale": "Ad_21 passes the strict trafficking handoff forbidding live performer openings, showing the required gift promise and Cadbury Secret Santa search line in the first seconds. The full $135 budget is allocated to ad_21 in scope_1181 with zero unallocated budget. The on-screen wording 'Cadbury Secret Santa Postal Service' from 00:00–00:01.5, and 'Send a free gift secretly to someone special' from 00:01.5–00:04.8 must be retained as per exact video segments in delivery_2100."
+  }
+}

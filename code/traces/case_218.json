@@ -1,0 +1,265 @@
+{
+  "case_id": "case_218",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "question": "Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:37.375792+00:00",
+  "duration_s": 2.656,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-05",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_81",
+          "scope": {
+            "scope_id": "scope_429"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_221",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_81",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_82",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_83",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_84",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:37.375792+00:00",
+        "case_id": "case_218",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13464,
+        "output_tokens": 163,
+        "total_tokens": 13627,
+        "cached_tokens": 1920,
+        "latency_s": 2.641,
+        "estimated_cost_usd": 0.0050704
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_218",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_429"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The tool recommends allocating the full $160 budget to ad_81 in scope_429, as it has a confirmed cost per fulfilled first grocery order of $5.08 and meets the substitution rate guardrail exactly at 10%. Ad_82, while also eligible, has a higher cost per outcome of $7.20. Therefore, ad_81 is the most cost-effective creative to earn the next $160 under the specified constraints."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_218",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 73,
+          "denominator": 730
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_218",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-07-05, limit substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_429",
+        "detail": "Eligible placement in Atlanta (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1981",
+        "detail": "Atlanta qualifying outcome report for ad_81: 136 confirmed outcomes on $691.2 spend."
+      },
+      {
+        "source_id": "secondary-report_1036",
+        "detail": "substitution_rate for ad_81 in Atlanta: 73 of 730 over 3 days (10.0%)."
+      },
+      {
+        "source_id": "outcome-report_1983",
+        "detail": "Atlanta qualifying outcome report for ad_82: 96 confirmed outcomes on $691.2 spend."
+      },
+      {
+        "source_id": "secondary-report_1037",
+        "detail": "substitution_rate for ad_82 in Atlanta: 64 of 800 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "delivery_967",
+        "detail": "ad_81 ran in scope_429 on 2026-06-16: $691.2 spend, 62768 impressions, 2149 clicks."
+      }
+    ],
+    "rationale": "The tool recommends allocating the full $160 budget to ad_81 in scope_429, as it has a confirmed cost per fulfilled first grocery order of $5.08 and meets the substitution rate guardrail exactly at 10%. Ad_82, while also eligible, has a higher cost per outcome of $7.20. Therefore, ad_81 is the most cost-effective creative to earn the next $160 under the specified constraints."
+  }
+}

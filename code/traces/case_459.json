@@ -1,0 +1,275 @@
+{
+  "case_id": "case_459",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "question": "Can the Postman team run a meaningful opening-copy test by the February 25 readout after funding the supported US general guide? Use the latest eligible enrollment roster and approved slot quotes. Preserve the PDF, CTA and placement. Choose the larger sample if both fit. Count one successfully delivered intended guide per eligible downloader.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:50.913032+00:00",
+  "duration_s": 2.75,
+  "evidence_summary": {
+    "campaign_id": "campaign_05",
+    "brief_file": "postman.md",
+    "as_of": "2026-02-22",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 31,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_24",
+          "scope": {
+            "scope_id": "scope_1306"
+          },
+          "allocation_usd": 110.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 30.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 30.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_149",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_150",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_210",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_211",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_24",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_25",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_26",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_27",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:50.909360+00:00",
+        "case_id": "case_459",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11800,
+        "output_tokens": 186,
+        "total_tokens": 11986,
+        "cached_tokens": 1920,
+        "latency_s": 2.734,
+        "estimated_cost_usd": 0.0044416
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_459",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_1306"
+            },
+            "allocation_usd": 110.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The tool recommends allocating $110 to ad_24 in scope_1306 with $30 unallocated, matching the budget of $140 exactly. No A/B test is feasible or proposed as no test pricing or deadline is provided, and the question requests preserving the PDF, CTA, and placement without creative edits. The chosen ad_24 has a confirmed cost per outcome of $5.29 and meets the secondary guardrail with a 4.65% failed guide delivery rate, supporting a meaningful opening-copy test by the February 25 readout."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_459",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "allocation_usd": 110.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 43
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1306"
+        },
+        "spend_usd": 74.04,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_459",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-02-22, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1306",
+        "detail": "Eligible placement in United States (Facebook). Spend cap $110."
+      },
+      {
+        "source_id": "outcome-report_4771",
+        "detail": "United States qualifying outcome report for ad_24: 14 confirmed outcomes on $74.04 spend."
+      },
+      {
+        "source_id": "secondary-report_2296",
+        "detail": "failed_guide_delivery_rate for ad_24 in United States: 2 of 43 over 3 days (4.65%)."
+      },
+      {
+        "source_id": "outcome-report_4773",
+        "detail": "United States qualifying outcome report for ad_25: 10 confirmed outcomes on $74.04 spend."
+      },
+      {
+        "source_id": "secondary-report_2297",
+        "detail": "failed_guide_delivery_rate for ad_25 in United States: 3 of 47 over 3 days (6.38%)."
+      },
+      {
+        "source_id": "ad-limit_701",
+        "detail": "Active limit for ad_24 in scope_1306 (max spend $110): Both slots attach to this general PDF version and share the same US population rules. Start February 22 and allow two more days after delivery for confirmed download and failure reports. Standard costs $28 total, needs 24 assigned users per arm, has 30 available per arm in total, and delivers 12 per arm per day. Accelerated costs $22 total, needs 16 per arm, can deliver 16 per arm per day, and has 13 approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+      },
+      {
+        "source_id": "delivery_2271",
+        "detail": "ad_24 ran in scope_1306 on 2026-02-11: $74.04 spend, 5221 impressions, 98 clicks."
+      }
+    ],
+    "rationale": "The tool recommends allocating $110 to ad_24 in scope_1306 with $30 unallocated, matching the budget of $140 exactly. No A/B test is feasible or proposed as no test pricing or deadline is provided, and the question requests preserving the PDF, CTA, and placement without creative edits. The chosen ad_24 has a confirmed cost per outcome of $5.29 and meets the secondary guardrail with a 4.65% failed guide delivery rate, supporting a meaningful opening-copy test by the February 25 readout."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "question": "Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:08.149915+00:00",
+  "duration_s": 2.766,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-21",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_447"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:08.148724+00:00",
+        "case_id": "case_243",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7080,
+        "output_tokens": 177,
+        "total_tokens": 7257,
+        "cached_tokens": 1920,
+        "latency_s": 2.75,
+        "estimated_cost_usd": 0.0025392
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_243",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_447"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The next $155 budget should be allocated fully to ad_123 in scope_447, as it delivers a higher net value per dollar spent (7.3158) compared to ad_124 (4.7171), while both meet the Coastal Collection return rate guardrail of 8%. Ad_123's secondary metric is exactly at the 8% limit, confirming compliance. No A/B tests or creative changes are proposed given the question's focus on allocation and the absence of test pricing or deadlines."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_243",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 7094.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 575
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 4574.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_243",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-21, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_447",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_2043",
+        "detail": "New York qualifying outcome report for ad_123: 192 confirmed outcomes on $969.72 spend."
+      },
+      {
+        "source_id": "secondary-report_1063",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 46 of 575 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_2045",
+        "detail": "New York qualifying outcome report for ad_124: 132 confirmed outcomes on $969.72 spend."
+      },
+      {
+        "source_id": "secondary-report_1064",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 27 of 450 over 7 days (6.0%)."
+      },
+      {
+        "source_id": "delivery_994",
+        "detail": "ad_123 ran in scope_447 on 2026-06-01: $969.72 spend, 93455 impressions, 1948 clicks."
+      }
+    ],
+    "rationale": "The next $155 budget should be allocated fully to ad_123 in scope_447, as it delivers a higher net value per dollar spent (7.3158) compared to ad_124 (4.7171), while both meet the Coastal Collection return rate guardrail of 8%. Ad_123's secondary metric is exactly at the 8% limit, confirming compliance. No A/B tests or creative changes are proposed given the question's focus on allocation and the absence of test pricing or deadlines."
+  }
+}

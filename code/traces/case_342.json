@@ -1,0 +1,377 @@
+{
+  "case_id": "case_342",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:42.537560+00:00",
+  "duration_s": 2.969,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-25",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 48,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_101",
+          "scope": {
+            "scope_id": "scope_860"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:42.532999+00:00",
+        "case_id": "case_342",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17909,
+        "output_tokens": 185,
+        "total_tokens": 18094,
+        "cached_tokens": 1920,
+        "latency_s": 2.969,
+        "estimated_cost_usd": 0.0068836
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_342",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_860"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $135 budget should be allocated to ad_101 in scope_860, which has the most efficient cost per fulfilled paid featured tiramisu drink order at $6.62 and meets the secondary guardrail with a 5.58% paid pickup cancellation rate below the 8% limit. The relevant breakdown is by scope and ad variant, as scope_860 (desktop) with ad_101 outperforms others in cost efficiency and guardrail compliance. No unallocated budget remains and no A/B tests or creative changes are requested."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_342",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1200
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_859"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 472
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 1165
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_860"
+        },
+        "spend_usd": 1006.48,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 464
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_342",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-07-25, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_859",
+        "detail": "Eligible placement in Los Angeles (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "scope_860",
+        "detail": "Eligible placement in Los Angeles (Facebook). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_3431",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 56 confirmed outcomes on $1006.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1700",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 66 of 1200 over 3 days (5.5%)."
+      },
+      {
+        "source_id": "outcome-report_3429",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 120 confirmed outcomes on $1006.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1699",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 24 of 472 over 3 days (5.08%)."
+      },
+      {
+        "source_id": "outcome-report_3435",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 152 confirmed outcomes on $1006.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1702",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 65 of 1165 over 3 days (5.58%)."
+      },
+      {
+        "source_id": "outcome-report_3433",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 48 confirmed outcomes on $1006.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1701",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 24 of 464 over 3 days (5.17%)."
+      },
+      {
+        "source_id": "delivery_1633",
+        "detail": "ad_101 ran in scope_860 on 2026-07-08: $1006.48 spend, 93375 impressions, 4245 clicks."
+      }
+    ],
+    "rationale": "The entire $135 budget should be allocated to ad_101 in scope_860, which has the most efficient cost per fulfilled paid featured tiramisu drink order at $6.62 and meets the secondary guardrail with a 5.58% paid pickup cancellation rate below the 8% limit. The relevant breakdown is by scope and ad variant, as scope_860 (desktop) with ad_101 outperforms others in cost efficiency and guardrail compliance. No unallocated budget remains and no A/B tests or creative changes are requested."
+  }
+}

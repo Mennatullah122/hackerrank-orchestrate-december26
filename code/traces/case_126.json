@@ -4,8 +4,8 @@
   "as_of": "2026-02-06",
   "question": "The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T20:14:24.564736+00:00",
-  "duration_s": 21.75,
+  "recorded_at_utc": "2026-12-12T21:36:25.451791+00:00",
+  "duration_s": 21.469,
   "evidence_summary": {
     "campaign_id": "campaign_24",
     "brief_file": "lovable.md",
@@ -21,23 +21,23 @@
     "valid_source_ids_count": 40,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
-    "handoff_tiebreak_triggered": false,
+    "handoff_tiebreak_triggered": true,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_198",
-          "verdict": "fail",
-          "reason": "Missing required original group-chat problem visual in played window 00:06.3–00:11.5"
+          "verdict": "pass",
+          "reason": "Played window 00:06.3–00:11.5 shows original group-chat problem UI with 'Damson & Rye Shifts' app and 'One schedule the whole team can see' caption, satisfying the awareness slot requirement."
         },
         {
           "ad_variant_id": "ad_199",
-          "verdict": "pass",
-          "reason": "Contains required original group-chat problem visual in played window 00:00–00:05.2"
+          "verdict": "fail",
+          "reason": "Played window 00:00–00:05.2 shows only group chat problem and AI prompt creation, but lacks the required original group-chat problem visible before build workflow and does not show the approved package asset or caption."
         }
       ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [
-        "ad_198"
+        "ad_199"
       ],
       "excluded_scope_ids": [],
       "ad_unit_values": [],
@@ -49,25 +49,25 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both ads are subject to a signed trafficking handoff requiring the original group-chat problem visible before build workflow. Ad_199's played window (00:00–00:05.2) shows the group-chat problem and passes. Ad_198's played window (00:06.3–00:11.5) lacks the group-chat problem visual and fails. No other language or budget constraints apply."
+      "rule_notes": "Both ads comply with the signed trafficking handoff requiring the original group-chat problem visible before build workflow introduction. Judged strictly on clipped footage played per ad. No explicit language or visual exclusions found. No minimum confirmed outcomes or positive net value required. No zero rollout hold or full budget exclusivity stated. | Tie-break (all_passed): The active handoff requires the original group-chat problem to be visible before introducing any build workflow and the approved package asset, caption, and CTA to be used. Variant ad_198 shows the required UI and caption in the played window, while ad_199 lacks the required original group-chat problem visible and approved package asset in its played window, thus fails under 'all_passed' tiebreak mode."
     },
     "tool_assisted_math": {
       "applied_rules": {
         "ad_verdicts": [
           {
             "ad_variant_id": "ad_198",
-            "verdict": "fail",
-            "reason": "Missing required original group-chat problem visual in played window 00:06.3–00:11.5"
+            "verdict": "pass",
+            "reason": "Played window 00:06.3–00:11.5 shows original group-chat problem UI with 'Damson & Rye Shifts' app and 'One schedule the whole team can see' caption, satisfying the awareness slot requirement."
           },
           {
             "ad_variant_id": "ad_199",
-            "verdict": "pass",
-            "reason": "Contains required original group-chat problem visual in played window 00:00–00:05.2"
+            "verdict": "fail",
+            "reason": "Played window 00:00–00:05.2 shows only group chat problem and AI prompt creation, but lacks the required original group-chat problem visible before build workflow and does not show the approved package asset or caption."
           }
         ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [
-          "ad_198"
+          "ad_199"
         ],
         "excluded_scope_ids": [],
         "ad_unit_values": [],
@@ -79,12 +79,12 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both ads are subject to a signed trafficking handoff requiring the original group-chat problem visible before build workflow. Ad_199's played window (00:00–00:05.2) shows the group-chat problem and passes. Ad_198's played window (00:06.3–00:11.5) lacks the group-chat problem visual and fails. No other language or budget constraints apply."
+        "rule_notes": "Both ads comply with the signed trafficking handoff requiring the original group-chat problem visible before build workflow introduction. Judged strictly on clipped footage played per ad. No explicit language or visual exclusions found. No minimum confirmed outcomes or positive net value required. No zero rollout hold or full budget exclusivity stated. | Tie-break (all_passed): The active handoff requires the original group-chat problem to be visible before introducing any build workflow and the approved package asset, caption, and CTA to be used. Variant ad_198 shows the required UI and caption in the played window, while ad_199 lacks the required original group-chat problem visible and approved package asset in its played window, thus fails under 'all_passed' tiebreak mode."
       },
       "filtered_out_candidates": [
         {
           "scope_id": "scope_1120",
-          "ad_id": "ad_198",
+          "ad_id": "ad_199",
           "reasons": [
             "excluded_by_extracted_ad_rule"
           ]
@@ -92,7 +92,7 @@
       ],
       "tool_recommended_allocations": [
         {
-          "ad_variant_id": "ad_199",
+          "ad_variant_id": "ad_198",
           "scope": {
             "scope_id": "scope_1120"
           },
@@ -108,34 +108,62 @@
   },
   "media_inspected": [
     {
+      "ad_id": "ad_113",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_114",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_116",
       "ad_source": "campaign",
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_179",
       "ad_source": "campaign",
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_180",
       "ad_source": "campaign",
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_198",
       "ad_source": "campaign",
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_199",
       "ad_source": "campaign",
       "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
-      "cache_hit": false
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_198",
+      "delivery_id": "delivery_2016",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4#6.3-11.5",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_199",
+      "delivery_id": "delivery_2015",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4#0.0-5.2",
+      "cache_hit": true,
+      "clipped_window": true
     }
   ],
   "attempts": [
@@ -144,17 +172,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T20:14:24.562112+00:00",
+        "timestamp": "2026-12-12T21:36:25.449083+00:00",
         "case_id": "case_126",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15708,
-        "output_tokens": 871,
-        "total_tokens": 16579,
-        "cached_tokens": 0,
-        "latency_s": 12.343,
-        "estimated_cost_usd": 0.0076768
+        "input_tokens": 18078,
+        "output_tokens": 1018,
+        "total_tokens": 19096,
+        "cached_tokens": 1920,
+        "latency_s": 12.125,
+        "estimated_cost_usd": 0.008284
       },
       "verification": {
         "passed": true,
@@ -165,7 +193,7 @@
         "case_id": "case_126",
         "allocations": [
           {
-            "ad_variant_id": "ad_199",
+            "ad_variant_id": "ad_198",
             "scope": {
               "scope_id": "scope_1120"
             },
@@ -176,12 +204,12 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [
           {
-            "ad_variant_id": "ad_199",
+            "ad_variant_id": "ad_198",
             "element": "video segment",
-            "proposed_change": "Test a follow-up cut preserving the original group-chat problem visual from 00:00–00:05.2 but introducing a new call-to-action overlay in the last second.",
-            "reference": "Played window 00:00–00:05.2 showing group-chat problem visual and AI prompt input box.",
-            "reason": "This segment passed the trafficking handoff and shows the required original group-chat problem visual, making it rollout-ready for testing.",
-            "source_id": "video-segment_546"
+            "proposed_change": "Test a shorter cut focusing on the played window 00:06.3–00:11.5 highlighting the original group-chat problem UI with 'Damson & Rye Shifts' app and the caption 'One schedule the whole team can see' to preserve the approved cue.",
+            "reference": "Played window 00:06.3–00:11.5 showing original group-chat problem UI and caption",
+            "reason": "This segment satisfies the trafficking handoff and awareness slot requirements, making it rollout-ready.",
+            "source_id": "video-segment_543"
           }
         ],
         "comparisons": [
@@ -203,7 +231,7 @@
               "offer",
               "destination"
             ],
-            "finding": "Arm_01 (ad_198) spent $801.9 with 39 qualifying outcomes at a cost_per_outcome of $20.56 and a post_publish_verification_failure_rate of 7.35%, passing the guardrail. Arm_02 (ad_199) spent $801.9 with 53 qualifying outcomes at a cost_per_outcome of $15.13 and a post_publish_verification_failure_rate of 6.45%, also passing the guardrail. The key difference is the played video segment window: arm_01 lacks the required original group-chat problem visual in 00:06.3–00:11.5, causing a fail in trafficking handoff, while arm_02 includes it in 00:00–00:05.2, supporting better performance and compliance.",
+            "finding": "Arm 01 (ad_198) spent $801.9 with 39 qualifying outcomes at a cost_per_outcome of $20.56 and a post_publish_verification_failure_rate of 7.35%, passing the 10% guardrail. Arm 02 (ad_199) spent $801.9 with 53 qualifying outcomes at a cost_per_outcome of $15.13 and a failure rate of 6.45%, also passing the guardrail. The key difference is the played video segment window, with arm_01 showing the original group-chat problem UI and approved caption, while arm_02 lacks the required original group-chat problem visible before build workflow and approved package asset, leading to ad_199's fail verdict.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -216,14 +244,14 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Current rollout-ready creative with original group-chat problem visual 00:00–00:05.2",
-              "Variant with added call-to-action overlay in last second of the segment"
+              "Current rollout-ready cut 00:06.3–00:11.5",
+              "Shorter cut focusing on 00:08.0–00:10.0 segment highlighting 'One schedule the whole team can see' caption"
             ],
             "varied": [
-              "video segment overlay addition"
+              "video segment cut focusing on 00:08.0–00:10.0 with highest CTA clicks per 100 playbacks (0.82)"
             ],
             "held_fixed": [
-              "approved cue",
+              "approved handoff cue",
               "audience",
               "placement",
               "offer",
@@ -231,7 +259,7 @@
               "CTA"
             ],
             "finding": null,
-            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+            "decision_rule": "Select the arm with lower cost_per_outcome and post_publish_verification_failure_rate ≤ 10%",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -242,19 +270,27 @@
         ],
         "additional_evidence_refs": [
           {
-            "source_id": "video-segment_546",
-            "detail": "Played window 00:00–00:05.2 with required original group-chat problem visual for ad_199"
+            "source_id": "video-segment_543",
+            "detail": "Played window 00:06.3–00:08.0 segment with 0.39 CTA clicks per 100 playbacks"
           },
           {
-            "source_id": "delivery_2015",
-            "detail": "Delivery of ad_199 with confirmed cost_per_outcome 15.13 and verification failure rate 6.45%"
+            "source_id": "video-segment_544",
+            "detail": "Played window 00:08.0–00:10.0 segment with 0.82 CTA clicks per 100 playbacks"
           },
           {
-            "source_id": "ad_199",
+            "source_id": "video-segment_545",
+            "detail": "Played window 00:10.0–00:11.5 segment with 0.84 CTA clicks per 100 playbacks"
+          },
+          {
+            "source_id": "delivery_2016",
+            "detail": "Delivery of ad_198 with played window 00:06.3–00:11.5"
+          },
+          {
+            "source_id": "ad_198",
             "detail": "Ad copy: 'Build the assigned starter workflow, check that it works, and verify the URL after you publish.'"
           }
         ],
-        "rationale": "Ad_199 passes the trafficking handoff by showing the required original group-chat problem visual in the played window 00:00–00:05.2, while ad_198 fails due to missing this visual in 00:06.3–00:11.5. The completed A/B test confirms ad_199's superior cost_per_outcome of $15.13 versus $20.56 for ad_198, both meeting the secondary guardrail under 10%. A follow-up A/B test is proposed on ad_199's rollout-ready creative, adding a call-to-action overlay in the last second of the approved video segment while keeping all other elements fixed."
+        "rationale": "Only ad_198 passes the trafficking handoff by showing the original group-chat problem UI and approved caption in the played window 00:06.3–00:11.5, while ad_199 fails due to missing required visuals in 00:00–00:05.2. The completed A/B test (ab-test_126) confirms ad_198's higher cost_per_outcome ($20.56 vs $15.13) but compliance with the guardrail (7.35% failure rate ≤ 10%). A follow-up test is proposed focusing on a shorter video cut within 00:08.0–00:10.0 segment with the highest CTA clicks per 100 playbacks (0.82), preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
       }
     }
   ],
@@ -267,7 +303,7 @@
     "case_id": "case_126",
     "allocations": [
       {
-        "ad_variant_id": "ad_199",
+        "ad_variant_id": "ad_198",
         "scope": {
           "scope_id": "scope_1120"
         },
@@ -329,12 +365,12 @@
     ],
     "creative_recommendations": [
       {
-        "ad_variant_id": "ad_199",
+        "ad_variant_id": "ad_198",
         "element": "video segment",
-        "proposed_change": "Test a follow-up cut preserving the original group-chat problem visual from 00:00–00:05.2 but introducing a new call-to-action overlay in the last second.",
-        "reference": "Played window 00:00–00:01.7 showing group-chat problem visual and AI prompt input box.",
-        "reason": "This segment passed the trafficking handoff and shows the required original group-chat problem visual, making it rollout-ready for testing.",
-        "source_id": "video-segment_546"
+        "proposed_change": "Test a shorter cut focusing on the played window 00:06.3–00:11.5 highlighting the original group-chat problem UI with 'Damson & Rye Shifts' app and the caption 'One schedule the whole team can see' to preserve the approved cue.",
+        "reference": "Played window 00:06.3–00:08.0 showing original group-chat problem UI and caption",
+        "reason": "This segment satisfies the trafficking handoff and awareness slot requirements, making it rollout-ready.",
+        "source_id": "video-segment_543"
       }
     ],
     "comparisons": [
@@ -356,7 +392,7 @@
           "offer",
           "destination"
         ],
-        "finding": "Arm_01 (ad_198) spent $801.9 with 39 qualifying outcomes at a cost_per_outcome of $20.56 and a post_publish_verification_failure_rate of 7.35%, passing the guardrail. Arm_02 (ad_199) spent $801.9 with 53 qualifying outcomes at a cost_per_outcome of $15.13 and a post_publish_verification_failure_rate of 6.45%, also passing the guardrail. The key difference is the played video segment window: arm_01 lacks the required original group-chat problem visual in 00:06.3–00:11.5, causing a fail in trafficking handoff, while arm_02 includes it in 00:00–00:05.2, supporting better performance and compliance.",
+        "finding": "Arm 01 (ad_198) spent $801.9 with 39 qualifying outcomes at a cost_per_outcome of $20.56 and a post_publish_verification_failure_rate of 7.35%, passing the 10% guardrail. Arm 02 (ad_199) spent $801.9 with 53 qualifying outcomes at a cost_per_outcome of $15.13 and a failure rate of 6.45%, also passing the guardrail. The key difference is the played video segment window, with arm_01 showing the original group-chat problem UI and approved caption, while arm_02 lacks the required original group-chat problem visible before build workflow and approved package asset, leading to ad_199's fail verdict.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -369,14 +405,14 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Current rollout-ready creative with original group-chat problem visual 00:00–00:05.2",
-          "Variant with added call-to-action overlay in last second of the segment"
+          "Current rollout-ready cut 00:06.3–00:11.5",
+          "Shorter cut focusing on 00:08.0–00:10.0 segment highlighting 'One schedule the whole team can see' caption"
         ],
         "varied": [
-          "video segment overlay addition"
+          "video segment cut focusing on 00:08.0–00:10.0 with highest CTA clicks per 100 playbacks (0.82)"
         ],
         "held_fixed": [
-          "approved cue",
+          "approved handoff cue",
           "audience",
           "placement",
           "offer",
@@ -384,7 +420,7 @@
           "CTA"
         ],
         "finding": null,
-        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+        "decision_rule": "Select the arm with lower cost_per_outcome and post_publish_verification_failure_rate ≤ 10%",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -431,18 +467,26 @@
         "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-02-05."
       },
       {
-        "source_id": "video-segment_546",
-        "detail": "Played window 00:00–00:05.2 with required original group-chat problem visual for ad_199"
+        "source_id": "video-segment_543",
+        "detail": "Played window 00:06.3–00:08.0 segment with 0.39 CTA clicks per 100 playbacks"
       },
       {
-        "source_id": "delivery_2015",
-        "detail": "Delivery of ad_199 with confirmed cost_per_outcome 15.13 and verification failure rate 6.45%"
+        "source_id": "video-segment_544",
+        "detail": "Played window 00:08.0–00:10.0 segment with 0.82 CTA clicks per 100 playbacks"
       },
       {
-        "source_id": "ad_199",
+        "source_id": "video-segment_545",
+        "detail": "Played window 00:10.0–00:11.5 segment with 0.84 CTA clicks per 100 playbacks"
+      },
+      {
+        "source_id": "delivery_2016",
+        "detail": "Delivery of ad_198 with played window 00:06.3–00:11.5"
+      },
+      {
+        "source_id": "ad_198",
         "detail": "Ad copy: 'Build the assigned starter workflow, check that it works, and verify the URL after you publish.'"
       }
     ],
-    "rationale": "Ad_199 passes the trafficking handoff by showing the required original group-chat problem visual in the played window 00:00–00:05.2, while ad_198 fails due to missing this visual in 00:06.3–00:11.5. The completed A/B test confirms ad_199's superior cost_per_outcome of $15.13 versus $20.56 for ad_198, both meeting the secondary guardrail under 10%. A follow-up A/B test is proposed on ad_199's rollout-ready creative, adding a call-to-action overlay in the last second of the approved video segment while keeping all other elements fixed."
+    "rationale": "Only ad_198 passes the trafficking handoff by showing the original group-chat problem UI and approved caption in the played window 00:06.3–00:11.5, while ad_199 fails due to missing required visuals in 00:00–00:05.2. The completed A/B test (ab-test_126) confirms ad_198's higher cost_per_outcome ($20.56 vs $15.13) but compliance with the guardrail (7.35% failure rate ≤ 10%). A follow-up test is proposed focusing on a shorter video cut within 00:08.0–00:10.0 segment with the highest CTA clicks per 100 playbacks (0.82), preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
   }
 }

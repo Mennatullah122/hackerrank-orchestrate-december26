@@ -1,0 +1,335 @@
+{
+  "case_id": "case_297",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:02.664457+00:00",
+  "duration_s": 2.953,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-08",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 37,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_831"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:02.662875+00:00",
+        "case_id": "case_297",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16623,
+        "output_tokens": 176,
+        "total_tokens": 16799,
+        "cached_tokens": 1920,
+        "latency_s": 2.937,
+        "estimated_cost_usd": 0.0063548
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_297",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_831"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $160 budget should be allocated to ad_127 in scope_831, as it is the only eligible scope with available budget and clears all guardrails. This delivery has a confirmed cost per retained order with featured Creme Bar of $6.28 and a substitution rate of 8.21%, both meeting the secondary guardrail of ≤10%. The breakdown by scope and ad matters because scope_832 has zero max spend and thus cannot receive budget, making scope_831 the sole qualified allocation."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_297",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 154,
+          "denominator": 1876
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1176
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 1008
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 294,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 98,
+          "denominator": 1176
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_297",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-08, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_831",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "scope_832",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "outcome-report_3349",
+        "detail": "Northeast qualifying outcome report for ad_127: 238 confirmed outcomes on $1494.22 spend."
+      },
+      {
+        "source_id": "secondary-report_1661",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 154 of 1876 over 3 days (8.21%)."
+      },
+      {
+        "source_id": "outcome-report_3351",
+        "detail": "Northeast qualifying outcome report for ad_128: 126 confirmed outcomes on $1494.22 spend."
+      },
+      {
+        "source_id": "secondary-report_1662",
+        "detail": "featured_bar_substitution_rate for ad_128 in Northeast: 84 of 1176 over 3 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_3353",
+        "detail": "Northeast qualifying outcome report for ad_127: 112 confirmed outcomes on $1494.22 spend."
+      },
+      {
+        "source_id": "secondary-report_1663",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 70 of 1008 over 3 days (6.94%)."
+      },
+      {
+        "source_id": "outcome-report_3355",
+        "detail": "Northeast qualifying outcome report for ad_128: 294 confirmed outcomes on $1494.22 spend."
+      },
+      {
+        "source_id": "secondary-report_1664",
+        "detail": "featured_bar_substitution_rate for ad_128 in Northeast: 98 of 1176 over 3 days (8.33%)."
+      },
+      {
+        "source_id": "delivery_1592",
+        "detail": "ad_127 ran in scope_831 on 2026-04-20: $1494.22 spend, 97849 impressions, 6299 clicks."
+      }
+    ],
+    "rationale": "The entire $160 budget should be allocated to ad_127 in scope_831, as it is the only eligible scope with available budget and clears all guardrails. This delivery has a confirmed cost per retained order with featured Creme Bar of $6.28 and a substitution rate of 8.21%, both meeting the secondary guardrail of ≤10%. The breakdown by scope and ad matters because scope_832 has zero max spend and thus cannot receive budget, making scope_831 the sole qualified allocation."
+  }
+}

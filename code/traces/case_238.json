@@ -1,0 +1,279 @@
+{
+  "case_id": "case_238",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:07.464945+00:00",
+  "duration_s": 6.375,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-14",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 19,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_97",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements unmet; English copy matches campaign language."
+        },
+        {
+          "ad_variant_id": "ad_98",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements unmet; English copy matches campaign language."
+        }
+      ],
+      "min_confirmed_outcomes": 9,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads are eligible with no active trafficking handoff exclusions or mandatory visual/text requirements unmet. Minimum 9 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_97",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements unmet; English copy matches campaign language."
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements unmet; English copy matches campaign language."
+          }
+        ],
+        "min_confirmed_outcomes": 9,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads are eligible with no active trafficking handoff exclusions or mandatory visual/text requirements unmet. Minimum 9 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_97",
+          "scope": {
+            "scope_id": "scope_444"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_100",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_174",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_97",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_98",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_99",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:07.463828+00:00",
+        "case_id": "case_238",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8532,
+        "output_tokens": 182,
+        "total_tokens": 8714,
+        "cached_tokens": 1920,
+        "latency_s": 2.969,
+        "estimated_cost_usd": 0.003128
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_238",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_444"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $130 budget is allocated to ad_97 in scope_444 as per tool-assisted math, with zero unallocated budget. Both ads pass all handoff and guardrail checks, but ad_97 has a lower confirmed cost per outcome of $6.01 versus $10.92 for ad_98, which also has an active spend cap of $65. The client’s requirement of at least 9 confirmed outcomes is met by ad_97 with 20 confirmed outcomes, enabling full funding today before the booking deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_238",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "spend_usd": 120.13,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "spend_usd": 120.13,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_238",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-14, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_444",
+        "detail": "Eligible placement in Colorado (Google Ads). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_2035",
+        "detail": "Colorado qualifying outcome report for ad_97: 20 confirmed outcomes on $120.13 spend."
+      },
+      {
+        "source_id": "secondary-report_1058",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 5 of 69 over 7 days (7.25%)."
+      },
+      {
+        "source_id": "outcome-report_2033",
+        "detail": "Colorado qualifying outcome report for ad_98: 11 confirmed outcomes on $120.13 spend."
+      },
+      {
+        "source_id": "secondary-report_1059",
+        "detail": "seven_day_uninstall_rate for ad_98 in Colorado: 7 of 88 over 7 days (7.95%)."
+      },
+      {
+        "source_id": "ad-limit_95",
+        "detail": "Active limit for ad_98 in scope_444 (max spend $65): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_989",
+        "detail": "ad_97 ran in scope_444 on 2026-10-03: $120.13 spend, 7693 impressions, 218 clicks."
+      }
+    ],
+    "rationale": "The entire $130 budget is allocated to ad_97 in scope_444 as per tool-assisted math, with zero unallocated budget. Both ads pass all handoff and guardrail checks, but ad_97 has a lower confirmed cost per outcome of $6.01 versus $10.92 for ad_98, which also has an active spend cap of $65. The client’s requirement of at least 9 confirmed outcomes is met by ad_97 with 20 confirmed outcomes, enabling full funding today before the booking deadline."
+  }
+}

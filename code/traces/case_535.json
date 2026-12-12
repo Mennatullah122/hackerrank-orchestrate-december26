@@ -1,0 +1,285 @@
+{
+  "case_id": "case_535",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "question": "Can we commit the last $140 today? The client needs eligible attributed first app opens and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one eligible first app open following a new install attributed to the ad.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:35.664784+00:00",
+  "duration_s": 45.406,
+  "evidence_summary": {
+    "campaign_id": "campaign_14",
+    "brief_file": "draftkings.md",
+    "as_of": "2026-09-15",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 20,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_63",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals meet language and content requirements; no active handoff exclusions."
+        },
+        {
+          "ad_variant_id": "ad_64",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals meet language and content requirements; no active handoff exclusions; spend cap noted but does not disqualify."
+        }
+      ],
+      "min_confirmed_outcomes": 10,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads are eligible and pass compliance; ad_64 has a spend cap but no exclusion. Minimum 10 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_63",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals meet language and content requirements; no active handoff exclusions."
+          },
+          {
+            "ad_variant_id": "ad_64",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals meet language and content requirements; no active handoff exclusions; spend cap noted but does not disqualify."
+          }
+        ],
+        "min_confirmed_outcomes": 10,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads are eligible and pass compliance; ad_64 has a spend cap but no exclusion. Minimum 10 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_63",
+          "scope": {
+            "scope_id": "scope_605"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_164",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_165",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_63",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_64",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_65",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_66",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:35.664784+00:00",
+        "case_id": "case_535",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10814,
+        "output_tokens": 158,
+        "total_tokens": 10972,
+        "cached_tokens": 1920,
+        "latency_s": 2.922,
+        "estimated_cost_usd": 0.0040024
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_535",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_605"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $140 budget is allocated to ad_63 as per tool-assisted math, which passes all compliance checks and has 21 confirmed eligible first app opens exceeding the minimum 10 required. Ad_64, despite passing compliance, has only 12 confirmed outcomes and a spend cap of $70, so it is not funded today. No unallocated budget remains, and no new tests or creative changes are proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_535",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_605"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_605"
+        },
+        "spend_usd": 99.16,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 130
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_605"
+        },
+        "spend_usd": 99.16,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_535",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-09-15, limit install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "scope_605",
+        "detail": "Eligible placement in designated area A (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_2591",
+        "detail": "designated area A qualifying outcome report for ad_63: 21 confirmed outcomes on $99.16 spend."
+      },
+      {
+        "source_id": "secondary-report_1304",
+        "detail": "install_eligibility_rejection_rate for ad_63 in designated area A: 3 of 130 over 3 days (2.31%)."
+      },
+      {
+        "source_id": "outcome-report_2589",
+        "detail": "designated area A qualifying outcome report for ad_64: 12 confirmed outcomes on $99.16 spend."
+      },
+      {
+        "source_id": "secondary-report_1305",
+        "detail": "install_eligibility_rejection_rate for ad_64 in designated area A: 2 of 100 over 3 days (2.0%)."
+      },
+      {
+        "source_id": "ad-limit_118",
+        "detail": "Active limit for ad_64 in scope_605 (max spend $70): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1235",
+        "detail": "ad_63 ran in scope_605 on 2026-09-04: $99.16 spend, 6120 impressions, 178 clicks."
+      }
+    ],
+    "rationale": "The entire $140 budget is allocated to ad_63 as per tool-assisted math, which passes all compliance checks and has 21 confirmed eligible first app opens exceeding the minimum 10 required. Ad_64, despite passing compliance, has only 12 confirmed outcomes and a spend cap of $70, so it is not funded today. No unallocated budget remains, and no new tests or creative changes are proposed."
+  }
+}

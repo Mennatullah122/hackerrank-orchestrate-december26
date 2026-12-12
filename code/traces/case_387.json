@@ -1,0 +1,265 @@
+{
+  "case_id": "case_387",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled first grocery orders? Explain which breakdown matters. Count one paid and fulfilled first grocery order per eligible customer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:25.723154+00:00",
+  "duration_s": 3.079,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-04",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 37,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_81",
+          "scope": {
+            "scope_id": "scope_892"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_221",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_81",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_82",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_83",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_84",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:25.716605+00:00",
+        "case_id": "case_387",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15332,
+        "output_tokens": 181,
+        "total_tokens": 15513,
+        "cached_tokens": 1920,
+        "latency_s": 3.063,
+        "estimated_cost_usd": 0.0058464
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_387",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_892"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $160 budget is allocated to ad_81 in scope_892, as it has the most efficient cost per fulfilled first grocery order at $4.57 with a confirmed substitution rate of 7.27%, meeting the secondary guardrail of ≤10%. The relevant breakdown is by scope and ad variant within US Atlanta Facebook mobile, as only scope_892 is eligible and clears guardrails. Ad_82, although eligible, has a higher cost per outcome of $7.89, so it is not allocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_387",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "spend_usd": 694.16,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "spend_usd": 694.16,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 756
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_387",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-07-04, limit substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_892",
+        "detail": "Eligible placement in Atlanta (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_3534",
+        "detail": "Atlanta qualifying outcome report for ad_81: 152 confirmed outcomes on $694.16 spend."
+      },
+      {
+        "source_id": "secondary-report_1750",
+        "detail": "substitution_rate for ad_81 in Atlanta: 48 of 660 over 3 days (7.27%)."
+      },
+      {
+        "source_id": "outcome-report_3536",
+        "detail": "Atlanta qualifying outcome report for ad_82: 88 confirmed outcomes on $694.16 spend."
+      },
+      {
+        "source_id": "secondary-report_1751",
+        "detail": "substitution_rate for ad_82 in Atlanta: 60 of 756 over 3 days (7.94%)."
+      },
+      {
+        "source_id": "delivery_1681",
+        "detail": "ad_81 ran in scope_892 on 2026-06-19: $694.16 spend, 48428 impressions, 1735 clicks."
+      }
+    ],
+    "rationale": "The entire $160 budget is allocated to ad_81 in scope_892, as it has the most efficient cost per fulfilled first grocery order at $4.57 with a confirmed substitution rate of 7.27%, meeting the secondary guardrail of ≤10%. The relevant breakdown is by scope and ad variant within US Atlanta Facebook mobile, as only scope_892 is eligible and clears guardrails. Ad_82, although eligible, has a higher cost per outcome of $7.89, so it is not allocated budget."
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "case_id": "case_214",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:34.728661+00:00",
+  "duration_s": 4.312,
+  "evidence_summary": {
+    "campaign_id": "campaign_19",
+    "brief_file": "flipkart.md",
+    "as_of": "2026-11-20",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 71,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_86",
+          "scope": {
+            "scope_id": "scope_778"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_171",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_172",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_189",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_190",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_216",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_217",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_85",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_87",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_88",
+      "ad_source": "peer",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_89",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_91",
+      "ad_source": "peer",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:34.722674+00:00",
+        "case_id": "case_214",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16773,
+        "output_tokens": 284,
+        "total_tokens": 17057,
+        "cached_tokens": 1920,
+        "latency_s": 4.282,
+        "estimated_cost_usd": 0.0065876
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_214",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_86",
+            "scope": {
+              "scope_id": "scope_778"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1508",
+            "detail": "Delivery with 230 qualifying first paid delivered eligible app orders at cost_per_outcome $4.16 and delivery failure rate 7.73% within limit"
+          },
+          {
+            "source_id": "ad_86",
+            "detail": "Ad copy: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" with clean plain white product studio background and no promotional text"
+          }
+        ],
+        "rationale": "The entire $120 budget is allocated to ad_86 in scope_778 (Hyderabad Android Facebook) as it delivers the most efficient cost_per_outcome of $4.16 with a confirmed secondary delivery failure rate of 7.73%, meeting the ≤10% guardrail. The breakdown by scope and ad matters because only scope_778 is eligible and ad_86 outperforms ad_85 in cost efficiency ($4.16 vs $9.56) while both meet secondary limits. No unallocated budget remains and no A/B tests or creative changes are proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_214",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 580
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_778"
+        },
+        "spend_usd": 956.3,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 150,
+          "denominator": 1940
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_214",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-11-20, limit first_order_delivery_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_778",
+        "detail": "Eligible placement in Hyderabad (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_3170",
+        "detail": "Hyderabad qualifying outcome report for ad_85: 100 confirmed outcomes on $956.3 spend."
+      },
+      {
+        "source_id": "secondary-report_1576",
+        "detail": "first_order_delivery_failure_rate for ad_85 in Hyderabad: 40 of 580 over 3 days (6.9%)."
+      },
+      {
+        "source_id": "outcome-report_3172",
+        "detail": "Hyderabad qualifying outcome report for ad_86: 230 confirmed outcomes on $956.3 spend."
+      },
+      {
+        "source_id": "secondary-report_1577",
+        "detail": "first_order_delivery_failure_rate for ad_86 in Hyderabad: 150 of 1940 over 3 days (7.73%)."
+      },
+      {
+        "source_id": "delivery_1508",
+        "detail": "Delivery with 230 qualifying first paid delivered eligible app orders at cost_per_outcome $4.16 and delivery failure rate 7.73% within limit"
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Ad copy: \"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\" with clean plain white product studio background and no promotional text"
+      }
+    ],
+    "rationale": "The entire $120 budget is allocated to ad_86 in scope_778 (Hyderabad Android Facebook) as it delivers the most efficient cost_per_outcome of $4.16 with a confirmed secondary delivery failure rate of 7.73%, meeting the ≤10% guardrail. The breakdown by scope and ad matters because only scope_778 is eligible and ad_86 outperforms ad_85 in cost efficiency ($4.16 vs $9.56) while both meet secondary limits. No unallocated budget remains and no A/B tests or creative changes are proposed."
+  }
+}

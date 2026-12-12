@@ -1,0 +1,329 @@
+{
+  "case_id": "case_117",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:59.808929+00:00",
+  "duration_s": 3.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-12",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 56,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_706"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:59.805330+00:00",
+        "case_id": "case_117",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18719,
+        "output_tokens": 172,
+        "total_tokens": 18891,
+        "cached_tokens": 0,
+        "latency_s": 3.172,
+        "estimated_cost_usd": 0.0077628
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_117",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_706"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The next spend should be allocated fully to ad_21 in scope_706 with a budget of $135, as it is the only eligible scope with available max spend and clears guardrails. Although ad_23 in scope_707 has a lower cost per outcome ($3.32 vs. $4.10), scope_707 has a max spend of $0, making it ineligible for new spend. The relevant breakdown is by scope max spend eligibility, not just cost efficiency."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_117",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_706"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_706"
+        },
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_706"
+        },
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 261
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_707"
+        },
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 534
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_707"
+        },
+        "spend_usd": 627.75,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 513
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_117",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-12, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_706",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $135."
+      },
+      {
+        "source_id": "scope_707",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "outcome-report_2934",
+        "detail": "Greater London qualifying outcome report for ad_21: 153 confirmed outcomes on $627.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1462",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 24 of 488 over 3 days (4.92%)."
+      },
+      {
+        "source_id": "outcome-report_2936",
+        "detail": "Greater London qualifying outcome report for ad_23: 81 confirmed outcomes on $627.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1463",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 9 of 261 over 3 days (3.45%)."
+      },
+      {
+        "source_id": "outcome-report_2938",
+        "detail": "Greater London qualifying outcome report for ad_21: 72 confirmed outcomes on $627.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1464",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 30 of 534 over 3 days (5.62%)."
+      },
+      {
+        "source_id": "outcome-report_2940",
+        "detail": "Greater London qualifying outcome report for ad_23: 189 confirmed outcomes on $627.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1465",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 18 of 513 over 3 days (3.51%)."
+      },
+      {
+        "source_id": "delivery_1393",
+        "detail": "ad_21 ran in scope_706 on 2026-11-22: $627.75 spend, 47788 impressions, 1258 clicks."
+      }
+    ],
+    "rationale": "The next spend should be allocated fully to ad_21 in scope_706 with a budget of $135, as it is the only eligible scope with available max spend and clears guardrails. Although ad_23 in scope_707 has a lower cost per outcome ($3.32 vs. $4.10), scope_707 has a max spend of $0, making it ineligible for new spend. The relevant breakdown is by scope max spend eligibility, not just cost efficiency."
+  }
+}

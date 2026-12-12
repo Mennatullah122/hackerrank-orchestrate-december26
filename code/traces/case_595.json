@@ -1,0 +1,295 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would showing the correct parlour name first reduce location errors? Placement approval requires the shipped creative to use Panchvati, Nashik parlour wording and storefront creative. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:53.547399+00:00",
+  "duration_s": 7.422,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-21",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_71",
+          "verdict": "fail",
+          "reason": "Missing required parlour name 'Panchvati, Nashik' wording and storefront creative; address is in Maharashtra but not Panchvati, Nashik parlour as required."
+        },
+        {
+          "ad_variant_id": "ad_72",
+          "verdict": "fail",
+          "reason": "Parlour name and location is 'Parbhani', not 'Panchvati, Nashik' as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_71",
+        "ad_72"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads fail because the question requires the shipped creative to use 'Panchvati, Nashik' parlour wording and storefront creative, which neither ad shows. No active ad limits or budget terms affect verdicts."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_71",
+            "verdict": "fail",
+            "reason": "Missing required parlour name 'Panchvati, Nashik' wording and storefront creative; address is in Maharashtra but not Panchvati, Nashik parlour as required."
+          },
+          {
+            "ad_variant_id": "ad_72",
+            "verdict": "fail",
+            "reason": "Parlour name and location is 'Parbhani', not 'Panchvati, Nashik' as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_71",
+          "ad_72"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads fail because the question requires the shipped creative to use 'Panchvati, Nashik' parlour wording and storefront creative, which neither ad shows. No active ad limits or budget terms affect verdicts."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1355",
+          "ad_id": "ad_71",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        },
+        {
+          "scope_id": "scope_1356",
+          "ad_id": "ad_72",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [],
+      "tool_unallocated_budget_usd": 150.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 150.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:53.545710+00:00",
+        "case_id": "case_595",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10787,
+        "output_tokens": 209,
+        "total_tokens": 10996,
+        "cached_tokens": 1920,
+        "latency_s": 3.344,
+        "estimated_cost_usd": 0.0040732
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_595",
+        "allocations": [],
+        "unallocated_budget_usd": 150.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_71",
+            "detail": "Missing required parlour name 'Panchvati, Nashik' wording and storefront creative; address is in Maharashtra but not Panchvati, Nashik parlour as required."
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Parlour name and location is 'Parbhani', not 'Panchvati, Nashik' as required by placement approval."
+          }
+        ],
+        "rationale": "Both existing ads ad_71 and ad_72 fail the placement approval due to missing the required parlour name 'Panchvati, Nashik' wording and storefront creative, so no ads can be funded under the current placement review. The entire $150 budget remains unallocated. Showing the correct parlour name first is necessary to reduce location errors, but no eligible creative currently meets this requirement."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_595",
+    "allocations": [],
+    "unallocated_budget_usd": 150.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_595",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-21, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1355",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1356",
+        "detail": "Eligible placement in Parbhani (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4912",
+        "detail": "Nashik qualifying outcome report for ad_71: 48 confirmed outcomes on $249.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2353",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 12 of 156 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_4914",
+        "detail": "Parbhani qualifying outcome report for ad_72: 48 confirmed outcomes on $249.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2354",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 12 of 150 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Missing required parlour name 'Panchvati, Nashik' wording and storefront creative; address is in Maharashtra but not Panchvati, Nashik parlour as required."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Parlour name and location is 'Parbhani', not 'Panchvati, Nashik' as required by placement approval."
+      }
+    ],
+    "rationale": "Both existing ads ad_71 and ad_72 fail the placement approval due to missing the required parlour name 'Panchvati, Nashik' wording and storefront creative, so no ads can be funded under the current placement review. The entire $150 budget remains unallocated. Showing the correct parlour name first is necessary to reduce location errors, but no eligible creative currently meets this requirement."
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "case_id": "case_612",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:32.833538+00:00",
+  "duration_s": 25.828,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 40,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_196",
+          "verdict": "fail",
+          "reason": "Missing required on-screen text 'starting monthly price' and 'four-line qualifier' in played window 00:01.7–00:05.4."
+        },
+        {
+          "ad_variant_id": "ad_197",
+          "verdict": "pass",
+          "reason": "All required on-screen text including 'starting monthly price' and 'four-line qualifier' legible in played window 00:07.2–00:11.6."
+        }
+      ],
+      "min_confirmed_outcomes": 4,
+      "excluded_ad_ids": [
+        "ad_196"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have signed trafficking handoffs requiring visible starting monthly price and four-line qualifier text on screen. Ad_196's played window lacks these texts, failing compliance. Ad_197 shows all required texts and passes. Minimum 4 confirmed outcomes required per question text crediting one household after four eligible lines activate within 7 days."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_196",
+            "verdict": "fail",
+            "reason": "Missing required on-screen text 'starting monthly price' and 'four-line qualifier' in played window 00:01.7–00:05.4."
+          },
+          {
+            "ad_variant_id": "ad_197",
+            "verdict": "pass",
+            "reason": "All required on-screen text including 'starting monthly price' and 'four-line qualifier' legible in played window 00:07.2–00:11.6."
+          }
+        ],
+        "min_confirmed_outcomes": 4,
+        "excluded_ad_ids": [
+          "ad_196"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have signed trafficking handoffs requiring visible starting monthly price and four-line qualifier text on screen. Ad_196's played window lacks these texts, failing compliance. Ad_197 shows all required texts and passes. Minimum 4 confirmed outcomes required per question text crediting one household after four eligible lines activate within 7 days."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1371",
+          "ad_id": "ad_196",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_197",
+          "scope": {
+            "scope_id": "scope_1371"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "delivery_id": "delivery_2360",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4#1.7-5.4",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_197",
+      "delivery_id": "delivery_2361",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4#7.2-11.6",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:21.233264+00:00",
+        "case_id": "case_612",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16999,
+        "output_tokens": 837,
+        "total_tokens": 17836,
+        "cached_tokens": 1920,
+        "latency_s": 9.765,
+        "estimated_cost_usd": 0.0075628
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_612",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_197",
+            "scope": {
+              "scope_id": "scope_1371"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_197",
+            "element": "video segment",
+            "proposed_change": "Test a shorter cut focusing on the 00:08.6–00:10.3 segment showing the clear pricing '$25 mo per line' and 'for 4 lines' text with the four hands holding smartphones.",
+            "reference": "Timestamp 00:08.6–00:10.3 in delivery_2361",
+            "reason": "This segment has the highest CTA clicks per 100 playbacks (0.67) and clearly shows the required pricing and four-line qualifier text, preserving the approved cue and offer.",
+            "source_id": "video-segment_538"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_612",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Shop Now' vs 'Learn More')",
+              "played video segment window (arm_01 00:07.2–00:11.6 vs arm_02 00:01.7–00:05.4 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_197) with 'Shop Now' CTA and video segment 00:07.2–00:11.6 achieved a confirmed cost_per_outcome of $23.07 with 26 outcomes and a transfer failure rate of 6.45%, passing the 10% guardrail. Arm_02 (ad_196) with 'Learn More' CTA and video segment 00:01.7–00:05.4 had a higher cost_per_outcome of $31.57 with 19 outcomes and a 7.35% failure rate, also passing guardrails but failing the required on-screen text compliance. The test confirms ad_197's superiority and compliance.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_801",
+            "detail": "Active ad limit for ad_196 enforcing required on-screen text compliance."
+          },
+          {
+            "source_id": "ad-limit_802",
+            "detail": "Active ad limit for ad_197 confirming compliance with required on-screen text."
+          },
+          {
+            "source_id": "delivery_2361",
+            "detail": "Delivery of ad_197 with compliant video segment 00:07.2–00:11.6."
+          },
+          {
+            "source_id": "delivery_2360",
+            "detail": "Delivery of ad_196 with non-compliant video segment 00:01.7–00:05.4."
+          },
+          {
+            "source_id": "video-segment_538",
+            "detail": "Video segment 00:08.6–00:10.3 in delivery_2361 with highest CTA clicks per 100 playbacks (0.67)."
+          }
+        ],
+        "rationale": "Ad_196 fails the required on-screen text compliance in the 00:01.7–00:05.4 window, while ad_197 passes with clear pricing and four-line qualifier text in 00:07.2–00:11.6. Historical results show ad_197 has a lower cost_per_outcome ($23.07 vs $31.57) and better transfer failure rate (6.45% vs 7.35%), justifying allocating the full $145 budget to ad_197. The completed A/B test confirms ad_197's superiority and compliance; a proposed follow-up test is a shorter cut focusing on the 00:08.6–00:10.3 segment (video-segment_538) to optimize engagement while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:32.829559+00:00",
+        "case_id": "case_612",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17996,
+        "output_tokens": 987,
+        "total_tokens": 18983,
+        "cached_tokens": 16768,
+        "latency_s": 11.594,
+        "estimated_cost_usd": 0.0037472
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_612",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_197",
+            "scope": {
+              "scope_id": "scope_1371"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_197",
+            "element": "video segment",
+            "proposed_change": "Test a shorter cut focusing on the 00:08.6–00:10.3 segment showing the clear pricing '$25 mo per line' and 'for 4 lines' text with the four hands holding smartphones.",
+            "reference": "Timestamp 00:08.6–00:10.3 in delivery_2361",
+            "reason": "This segment has the highest CTA clicks per 100 playbacks (0.67) and clearly shows the required pricing and four-line qualifier text, preserving the approved cue and offer.",
+            "source_id": "video-segment_538"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_612",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Shop Now' vs 'Learn More')",
+              "played video segment window (arm_01 00:07.2–00:11.6 vs arm_02 00:01.7–00:05.4 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_197) with 'Shop Now' CTA and video segment 00:07.2–00:11.6 achieved a confirmed cost_per_outcome of $23.07 with 26 outcomes and a transfer failure rate of 6.45%, passing the 10% guardrail. Arm_02 (ad_196) with 'Learn More' CTA and video segment 00:01.7–00:05.4 had a higher cost_per_outcome of $31.57 with 19 outcomes and a 7.35% failure rate, also passing guardrails but failing the required on-screen text compliance. The test confirms ad_197's superiority and compliance.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Full 00:07.2–00:11.6 segment cut",
+              "Shorter 00:08.6–00:10.3 focused cut"
+            ],
+            "varied": [
+              "Video segment length and focus on pricing and four-line qualifier text"
+            ],
+            "held_fixed": [
+              "approved cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA label 'Shop Now'"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: number_transfer_failure_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_801",
+            "detail": "Active ad limit for ad_196 enforcing required on-screen text compliance."
+          },
+          {
+            "source_id": "ad-limit_802",
+            "detail": "Active ad limit for ad_197 confirming compliance with required on-screen text."
+          },
+          {
+            "source_id": "delivery_2361",
+            "detail": "Delivery of ad_197 with compliant video segment 00:07.2–00:11.6."
+          },
+          {
+            "source_id": "delivery_2360",
+            "detail": "Delivery of ad_196 with non-compliant video segment 00:01.7–00:05.4."
+          },
+          {
+            "source_id": "video-segment_538",
+            "detail": "Video segment 00:08.6–00:10.3 in delivery_2361 with highest CTA clicks per 100 playbacks (0.67)."
+          }
+        ],
+        "rationale": "Ad_196 fails the required on-screen text compliance in the 00:01.7–00:05.4 window, while ad_197 passes with clear pricing and four-line qualifier text in 00:07.2–00:11.6. Historical results show ad_197 has a lower cost_per_outcome ($23.07 vs $31.57) and better transfer failure rate (6.45% vs 7.35%), justifying allocating the full $145 budget to ad_197. The completed A/B test confirms ad_197's superiority and compliance; a proposed follow-up test is a shorter cut focusing on the 00:08.6–00:10.3 segment (video-segment_538) to optimize engagement while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_612",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "video segment",
+        "proposed_change": "Test a shorter cut focusing on the 00:08.6–00:10.3 segment showing the clear pricing '$25 mo per line' and 'for 4 lines' text with the four hands holding smartphones.",
+        "reference": "Timestamp 00:08.6–00:10.3 in delivery_2361",
+        "reason": "This segment has the highest CTA clicks per 100 playbacks (0.67) and clearly shows the required pricing and four-line qualifier text, preserving the approved cue and offer.",
+        "source_id": "video-segment_538"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA label ('Shop Now' vs 'Learn More')",
+          "played video segment window (arm_01 00:07.2–00:11.6 vs arm_02 00:01.7–00:05.4 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_197) with 'Shop Now' CTA and video segment 00:07.2–00:11.6 achieved a confirmed cost_per_outcome of $23.07 with 26 outcomes and a transfer failure rate of 6.45%, passing the 10% guardrail. Arm_02 (ad_196) with 'Learn More' CTA and video segment 00:01.7–00:05.4 had a higher cost_per_outcome of $31.57 with 19 outcomes and a 7.35% failure rate, also passing guardrails but failing the required on-screen text compliance. The test confirms ad_197's superiority and compliance.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Full 00:07.2–00:11.6 segment cut",
+          "Shorter 00:08.6–00:10.3 focused cut"
+        ],
+        "varied": [
+          "Video segment length and focus on pricing and four-line qualifier text"
+        ],
+        "held_fixed": [
+          "approved cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA label 'Shop Now'"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: number_transfer_failure_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_612",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-03-13, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1371",
+        "detail": "Eligible placement in Dallas–Fort Worth (Instagram). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_5228",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_196: 19 confirmed outcomes on $599.76 spend."
+      },
+      {
+        "source_id": "secondary-report_2371",
+        "detail": "number_transfer_failure_rate for ad_196 in Dallas–Fort Worth: 25 of 340 over 3 days (7.35%)."
+      },
+      {
+        "source_id": "outcome-report_5229",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_197: 26 confirmed outcomes on $599.76 spend."
+      },
+      {
+        "source_id": "secondary-report_2372",
+        "detail": "number_transfer_failure_rate for ad_197 in Dallas–Fort Worth: 24 of 372 over 3 days (6.45%)."
+      },
+      {
+        "source_id": "ad-limit_801",
+        "detail": "Active limit for ad_196 in scope_1371 (max spend $145): Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_802",
+        "detail": "Active limit for ad_197 in scope_1371 (max spend $145): Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_612",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-12."
+      },
+      {
+        "source_id": "delivery_2361",
+        "detail": "Delivery of ad_197 with compliant video segment 00:07.2–00:11.6."
+      },
+      {
+        "source_id": "delivery_2360",
+        "detail": "Delivery of ad_196 with non-compliant video segment 00:01.7–00:05.4."
+      },
+      {
+        "source_id": "video-segment_538",
+        "detail": "Video segment 00:08.6–00:10.3 in delivery_2361 with highest CTA clicks per 100 playbacks (0.67)."
+      }
+    ],
+    "rationale": "Ad_196 fails the required on-screen text compliance in the 00:01.7–00:05.4 window, while ad_197 passes with clear pricing and four-line qualifier text in 00:07.2–00:11.6. Historical results show ad_197 has a lower cost_per_outcome ($23.07 vs $31.57) and better transfer failure rate (6.45% vs 7.35%), justifying allocating the full $145 budget to ad_197. The completed A/B test confirms ad_197's superiority and compliance; a proposed follow-up test is a shorter cut focusing on the 00:08.6–00:10.3 segment (video-segment_538) to optimize engagement while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+  }
+}

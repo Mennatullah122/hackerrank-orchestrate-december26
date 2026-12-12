@@ -1,0 +1,323 @@
+{
+  "case_id": "case_591",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "question": "The latest performance deck credits one creative for net contribution from retained Coastal Collection orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:46.114121+00:00",
+  "duration_s": 3.578,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_1039"
+          },
+          "allocation_usd": 77.0
+        },
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_1040"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 43.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 43.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_123",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_124",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_125",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_126",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_182",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:46.113274+00:00",
+        "case_id": "case_591",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11858,
+        "output_tokens": 216,
+        "total_tokens": 12074,
+        "cached_tokens": 1920,
+        "latency_s": 3.562,
+        "estimated_cost_usd": 0.0045128
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_591",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1039"
+            },
+            "allocation_usd": 77.0
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1040"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund ad_124 (QuietComfort Headphones video) exclusively with $77 in US New York (scope_1039) and $35 in US Massachusetts (scope_1040), fully utilizing approved market caps and supporting delivery-level net value and return rate guardrails (5.56% and 4.55% return rates, both under 8%). The remaining $43 remains unallocated due to budget constraints and no other approved markets with available capacity. This allocation aligns with the latest performance deck crediting this creative for net contribution from retained Coastal Collection orders."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_591",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3338.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 58,
+          "denominator": 928
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6110.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 486
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "spend_usd": 1361.36,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1872.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 704
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_591",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-18, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1039",
+        "detail": "Eligible placement in New York (Facebook). Spend cap $77."
+      },
+      {
+        "source_id": "scope_1040",
+        "detail": "Eligible placement in Massachusetts (Facebook). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3977",
+        "detail": "New York qualifying outcome report for ad_123: 110 confirmed outcomes on $1281.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1960",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 58 of 928 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_3975",
+        "detail": "New York qualifying outcome report for ad_124: 176 confirmed outcomes on $1281.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1959",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 27 of 486 over 7 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3979",
+        "detail": "Massachusetts qualifying outcome report for ad_124: 77 confirmed outcomes on $1361.36 spend."
+      },
+      {
+        "source_id": "secondary-report_1961",
+        "detail": "coastal_collection_return_rate for ad_124 in Massachusetts: 32 of 704 over 7 days (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_465",
+        "detail": "Active limit for ad_123 in scope_1039 (max spend $77): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_464",
+        "detail": "Active limit for ad_124 in scope_1039 (max spend $77): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1890",
+        "detail": "ad_124 ran in scope_1039 on 2026-06-05: $1281.28 spend, 86604 impressions, 1655 clicks."
+      },
+      {
+        "source_id": "delivery_1892",
+        "detail": "ad_124 ran in scope_1040 on 2026-06-05: $1361.36 spend, 105167 impressions, 2497 clicks."
+      }
+    ],
+    "rationale": "Fund ad_124 (QuietComfort Headphones video) exclusively with $77 in US New York (scope_1039) and $35 in US Massachusetts (scope_1040), fully utilizing approved market caps and supporting delivery-level net value and return rate guardrails (5.56% and 4.55% return rates, both under 8%). The remaining $43 remains unallocated due to budget constraints and no other approved markets with available capacity. This allocation aligns with the latest performance deck crediting this creative for net contribution from retained Coastal Collection orders."
+  }
+}

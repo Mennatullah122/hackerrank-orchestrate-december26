@@ -1,0 +1,304 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "question": "Can we commit the last $160 today? The client needs fulfilled first grocery orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one paid and fulfilled first grocery order per eligible customer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:22.495247+00:00",
+  "duration_s": 7.297,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-01",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 20,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_81",
+          "verdict": "pass",
+          "reason": "Ad copy and video content meet language and visual requirements; no exclusion or handoff conflicts."
+        },
+        {
+          "ad_variant_id": "ad_82",
+          "verdict": "pass",
+          "reason": "Ad copy and video content meet language and visual requirements; no exclusion or handoff conflicts."
+        }
+      ],
+      "min_confirmed_outcomes": 10,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with trafficking handoff and language requirements; no explicit exclusions or substitutions noted. Minimum 10 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_81",
+            "verdict": "pass",
+            "reason": "Ad copy and video content meet language and visual requirements; no exclusion or handoff conflicts."
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "verdict": "pass",
+            "reason": "Ad copy and video content meet language and visual requirements; no exclusion or handoff conflicts."
+          }
+        ],
+        "min_confirmed_outcomes": 10,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with trafficking handoff and language requirements; no explicit exclusions or substitutions noted. Minimum 10 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_647",
+          "ad_id": "ad_81",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "below_min_confirmed_outcomes_10"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_82",
+          "scope": {
+            "scope_id": "scope_647"
+          },
+          "allocation_usd": 80.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 80.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 80.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_221",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_81",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_82",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_83",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_84",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:22.492040+00:00",
+        "case_id": "case_619",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13403,
+        "output_tokens": 167,
+        "total_tokens": 13570,
+        "cached_tokens": 1920,
+        "latency_s": 3.219,
+        "estimated_cost_usd": 0.0050524
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_619",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_647"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_82 passes all trafficking and guardrail rules with 12 confirmed outcomes and a substitution rate of 7.53%, meeting the client's minimum of 10 confirmed outcomes. Ad_81 is filtered out due to pending primary outcome confirmation and failing the minimum confirmed outcomes rule. The tool recommends allocating $80 to ad_82 with $80 unallocated, exactly matching the $160 budget and respecting the active ad limit of $80 for ad_82."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_619",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 93
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_619",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-07-01, limit substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_647",
+        "detail": "Eligible placement in Atlanta (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_2737",
+        "detail": "Atlanta qualifying outcome report for ad_81 pending until 2026-07-06."
+      },
+      {
+        "source_id": "secondary-report_1369",
+        "detail": "substitution_rate for ad_81 in Atlanta: 9 of 114 over 3 days (7.89%)."
+      },
+      {
+        "source_id": "outcome-report_2736",
+        "detail": "Atlanta qualifying outcome report for ad_82: 12 confirmed outcomes on $106.89 spend."
+      },
+      {
+        "source_id": "secondary-report_1370",
+        "detail": "substitution_rate for ad_82 in Atlanta: 7 of 93 over 3 days (7.53%)."
+      },
+      {
+        "source_id": "ad-limit_127",
+        "detail": "Active limit for ad_82 in scope_647 (max spend $80): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1300",
+        "detail": "ad_81 ran in scope_647 on 2026-06-20: $106.89 spend, 9064 impressions, 213 clicks."
+      },
+      {
+        "source_id": "delivery_1301",
+        "detail": "ad_82 ran in scope_647 on 2026-06-20: $106.89 spend, 10056 impressions, 232 clicks."
+      }
+    ],
+    "rationale": "Only ad_82 passes all trafficking and guardrail rules with 12 confirmed outcomes and a substitution rate of 7.53%, meeting the client's minimum of 10 confirmed outcomes. Ad_81 is filtered out due to pending primary outcome confirmation and failing the minimum confirmed outcomes rule. The tool recommends allocating $80 to ad_82 with $80 unallocated, exactly matching the $160 budget and respecting the active ad limit of $80 for ad_82."
+  }
+}

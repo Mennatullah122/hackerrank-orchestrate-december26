@@ -1,0 +1,277 @@
+{
+  "case_id": "case_624",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for retained Soundgear Clips orders? Explain which breakdown matters. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:23.114119+00:00",
+  "duration_s": 4.125,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-17",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 67,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_1074"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:23.109215+00:00",
+        "case_id": "case_624",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 28634,
+        "output_tokens": 195,
+        "total_tokens": 28829,
+        "cached_tokens": 1920,
+        "latency_s": 4.109,
+        "estimated_cost_usd": 0.0111896
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_624",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1074"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $150 budget should be allocated to ad_117 in scope_1074, as it delivers the most efficient cost per retained Soundgear Clips order at $5.88 with a return rate of 7.62%, meeting the secondary guardrail of ≤10%. The relevant breakdown is the US California Facebook mobile iOS audience (scope_1074) where this ad has confirmed metrics and clears guardrails, outperforming ad_118 which has a higher cost per outcome of $12.61. This allocation aligns exactly with the tool-assisted math recommendation and no unallocated budget remains."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_624",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1074"
+        },
+        "spend_usd": 1059.12,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1020
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_624",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-17, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1074",
+        "detail": "Eligible placement in California (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4097",
+        "detail": "California qualifying outcome report for ad_117: 180 confirmed outcomes on $1059.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2018",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 72 of 945 over 7 days (7.62%)."
+      },
+      {
+        "source_id": "outcome-report_4099",
+        "detail": "California qualifying outcome report for ad_118: 84 confirmed outcomes on $1059.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2019",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in California: 84 of 1020 over 7 days (8.24%)."
+      },
+      {
+        "source_id": "delivery_1949",
+        "detail": "ad_117 ran in scope_1074 on 2026-02-01: $1059.12 spend, 76533 impressions, 2569 clicks."
+      }
+    ],
+    "rationale": "The entire $150 budget should be allocated to ad_117 in scope_1074, as it delivers the most efficient cost per retained Soundgear Clips order at $5.88 with a return rate of 7.62%, meeting the secondary guardrail of ≤10%. The relevant breakdown is the US California Facebook mobile iOS audience (scope_1074) where this ad has confirmed metrics and clears guardrails, outperforming ad_118 which has a higher cost per outcome of $12.61. This allocation aligns exactly with the tool-assisted math recommendation and no unallocated budget remains."
+  }
+}

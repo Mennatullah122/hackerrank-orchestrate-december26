@@ -1,0 +1,253 @@
+{
+  "case_id": "case_602",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:02.515367+00:00",
+  "duration_s": 3.031,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-28",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 35,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_131",
+          "scope": {
+            "scope_id": "scope_1047"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:02.502250+00:00",
+        "case_id": "case_602",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10531,
+        "output_tokens": 184,
+        "total_tokens": 10715,
+        "cached_tokens": 1920,
+        "latency_s": 3.0,
+        "estimated_cost_usd": 0.0039308
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_602",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1047"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $120 budget is allocated to ad_131 in scope_1047 as per tool-assisted math, reflecting the most efficient cost per outcome of $3.49 and a secondary failure rate of 4.88%, both confirmed and within limits. The relevant breakdown is by eligible organization first verified sandbox campaign published, counting each organization once, which aligns with scope_1047's eligibility and max spend. Ad_132, despite being eligible, has a higher cost per outcome ($5.49) and thus is not allocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_602",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 205
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 584
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_602",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-28, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1047",
+        "detail": "Eligible placement in Texas (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4006",
+        "detail": "Texas qualifying outcome report for ad_131: 110 confirmed outcomes on $384.1 spend."
+      },
+      {
+        "source_id": "secondary-report_1974",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 10 of 205 over 3 days (4.88%)."
+      },
+      {
+        "source_id": "outcome-report_4008",
+        "detail": "Texas qualifying outcome report for ad_132: 70 confirmed outcomes on $384.1 spend."
+      },
+      {
+        "source_id": "secondary-report_1975",
+        "detail": "first_sandbox_publish_failure_rate for ad_132 in Texas: 44 of 584 over 3 days (7.53%)."
+      },
+      {
+        "source_id": "delivery_1905",
+        "detail": "ad_131 ran in scope_1047 on 2026-04-16: $384.1 spend, 28861 impressions, 1152 clicks."
+      }
+    ],
+    "rationale": "The entire $120 budget is allocated to ad_131 in scope_1047 as per tool-assisted math, reflecting the most efficient cost per outcome of $3.49 and a secondary failure rate of 4.88%, both confirmed and within limits. The relevant breakdown is by eligible organization first verified sandbox campaign published, counting each organization once, which aligns with scope_1047's eligibility and max spend. Ad_132, despite being eligible, has a higher cost per outcome ($5.49) and thus is not allocated budget."
+  }
+}

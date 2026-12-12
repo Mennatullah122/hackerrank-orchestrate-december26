@@ -1,0 +1,312 @@
+{
+  "case_id": "case_519",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for unique intended PDF downloads? Explain which breakdown matters. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:37.913961+00:00",
+  "duration_s": 2.859,
+  "evidence_summary": {
+    "campaign_id": "campaign_05",
+    "brief_file": "postman.md",
+    "as_of": "2026-02-21",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 3,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 31,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_24",
+          "scope": {
+            "scope_id": "scope_984"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_149",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_150",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_210",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_211",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_24",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_25",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_26",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_27",
+      "ad_source": "campaign",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:37.911660+00:00",
+        "case_id": "case_519",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11829,
+        "output_tokens": 180,
+        "total_tokens": 12009,
+        "cached_tokens": 1920,
+        "latency_s": 2.844,
+        "estimated_cost_usd": 0.0044436
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_519",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_24",
+            "scope": {
+              "scope_id": "scope_984"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $140 budget should be allocated to ad_24 in scope_984 (US mobile Facebook) as it has the most efficient cost per unique confirmed guide download at $2.73 and meets the secondary guardrail with a 6.35% failed delivery rate below the 8% limit. Other eligible scopes have higher cost per outcome ($3.49 and $4.18) or zero max spend. The breakdown by scope and device matters because only scope_984 has sufficient forward-looking budget and superior efficiency."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_519",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 189
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_985"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 342
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_986"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 312
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_519",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-02-21, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_984",
+        "detail": "Eligible placement in United States (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "scope_985",
+        "detail": "Eligible placement in United States (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "scope_986",
+        "detail": "Eligible placement in Canada (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_3811",
+        "detail": "United States qualifying outcome report for ad_24: 138 confirmed outcomes on $376.56 spend."
+      },
+      {
+        "source_id": "secondary-report_1883",
+        "detail": "failed_guide_delivery_rate for ad_24 in United States: 12 of 189 over 3 days (6.35%)."
+      },
+      {
+        "source_id": "outcome-report_3813",
+        "detail": "United States qualifying outcome report for ad_24: 90 confirmed outcomes on $376.56 spend."
+      },
+      {
+        "source_id": "secondary-report_1884",
+        "detail": "failed_guide_delivery_rate for ad_24 in United States: 19 of 342 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3815",
+        "detail": "Canada qualifying outcome report for ad_25: 108 confirmed outcomes on $376.56 spend."
+      },
+      {
+        "source_id": "secondary-report_1885",
+        "detail": "failed_guide_delivery_rate for ad_25 in Canada: 18 of 312 over 3 days (5.77%)."
+      },
+      {
+        "source_id": "delivery_1814",
+        "detail": "ad_24 ran in scope_984 on 2026-02-06: $376.56 spend, 21384 impressions, 678 clicks."
+      }
+    ],
+    "rationale": "The entire $140 budget should be allocated to ad_24 in scope_984 (US mobile Facebook) as it has the most efficient cost per unique confirmed guide download at $2.73 and meets the secondary guardrail with a 6.35% failed delivery rate below the 8% limit. Other eligible scopes have higher cost per outcome ($3.49 and $4.18) or zero max spend. The breakdown by scope and device matters because only scope_984 has sufficient forward-looking budget and superior efficiency."
+  }
+}

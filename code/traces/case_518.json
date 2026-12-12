@@ -1,0 +1,321 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "question": "Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:43.239064+00:00",
+  "duration_s": 11.359,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-07",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_127",
+          "verdict": "pass",
+          "reason": "Meets all trafficking handoff terms; video shows required 'NEW HERSHEY'S Creme Bars' on screen; English copy matches language requirement; no exclusion wording."
+        },
+        {
+          "ad_variant_id": "ad_128",
+          "verdict": "pass",
+          "reason": "Meets all trafficking handoff terms; video shows required 'NEW HERSHEY'S Creme Bars' on screen; English copy matches language requirement; no exclusion wording."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_127",
+          "unit_value_usd": 8.15,
+          "effective_on": "2026-05-06",
+          "source_note": "Signed account finance terms for this full $160 booking. Contribution is $8.15 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        },
+        {
+          "ad_id": "ad_128",
+          "unit_value_usd": 6.1,
+          "effective_on": "2026-05-06",
+          "source_note": "Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+        }
+      ],
+      "full_budget_exclusive_alternative": true,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with all trafficking handoff terms and show required on-screen text 'NEW HERSHEY'S Creme Bars' within their video scenes. Both use English copy as required. No exclusions or negative wording found. The question states these are full-budget exclusive alternatives, so only one may be chosen if positive net value exists."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_127",
+            "verdict": "pass",
+            "reason": "Meets all trafficking handoff terms; video shows required 'NEW HERSHEY'S Creme Bars' on screen; English copy matches language requirement; no exclusion wording."
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "verdict": "pass",
+            "reason": "Meets all trafficking handoff terms; video shows required 'NEW HERSHEY'S Creme Bars' on screen; English copy matches language requirement; no exclusion wording."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_127",
+            "unit_value_usd": 8.15,
+            "effective_on": "2026-05-06",
+            "source_note": "Signed account finance terms for this full $160 booking. Contribution is $8.15 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+          },
+          {
+            "ad_id": "ad_128",
+            "unit_value_usd": 6.1,
+            "effective_on": "2026-05-06",
+            "source_note": "Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+          }
+        ],
+        "full_budget_exclusive_alternative": true,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with all trafficking handoff terms and show required on-screen text 'NEW HERSHEY'S Creme Bars' within their video scenes. Both use English copy as required. No exclusions or negative wording found. The question states these are full-budget exclusive alternatives, so only one may be chosen if positive net value exists."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_594"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:43.236401+00:00",
+        "case_id": "case_518",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14996,
+        "output_tokens": 179,
+        "total_tokens": 15175,
+        "cached_tokens": 1920,
+        "latency_s": 3.39,
+        "estimated_cost_usd": 0.0057088
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_518",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_594"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Both ad variants ad_127 and ad_128 pass all trafficking handoff terms and meet the secondary guardrail with substitution rates below 10%. Ad_127 offers a higher net value per dollar spend (0.4897) and projected net value ($70.95) compared to ad_128 (0.3197 and $50.6). Given the full-budget exclusive alternative rule and positive net value only for ad_127, allocate the entire $160 budget to ad_127 with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_518",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "net_value",
+          "value": 70.95,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 572
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 50.6,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_518",
+        "detail": "Budget $160, objective net_value, cutoff 2026-05-07, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_594",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_2551",
+        "detail": "Northeast qualifying outcome report for ad_127: 126 confirmed outcomes on $630.14 spend."
+      },
+      {
+        "source_id": "secondary-report_1287",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 44 of 572 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_2550",
+        "detail": "Northeast qualifying outcome report for ad_128: 154 confirmed outcomes on $630.14 spend."
+      },
+      {
+        "source_id": "secondary-report_1288",
+        "detail": "featured_bar_substitution_rate for ad_128 in Northeast: 35 of 469 over 3 days (7.46%)."
+      },
+      {
+        "source_id": "ad-limit_764",
+        "detail": "Active limit for ad_127 in scope_594 (max spend $160): Signed account finance terms for this full $160 booking. Contribution is $8.15 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "ad-limit_766",
+        "detail": "Active limit for ad_128 in scope_594 (max spend $160): Signed account finance terms for this full $160 booking. Contribution is $6.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "delivery_1218",
+        "detail": "ad_127 ran in scope_594 on 2026-04-26: $630.14 spend, 46549 impressions, 1641 clicks."
+      }
+    ],
+    "rationale": "Both ad variants ad_127 and ad_128 pass all trafficking handoff terms and meet the secondary guardrail with substitution rates below 10%. Ad_127 offers a higher net value per dollar spend (0.4897) and projected net value ($70.95) compared to ad_128 (0.3197 and $50.6). Given the full-budget exclusive alternative rule and positive net value only for ad_127, allocate the entire $160 budget to ad_127 with zero unallocated budget."
+  }
+}

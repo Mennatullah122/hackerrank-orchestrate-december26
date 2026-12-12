@@ -1,0 +1,265 @@
+{
+  "case_id": "case_468",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "question": "Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:00.351876+00:00",
+  "duration_s": 3.797,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_947"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_123",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_124",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_125",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_126",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_182",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:00.348832+00:00",
+        "case_id": "case_468",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10503,
+        "output_tokens": 191,
+        "total_tokens": 10694,
+        "cached_tokens": 1920,
+        "latency_s": 3.782,
+        "estimated_cost_usd": 0.0039308
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_468",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_947"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $155 budget is allocated to ad_123 in scope_947 as per tool-assisted math, maximizing net contribution from retained Coastal Collection orders with a confirmed net value per dollar of 12.21 and a return rate of 4.76%, well below the 8% guardrail. The alternative scope_948 is capped at $77 due to active ad limits and has a lower net value per dollar (8.77), so it is excluded from allocation. No creative edits or tests are proposed as the question only requests spend allocation for net contribution before the cutoff."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_468",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "net_value",
+          "value": 9821.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_948"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "net_value",
+          "value": 7049.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 253
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_468",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-18, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_947",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "scope_948",
+        "detail": "Eligible placement in Massachusetts (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_3707",
+        "detail": "New York qualifying outcome report for ad_123: 253 confirmed outcomes on $804.1 spend."
+      },
+      {
+        "source_id": "secondary-report_1833",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 16 of 336 over 7 days (4.76%)."
+      },
+      {
+        "source_id": "outcome-report_3709",
+        "detail": "Massachusetts qualifying outcome report for ad_124: 187 confirmed outcomes on $804.1 spend."
+      },
+      {
+        "source_id": "secondary-report_1834",
+        "detail": "coastal_collection_return_rate for ad_124 in Massachusetts: 11 of 253 over 7 days (4.35%)."
+      },
+      {
+        "source_id": "ad-limit_365",
+        "detail": "Active limit for ad_123 in scope_947 (max spend $155): Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_367",
+        "detail": "Active limit for ad_124 in scope_948 (max spend $77): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1764",
+        "detail": "ad_123 ran in scope_947 on 2026-06-02: $804.1 spend, 53763 impressions, 1540 clicks."
+      }
+    ],
+    "rationale": "The entire $155 budget is allocated to ad_123 in scope_947 as per tool-assisted math, maximizing net contribution from retained Coastal Collection orders with a confirmed net value per dollar of 12.21 and a return rate of 4.76%, well below the 8% guardrail. The alternative scope_948 is capped at $77 due to active ad limits and has a lower net value per dollar (8.77), so it is excluded from allocation. No creative edits or tests are proposed as the question only requests spend allocation for net contribution before the cutoff."
+  }
+}

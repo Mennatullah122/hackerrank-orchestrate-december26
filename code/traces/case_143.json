@@ -1,0 +1,421 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "question": "The client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $145. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:35.492359+00:00",
+  "duration_s": 12.312,
+  "evidence_summary": {
+    "campaign_id": "campaign_24",
+    "brief_file": "lovable.md",
+    "as_of": "2026-02-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_113",
+          "verdict": "pass",
+          "reason": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+        },
+        {
+          "ad_variant_id": "ad_114",
+          "verdict": "pass",
+          "reason": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with current signed spend clearance and creative requirements; no explicit exclusions or language restrictions found. Shared cap and budget limits noted but do not affect compliance verdicts."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_113",
+            "verdict": "pass",
+            "reason": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "verdict": "pass",
+            "reason": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with current signed spend clearance and creative requirements; no explicit exclusions or language restrictions found. Shared cap and budget limits noted but do not affect compliance verdicts."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_113",
+          "scope": {
+            "scope_id": "scope_1385"
+          },
+          "allocation_usd": 82.0
+        },
+        {
+          "ad_variant_id": "ad_114",
+          "scope": {
+            "scope_id": "scope_1386"
+          },
+          "allocation_usd": 63.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_113",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_114",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_116",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_179",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_180",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_198",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_199",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:35.488860+00:00",
+        "case_id": "case_143",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13835,
+        "output_tokens": 732,
+        "total_tokens": 14567,
+        "cached_tokens": 1920,
+        "latency_s": 9.156,
+        "estimated_cost_usd": 0.0061292
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_143",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_113",
+            "scope": {
+              "scope_id": "scope_1385"
+            },
+            "allocation_usd": 82.0
+          },
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_1386"
+            },
+            "allocation_usd": 63.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": null,
+            "element": "workflow check timing",
+            "proposed_change": "Test the timing of the workflow check appearance in the ad by comparing the current version where the workflow check is implied early (00:01–00:06) against a variant that explicitly shows the workflow check step later in the video.",
+            "reference": "Current video shows the AI prompt 'Create a shared shift schedule with attendance and leave' typed and submitted early (00:01–00:06) without explicit workflow check timing.",
+            "reason": "To address the draft creative question on when the workflow check should appear, a test comparing early versus later workflow check timing will clarify impact on verified first published projects.",
+            "source_id": "ad_113"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad with workflow check implied early (00:01–00:06)",
+              "Variant with explicit workflow check step shown later in the video"
+            ],
+            "varied": [
+              "Timing of the workflow check appearance in the video ad between 00:01–00:06 and a later segment"
+            ],
+            "held_fixed": [
+              "All other creative elements including problem-solution format, SaaS dashboard UI, and no pricing"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome for verified first published projects; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_498",
+            "detail": "Active ad limit of $82 for ad_113 effective 2026-02-03."
+          },
+          {
+            "source_id": "ad-limit_499",
+            "detail": "Active ad limit of $63 for ad_114 effective 2026-02-03."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+          },
+          {
+            "source_id": "ad_114",
+            "detail": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+          },
+          {
+            "source_id": "delivery_2381",
+            "detail": "Delivery data for ad_113 in US Northeast with confirmed cost_per_outcome $6.08 and secondary metric 7.69% failure rate."
+          },
+          {
+            "source_id": "delivery_2382",
+            "detail": "Delivery data for ad_114 in US West Coast with confirmed cost_per_outcome $9.40 and secondary metric 7.45% failure rate."
+          }
+        ],
+        "rationale": "The full $145 budget is allocated as $82 to ad_113 and $63 to ad_114 per the shared cap effective 2026-02-03, both passing all creative and compliance checks. To test the draft creative question on workflow check timing, propose a comparison varying the timing of the workflow check appearance between 00:01–00:06 early in the video and a later segment, holding all other creative elements fixed. This test addresses the primary objective of minimizing cost per verified first published project while maintaining the secondary guardrail of verification failure rate below 10%."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_143",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82.0
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 442
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "workflow check timing",
+        "proposed_change": "Test the timing of the workflow check appearance in the ad by comparing the current version where the workflow check is implied early (00:01–00:06) against a variant that explicitly shows the workflow check step later in the video.",
+        "reference": "Current video shows the AI prompt 'Create a shared shift schedule with attendance and leave' typed and submitted early (00:01–00:06) without explicit workflow check timing.",
+        "reason": "To address the draft creative question on when the workflow check should appear, a test comparing early versus later workflow check timing will clarify impact on verified first published projects.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad with workflow check implied early (00:01–00:06)",
+          "Variant with explicit workflow check step shown later in the video"
+        ],
+        "varied": [
+          "Timing of the workflow check appearance in the video ad between 00:01–00:06 and a later segment"
+        ],
+        "held_fixed": [
+          "All other creative elements including problem-solution format, SaaS dashboard UI, and no pricing"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome for verified first published projects; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_143",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-02-04, limit post_publish_verification_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1385",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $110."
+      },
+      {
+        "source_id": "scope_1386",
+        "detail": "Eligible placement in West Coast (YouTube). Spend cap $90."
+      },
+      {
+        "source_id": "outcome-report_4998",
+        "detail": "Northeast qualifying outcome report for ad_113: 85 confirmed outcomes on $516.95 spend."
+      },
+      {
+        "source_id": "secondary-report_2392",
+        "detail": "post_publish_verification_failure_rate for ad_113 in Northeast: 34 of 442 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_5000",
+        "detail": "West Coast qualifying outcome report for ad_114: 55 confirmed outcomes on $516.95 spend."
+      },
+      {
+        "source_id": "secondary-report_2393",
+        "detail": "post_publish_verification_failure_rate for ad_114 in West Coast: 35 of 470 over 3 days (7.45%)."
+      },
+      {
+        "source_id": "ad-limit_498",
+        "detail": "Active limit for ad_113 in scope_1385 (max spend $82): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_499",
+        "detail": "Active limit for ad_114 in scope_1386 (max spend $63): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Ad copy and video scenes meet workflow verification and publishing instructions; no exclusion or language issues."
+      },
+      {
+        "source_id": "delivery_2381",
+        "detail": "Delivery data for ad_113 in US Northeast with confirmed cost_per_outcome $6.08 and secondary metric 7.69% failure rate."
+      },
+      {
+        "source_id": "delivery_2382",
+        "detail": "Delivery data for ad_114 in US West Coast with confirmed cost_per_outcome $9.40 and secondary metric 7.45% failure rate."
+      }
+    ],
+    "rationale": "The full $145 budget is allocated as $82 to ad_113 and $63 to ad_114 per the shared cap effective 2026-02-03, both passing all creative and compliance checks. To test the draft creative question on workflow check timing, propose a comparison varying the timing of the workflow check appearance between 00:01–00:06 early in the video and a later segment, holding all other creative elements fixed. This test addresses the primary objective of minimizing cost per verified first published project while maintaining the secondary guardrail of verification failure rate below 10%."
+  }
+}

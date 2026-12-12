@@ -1,0 +1,274 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "question": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:18.679774+00:00",
+  "duration_s": 3.938,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_67",
+          "scope": {
+            "scope_id": "scope_838"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_166",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_67",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_68",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_69",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_70",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:18.679774+00:00",
+        "case_id": "case_312",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11061,
+        "output_tokens": 247,
+        "total_tokens": 11308,
+        "cached_tokens": 1920,
+        "latency_s": 3.938,
+        "estimated_cost_usd": 0.0042436
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_312",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_838"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_269",
+            "detail": "Active ad limit of $145 for ad_67 in scope_838 with updated operations approval for featured multipacks."
+          },
+          {
+            "source_id": "delivery_1602",
+            "detail": "Delivery of ad_67 in scope_838 with confirmed cost_per_outcome $4.75 and stock_related_cancellation_rate 5.56% meeting guardrail."
+          }
+        ],
+        "rationale": "Only ad_67 in scope_838 can fully utilize the $145 budget under the active ad limit and guardrail constraints, with a confirmed cost_per_outcome of $4.75 and secondary metric at 5.56% below the 8% limit. Ad_68 in scope_839 has a lower active cap ($72) and is not allocated here. Thus, the entire $145 is allocated to ad_67 with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_312",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_312",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-17, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_838",
+        "detail": "Eligible placement in Greater London (YouTube). No scope spend cap."
+      },
+      {
+        "source_id": "scope_839",
+        "detail": "Eligible placement in West Midlands (YouTube). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_3369",
+        "detail": "Greater London qualifying outcome report for ad_67: 198 confirmed outcomes on $941.05 spend."
+      },
+      {
+        "source_id": "secondary-report_1671",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 44 of 792 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3371",
+        "detail": "West Midlands qualifying outcome report for ad_68: 132 confirmed outcomes on $941.05 spend."
+      },
+      {
+        "source_id": "secondary-report_1672",
+        "detail": "stock_related_cancellation_rate for ad_68 in West Midlands: 44 of 693 over 3 days (6.35%)."
+      },
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Active limit for ad_67 in scope_838 (max spend $145): Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_271",
+        "detail": "Active limit for ad_68 in scope_839 (max spend $72): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1602",
+        "detail": "Delivery of ad_67 in scope_838 with confirmed cost_per_outcome $4.75 and stock_related_cancellation_rate 5.56% meeting guardrail."
+      }
+    ],
+    "rationale": "Only ad_67 in scope_838 can fully utilize the $145 budget under the active ad limit and guardrail constraints, with a confirmed cost_per_outcome of $4.75 and secondary metric at 5.56% below the 8% limit. Ad_68 in scope_839 has a lower active cap ($72) and is not allocated here. Thus, the entire $145 is allocated to ad_67 with zero unallocated budget."
+  }
+}

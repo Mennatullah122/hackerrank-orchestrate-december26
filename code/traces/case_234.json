@@ -1,0 +1,335 @@
+{
+  "case_id": "case_234",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:54.124780+00:00",
+  "duration_s": 3.297,
+  "evidence_summary": {
+    "campaign_id": "campaign_24",
+    "brief_file": "lovable.md",
+    "as_of": "2026-02-07",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 38,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_114",
+          "scope": {
+            "scope_id": "scope_788"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_113",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_114",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_116",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_179",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_180",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_198",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_199",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:54.122771+00:00",
+        "case_id": "case_234",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16803,
+        "output_tokens": 185,
+        "total_tokens": 16988,
+        "cached_tokens": 1920,
+        "latency_s": 3.297,
+        "estimated_cost_usd": 0.0064412
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_234",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_788"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $145 budget is allocated to ad_114 in scope_788, which has the most efficient cost per verified first published project at $5.25 and meets the secondary guardrail with a 6.67% post-publish verification failure rate under the 10% limit. Other scopes have zero max spend or higher cost per outcome, so this allocation maximizes efficiency for verified first published projects. Only one first published project per builder is counted after verification, and scope_788's budget cap is fully utilized with no unallocated funds."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_234",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_788"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_787"
+        },
+        "spend_usd": 1207.7,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 620
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_787"
+        },
+        "spend_usd": 1207.7,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_788"
+        },
+        "spend_usd": 1207.7,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 890
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_788"
+        },
+        "spend_usd": 1207.7,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_234",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-02-07, limit post_publish_verification_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_787",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "scope_788",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_3201",
+        "detail": "Northeast qualifying outcome report for ad_113: 190 confirmed outcomes on $1207.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1591",
+        "detail": "post_publish_verification_failure_rate for ad_113 in Northeast: 40 of 620 over 3 days (6.45%)."
+      },
+      {
+        "source_id": "outcome-report_3203",
+        "detail": "Northeast qualifying outcome report for ad_114: 110 confirmed outcomes on $1207.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1592",
+        "detail": "post_publish_verification_failure_rate for ad_114 in Northeast: 72 of 945 over 3 days (7.62%)."
+      },
+      {
+        "source_id": "outcome-report_3205",
+        "detail": "Northeast qualifying outcome report for ad_113: 100 confirmed outcomes on $1207.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1593",
+        "detail": "post_publish_verification_failure_rate for ad_113 in Northeast: 70 of 890 over 3 days (7.87%)."
+      },
+      {
+        "source_id": "outcome-report_3207",
+        "detail": "Northeast qualifying outcome report for ad_114: 230 confirmed outcomes on $1207.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1594",
+        "detail": "post_publish_verification_failure_rate for ad_114 in Northeast: 30 of 450 over 3 days (6.67%)."
+      },
+      {
+        "source_id": "delivery_1525",
+        "detail": "ad_114 ran in scope_788 on 2025-11-26: $1207.7 spend, 84370 impressions, 2740 clicks."
+      }
+    ],
+    "rationale": "The entire $145 budget is allocated to ad_114 in scope_788, which has the most efficient cost per verified first published project at $5.25 and meets the secondary guardrail with a 6.67% post-publish verification failure rate under the 10% limit. Other scopes have zero max spend or higher cost per outcome, so this allocation maximizes efficiency for verified first published projects. Only one first published project per builder is counted after verification, and scope_788's budget cap is fully utilized with no unallocated funds."
+  }
+}

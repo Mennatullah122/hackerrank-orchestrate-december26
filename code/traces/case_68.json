@@ -1,0 +1,302 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "question": "Can we use New Balance to set an engagement target for the next creative test? Which client spend still makes sense for retained eligible Air Monarch IV orders? Use delivery_1977 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:08.611845+00:00",
+  "duration_s": 4.14,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-27",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 44,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_1092"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_95",
+      "ad_source": "peer",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:08.611845+00:00",
+        "case_id": "case_68",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12227,
+        "output_tokens": 313,
+        "total_tokens": 12540,
+        "cached_tokens": 1920,
+        "latency_s": 4.125,
+        "estimated_cost_usd": 0.0048156
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_68",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_1092"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_95",
+            "element": "visual and copy",
+            "proposed_change": "Incorporate the New Balance promotional theme with shopping bags and 'Up to 40% off select styles' text to inspire a creative test for engagement targeting.",
+            "reference": "New Balance ad featuring shopping bags with New Balance wordmark branding and 'Up to 40% off select styles' text",
+            "reason": "The peer creative's clear promotional messaging and distinctive visual elements could inspire a fresh engagement-focused test for Air Monarch IV.",
+            "source_id": "ad_95"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1977",
+            "detail": "Peer delivery for New Balance with 1269 engagement interactions and promotional visual details."
+          }
+        ],
+        "rationale": "We allocate the full $125 budget to ad_92 in scope_1092 as per tool-assisted math. Delivery_1977 from New Balance shows 1269 engagement interactions but lacks retained order data, so it can set an engagement target for creative testing. The retained eligible Air Monarch IV orders remain best served by ad_92 with a confirmed cost per outcome of $4.54 and a 6.25% return rate within the 10% guardrail, making continued spend sensible."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_68",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 816
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_95",
+        "element": "visual and copy",
+        "proposed_change": "Incorporate the New Balance promotional theme with shopping bags and 'Up to 40% off select styles' text to inspire a creative test for engagement targeting.",
+        "reference": "New Balance ad featuring shopping bags with New Balance wordmark branding and 'Up to 40% off select styles' text",
+        "reason": "The peer creative's clear promotional messaging and distinctive visual elements could inspire a fresh engagement-focused test for Air Monarch IV.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_68",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-09-27, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1092",
+        "detail": "Eligible placement in California (Facebook). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4148",
+        "detail": "California qualifying outcome report for ad_92: 195 confirmed outcomes on $885.82 spend."
+      },
+      {
+        "source_id": "secondary-report_2041",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_92 in California: 26 of 416 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_4150",
+        "detail": "California qualifying outcome report for ad_93: 143 confirmed outcomes on $885.82 spend."
+      },
+      {
+        "source_id": "secondary-report_2042",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_93 in California: 60 of 816 over 7 days (7.35%)."
+      },
+      {
+        "source_id": "delivery_1977",
+        "detail": "Peer delivery for New Balance with 1269 engagement interactions and promotional visual details."
+      },
+      {
+        "source_id": "delivery_1974",
+        "detail": "ad_92 ran in scope_1092 on 2026-09-16: $885.82 spend, 63440 impressions, 1235 clicks."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "Creative reference (visual and copy): New Balance ad featuring shopping bags with New Balance wordmark branding and 'Up to 40% off select styles' text"
+      }
+    ],
+    "rationale": "We allocate the full $125 budget to ad_92 in scope_1092 as per tool-assisted math. Delivery_1977 from New Balance shows 1269 engagement interactions but lacks retained order data, so it can set an engagement target for creative testing. The retained eligible Air Monarch IV orders remain best served by ad_92 with a confirmed cost per outcome of $4.54 and a 6.25% return rate within the 10% guardrail, making continued spend sensible."
+  }
+}

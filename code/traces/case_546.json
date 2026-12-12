@@ -1,0 +1,406 @@
+{
+  "case_id": "case_546",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "question": "The latest performance deck credits one creative for households with four active lines and completed ports. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:11.351024+00:00",
+  "duration_s": 11.297,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-12",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals clearly promote four lines with required offer details; placement approved for scope_1008."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "Video ad shows required four lines offer text and visuals within approved scope_1008; placement approved."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "Video ad content matches required four lines offer and English copy; no active ad limit but scope_1009 eligible."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "All ads comply with the question's requirement to credit households with four active lines and completed ports. Active ad limits approve ad_28 and ad_29 for scope_1008; no exclusion wording found. English copy and required offer details are present in all ads. No minimum confirmed outcomes or positive net value required by question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals clearly promote four lines with required offer details; placement approved for scope_1008."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "Video ad shows required four lines offer text and visuals within approved scope_1008; placement approved."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "Video ad content matches required four lines offer and English copy; no active ad limit but scope_1009 eligible."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "All ads comply with the question's requirement to credit households with four active lines and completed ports. Active ad limits approve ad_28 and ad_29 for scope_1008; no exclusion wording found. English copy and required offer details are present in all ads. No minimum confirmed outcomes or positive net value required by question."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_29",
+          "scope": {
+            "scope_id": "scope_1008"
+          },
+          "allocation_usd": 72.0
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "scope": {
+            "scope_id": "scope_1009"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 38.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 38.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:11.342404+00:00",
+        "case_id": "case_546",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14224,
+        "output_tokens": 373,
+        "total_tokens": 14597,
+        "cached_tokens": 1920,
+        "latency_s": 6.047,
+        "estimated_cost_usd": 0.0057104
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_546",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1008"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_1009"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 38.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_422",
+            "detail": "Placement approval for ad_28 in scope_1008."
+          },
+          {
+            "source_id": "ad-limit_423",
+            "detail": "Placement approval for ad_29 in scope_1008."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Video ad with required four lines offer text and visuals in scopes 1008 and 1009."
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Image ad with four hands holding colorful phones representing four lines in scope_1008."
+          },
+          {
+            "source_id": "delivery_1850",
+            "detail": "Delivery of ad_29 in scope_1008 with confirmed cost_per_outcome $4.12 and transfer failure rate 8.51%."
+          },
+          {
+            "source_id": "delivery_1851",
+            "detail": "Delivery of ad_29 in scope_1009 with confirmed cost_per_outcome $7.42 and transfer failure rate 5.88%."
+          }
+        ],
+        "rationale": "Fund the video ad variant ad_29 exclusively with $72 in scope_1008 and $35 in scope_1009, leaving $38 unallocated per tool recommendations. Both placements pass all handoff rules and secondary guardrails with transfer failure rates below 10%. The image ad ad_28, though approved, is not funded due to higher cost per outcome compared to ad_29 in scope_1008."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_546",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 496
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 188
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "spend_usd": 385.6,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 204
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_546",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-03-12, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1008",
+        "detail": "Eligible placement in Dallas–Fort Worth (Instagram). Spend cap $72."
+      },
+      {
+        "source_id": "scope_1009",
+        "detail": "Eligible placement in Houston (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3886",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 64 confirmed outcomes on $362.88 spend."
+      },
+      {
+        "source_id": "secondary-report_1918",
+        "detail": "number_transfer_failure_rate for ad_28 in Dallas–Fort Worth: 40 of 496 over 3 days (8.06%)."
+      },
+      {
+        "source_id": "outcome-report_3888",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_29: 88 confirmed outcomes on $362.88 spend."
+      },
+      {
+        "source_id": "secondary-report_1919",
+        "detail": "number_transfer_failure_rate for ad_29 in Dallas–Fort Worth: 16 of 188 over 3 days (8.51%)."
+      },
+      {
+        "source_id": "outcome-report_3890",
+        "detail": "Houston qualifying outcome report for ad_29: 52 confirmed outcomes on $385.6 spend."
+      },
+      {
+        "source_id": "secondary-report_1920",
+        "detail": "number_transfer_failure_rate for ad_29 in Houston: 12 of 204 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_422",
+        "detail": "Active limit for ad_28 in scope_1008 (max spend $72): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_423",
+        "detail": "Active limit for ad_29 in scope_1008 (max spend $72): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Video ad with required four lines offer text and visuals in scopes 1008 and 1009."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Image ad with four hands holding colorful phones representing four lines in scope_1008."
+      },
+      {
+        "source_id": "delivery_1850",
+        "detail": "Delivery of ad_29 in scope_1008 with confirmed cost_per_outcome $4.12 and transfer failure rate 8.51%."
+      },
+      {
+        "source_id": "delivery_1851",
+        "detail": "Delivery of ad_29 in scope_1009 with confirmed cost_per_outcome $7.42 and transfer failure rate 5.88%."
+      }
+    ],
+    "rationale": "Fund the video ad variant ad_29 exclusively with $72 in scope_1008 and $35 in scope_1009, leaving $38 unallocated per tool recommendations. Both placements pass all handoff rules and secondary guardrails with transfer failure rates below 10%. The image ad ad_28, though approved, is not funded due to higher cost per outcome compared to ad_29 in scope_1008."
+  }
+}

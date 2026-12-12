@@ -1,0 +1,263 @@
+{
+  "case_id": "case_94",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for receipt-verified eligible in-store purchases? Explain which breakdown matters. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:37.331890+00:00",
+  "duration_s": 2.703,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-22",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_692"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:37.330424+00:00",
+        "case_id": "case_94",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11074,
+        "output_tokens": 190,
+        "total_tokens": 11264,
+        "cached_tokens": 1920,
+        "latency_s": 2.703,
+        "estimated_cost_usd": 0.0041576
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_94",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_692"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $150 budget is allocated to ad_71 in scope_692 (Nashik desktop) as it has the most efficient cost per verified in-store purchase at $7.04, compared to $12.32 for ad_72 in Parbhani. Both scopes meet the secondary guardrail of invalid campaign code rate under 10%, but Nashik's lower cost per outcome makes it the best spend choice. The relevant breakdown is by region and device (desktop in Nashik), with one eligible paid parlour purchase counted per campaign code verified by store receipt."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_94",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_690"
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 430
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_692"
+        },
+        "spend_usd": 492.75,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 765
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_94",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-22, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_690",
+        "detail": "Eligible placement in Parbhani (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "scope_692",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_2887",
+        "detail": "Parbhani qualifying outcome report for ad_72: 40 confirmed outcomes on $492.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1440",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 35 of 430 over 3 days (8.14%)."
+      },
+      {
+        "source_id": "outcome-report_2891",
+        "detail": "Nashik qualifying outcome report for ad_71: 70 confirmed outcomes on $492.75 spend."
+      },
+      {
+        "source_id": "secondary-report_1442",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 60 of 765 over 3 days (7.84%)."
+      },
+      {
+        "source_id": "delivery_1373",
+        "detail": "ad_71 ran in scope_692 on 2026-03-08: $492.75 spend, 123024 impressions, 3556 clicks."
+      }
+    ],
+    "rationale": "The entire $150 budget is allocated to ad_71 in scope_692 (Nashik desktop) as it has the most efficient cost per verified in-store purchase at $7.04, compared to $12.32 for ad_72 in Parbhani. Both scopes meet the secondary guardrail of invalid campaign code rate under 10%, but Nashik's lower cost per outcome makes it the best spend choice. The relevant breakdown is by region and device (desktop in Nashik), with one eligible paid parlour purchase counted per campaign code verified by store receipt."
+  }
+}

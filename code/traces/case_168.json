@@ -1,0 +1,457 @@
+{
+  "case_id": "case_168",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:00.303570+00:00",
+  "duration_s": 17.282,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals align with campaign focus on four lines; no exclusion or language issues."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "Video ad includes required on-screen text and visuals for four lines; no exclusion or language issues; approved spend ceiling noted."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No explicit exclusion or language restrictions found; ad_29 has an active spend cap but no fail criteria; both ads comply with campaign and question requirements."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals align with campaign focus on four lines; no exclusion or language issues."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "Video ad includes required on-screen text and visuals for four lines; no exclusion or language issues; approved spend ceiling noted."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No explicit exclusion or language restrictions found; ad_29 has an active spend cap but no fail criteria; both ads comply with campaign and question requirements."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_404",
+          "ad_id": "ad_28",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_29",
+          "scope": {
+            "scope_id": "scope_404"
+          },
+          "allocation_usd": 72.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 73.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 73.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:53.110301+00:00",
+        "case_id": "case_168",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12915,
+        "output_tokens": 379,
+        "total_tokens": 13294,
+        "cached_tokens": 1920,
+        "latency_s": 5.844,
+        "estimated_cost_usd": 0.0051964
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_168",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_404"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_28",
+            "element": "creative brief",
+            "proposed_change": "Develop a follow-up creative test for ad_28 focusing on improving activation for households with four active lines and completed ports, since current cohort has zero settled qualifying outcomes.",
+            "reference": "Ad copy: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\"",
+            "reason": "Current cohort for ad_28 has zero confirmed qualifying outcomes, indicating a need for creative revision to improve performance.",
+            "source_id": "ad_28"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_28",
+            "detail": "Zero confirmed qualifying outcomes and secondary metric 7.87% transfer failure rate below 10% guardrail."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Confirmed 60 qualifying outcomes with cost per outcome $9.32 and transfer failure rate 7.55% below 10% guardrail."
+          },
+          {
+            "source_id": "ad-limit_87",
+            "detail": "Active spend cap of $72 on ad_29 limiting allocation."
+          }
+        ],
+        "rationale": "Only ad_29 passes all guardrails and active caps, receiving $72 allocation with $73 unallocated due to ad_28 failing zero-rollout guardrail with zero outcomes. Ad_29 shows confirmed 60 outcomes at $9.32 cost per outcome and 7.55% transfer failure rate under 10% limit. Recommend a follow-up creative test for ad_28 since its current cohort has zero settled qualifying outcomes, aligning with the client's request."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:00.302012+00:00",
+        "case_id": "case_168",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13426,
+        "output_tokens": 518,
+        "total_tokens": 13944,
+        "cached_tokens": 1920,
+        "latency_s": 7.188,
+        "estimated_cost_usd": 0.0056232
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_168",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_29",
+            "scope": {
+              "scope_id": "scope_404"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_28",
+            "element": "creative brief",
+            "proposed_change": "Develop a follow-up creative test for ad_28 focusing on improving activation for households with four active lines and completed ports, since current cohort has zero settled qualifying outcomes.",
+            "reference": "Ad copy: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\"",
+            "reason": "Current cohort for ad_28 has zero confirmed qualifying outcomes, indicating a need for creative revision to improve performance.",
+            "source_id": "ad_28"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad_28 creative",
+              "New revised ad_28 creative"
+            ],
+            "varied": [
+              "ad copy focusing on clearer activation messaging for households with four active lines and completed ports"
+            ],
+            "held_fixed": [
+              "campaign objective cost_per_outcome",
+              "secondary guardrail number_transfer_failure_rate <= 10%"
+            ],
+            "finding": null,
+            "decision_rule": "Select the creative with lower cost_per_outcome and transfer failure rate <= 10% guardrail",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 73.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_28",
+            "detail": "Zero confirmed qualifying outcomes and secondary metric 7.87% transfer failure rate below 10% guardrail."
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Confirmed 60 qualifying outcomes with cost per outcome $9.32 and transfer failure rate 7.55% below 10% guardrail."
+          },
+          {
+            "source_id": "ad-limit_87",
+            "detail": "Active spend cap of $72 on ad_29 limiting allocation."
+          }
+        ],
+        "rationale": "Ad_29 receives $72 allocation with $73 unallocated due to ad_28 failing zero-rollout guardrail with zero confirmed outcomes. Ad_29 shows 60 confirmed outcomes at $9.32 cost per outcome and 7.55% transfer failure rate under 10% limit. Recommend a follow-up creative test for ad_28 since its current cohort has zero settled qualifying outcomes, fulfilling the client's request to propose a test only if settled count is zero."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_168",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 470.7,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 254
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 558.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 318
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "creative brief",
+        "proposed_change": "Develop a follow-up creative test for ad_28 focusing on improving activation for households with four active lines and completed ports, since current cohort has zero settled qualifying outcomes.",
+        "reference": "Ad copy: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\"",
+        "reason": "Current cohort for ad_28 has zero confirmed qualifying outcomes, indicating a need for creative revision to improve performance.",
+        "source_id": "ad_28"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_28 creative",
+          "New revised ad_28 creative"
+        ],
+        "varied": [
+          "ad copy focusing on clearer activation messaging for households with four active lines and completed ports"
+        ],
+        "held_fixed": [
+          "campaign objective cost_per_outcome",
+          "secondary guardrail number_transfer_failure_rate <= 10%"
+        ],
+        "finding": null,
+        "decision_rule": "Select the creative with lower cost_per_outcome and transfer failure rate <= 10% guardrail",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_168",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-03-11, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_404",
+        "detail": "Eligible placement in Dallas–Fort Worth (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_1895",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 0 confirmed outcomes on $470.7 spend."
+      },
+      {
+        "source_id": "secondary-report_998",
+        "detail": "number_transfer_failure_rate for ad_28 in Dallas–Fort Worth: 20 of 254 over 3 days (7.87%)."
+      },
+      {
+        "source_id": "outcome-report_1893",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_29: 60 confirmed outcomes on $558.95 spend."
+      },
+      {
+        "source_id": "secondary-report_999",
+        "detail": "number_transfer_failure_rate for ad_29 in Dallas–Fort Worth: 24 of 318 over 3 days (7.55%)."
+      },
+      {
+        "source_id": "ad-limit_87",
+        "detail": "Active limit for ad_29 in scope_404 (max spend $72): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Zero confirmed qualifying outcomes and secondary metric 7.87% transfer failure rate below 10% guardrail."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Confirmed 60 qualifying outcomes with cost per outcome $9.32 and transfer failure rate 7.55% below 10% guardrail."
+      },
+      {
+        "source_id": "delivery_930",
+        "detail": "ad_29 ran in scope_404 on 2026-02-25: $558.95 spend, 38631 impressions, 1601 clicks."
+      }
+    ],
+    "rationale": "Ad_29 receives $72 allocation with $73 unallocated due to ad_28 failing zero-rollout guardrail with zero confirmed outcomes. Ad_29 shows 60 confirmed outcomes at $9.32 cost per outcome and 7.55% transfer failure rate under 10% limit. Recommend a follow-up creative test for ad_28 since its current cohort has zero settled qualifying outcomes, fulfilling the client's request to propose a test only if settled count is zero."
+  }
+}

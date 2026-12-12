@@ -1,0 +1,336 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "question": "The Northeast Ramp account has room for another demo push. Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button? Say what visual cue must survive a refresh. Credit one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:19.904741+00:00",
+  "duration_s": 9.562,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_54",
+          "verdict": "pass",
+          "reason": "Artwork shows team/project/key-level ownership breakdown with UI cards and metrics; includes low-commitment 'Learn More' CTA as required."
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "verdict": "fail",
+          "reason": "CTA is 'Request a demo' instead of required low-commitment 'Learn More' action per active ad limit reason."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_55"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active ad limits require artwork showing team/project/key-level ownership breakdown and retaining the low-commitment 'Learn More' CTA. Ad_54 meets these; Ad_55 fails due to CTA mismatch."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_54",
+            "verdict": "pass",
+            "reason": "Artwork shows team/project/key-level ownership breakdown with UI cards and metrics; includes low-commitment 'Learn More' CTA as required."
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "verdict": "fail",
+            "reason": "CTA is 'Request a demo' instead of required low-commitment 'Learn More' action per active ad limit reason."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_55"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active ad limits require artwork showing team/project/key-level ownership breakdown and retaining the low-commitment 'Learn More' CTA. Ad_54 meets these; Ad_55 fails due to CTA mismatch."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1102",
+          "ad_id": "ad_55",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_54",
+          "scope": {
+            "scope_id": "scope_1102"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:19.904741+00:00",
+        "case_id": "case_75",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11333,
+        "output_tokens": 390,
+        "total_tokens": 11723,
+        "cached_tokens": 1920,
+        "latency_s": 5.641,
+        "estimated_cost_usd": 0.0045812
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_75",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_1102"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_54",
+            "element": "visual cue",
+            "proposed_change": "Preserve the visual cue of the 'Learn More' CTA button and the UI cards showing team/project/key-level ownership breakdown with metrics such as '$884K spent this week', 'Claude Opus 4.6', and '984M Total tokens consumed'.",
+            "reference": "Artwork shows team/project/key-level ownership breakdown with UI cards and metrics; includes low-commitment 'Learn More' CTA as required.",
+            "reason": "To comply with the active ad limit requiring the low-commitment 'Learn More' CTA and ownership breakdown visuals.",
+            "source_id": "ad_54"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_638",
+            "detail": "Active ad limit reason requiring team/project/key-level ownership breakdown and 'Learn More' CTA for ad_54."
+          },
+          {
+            "source_id": "delivery_1989",
+            "detail": "Delivery of ad_54 with qualifying outcomes and confirmed metrics."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Creative details showing UI cards and 'Learn More' CTA."
+          }
+        ],
+        "rationale": "Only ad_54 passes the active ad limits requiring team/project/key-level ownership breakdown and a low-commitment 'Learn More' CTA, while ad_55 fails due to its 'Request a demo' CTA. The full $130 budget is allocated to ad_54 in scope_1102 with zero unallocated budget. The visual cue to preserve is the 'Learn More' CTA button and the UI cards displaying spend metrics such as '$884K spent this week' and '984M Total tokens consumed'."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_75",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "visual cue",
+        "proposed_change": "Preserve the visual cue of the 'Learn More' CTA button and the UI cards showing team/project/key-level ownership breakdown with metrics such as '$884K spent this week', 'Claude Opus 4.6', and '984M Total tokens consumed'.",
+        "reference": "Artwork shows team/project/key-level ownership breakdown with UI cards and metrics; includes low-commitment 'Learn More' CTA as required.",
+        "reason": "To comply with the active ad limit requiring the low-commitment 'Learn More' CTA and ownership breakdown visuals.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_75",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-15, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4180",
+        "detail": "Northeast qualifying outcome report for ad_54: 40 confirmed outcomes on $503.2 spend."
+      },
+      {
+        "source_id": "secondary-report_2053",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 22 of 124 over 3 days (17.74%)."
+      },
+      {
+        "source_id": "outcome-report_4182",
+        "detail": "Northeast qualifying outcome report for ad_55: 40 confirmed outcomes on $503.2 spend."
+      },
+      {
+        "source_id": "secondary-report_2054",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 27 of 159 over 3 days (16.98%)."
+      },
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Active limit for ad_54 in scope_1102 (max spend $130): This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "source_id": "ad-limit_641",
+        "detail": "Active limit for ad_55 in scope_1102 (max spend $130): Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "source_id": "delivery_1989",
+        "detail": "Delivery of ad_54 with qualifying outcomes and confirmed metrics."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Creative details showing UI cards and 'Learn More' CTA."
+      }
+    ],
+    "rationale": "Only ad_54 passes the active ad limits requiring team/project/key-level ownership breakdown and a low-commitment 'Learn More' CTA, while ad_55 fails due to its 'Request a demo' CTA. The full $130 budget is allocated to ad_54 in scope_1102 with zero unallocated budget. The visual cue to preserve is the 'Learn More' CTA button and the UI cards displaying spend metrics such as '$884K spent this week' and '984M Total tokens consumed'."
+  }
+}

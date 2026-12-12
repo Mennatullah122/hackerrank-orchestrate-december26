@@ -1,0 +1,302 @@
+{
+  "case_id": "case_283",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2143 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:51.495768+00:00",
+  "duration_s": 5.0,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-28",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 44,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_1210"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_156",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_41",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_43",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_44",
+      "ad_source": "peer",
+      "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:51.495454+00:00",
+        "case_id": "case_283",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 20326,
+        "output_tokens": 283,
+        "total_tokens": 20609,
+        "cached_tokens": 1920,
+        "latency_s": 5.0,
+        "estimated_cost_usd": 0.0080072
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_283",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_41",
+            "scope": {
+              "scope_id": "scope_1210"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_44",
+            "element": "visual",
+            "proposed_change": "Incorporate the close-up of the glowing notification bubble reading 'You're glowing 10:01 AM' with double checkmarks from the Google Pixel peer creative to inspire engagement.",
+            "reference": "Close-up product framing focusing on display notification",
+            "reason": "This visual detail from the peer creative delivery_2143 exemplifies an engaging messaging feature that could set an engagement target for the next creative test.",
+            "source_id": "ad_44"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2143",
+            "detail": "Peer delivery used as reference for review and creative inspiration."
+          }
+        ],
+        "rationale": "The entire $160 budget is allocated to ad_41 in scope_1210 per tool-assisted math. Delivery_2143 from Google Pixel lacks retained Fold8 switcher order data but shows 5300 interactions, suitable as an engagement target. The peer creative's close-up glowing notification bubble (ad_44) is recommended as inspiration for the next creative test to boost engagement while retaining Fold8 switcher orders."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_283",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 567
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_44",
+        "element": "visual",
+        "proposed_change": "Incorporate the close-up of the glowing notification bubble reading 'You're glowing 10:01 AM' with double checkmarks from the Google Pixel peer creative to inspire engagement.",
+        "reference": "Close-up product framing focusing on display notification",
+        "reason": "This visual detail from the peer creative delivery_2143 exemplifies an engaging messaging feature that could set an engagement target for the next creative test.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_283",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-28, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1210",
+        "detail": "Eligible placement in California (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_4494",
+        "detail": "California qualifying outcome report for ad_41: 195 confirmed outcomes on $1349.4 spend."
+      },
+      {
+        "source_id": "secondary-report_2185",
+        "detail": "eligible_fold8_return_rate for ad_41 in California: 39 of 507 over 7 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_4496",
+        "detail": "California qualifying outcome report for ad_42: 143 confirmed outcomes on $1349.4 spend."
+      },
+      {
+        "source_id": "secondary-report_2186",
+        "detail": "eligible_fold8_return_rate for ad_42 in California: 45 of 567 over 7 days (7.94%)."
+      },
+      {
+        "source_id": "delivery_2143",
+        "detail": "Peer delivery used as reference for review and creative inspiration."
+      },
+      {
+        "source_id": "delivery_2140",
+        "detail": "ad_41 ran in scope_1210 on 2026-03-17: $1349.4 spend, 111917 impressions, 2574 clicks."
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Creative reference (visual): Close-up product framing focusing on display notification"
+      }
+    ],
+    "rationale": "The entire $160 budget is allocated to ad_41 in scope_1210 per tool-assisted math. Delivery_2143 from Google Pixel lacks retained Fold8 switcher order data but shows 5300 interactions, suitable as an engagement target. The peer creative's close-up glowing notification bubble (ad_44) is recommended as inspiration for the next creative test to boost engagement while retaining Fold8 switcher orders."
+  }
+}

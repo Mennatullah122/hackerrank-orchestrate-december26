@@ -1,0 +1,295 @@
+{
+  "case_id": "case_532",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:54.030645+00:00",
+  "duration_s": 8.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-16",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 37,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_09",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; ad copy and visuals meet campaign and question requirements."
+        },
+        {
+          "ad_variant_id": "ad_11",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; ad copy and visuals meet campaign and question requirements."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_09",
+          "unit_value_usd": 18.0,
+          "effective_on": "2026-12-15",
+          "source_note": "question"
+        },
+        {
+          "ad_id": "ad_11",
+          "unit_value_usd": 25.0,
+          "effective_on": "2026-12-15",
+          "source_note": "question"
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads comply with language, visual, and copy requirements. Contribution values per unit are explicitly stated in the question and effective before as_of date."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_09",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; ad copy and visuals meet campaign and question requirements."
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; ad copy and visuals meet campaign and question requirements."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_09",
+            "unit_value_usd": 18.0,
+            "effective_on": "2026-12-15",
+            "source_note": "question"
+          },
+          {
+            "ad_id": "ad_11",
+            "unit_value_usd": 25.0,
+            "effective_on": "2026-12-15",
+            "source_note": "question"
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads comply with language, visual, and copy requirements. Contribution values per unit are explicitly stated in the question and effective before as_of date."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_11",
+          "scope": {
+            "scope_id": "scope_1441"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:54.025545+00:00",
+        "case_id": "case_532",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11799,
+        "output_tokens": 150,
+        "total_tokens": 11949,
+        "cached_tokens": 1920,
+        "latency_s": 2.281,
+        "estimated_cost_usd": 0.0043836
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_532",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_1441"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Both ads ad_09 and ad_11 pass all handoff and creative requirements. Given the signed contribution per qualifying unit of $25 for ad_11 versus $18 for ad_09, the $125 budget block should be fully allocated to ad_11 to maximize net value. This allocation respects the service limit and secondary guardrail with no unallocated budget remaining."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_532",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": 3058.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 913
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 3538.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 624
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_532",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-16, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_1441",
+        "detail": "Eligible placement in Twin Cities (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_5134",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 240 confirmed outcomes on $1261.56 spend."
+      },
+      {
+        "source_id": "secondary-report_2460",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 33 of 913 over 3 days (3.61%)."
+      },
+      {
+        "source_id": "outcome-report_5136",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 192 confirmed outcomes on $1261.56 spend."
+      },
+      {
+        "source_id": "secondary-report_2461",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 24 of 624 over 3 days (3.85%)."
+      },
+      {
+        "source_id": "delivery_2450",
+        "detail": "ad_11 ran in scope_1441 on 2026-12-01: $1261.56 spend, 65364 impressions, 1934 clicks."
+      }
+    ],
+    "rationale": "Both ads ad_09 and ad_11 pass all handoff and creative requirements. Given the signed contribution per qualifying unit of $25 for ad_11 versus $18 for ad_09, the $125 budget block should be fully allocated to ad_11 to maximize net value. This allocation respects the service limit and secondary guardrail with no unallocated budget remaining."
+  }
+}

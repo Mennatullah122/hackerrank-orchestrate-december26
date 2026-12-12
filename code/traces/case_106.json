@@ -1,0 +1,312 @@
+{
+  "case_id": "case_106",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "question": "Can we use Anker soundcore to set an engagement target for the next creative test? Which client spend still makes sense for retained Soundgear Clips orders? Use delivery_2014 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:56.893731+00:00",
+  "duration_s": 11.531,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 55,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_1118"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:56.892055+00:00",
+        "case_id": "case_106",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 26862,
+        "output_tokens": 335,
+        "total_tokens": 27197,
+        "cached_tokens": 1920,
+        "latency_s": 5.437,
+        "estimated_cost_usd": 0.0107048
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_106",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1118"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_119",
+            "element": "visual",
+            "proposed_change": "Incorporate the purple jeweled clip-on accessory style from the Anker soundcore AeroClip 2 peer ad to add a fashionable, jewelry-like appeal to the Soundgear Clips creative.",
+            "reference": "Product features a purple colorway with decorative crystal/jewel element resembling a jewelry piece or clip-on accessory",
+            "reason": "This peer creative detail could inspire a fresh visual element to enhance engagement in future tests.",
+            "source_id": "ad_119"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2014",
+            "detail": "Reference delivery for peer Anker soundcore creative with 338.36 USD spend, 32484 impressions, and 1104 clicks."
+          },
+          {
+            "source_id": "ad_119",
+            "detail": "Peer creative image showing purple jeweled open-ear earbud with jewelry-like clip-on accessory."
+          }
+        ],
+        "rationale": "The entire 150 USD budget is allocated to ad_117 in scope_1118 per tool-assisted math. Retained Soundgear Clips orders count 348 with a return rate of 8.33%, meeting the 10% guardrail. The Anker soundcore peer creative (delivery_2014) inspires a visual idea: adding a purple jeweled clip-on accessory from ad_119 to enhance engagement in future creative tests."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_106",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 348
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 252
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_119",
+        "element": "visual",
+        "proposed_change": "Incorporate the purple jeweled clip-on accessory style from the Anker soundcore AeroClip 2 peer ad to add a fashionable, jewelry-like appeal to the Soundgear Clips creative.",
+        "reference": "Product features a purple colorway with decorative crystal/jewel element resembling a jewelry piece or clip-on accessory",
+        "reason": "This peer creative detail could inspire a fresh visual element to enhance engagement in future tests.",
+        "source_id": "ad_119"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_106",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-18, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1118",
+        "detail": "Eligible placement in California (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4225",
+        "detail": "California qualifying outcome report for ad_117: 195 confirmed outcomes on $1003.99 spend."
+      },
+      {
+        "source_id": "secondary-report_2074",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 29 of 348 over 7 days (8.33%)."
+      },
+      {
+        "source_id": "outcome-report_4227",
+        "detail": "California qualifying outcome report for ad_118: 143 confirmed outcomes on $1003.99 spend."
+      },
+      {
+        "source_id": "secondary-report_2075",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in California: 18 of 252 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "delivery_2014",
+        "detail": "Reference delivery for peer Anker soundcore creative with 338.36 USD spend, 32484 impressions, and 1104 clicks."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer creative image showing purple jeweled open-ear earbud with jewelry-like clip-on accessory."
+      },
+      {
+        "source_id": "delivery_2011",
+        "detail": "ad_117 ran in scope_1118 on 2026-07-07: $1003.99 spend, 82589 impressions, 1872 clicks."
+      }
+    ],
+    "rationale": "The entire 150 USD budget is allocated to ad_117 in scope_1118 per tool-assisted math. Retained Soundgear Clips orders count 348 with a return rate of 8.33%, meeting the 10% guardrail. The Anker soundcore peer creative (delivery_2014) inspires a visual idea: adding a purple jeweled clip-on accessory from ad_119 to enhance engagement in future creative tests."
+  }
+}

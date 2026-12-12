@@ -1,0 +1,323 @@
+{
+  "case_id": "case_501",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "question": "The account team credits a single creative edit for the improvement in eligible attributed first app opens. What can we claim and where could we repeat it? Count one eligible first app open following a new install attributed to the ad.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:26.342420+00:00",
+  "duration_s": 5.391,
+  "evidence_summary": {
+    "campaign_id": "campaign_14",
+    "brief_file": "draftkings.md",
+    "as_of": "2026-09-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_164",
+          "scope": {
+            "scope_id": "scope_181"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_164",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_165",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_63",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_64",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_65",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_66",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:26.338597+00:00",
+        "case_id": "case_501",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12149,
+        "output_tokens": 416,
+        "total_tokens": 12565,
+        "cached_tokens": 1920,
+        "latency_s": 5.375,
+        "estimated_cost_usd": 0.0049492
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_501",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_164",
+            "scope": {
+              "scope_id": "scope_181"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_501",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A starts with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” Arm B adds an opening line “Eligible adults can open the fantasy app to see the Battle Royale format.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_164) outperformed Arm 01 (ad_63) with a confirmed cost_per_outcome of $3.19 vs. $6.63 and both met the install_eligibility_rejection_rate guardrail under 5% (3.74% vs. 3.66%). The improvement is attributed to the added opening line in Arm 02's ad copy. No confounding changes were present.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit adding an opening line in ad_164 reduced cost_per_outcome to $3.19 from $6.63 in ad_63, with both ads meeting the secondary guardrail under 5%. The entire $140 budget is allocated to ad_164 in scope_181 per tool-assisted math. This confirms the improvement is attributable to the added opening line in ad_164's copy, which should be repeated in similar eligible audiences."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_501",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 321
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "spend_usd": 516.84,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 328
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_501",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A starts with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” Arm B adds an opening line “Eligible adults can open the fantasy app to see the Battle Royale format.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_164) outperformed Arm 01 (ad_63) with a confirmed cost_per_outcome of $3.19 vs. $6.63 and both met the install_eligibility_rejection_rate guardrail under 5% (3.74% vs. 3.66%). The improvement is attributed to the added opening line in Arm 02's ad copy. No confounding changes were present.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_501",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-09-18, limit install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "scope_181",
+        "detail": "Eligible placement in designated area A (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_1268",
+        "detail": "designated area A qualifying outcome report for ad_164: 162 confirmed outcomes on $516.84 spend."
+      },
+      {
+        "source_id": "secondary-report_698",
+        "detail": "install_eligibility_rejection_rate for ad_164 in designated area A: 12 of 321 over 3 days (3.74%)."
+      },
+      {
+        "source_id": "outcome-report_1266",
+        "detail": "designated area A qualifying outcome report for ad_63: 78 confirmed outcomes on $516.84 spend."
+      },
+      {
+        "source_id": "secondary-report_697",
+        "detail": "install_eligibility_rejection_rate for ad_63 in designated area A: 12 of 328 over 3 days (3.66%)."
+      },
+      {
+        "source_id": "ab-test_501",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-09-08."
+      },
+      {
+        "source_id": "delivery_606",
+        "detail": "ad_164 ran in scope_181 on 2026-08-30: $516.84 spend, 32430 impressions, 1500 clicks."
+      }
+    ],
+    "rationale": "The single creative edit adding an opening line in ad_164 reduced cost_per_outcome to $3.19 from $6.63 in ad_63, with both ads meeting the secondary guardrail under 5%. The entire $140 budget is allocated to ad_164 in scope_181 per tool-assisted math. This confirms the improvement is attributable to the added opening line in ad_164's copy, which should be repeated in similar eligible audiences."
+  }
+}

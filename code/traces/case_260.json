@@ -1,0 +1,425 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for unique confirmed AI factory guide downloads. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:40.311321+00:00",
+  "duration_s": 11.39,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-19",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_457",
+          "ad_id": "ad_46",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_457"
+          },
+          "allocation_usd": 60.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 60.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 60.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_47",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_48",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:34.396901+00:00",
+        "case_id": "case_260",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9391,
+        "output_tokens": 388,
+        "total_tokens": 9779,
+        "cached_tokens": 1920,
+        "latency_s": 5.453,
+        "estimated_cost_usd": 0.0038012
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_260",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_457"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_46",
+            "element": "visual",
+            "proposed_change": "Revise the creative to improve engagement since the current cohort has zero settled confirmed downloads; consider updating the image of the woman with red braided hair interacting with the NVIDIA server to better highlight the AI factory guide.",
+            "reference": "Branding clearly shows the NVIDIA logo vertically along the server handle bezel.",
+            "reason": "Current delivery_1010 for ad_46 has zero settled confirmed unique confirmed AI factory guide downloads and pending primary metric, so a creative refresh is warranted before retesting.",
+            "source_id": "ad_46"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1010",
+            "detail": "Pending unique confirmed AI factory guide downloads count is zero settled as of 2026-08-19 with primary metric pending."
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Visual details include a woman with long red/auburn box braids, black long-sleeved top, and NVIDIA branded server rack unit."
+          },
+          {
+            "source_id": "ad-limit_98",
+            "detail": "Active ad limit caps ad_47 at 60 USD spend."
+          }
+        ],
+        "rationale": "The only allocation is 60 USD to ad_47 with 60 USD unallocated per tool recommendations; ad_46 is zero-capped due to pending zero settled confirmed downloads, so a creative revision is advised before retesting. No current test is feasible as no pricing or deadline is given, and ad_47 is capped at 60 USD spend. The creative recommendation focuses on refreshing ad_46's visual featuring the woman with red braided hair and NVIDIA server to improve engagement."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:40.311321+00:00",
+        "case_id": "case_260",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9911,
+        "output_tokens": 541,
+        "total_tokens": 10452,
+        "cached_tokens": 9216,
+        "latency_s": 5.922,
+        "estimated_cost_usd": 0.0020652
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_260",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_457"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_46",
+            "element": "visual",
+            "proposed_change": "Revise the creative to improve engagement since the current cohort has zero settled confirmed downloads; consider updating the image of the woman with red braided hair interacting with the NVIDIA server to better highlight the AI factory guide.",
+            "reference": "Branding clearly shows the NVIDIA logo vertically along the server handle bezel.",
+            "reason": "Current delivery_1010 for ad_46 has zero settled confirmed unique confirmed AI factory guide downloads and pending primary metric, so a creative refresh is warranted before retesting.",
+            "source_id": "ad_46"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Original ad_46 creative",
+              "Revised ad_46 creative with updated visual"
+            ],
+            "varied": [
+              "Visual creative featuring a woman with long red/auburn box braids, black long-sleeved top, and NVIDIA branded server rack unit updated to improve engagement"
+            ],
+            "held_fixed": [
+              "Audience targeting",
+              "Budget allocation",
+              "Campaign messaging"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome for unique confirmed AI factory guide downloads; Secondary guardrail: failed_guide_delivery_rate <= 8%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1010",
+            "detail": "Pending unique confirmed AI factory guide downloads count is zero settled as of 2026-08-19 with primary metric pending."
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Visual details include a woman with long red/auburn box braids, black long-sleeved top, and NVIDIA branded server rack unit."
+          },
+          {
+            "source_id": "ad-limit_98",
+            "detail": "Active ad limit caps ad_47 at 60 USD spend."
+          }
+        ],
+        "rationale": "Allocation is 60 USD to ad_47 with 60 USD unallocated per tool recommendations; ad_46 is zero-capped due to zero settled confirmed downloads and pending primary metric, so a creative revision and follow-up test for ad_46 are recommended. No test pricing or deadline is given, so test feasibility parameters remain null. The creative recommendation targets refreshing ad_46's visual featuring the woman with red braided hair and NVIDIA server to improve engagement before retesting."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_260",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "visual",
+        "proposed_change": "Revise the creative to improve engagement since the current cohort has zero settled confirmed downloads; consider updating the image of the woman with red braided hair interacting with the NVIDIA server to better highlight the AI factory guide.",
+        "reference": "Branding clearly shows the NVIDIA logo vertically along the server handle bezel.",
+        "reason": "Current delivery_1010 for ad_46 has zero settled confirmed unique confirmed AI factory guide downloads and pending primary metric, so a creative refresh is warranted before retesting.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original ad_46 creative",
+          "Revised ad_46 creative with updated visual"
+        ],
+        "varied": [
+          "Visual creative featuring a woman with long red/auburn box braids, black long-sleeved top, and NVIDIA branded server rack unit updated to improve engagement"
+        ],
+        "held_fixed": [
+          "Audience targeting",
+          "Budget allocation",
+          "Campaign messaging"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome for unique confirmed AI factory guide downloads; Secondary guardrail: failed_guide_delivery_rate <= 8%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_260",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-19, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_2082",
+        "detail": "Northeast qualifying outcome report for ad_46 pending until 2026-08-23."
+      },
+      {
+        "source_id": "secondary-report_1079",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 16 of 290 over 3 days (5.52%)."
+      },
+      {
+        "source_id": "outcome-report_2081",
+        "detail": "Northeast qualifying outcome report for ad_47: 36 confirmed outcomes on $190.41 spend."
+      },
+      {
+        "source_id": "secondary-report_1080",
+        "detail": "failed_guide_delivery_rate for ad_47 in Northeast: 12 of 226 over 3 days (5.31%)."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Active limit for ad_47 in scope_457 (max spend $60): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1010",
+        "detail": "Pending unique confirmed AI factory guide downloads count is zero settled as of 2026-08-19 with primary metric pending."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Visual details include a woman with long red/auburn box braids, black long-sleeved top, and NVIDIA branded server rack unit."
+      },
+      {
+        "source_id": "delivery_1011",
+        "detail": "ad_47 ran in scope_457 on 2026-08-06: $190.41 spend, 15498 impressions, 547 clicks."
+      }
+    ],
+    "rationale": "Allocation is 60 USD to ad_47 with 60 USD unallocated per tool recommendations; ad_46 is zero-capped due to zero settled confirmed downloads and pending primary metric, so a creative revision and follow-up test for ad_46 are recommended. No test pricing or deadline is given, so test feasibility parameters remain null. The creative recommendation targets refreshing ad_46's visual featuring the woman with red braided hair and NVIDIA server to improve engagement before retesting."
+  }
+}

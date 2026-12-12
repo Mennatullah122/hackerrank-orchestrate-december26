@@ -4,8 +4,8 @@
   "as_of": "2026-11-19",
   "question": "The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:41:24.147952+00:00",
-  "duration_s": 25.703,
+  "recorded_at_utc": "2026-12-12T21:41:50.927422+00:00",
+  "duration_s": 13.313,
   "evidence_summary": {
     "campaign_id": "campaign_19",
     "brief_file": "flipkart.md",
@@ -21,17 +21,18 @@
     "valid_source_ids_count": 67,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_216",
           "verdict": "fail",
-          "reason": "Ad copy is in English but Telugu body copy is required by trafficking handoff."
+          "reason": "Ad copy is in English, but trafficking handoff requires Telugu body copy for Hyderabad inventory."
         },
         {
           "ad_variant_id": "ad_217",
           "verdict": "pass",
-          "reason": "Ad copy is in Telugu as required by trafficking handoff."
+          "reason": "Ad copy is in Telugu as required by trafficking handoff for Hyderabad inventory."
         }
       ],
       "min_confirmed_outcomes": null,
@@ -48,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both trial variants have signed trafficking handoffs requiring Telugu body copy for Hyderabad inventory. Ad_216 fails because its copy is English, not Telugu. Ad_217 passes with Telugu copy. Both share the same image, which does not satisfy language requirements. No other budget or net value constraints stated."
+      "rule_notes": "Both ads have signed trafficking handoffs requiring Telugu body copy for Hyderabad. Ad 216 fails due to English copy; Ad 217 passes with Telugu copy. No other exclusions or budget rules apply."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -56,12 +57,12 @@
           {
             "ad_variant_id": "ad_216",
             "verdict": "fail",
-            "reason": "Ad copy is in English but Telugu body copy is required by trafficking handoff."
+            "reason": "Ad copy is in English, but trafficking handoff requires Telugu body copy for Hyderabad inventory."
           },
           {
             "ad_variant_id": "ad_217",
             "verdict": "pass",
-            "reason": "Ad copy is in Telugu as required by trafficking handoff."
+            "reason": "Ad copy is in Telugu as required by trafficking handoff for Hyderabad inventory."
           }
         ],
         "min_confirmed_outcomes": null,
@@ -78,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both trial variants have signed trafficking handoffs requiring Telugu body copy for Hyderabad inventory. Ad_216 fails because its copy is English, not Telugu. Ad_217 passes with Telugu copy. Both share the same image, which does not satisfy language requirements. No other budget or net value constraints stated."
+        "rule_notes": "Both ads have signed trafficking handoffs requiring Telugu body copy for Hyderabad. Ad 216 fails due to English copy; Ad 217 passes with Telugu copy. No other exclusions or budget rules apply."
       },
       "filtered_out_candidates": [
         {
@@ -149,6 +150,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_87",
       "ad_source": "campaign",
       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
@@ -170,7 +177,7 @@
       "ad_id": "ad_90",
       "ad_source": "campaign",
       "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_91",
@@ -185,132 +192,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:41:13.259372+00:00",
+        "timestamp": "2026-12-12T21:41:50.922876+00:00",
         "case_id": "case_455",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 17855,
-        "output_tokens": 696,
-        "total_tokens": 18551,
-        "cached_tokens": 0,
-        "latency_s": 9.828,
-        "estimated_cost_usd": 0.0082556
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_455",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_217",
-            "scope": {
-              "scope_id": "scope_1301"
-            },
-            "allocation_usd": 120.0
-          }
-        ],
-        "unallocated_budget_usd": 0.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [],
-        "comparisons": [
-          {
-            "status": "analyzed",
-            "comparison_id": "ab-test_455",
-            "arms": [
-              "arm_01",
-              "arm_02"
-            ],
-            "varied": [
-              "body copy language (English vs Telugu)"
-            ],
-            "held_fixed": [
-              "eligible randomized audience",
-              "placement",
-              "delivery dates",
-              "qualifying cohort",
-              "offer",
-              "destination"
-            ],
-            "finding": "Arm 01 (ad_216) with English copy had a cost_per_outcome of $5.47 and a first_order_delivery_failure_rate of 7.46%, passing the 10% guardrail. Arm 02 (ad_217) with Telugu copy had a higher cost_per_outcome of $7.38 and a failure rate of 7.81%, also passing the guardrail. The only changed element was the body copy language; all else was held fixed.",
-            "decision_rule": null,
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          },
-          {
-            "status": "proposed",
-            "comparison_id": null,
-            "arms": [
-              "Current Telugu copy (ad_217)",
-              "Telugu copy with adjusted headline or CTA"
-            ],
-            "varied": [
-              "headline or CTA text"
-            ],
-            "held_fixed": [
-              "body copy language in Telugu",
-              "audience",
-              "placement",
-              "offer",
-              "destination",
-              "CTA"
-            ],
-            "finding": null,
-            "decision_rule": "Choose the arm with lower cost_per_outcome and first_order_delivery_failure_rate ≤ 10%.",
-            "estimated_cost_usd": null,
-            "available_for_test_usd": 0.0,
-            "fits_budget": false,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_2266",
-            "detail": "Delivery with Telugu copy passing trafficking handoff and eligible for Hyderabad inventory."
-          },
-          {
-            "source_id": "delivery_2265",
-            "detail": "Delivery with English copy failing trafficking handoff for Hyderabad inventory."
-          },
-          {
-            "source_id": "ad_217",
-            "detail": "Ad copy in Telugu: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'"
-          },
-          {
-            "source_id": "ad_216",
-            "detail": "Ad copy in English: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'"
-          }
-        ],
-        "rationale": "Ad_216 fails trafficking handoff due to English copy, while ad_217 passes with Telugu copy and is allocated the full $120 budget. The completed A/B test (ab-test_455) shows only body copy language changed, with ad_216 costing $5.47 per outcome and ad_217 costing $7.38, both passing the ≤10% delivery failure guardrail. The rollout-ready ad is ad_217 with Telugu copy; a follow-up A/B test is proposed to vary headline or CTA text while keeping the approved Telugu body copy, audience, placement, offer, destination, and CTA fixed, but no budget is available for testing now."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T19:41:24.141773+00:00",
-        "case_id": "case_455",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 18700,
-        "output_tokens": 799,
-        "total_tokens": 19499,
-        "cached_tokens": 17664,
-        "latency_s": 10.875,
-        "estimated_cost_usd": 0.0034592
+        "input_tokens": 18097,
+        "output_tokens": 837,
+        "total_tokens": 18934,
+        "cached_tokens": 1920,
+        "latency_s": 9.625,
+        "estimated_cost_usd": 0.008002
       },
       "verification": {
         "passed": true,
@@ -334,9 +226,9 @@
           {
             "ad_variant_id": "ad_217",
             "element": "copy",
-            "proposed_change": "Test adjusted headline or CTA text while preserving the Telugu body copy.",
+            "proposed_change": "Test a slightly shorter Telugu body copy variant that preserves the exact approved offer message: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'",
             "reference": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
-            "reason": "To explore potential improvements in engagement while maintaining compliance with trafficking handoff requiring Telugu body copy.",
+            "reason": "To optimize engagement while maintaining the approved Telugu language cue and offer message for Hyderabad inventory.",
             "source_id": "ad_217"
           }
         ],
@@ -359,7 +251,7 @@
               "offer",
               "destination"
             ],
-            "finding": "Arm 01 (ad_216) with English copy had a cost_per_outcome of $5.47 and a first_order_delivery_failure_rate of 7.46%, passing the 10% guardrail. Arm 02 (ad_217) with Telugu copy had a higher cost_per_outcome of $7.38 and a failure rate of 7.81%, also passing the guardrail. The only changed element was the body copy language; all else was held fixed.",
+            "finding": "Arm 01 (ad_216, English copy) had a confirmed cost_per_outcome of $5.47 with a first_order_delivery_failure_rate of 7.46%, meeting the 10% guardrail. Arm 02 (ad_217, Telugu copy) had a confirmed cost_per_outcome of $7.38 and a failure rate of 7.81%, also within guardrail. The key change was body copy language; the English copy arm failed trafficking handoff due to language mismatch, while Telugu copy passed.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -373,13 +265,13 @@
             "comparison_id": null,
             "arms": [
               "Current Telugu copy (ad_217)",
-              "Telugu copy with adjusted headline or CTA"
+              "Slightly shorter Telugu copy variant"
             ],
             "varied": [
-              "headline or CTA text"
+              "body copy length and phrasing in Telugu"
             ],
             "held_fixed": [
-              "body copy language in Telugu",
+              "approved trafficking handoff cue",
               "audience",
               "placement",
               "offer",
@@ -387,10 +279,10 @@
               "CTA"
             ],
             "finding": null,
-            "decision_rule": "Choose the arm with lower cost_per_outcome and first_order_delivery_failure_rate ≤ 10%.",
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: first_order_delivery_failure_rate <= 10%.",
             "estimated_cost_usd": null,
-            "available_for_test_usd": 0.0,
-            "fits_budget": false,
+            "available_for_test_usd": null,
+            "fits_budget": null,
             "fits_deadline": null,
             "sample_size_note": null,
             "timing_note": null
@@ -399,22 +291,18 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_2266",
-            "detail": "Delivery with Telugu copy passing trafficking handoff and eligible for Hyderabad inventory."
-          },
-          {
-            "source_id": "delivery_2265",
-            "detail": "Delivery with English copy failing trafficking handoff for Hyderabad inventory."
+            "detail": "Delivery with Telugu copy passing trafficking handoff for Hyderabad inventory."
           },
           {
             "source_id": "ad_217",
-            "detail": "Ad copy in Telugu: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'"
+            "detail": "Ad copy in Telugu as required by trafficking handoff for Hyderabad inventory."
           },
           {
-            "source_id": "ad_216",
-            "detail": "Ad copy in English: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'"
+            "source_id": "ad-limit_922",
+            "detail": "Active ad limit confirming trafficking handoff and language requirement for ad_217."
           }
         ],
-        "rationale": "Ad_216 fails trafficking handoff due to English copy, while ad_217 passes with Telugu copy and receives the full $120 allocation. The completed A/B test (ab-test_455) changed only the body copy language, with ad_216 costing $5.47 per outcome and ad_217 costing $7.38, both passing the ≤10% delivery failure guardrail. The rollout-ready ad is ad_217 with Telugu copy; a follow-up A/B test is proposed to vary headline or CTA text while preserving the approved Telugu body copy, audience, placement, offer, destination, and CTA, but no budget is currently available for testing."
+        "rationale": "Ad 216 fails trafficking handoff due to English copy, so only ad 217 with Telugu copy is allocated the full $120 budget. The completed A/B test (ab-test_455) shows body copy language changed from English to Telugu, with arm 01 (English) costing $5.47 per outcome and arm 02 (Telugu) costing $7.38, both meeting the <10% delivery failure guardrail. The rollout-ready ad 217 uses the Telugu copy \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\" A proposed follow-up A/B test suggests a slightly shorter Telugu copy variant preserving the approved message and trafficking cue, holding audience, placement, offer, destination, and CTA fixed."
       }
     }
   ],
@@ -491,9 +379,9 @@
       {
         "ad_variant_id": "ad_217",
         "element": "copy",
-        "proposed_change": "Test adjusted headline or CTA text while preserving the Telugu body copy.",
+        "proposed_change": "Test a slightly shorter Telugu body copy variant that preserves the exact approved offer message: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'",
         "reference": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
-        "reason": "To explore potential improvements in engagement while maintaining compliance with trafficking handoff requiring Telugu body copy.",
+        "reason": "To optimize engagement while maintaining the approved Telugu language cue and offer message for Hyderabad inventory.",
         "source_id": "ad_217"
       }
     ],
@@ -516,7 +404,7 @@
           "offer",
           "destination"
         ],
-        "finding": "Arm 01 (ad_216) with English copy had a cost_per_outcome of $5.47 and a first_order_delivery_failure_rate of 7.46%, passing the 10% guardrail. Arm 02 (ad_217) with Telugu copy had a higher cost_per_outcome of $7.38 and a failure rate of 7.81%, also passing the guardrail. The only changed element was the body copy language; all else was held fixed.",
+        "finding": "Arm 01 (ad_216, English copy) had a confirmed cost_per_outcome of $5.47 with a first_order_delivery_failure_rate of 7.46%, meeting the 10% guardrail. Arm 02 (ad_217, Telugu copy) had a confirmed cost_per_outcome of $7.38 and a failure rate of 7.81%, also within guardrail. The key change was body copy language; the English copy arm failed trafficking handoff due to language mismatch, while Telugu copy passed.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -530,13 +418,13 @@
         "comparison_id": null,
         "arms": [
           "Current Telugu copy (ad_217)",
-          "Telugu copy with adjusted headline or CTA"
+          "Slightly shorter Telugu copy variant"
         ],
         "varied": [
-          "headline or CTA text"
+          "body copy length and phrasing in Telugu"
         ],
         "held_fixed": [
-          "body copy language in Telugu",
+          "approved trafficking handoff cue",
           "audience",
           "placement",
           "offer",
@@ -544,7 +432,7 @@
           "CTA"
         ],
         "finding": null,
-        "decision_rule": "Choose the arm with lower cost_per_outcome and first_order_delivery_failure_rate ≤ 10%.",
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: first_order_delivery_failure_rate <= 10%.",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -592,21 +480,13 @@
       },
       {
         "source_id": "delivery_2266",
-        "detail": "Delivery with Telugu copy passing trafficking handoff and eligible for Hyderabad inventory."
-      },
-      {
-        "source_id": "delivery_2265",
-        "detail": "Delivery with English copy failing trafficking handoff for Hyderabad inventory."
+        "detail": "Delivery with Telugu copy passing trafficking handoff for Hyderabad inventory."
       },
       {
         "source_id": "ad_217",
-        "detail": "Ad copy in Telugu: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'"
-      },
-      {
-        "source_id": "ad_216",
-        "detail": "Ad copy in English: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'"
+        "detail": "Ad copy in Telugu as required by trafficking handoff for Hyderabad inventory."
       }
     ],
-    "rationale": "Ad_216 fails trafficking handoff due to English copy, while ad_217 passes with Telugu copy and receives the full $120 allocation. The completed A/B test (ab-test_455) changed only the body copy language, with ad_216 costing $5.47 per outcome and ad_217 costing $7.38, both passing the ≤10% delivery failure guardrail. The rollout-ready ad is ad_217 with Telugu copy; a follow-up A/B test is proposed to vary headline or CTA text while preserving the approved Telugu body copy, audience, placement, offer, destination, and CTA, but no budget is currently available for testing."
+    "rationale": "Ad 216 fails trafficking handoff due to English copy, so only ad 217 with Telugu copy is allocated the full $120 budget. The completed A/B test (ab-test_455) shows body copy language changed from English to Telugu, with arm 01 (English) costing $5.47 per outcome and arm 02 (Telugu) costing $7.38, both meeting the <10% delivery failure guardrail. The rollout-ready ad 217 uses the Telugu copy \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\" A proposed follow-up A/B test suggests a slightly shorter Telugu copy variant preserving the approved message and trafficking cue, holding audience, placement, offer, destination, and CTA fixed."
   }
 }

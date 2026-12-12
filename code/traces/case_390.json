@@ -1,0 +1,316 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "question": "Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:32.062937+00:00",
+  "duration_s": 6.109,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-14",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 46,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_117",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+        },
+        {
+          "ad_variant_id": "ad_118",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; active ad limit does not restrict compliance."
+        }
+      ],
+      "min_confirmed_outcomes": 9,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with all active trafficking handoff rules and campaign brief requirements. No explicit exclusions or mandatory visual/text elements are missing. Minimum 9 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_117",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; active ad limit does not restrict compliance."
+          }
+        ],
+        "min_confirmed_outcomes": 9,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with all active trafficking handoff rules and campaign brief requirements. No explicit exclusions or mandatory visual/text elements are missing. Minimum 9 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_529",
+          "ad_id": "ad_117",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "below_min_confirmed_outcomes_9"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_118",
+          "scope": {
+            "scope_id": "scope_529"
+          },
+          "allocation_usd": 75.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 75.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 75.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:32.062937+00:00",
+        "case_id": "case_390",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 26339,
+        "output_tokens": 154,
+        "total_tokens": 26493,
+        "cached_tokens": 1920,
+        "latency_s": 2.797,
+        "estimated_cost_usd": 0.010206
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_390",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_529"
+            },
+            "allocation_usd": 75.0
+          }
+        ],
+        "unallocated_budget_usd": 75.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_118 passes the minimum 9 confirmed outcomes requirement with 11 confirmed retained orders and meets the secondary guardrail at 8.0% return rate. Ad_117 is excluded due to pending primary outcome status and insufficient confirmed outcomes. Therefore, only $75 of the $150 budget can be allocated today to ad_118, leaving $75 unallocated as per tool-assisted math."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_390",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "unallocated_budget_usd": 75.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_390",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-14, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_529",
+        "detail": "Eligible placement in California (Instagram). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_2333",
+        "detail": "California qualifying outcome report for ad_117 pending until 2026-07-18."
+      },
+      {
+        "source_id": "secondary-report_1188",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 3 of 42 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_2332",
+        "detail": "California qualifying outcome report for ad_118: 11 confirmed outcomes on $82.11 spend."
+      },
+      {
+        "source_id": "secondary-report_1189",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in California: 4 of 50 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "ad-limit_107",
+        "detail": "Active limit for ad_118 in scope_529 (max spend $75): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1119",
+        "detail": "ad_117 ran in scope_529 on 2026-07-03: $82.11 spend, 6368 impressions, 148 clicks."
+      },
+      {
+        "source_id": "delivery_1120",
+        "detail": "ad_118 ran in scope_529 on 2026-07-03: $82.11 spend, 5299 impressions, 171 clicks."
+      }
+    ],
+    "rationale": "Only ad_118 passes the minimum 9 confirmed outcomes requirement with 11 confirmed retained orders and meets the secondary guardrail at 8.0% return rate. Ad_117 is excluded due to pending primary outcome status and insufficient confirmed outcomes. Therefore, only $75 of the $150 budget can be allocated today to ad_118, leaving $75 unallocated as per tool-assisted math."
+  }
+}

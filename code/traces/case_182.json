@@ -1,0 +1,549 @@
+{
+  "case_id": "case_182",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "question": "Ramp wants more qualified demo attendees from finance teams. Design a comparison that tests whether a concrete cost-ownership example makes the offer clearer. Use the mature evidence to fund the approved rollout placements in Northeast and West Coast up to their applicable caps. Assess a separate test slot in Northeast using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:18.623877+00:00",
+  "duration_s": 17.594,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_54",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues; active handoff clearance present."
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues; no conflicting handoff noted."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 24.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 12.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "All eligible ads comply with active handoff and question requirements. No explicit exclusions or language mismatches. Test requires $24 media per arm plus $12 setup fee, which is noted but does not affect ad compliance verdicts."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_54",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues; active handoff clearance present."
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues; no conflicting handoff noted."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 24.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 12.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "All eligible ads comply with active handoff and question requirements. No explicit exclusions or language mismatches. Test requires $24 media per arm plus $12 setup fee, which is noted but does not affect ad compliance verdicts."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_307",
+          "ad_id": "ad_55",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_54",
+          "scope": {
+            "scope_id": "scope_307"
+          },
+          "allocation_usd": 60.0
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_308"
+          },
+          "allocation_usd": 73.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 63.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 63.0,
+        "secondary_window_days": 5,
+        "per_arm_cost_usd": 24.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 12.0,
+        "estimated_cost_usd": 60.0,
+        "fits_budget": true,
+        "surplus_or_shortfall_usd": 3.0,
+        "affordable_per_arm_usd": 25.5
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:11.168323+00:00",
+        "case_id": "case_182",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11610,
+        "output_tokens": 502,
+        "total_tokens": 12112,
+        "cached_tokens": 0,
+        "latency_s": 6.938,
+        "estimated_cost_usd": 0.0054472
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_182",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_307"
+            },
+            "allocation_usd": 60.0
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_308"
+            },
+            "allocation_usd": 73.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad copy: 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+              "Test ad copy: Add concrete cost-ownership example to clarify offer"
+            ],
+            "varied": [
+              "Ad copy text with and without concrete cost-ownership example"
+            ],
+            "held_fixed": [
+              "Placement in Northeast Facebook feed"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: qualified_demo_no_show_rate <= 20%",
+            "estimated_cost_usd": 60.0,
+            "available_for_test_usd": 63.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_54",
+            "detail": "Ad copy and visuals align with finance team demo focus; active handoff clearance present."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues."
+          },
+          {
+            "source_id": "scope_307",
+            "detail": "Northeast rollout placement with max spend cap of $98 and active ad limit of $60 for ad_54."
+          },
+          {
+            "source_id": "scope_308",
+            "detail": "West Coast rollout placement with max spend cap of $73 for ad_55."
+          },
+          {
+            "source_id": "ad-limit_40",
+            "detail": "Active ad limit of $60 for ad_54 in Northeast scope."
+          }
+        ],
+        "rationale": "The recommended allocations fund rollout placements with $60 to ad_54 in Northeast and $73 to ad_55 in West Coast, leaving $63 unallocated for testing. A proposed A/B test in Northeast compares current ad copy versus a version adding a concrete cost-ownership example, requiring $60 total ($24 per arm plus $12 setup), which fits the available $63 budget. No test deadline is specified, and both ads pass handoff and guardrail criteria with secondary metric limits met or noted."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:18.621314+00:00",
+        "case_id": "case_182",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12246,
+        "output_tokens": 601,
+        "total_tokens": 12847,
+        "cached_tokens": 1920,
+        "latency_s": 7.453,
+        "estimated_cost_usd": 0.005284
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_182",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_307"
+            },
+            "allocation_usd": 60.0
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_308"
+            },
+            "allocation_usd": 73.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_54",
+            "element": "ad copy",
+            "proposed_change": "Add a concrete cost-ownership example to clarify the offer, such as 'See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+            "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+            "reason": "To test if a concrete cost-ownership example makes the offer clearer and increases qualified demo attendance.",
+            "source_id": "ad_54"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad copy: 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+              "Test ad copy: Add concrete cost-ownership example to clarify offer"
+            ],
+            "varied": [
+              "Ad copy text with and without concrete cost-ownership example"
+            ],
+            "held_fixed": [
+              "Placement in Northeast Facebook feed"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: qualified_demo_no_show_rate <= 20%",
+            "estimated_cost_usd": 60.0,
+            "available_for_test_usd": 63.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_54",
+            "detail": "Ad copy and visuals align with finance team demo focus; active handoff clearance present."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues."
+          },
+          {
+            "source_id": "scope_307",
+            "detail": "Northeast rollout placement with max spend cap of $98 and active ad limit of $60 for ad_54."
+          },
+          {
+            "source_id": "scope_308",
+            "detail": "West Coast rollout placement with max spend cap of $73 for ad_55."
+          },
+          {
+            "source_id": "ad-limit_40",
+            "detail": "Active ad limit of $60 for ad_54 in Northeast scope."
+          }
+        ],
+        "rationale": "Allocations fund rollout placements with $60 to ad_54 in Northeast and $73 to ad_55 in West Coast, leaving $63 unallocated for testing. The proposed A/B test in Northeast compares current ad copy versus a version adding a concrete cost-ownership example, requiring $60 total ($24 per arm plus $12 setup), fitting the $63 budget. Both ads pass handoff and guardrail criteria; no test deadline is specified."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_182",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "allocation_usd": 73.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad copy",
+        "proposed_change": "Add a concrete cost-ownership example to clarify the offer, such as 'See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "reason": "To test if a concrete cost-ownership example makes the offer clearer and increases qualified demo attendance.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad copy: 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+          "Test ad copy: Add concrete cost-ownership example to clarify offer"
+        ],
+        "varied": [
+          "Ad copy text with and without concrete cost-ownership example"
+        ],
+        "held_fixed": [
+          "Placement in Northeast Facebook feed"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: qualified_demo_no_show_rate <= 20%",
+        "estimated_cost_usd": 60.0,
+        "available_for_test_usd": 63.0,
+        "fits_budget": true,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_182",
+        "detail": "Budget $196, objective cost_per_outcome, cutoff 2026-01-13, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_307",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $98."
+      },
+      {
+        "source_id": "scope_308",
+        "detail": "Eligible placement in West Coast (Facebook). Spend cap $73."
+      },
+      {
+        "source_id": "outcome-report_1559",
+        "detail": "Northeast qualifying outcome report for ad_54: 25 confirmed outcomes on $102 spend."
+      },
+      {
+        "source_id": "secondary-report_849",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 9 of 52 over 5 days (17.31%)."
+      },
+      {
+        "source_id": "outcome-report_1563",
+        "detail": "Northeast qualifying outcome report for ad_55: 32 confirmed outcomes on $102 spend."
+      },
+      {
+        "source_id": "secondary-report_851",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 14 of 60 over 5 days (23.33%)."
+      },
+      {
+        "source_id": "outcome-report_1561",
+        "detail": "West Coast qualifying outcome report for ad_55: 20 confirmed outcomes on $102 spend."
+      },
+      {
+        "source_id": "secondary-report_850",
+        "detail": "qualified_demo_no_show_rate for ad_55 in West Coast: 9 of 50 over 5 days (18.0%)."
+      },
+      {
+        "source_id": "ad-limit_40",
+        "detail": "Active limit for ad_54 in scope_307 (max spend $60): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Ad copy and visuals align with finance team demo focus; active handoff clearance present."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Ad copy and visuals align with finance team demo focus; no exclusion or language issues."
+      },
+      {
+        "source_id": "delivery_780",
+        "detail": "ad_54 ran in scope_307 on 2026-01-02: $102 spend, 7730 impressions, 218 clicks."
+      },
+      {
+        "source_id": "delivery_781",
+        "detail": "ad_55 ran in scope_308 on 2026-01-02: $102 spend, 8140 impressions, 257 clicks."
+      }
+    ],
+    "rationale": "Allocations fund rollout placements with $60 to ad_54 in Northeast and $73 to ad_55 in West Coast, leaving $63 unallocated for testing. The proposed A/B test in Northeast compares current ad copy versus a version adding a concrete cost-ownership example, requiring $60 total ($24 per arm plus $12 setup), fitting the $63 budget. Both ads pass handoff and guardrail criteria; no test deadline is specified."
+  }
+}

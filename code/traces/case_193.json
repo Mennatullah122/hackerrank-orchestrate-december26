@@ -1,0 +1,342 @@
+{
+  "case_id": "case_193",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "question": "Can we use Gong cha Vietnam to set an engagement target for the next creative test? Which client spend still makes sense for fulfilled paid featured-drink orders? Use delivery_2078 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:14.084032+00:00",
+  "duration_s": 4.484,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-26",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_102",
+          "scope": {
+            "scope_id": "scope_1164"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:14.082396+00:00",
+        "case_id": "case_193",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15496,
+        "output_tokens": 340,
+        "total_tokens": 15836,
+        "cached_tokens": 1920,
+        "latency_s": 4.484,
+        "estimated_cost_usd": 0.0061664
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_193",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_1164"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_105",
+            "element": "visual",
+            "proposed_change": "Incorporate festive holiday elements and fresh mint leaves from Gong cha Vietnam's creative to enhance seasonal appeal.",
+            "reference": "A promotional image showcasing three different mint-flavored beverages arranged on a light blue surface alongside holiday decorations, cookies, and mint leaves, with cursive text reading 'Mint' at the top.",
+            "reason": "The festive and fresh visual theme could inspire engagement improvements for CHAGEE's tiramisu teas.",
+            "source_id": "ad_105"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2078",
+            "detail": "Reference delivery for engagement target review as requested."
+          },
+          {
+            "source_id": "ad_105",
+            "detail": "Peer creative image with festive mint-themed holiday decorations and fresh mint leaves."
+          }
+        ],
+        "rationale": "We allocate the full $135 budget to ad_102 in scope_1164 per tool-assisted math. Delivery_2078 is used as the reference for engagement target setting, but its qualifying outcome data is unavailable. The peer creative from Gong cha Vietnam (ad_105) features festive holiday elements and fresh mint leaves, inspiring a recommendation to incorporate similar visual cues to boost engagement. Client spend on ad_102 remains sensible given its confirmed cost per outcome of $3.92 and a paid pickup cancellation rate of 4.35%, both within guardrails."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_193",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1164"
+        },
+        "spend_usd": 596.32,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 299
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_105",
+        "element": "visual",
+        "proposed_change": "Incorporate festive holiday elements and fresh mint leaves from Gong cha Vietnam's creative to enhance seasonal appeal.",
+        "reference": "A promotional image showcasing three different mint-flavored beverages arranged on a light blue surface alongside holiday decorations, cookies, and mint leaves, with cursive text reading 'Mint' at the top.",
+        "reason": "The festive and fresh visual theme could inspire engagement improvements for CHAGEE's tiramisu teas.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_193",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-07-26, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1164",
+        "detail": "Eligible placement in Los Angeles (Facebook). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4362",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 120 confirmed outcomes on $596.32 spend."
+      },
+      {
+        "source_id": "secondary-report_2129",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 24 of 432 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_4360",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 152 confirmed outcomes on $596.32 spend."
+      },
+      {
+        "source_id": "secondary-report_2128",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 13 of 299 over 3 days (4.35%)."
+      },
+      {
+        "source_id": "delivery_2078",
+        "detail": "Reference delivery for engagement target review as requested."
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer creative image with festive mint-themed holiday decorations and fresh mint leaves."
+      },
+      {
+        "source_id": "delivery_2075",
+        "detail": "ad_102 ran in scope_1164 on 2026-07-15: $596.32 spend, 34952 impressions, 560 clicks."
+      }
+    ],
+    "rationale": "We allocate the full $135 budget to ad_102 in scope_1164 per tool-assisted math. Delivery_2078 is used as the reference for engagement target setting, but its qualifying outcome data is unavailable. The peer creative from Gong cha Vietnam (ad_105) features festive holiday elements and fresh mint leaves, inspiring a recommendation to incorporate similar visual cues to boost engagement. Client spend on ad_102 remains sensible given its confirmed cost per outcome of $3.92 and a paid pickup cancellation rate of 4.35%, both within guardrails."
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "case_id": "case_588",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "question": "California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan. Explain the result of the completed test and propose a next edit that preserves the approved SKU presentation. Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:04.021332+00:00",
+  "duration_s": 25.093,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 52,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_218",
+          "verdict": "pass",
+          "reason": "Matches approved black SKU with triple black colorway as per signed trafficking handoff; image shows all-black shoe as required."
+        },
+        {
+          "ad_variant_id": "ad_219",
+          "verdict": "fail",
+          "reason": "White SKU shown which is explicitly disallowed by signed trafficking handoff for this booking."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_219"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "The signed trafficking handoff strictly reserves the black SKU (all-black shoe) for this placement; white SKU ads are disallowed and fail compliance. Both ads share the same placement and handoff. No explicit minimum confirmed outcomes or unit values stated. Test terms specify 2 arms with no one-time fee."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_218",
+            "verdict": "pass",
+            "reason": "Matches approved black SKU with triple black colorway as per signed trafficking handoff; image shows all-black shoe as required."
+          },
+          {
+            "ad_variant_id": "ad_219",
+            "verdict": "fail",
+            "reason": "White SKU shown which is explicitly disallowed by signed trafficking handoff for this booking."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_219"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "The signed trafficking handoff strictly reserves the black SKU (all-black shoe) for this placement; white SKU ads are disallowed and fail compliance. Both ads share the same placement and handoff. No explicit minimum confirmed outcomes or unit values stated. Test terms specify 2 arms with no one-time fee."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1353",
+          "ad_id": "ad_219",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_218",
+          "scope": {
+            "scope_id": "scope_1353"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_95",
+      "ad_source": "peer",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:53.485072+00:00",
+        "case_id": "case_588",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15374,
+        "output_tokens": 697,
+        "total_tokens": 16071,
+        "cached_tokens": 2944,
+        "latency_s": 9.75,
+        "estimated_cost_usd": 0.0063816
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_588",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_218",
+            "scope": {
+              "scope_id": "scope_1353"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_218",
+            "element": "visual image",
+            "proposed_change": "Test a variant with the same all-black triple black colorway shoe but with a slightly different side profile angle to refresh visual interest while preserving the approved SKU presentation.",
+            "reference": "Product photograph of a single black Nike Air Monarch IV sneaker shot from a side profile against a clean white background.",
+            "reason": "Preserves the approved black SKU presentation per signed trafficking handoff while enabling a fresh visual test.",
+            "source_id": "ad_218"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_588",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_218, black SKU) had a cost_per_outcome of $7.51 with a 7.14% return rate meeting the <=10% guardrail; Arm 02 (ad_219, white SKU) had a better cost_per_outcome of $5.57 and a 7.02% return rate also within guardrail. However, ad_219 failed the trafficking handoff due to disallowed white SKU presentation and is excluded from allocation.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_218",
+            "detail": "Approved black SKU with triple black colorway per trafficking handoff and delivery_2337."
+          },
+          {
+            "source_id": "ad_219",
+            "detail": "Disallowed white SKU per trafficking handoff and delivery_2336 excluded from allocation."
+          },
+          {
+            "source_id": "delivery_2337",
+            "detail": "Delivery of ad_218 with confirmed 69 retained eligible Air Monarch IV orders and 7.14% return rate."
+          },
+          {
+            "source_id": "delivery_2336",
+            "detail": "Delivery of ad_219 with 93 retained orders but excluded due to trafficking handoff fail."
+          },
+          {
+            "source_id": "ab-test_588",
+            "detail": "Completed A/B test comparing black SKU (ad_218) vs white SKU (ad_219) with fixed audience, placement, offer, and destination."
+          }
+        ],
+        "rationale": "The completed A/B test (ab-test_588) showed ad_218 (black SKU) had a cost_per_outcome of $7.51 and a 7.14% return rate within the 10% guardrail, while ad_219 (white SKU) had a better cost_per_outcome of $5.57 but failed the trafficking handoff and is excluded. The approved black SKU image (ad_218) is allocated the full $125 budget with zero unallocated. A follow-up test is proposed with a variant preserving the approved triple black colorway visual to refresh creative while keeping all other elements fixed."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:04.019586+00:00",
+        "case_id": "case_588",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16231,
+        "output_tokens": 838,
+        "total_tokens": 17069,
+        "cached_tokens": 15232,
+        "latency_s": 10.531,
+        "estimated_cost_usd": 0.0032636
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_588",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_218",
+            "scope": {
+              "scope_id": "scope_1353"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_218",
+            "element": "visual image",
+            "proposed_change": "Test a variant with the same all-black triple black colorway shoe but with a slightly different side profile angle to refresh visual interest while preserving the approved SKU presentation.",
+            "reference": "Product photograph of a single black Nike Air Monarch IV sneaker shot from a side profile against a clean white background.",
+            "reason": "Preserves the approved black SKU presentation per signed trafficking handoff while enabling a fresh visual test.",
+            "source_id": "ad_218"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_588",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_218, black SKU) had a cost_per_outcome of $7.51 with a 7.14% return rate meeting the <=10% guardrail; Arm 02 (ad_219, white SKU) had a better cost_per_outcome of $5.57 and a 7.02% return rate also within guardrail. However, ad_219 failed the trafficking handoff due to disallowed white SKU presentation and is excluded from allocation.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved ad with all-black triple black colorway",
+              "Variant with same all-black triple black colorway but a slightly different side profile angle"
+            ],
+            "varied": [
+              "visual image angle and composition"
+            ],
+            "held_fixed": [
+              "approved handoff cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: eligible_air_monarch_iv_return_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_218",
+            "detail": "Approved black SKU with triple black colorway per trafficking handoff and delivery_2337."
+          },
+          {
+            "source_id": "ad_219",
+            "detail": "Disallowed white SKU per trafficking handoff and delivery_2336 excluded from allocation."
+          },
+          {
+            "source_id": "delivery_2337",
+            "detail": "Delivery of ad_218 with confirmed 69 retained eligible Air Monarch IV orders and 7.14% return rate."
+          },
+          {
+            "source_id": "delivery_2336",
+            "detail": "Delivery of ad_219 with 93 retained orders but excluded due to trafficking handoff fail."
+          },
+          {
+            "source_id": "ab-test_588",
+            "detail": "Completed A/B test comparing black SKU (ad_218) vs white SKU (ad_219) with fixed audience, placement, offer, and destination."
+          }
+        ],
+        "rationale": "The completed A/B test (ab-test_588) showed ad_218 (black SKU) had a cost_per_outcome of $7.51 and a 7.14% return rate within the 10% guardrail, while ad_219 (white SKU) had a better cost_per_outcome of $5.57 but failed the trafficking handoff and is excluded. The approved black SKU image (ad_218) is allocated the full $125 budget with zero unallocated. A follow-up test is proposed with a variant preserving the approved triple black colorway visual to refresh creative while keeping all other elements fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_588",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1353"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_218",
+        "element": "visual image",
+        "proposed_change": "Test a variant with the same all-black triple black colorway shoe but with a slightly different side profile angle to refresh visual interest while preserving the approved SKU presentation.",
+        "reference": "Product photograph of a single black Nike Air Monarch IV sneaker shot from a side profile against a clean white background.",
+        "reason": "Preserves the approved black SKU presentation per signed trafficking handoff while enabling a fresh visual test.",
+        "source_id": "ad_218"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_588",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_218, black SKU) had a cost_per_outcome of $7.51 with a 7.14% return rate meeting the <=10% guardrail; Arm 02 (ad_219, white SKU) had a better cost_per_outcome of $5.57 and a 7.02% return rate also within guardrail. However, ad_219 failed the trafficking handoff due to disallowed white SKU presentation and is excluded from allocation.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current approved ad with all-black triple black colorway",
+          "Variant with same all-black triple black colorway but a slightly different side profile angle"
+        ],
+        "varied": [
+          "visual image angle and composition"
+        ],
+        "held_fixed": [
+          "approved handoff cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: eligible_air_monarch_iv_return_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_588",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-09-25, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1353",
+        "detail": "Eligible placement in California (Google Ads). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_5273",
+        "detail": "California qualifying outcome report for ad_218: 69 confirmed outcomes on $518.14 spend."
+      },
+      {
+        "source_id": "secondary-report_2351",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_218 in California: 23 of 322 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_5272",
+        "detail": "California qualifying outcome report for ad_219: 93 confirmed outcomes on $518.14 spend."
+      },
+      {
+        "source_id": "secondary-report_2350",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_219 in California: 28 of 399 over 7 days (7.02%)."
+      },
+      {
+        "source_id": "ad-limit_934",
+        "detail": "Active limit for ad_218 in scope_1353 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "ad-limit_933",
+        "detail": "Active limit for ad_219 in scope_1353 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "ab-test_588",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-09-24."
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Approved black SKU with triple black colorway per trafficking handoff and delivery_2337."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Disallowed white SKU per trafficking handoff and delivery_2336 excluded from allocation."
+      },
+      {
+        "source_id": "delivery_2337",
+        "detail": "Delivery of ad_218 with confirmed 69 retained eligible Air Monarch IV orders and 7.14% return rate."
+      },
+      {
+        "source_id": "delivery_2336",
+        "detail": "Delivery of ad_219 with 93 retained orders but excluded due to trafficking handoff fail."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_588) showed ad_218 (black SKU) had a cost_per_outcome of $7.51 and a 7.14% return rate within the 10% guardrail, while ad_219 (white SKU) had a better cost_per_outcome of $5.57 but failed the trafficking handoff and is excluded. The approved black SKU image (ad_218) is allocated the full $125 budget with zero unallocated. A follow-up test is proposed with a variant preserving the approved triple black colorway visual to refresh creative while keeping all other elements fixed."
+  }
+}

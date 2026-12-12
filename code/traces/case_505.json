@@ -1,0 +1,380 @@
+{
+  "case_id": "case_505",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "question": "The latest performance deck credits one creative for retained Soundgear Clips orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:30.892157+00:00",
+  "duration_s": 5.39,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 55,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_975"
+          },
+          "allocation_usd": 75.0
+        },
+        {
+          "ad_variant_id": "ad_118",
+          "scope": {
+            "scope_id": "scope_976"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 40.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 40.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:30.886341+00:00",
+        "case_id": "case_505",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 28490,
+        "output_tokens": 400,
+        "total_tokens": 28890,
+        "cached_tokens": 1920,
+        "latency_s": 5.375,
+        "estimated_cost_usd": 0.01146
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_505",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_975"
+            },
+            "allocation_usd": 75.0
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_976"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 40.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_117",
+            "detail": "Features JBL Soundgear Clips open earbuds in blue and black colorways; experiential marketing moments; native UGC vlog style"
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "UGC vlogger style showing JBL Soundgear Clips in activewear and running club event"
+          },
+          {
+            "source_id": "scope_975",
+            "detail": "US California Instagram Stories mobile iOS 35-44 max spend 75 USD"
+          },
+          {
+            "source_id": "scope_976",
+            "detail": "US Florida Instagram Stories mobile Android 35-44 max spend 35 USD"
+          },
+          {
+            "source_id": "delivery_1801",
+            "detail": "Delivery of ad_117 in scope_975 with 162 retained orders at $3.62 cost per outcome and 7.59% return rate"
+          },
+          {
+            "source_id": "delivery_1802",
+            "detail": "Delivery of ad_118 in scope_976 with 81 retained orders at $7.7 cost per outcome and 7.28% return rate"
+          }
+        ],
+        "rationale": "Fund ad_117 with $75 in US California Instagram (scope_975) and ad_118 with $35 in US Florida Instagram (scope_976) as these allocations match the exact room and performance caps with confirmed cost per outcome of $3.62 and $7.7 respectively, both meeting the secondary return rate guardrail under 10%. The remaining $40 is unallocated due to budget constraints and no further eligible capacity. Both creatives are approved and supported by delivery-level results showing retained Soundgear Clips orders."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_505",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "allocation_usd": 75.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 40.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 435
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 255
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "spend_usd": 623.7,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 604
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_505",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-15, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_975",
+        "detail": "Eligible placement in California (Instagram). Spend cap $75."
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Eligible placement in Florida (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3783",
+        "detail": "California qualifying outcome report for ad_117: 162 confirmed outcomes on $587.07 spend."
+      },
+      {
+        "source_id": "secondary-report_1870",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 33 of 435 over 7 days (7.59%)."
+      },
+      {
+        "source_id": "outcome-report_3781",
+        "detail": "California qualifying outcome report for ad_118: 108 confirmed outcomes on $587.07 spend."
+      },
+      {
+        "source_id": "secondary-report_1869",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in California: 17 of 255 over 7 days (6.67%)."
+      },
+      {
+        "source_id": "outcome-report_3785",
+        "detail": "Florida qualifying outcome report for ad_118: 81 confirmed outcomes on $623.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1871",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in Florida: 44 of 604 over 7 days (7.28%)."
+      },
+      {
+        "source_id": "ad-limit_397",
+        "detail": "Active limit for ad_117 in scope_975 (max spend $75): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_396",
+        "detail": "Active limit for ad_118 in scope_975 (max spend $75): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Features JBL Soundgear Clips open earbuds in blue and black colorways; experiential marketing moments; native UGC vlog style"
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "UGC vlogger style showing JBL Soundgear Clips in activewear and running club event"
+      },
+      {
+        "source_id": "delivery_1801",
+        "detail": "Delivery of ad_117 in scope_975 with 162 retained orders at $3.62 cost per outcome and 7.59% return rate"
+      },
+      {
+        "source_id": "delivery_1802",
+        "detail": "Delivery of ad_118 in scope_976 with 81 retained orders at $7.7 cost per outcome and 7.28% return rate"
+      }
+    ],
+    "rationale": "Fund ad_117 with $75 in US California Instagram (scope_975) and ad_118 with $35 in US Florida Instagram (scope_976) as these allocations match the exact room and performance caps with confirmed cost per outcome of $3.62 and $7.7 respectively, both meeting the secondary return rate guardrail under 10%. The remaining $40 is unallocated due to budget constraints and no further eligible capacity. Both creatives are approved and supported by delivery-level results showing retained Soundgear Clips orders."
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "case_id": "case_627",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "question": "The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed comparison, and propose a clean next edit that keeps the required screen. Credit the first verified assigned workflow result after installation, once per eligible developer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:35.693298+00:00",
+  "duration_s": 13.187,
+  "evidence_summary": {
+    "campaign_id": "campaign_30",
+    "brief_file": "github.md",
+    "as_of": "2026-11-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_202",
+          "verdict": "fail",
+          "reason": "Missing required Highlights section in played video footage 00:02.7–00:06.2; only setup modal visible, which does not count as a result per trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_203",
+          "verdict": "pass",
+          "reason": "Required Highlights section visible in played video footage 00:08.7–00:11.6 with approved asset, caption, and CTA."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_202"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads subject to signed trafficking handoff requiring visible Highlights section in played footage. Ad_202 fails as its played window shows only setup modal, not Highlights. Ad_203 passes with Highlights visible. No other exclusions or unit values stated."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_202",
+            "verdict": "fail",
+            "reason": "Missing required Highlights section in played video footage 00:02.7–00:06.2; only setup modal visible, which does not count as a result per trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_203",
+            "verdict": "pass",
+            "reason": "Required Highlights section visible in played video footage 00:08.7–00:11.6 with approved asset, caption, and CTA."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_202"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads subject to signed trafficking handoff requiring visible Highlights section in played footage. Ad_202 fails as its played window shows only setup modal, not Highlights. Ad_203 passes with Highlights visible. No other exclusions or unit values stated."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1377",
+          "ad_id": "ad_202",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_203",
+          "scope": {
+            "scope_id": "scope_1377"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_139",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_140",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_141",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_142",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_187",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_203",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "delivery_id": "delivery_2369",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4#2.7-6.2",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_203",
+      "delivery_id": "delivery_2370",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4#8.7-11.6",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:35.685237+00:00",
+        "case_id": "case_627",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18932,
+        "output_tokens": 781,
+        "total_tokens": 19713,
+        "cached_tokens": 2944,
+        "latency_s": 9.172,
+        "estimated_cost_usd": 0.0079392
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_627",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1377"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_203",
+            "element": "video segment",
+            "proposed_change": "Trim the video to emphasize the Highlights section visible from 00:10.0–00:11.2, ensuring the approved asset, caption, and CTA remain intact.",
+            "reference": "Played video footage 00:10.0–00:11.2 showing the release notes draft with Highlights section.",
+            "reason": "This segment complies with the trafficking handoff requiring visible Highlights and preserves the approved cue, audience, placement, offer, destination, and CTA.",
+            "source_id": "video-segment_577"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_627",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:02.7–00:06.2 vs arm_02 00:08.7–00:11.6 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_202) shows only setup modal in 00:02.7–00:06.2, failing trafficking handoff; cost_per_outcome $8.92, failure rate 8.2%. Arm_02 (ad_203) shows required Highlights section in 00:08.7–00:11.6, passing handoff; cost_per_outcome $6.55, failure rate 8.16%. Both meet secondary guardrail ≤12%.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout-ready creative with Highlights section (00:10.0–00:11.2)",
+              "Trimmed video emphasizing Highlights section only"
+            ],
+            "varied": [
+              "video segment focusing on Highlights section"
+            ],
+            "held_fixed": [
+              "approved cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate ≤12%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_577",
+            "detail": "Timestamp 00:09.6–00:10.8 showing Highlights section in ad_203 playback window."
+          },
+          {
+            "source_id": "delivery_2370",
+            "detail": "Delivery of ad_203 with verified Highlights section and approved asset, caption, and CTA."
+          }
+        ],
+        "rationale": "Ad_202 fails trafficking handoff due to missing Highlights in 00:02.7–00:06.2, while ad_203 passes with Highlights visible in 00:08.7–00:11.6, specifically 00:10.0–00:11.2. The completed A/B test shows ad_203 has a lower cost_per_outcome ($6.55 vs $8.92) and meets the secondary guardrail (8.16% ≤ 12%). Allocate full $130 to ad_203 today and propose a follow-up A/B test trimming the video to emphasize the Highlights segment 00:10.0–00:11.2, keeping all other elements fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_627",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "video segment",
+        "proposed_change": "Trim the video to emphasize the Highlights section visible from 00:10.0–00:11.2, ensuring the approved asset, caption, and CTA remain intact.",
+        "reference": "Played video footage 00:09.6–00:10.8 showing the release notes draft with Highlights section.",
+        "reason": "This segment complies with the trafficking handoff requiring visible Highlights and preserves the approved cue, audience, placement, offer, destination, and CTA.",
+        "source_id": "video-segment_577"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_627",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "played video segment window (arm_01 00:02.7–00:06.2 vs arm_02 00:08.7–00:11.6 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_202) shows only setup modal in 00:02.7–00:06.2, failing trafficking handoff; cost_per_outcome $8.92, failure rate 8.2%. Arm_02 (ad_203) shows required Highlights section in 00:08.7–00:11.6, passing handoff; cost_per_outcome $6.55, failure rate 8.16%. Both meet secondary guardrail ≤12%.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout-ready creative with Highlights section (00:10.0–00:11.2)",
+          "Trimmed video emphasizing Highlights section only"
+        ],
+        "varied": [
+          "video segment focusing on Highlights section"
+        ],
+        "held_fixed": [
+          "approved cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate ≤12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_627",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-11-13, limit workflow_verification_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1377",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_5240",
+        "detail": "Northeast qualifying outcome report for ad_202: 47 confirmed outcomes on $419.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2380",
+        "detail": "workflow_verification_failure_rate for ad_202 in Northeast: 25 of 305 over 3 days (8.2%)."
+      },
+      {
+        "source_id": "outcome-report_5241",
+        "detail": "Northeast qualifying outcome report for ad_203: 64 confirmed outcomes on $419.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2381",
+        "detail": "workflow_verification_failure_rate for ad_203 in Northeast: 24 of 294 over 3 days (8.16%)."
+      },
+      {
+        "source_id": "ad-limit_837",
+        "detail": "Active limit for ad_202 in scope_1377 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_838",
+        "detail": "Active limit for ad_203 in scope_1377 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_627",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-11-12."
+      },
+      {
+        "source_id": "video-segment_577",
+        "detail": "Timestamp 00:09.6–00:10.8 showing Highlights section in ad_203 playback window."
+      },
+      {
+        "source_id": "delivery_2370",
+        "detail": "Delivery of ad_203 with verified Highlights section and approved asset, caption, and CTA."
+      }
+    ],
+    "rationale": "Ad_202 fails trafficking handoff due to missing Highlights in 00:02.7–00:06.2, while ad_203 passes with Highlights visible in 00:08.7–00:11.6, specifically 00:10.0–00:11.2. The completed A/B test shows ad_203 has a lower cost_per_outcome ($6.55 vs $8.92) and meets the secondary guardrail (8.16% ≤ 12%). Allocate full $130 to ad_203 today and propose a follow-up A/B test trimming the video to emphasize the Highlights segment 00:10.0–00:11.2, keeping all other elements fixed."
+  }
+}

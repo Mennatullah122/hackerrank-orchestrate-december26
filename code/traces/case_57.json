@@ -1,0 +1,328 @@
+{
+  "case_id": "case_57",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_1967 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:01.572037+00:00",
+  "duration_s": 8.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-15",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "No active ad limits or trafficking handoffs; ad copy and visuals meet campaign language and offer requirements."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "No active ad limits or trafficking handoffs; video on-screen text and visuals meet campaign language and offer requirements."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [
+        "scope_1084",
+        "scope_1086"
+      ],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads comply with campaign language and visual requirements. Only scope_1085 is eligible; others are excluded due to eligibility=0."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "No active ad limits or trafficking handoffs; ad copy and visuals meet campaign language and offer requirements."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "No active ad limits or trafficking handoffs; video on-screen text and visuals meet campaign language and offer requirements."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [
+          "scope_1084",
+          "scope_1086"
+        ],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads comply with campaign language and visual requirements. Only scope_1085 is eligible; others are excluded due to eligibility=0."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_28",
+          "scope": {
+            "scope_id": "scope_1085"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:01.570472+00:00",
+        "case_id": "case_57",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13157,
+        "output_tokens": 296,
+        "total_tokens": 13453,
+        "cached_tokens": 1920,
+        "latency_s": 3.937,
+        "estimated_cost_usd": 0.0051604
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_57",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_28",
+            "scope": {
+              "scope_id": "scope_1085"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_1967",
+            "detail": "Client's past campaign report referenced for benchmark review"
+          },
+          {
+            "source_id": "delivery_1964",
+            "detail": "Delivery_1964 with confirmed cost_per_outcome $5.1 and transfer failure rate 6.67% meeting guardrail"
+          },
+          {
+            "source_id": "ad_28",
+            "detail": "Ad_28 image with 4 distinct hands holding colorful phones and clear $25/mo per line offer"
+          },
+          {
+            "source_id": "ad_29",
+            "detail": "Ad_29 video with multiple smartphones and $25/mo per line offer"
+          }
+        ],
+        "rationale": "The past campaign report delivery_1967 is unavailable for primary metrics and thus not a usable benchmark. Among eligible scopes, only scope_1085 is valid with ad_28 and ad_29 passing all rules; ad_28 has a confirmed cost_per_outcome of $5.1 and transfer failure rate 6.67% within the 10% limit. The entire $145 budget is allocated to ad_28 in scope_1085, matching tool recommendations, focusing spend on the stronger ad with clear visual and copy compliance."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_57",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 240
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_57",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-03-15, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1085",
+        "detail": "Eligible placement in Dallas–Fort Worth (Facebook). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_4128",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 84 confirmed outcomes on $428.28 spend."
+      },
+      {
+        "source_id": "secondary-report_2032",
+        "detail": "number_transfer_failure_rate for ad_28 in Dallas–Fort Worth: 12 of 180 over 3 days (6.67%)."
+      },
+      {
+        "source_id": "outcome-report_4130",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_29: 68 confirmed outcomes on $428.28 spend."
+      },
+      {
+        "source_id": "secondary-report_2033",
+        "detail": "number_transfer_failure_rate for ad_29 in Dallas–Fort Worth: 16 of 240 over 3 days (6.67%)."
+      },
+      {
+        "source_id": "delivery_1967",
+        "detail": "Client's past campaign report referenced for benchmark review"
+      },
+      {
+        "source_id": "delivery_1964",
+        "detail": "Delivery_1964 with confirmed cost_per_outcome $5.1 and transfer failure rate 6.67% meeting guardrail"
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Ad_28 image with 4 distinct hands holding colorful phones and clear $25/mo per line offer"
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Ad_29 video with multiple smartphones and $25/mo per line offer"
+      }
+    ],
+    "rationale": "The past campaign report delivery_1967 is unavailable for primary metrics and thus not a usable benchmark. Among eligible scopes, only scope_1085 is valid with ad_28 and ad_29 passing all rules; ad_28 has a confirmed cost_per_outcome of $5.1 and transfer failure rate 6.67% within the 10% limit. The entire $145 budget is allocated to ad_28 in scope_1085, matching tool recommendations, focusing spend on the stronger ad with clear visual and copy compliance."
+  }
+}

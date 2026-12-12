@@ -1,0 +1,341 @@
+{
+  "case_id": "case_584",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "question": "The latest performance deck credits one creative for retained Fold8 switcher orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:38.917935+00:00",
+  "duration_s": 4.172,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 46,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_42",
+          "scope": {
+            "scope_id": "scope_1033"
+          },
+          "allocation_usd": 80.0
+        },
+        {
+          "ad_variant_id": "ad_42",
+          "scope": {
+            "scope_id": "scope_1034"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 45.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 45.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_156",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_41",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_43",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_44",
+      "ad_source": "peer",
+      "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:38.911580+00:00",
+        "case_id": "case_584",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 22252,
+        "output_tokens": 211,
+        "total_tokens": 22463,
+        "cached_tokens": 1920,
+        "latency_s": 4.125,
+        "estimated_cost_usd": 0.0086624
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_584",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_1033"
+            },
+            "allocation_usd": 80.0
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_1034"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 45.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund the Quick Share creative (ad_42) with $80 in California Instagram (scope_1033) and $35 in Texas Instagram (scope_1034), as these allocations match the available room and have confirmed cost_per_outcome of $6.16 and $18.32 respectively, both meeting the secondary guardrail of return rate ≤10%. The remaining $45 remains unallocated due to budget constraints and scope caps. The planning deck credits this creative for retained Fold8 switcher orders, so no other versions are funded."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_584",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 45.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 688
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "spend_usd": 1007.38,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 483
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_584",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-25, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1033",
+        "detail": "Eligible placement in California (Instagram). Spend cap $80."
+      },
+      {
+        "source_id": "scope_1034",
+        "detail": "Eligible placement in Texas (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3957",
+        "detail": "California qualifying outcome report for ad_41: 88 confirmed outcomes on $948.09 spend."
+      },
+      {
+        "source_id": "secondary-report_1951",
+        "detail": "eligible_fold8_return_rate for ad_41 in California: 42 of 595 over 7 days (7.06%)."
+      },
+      {
+        "source_id": "outcome-report_3959",
+        "detail": "California qualifying outcome report for ad_42: 154 confirmed outcomes on $948.09 spend."
+      },
+      {
+        "source_id": "secondary-report_1952",
+        "detail": "eligible_fold8_return_rate for ad_42 in California: 43 of 688 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_3961",
+        "detail": "Texas qualifying outcome report for ad_42: 55 confirmed outcomes on $1007.38 spend."
+      },
+      {
+        "source_id": "secondary-report_1953",
+        "detail": "eligible_fold8_return_rate for ad_42 in Texas: 35 of 483 over 7 days (7.25%)."
+      },
+      {
+        "source_id": "ad-limit_456",
+        "detail": "Active limit for ad_41 in scope_1033 (max spend $80): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_457",
+        "detail": "Active limit for ad_42 in scope_1033 (max spend $80): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1883",
+        "detail": "ad_42 ran in scope_1033 on 2026-03-08: $948.09 spend, 66311 impressions, 3091 clicks."
+      },
+      {
+        "source_id": "delivery_1884",
+        "detail": "ad_42 ran in scope_1034 on 2026-03-08: $1007.38 spend, 71946 impressions, 2321 clicks."
+      }
+    ],
+    "rationale": "Fund the Quick Share creative (ad_42) with $80 in California Instagram (scope_1033) and $35 in Texas Instagram (scope_1034), as these allocations match the available room and have confirmed cost_per_outcome of $6.16 and $18.32 respectively, both meeting the secondary guardrail of return rate ≤10%. The remaining $45 remains unallocated due to budget constraints and scope caps. The planning deck credits this creative for retained Fold8 switcher orders, so no other versions are funded."
+  }
+}

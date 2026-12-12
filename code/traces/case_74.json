@@ -1,0 +1,291 @@
+{
+  "case_id": "case_74",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:17.517302+00:00",
+  "duration_s": 7.562,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-05",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 21,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_127",
+          "verdict": "pass",
+          "reason": "Ad copy and video feature the Creme Bars; no exclusion or language issues; no conflicting handoff notes."
+        },
+        {
+          "ad_variant_id": "ad_128",
+          "verdict": "pass",
+          "reason": "Ad copy and video feature the Creme Bars; approved spend limit noted but no exclusion; English copy matches campaign language."
+        }
+      ],
+      "min_confirmed_outcomes": 11,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Require at least 11 confirmed retained orders with featured Creme Bars before funding unproven options. No ads excluded by trafficking handoffs or language. Active spend cap on ad_128 but does not cause fail."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_127",
+            "verdict": "pass",
+            "reason": "Ad copy and video feature the Creme Bars; no exclusion or language issues; no conflicting handoff notes."
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "verdict": "pass",
+            "reason": "Ad copy and video feature the Creme Bars; approved spend limit noted but no exclusion; English copy matches campaign language."
+          }
+        ],
+        "min_confirmed_outcomes": 11,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Require at least 11 confirmed retained orders with featured Creme Bars before funding unproven options. No ads excluded by trafficking handoffs or language. Active spend cap on ad_128 but does not cause fail."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_352"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:17.516731+00:00",
+        "case_id": "case_74",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12937,
+        "output_tokens": 188,
+        "total_tokens": 13125,
+        "cached_tokens": 1920,
+        "latency_s": 3.734,
+        "estimated_cost_usd": 0.0048996
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_74",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_352"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The full $160 budget is allocated to ad_127 in scope_352 as per tool-assisted math, with zero unallocated budget. Both ads ad_127 and ad_128 pass all handoff and language rules, but ad_128 has an active spend cap of $80 which limits further allocation. The client’s requirement of at least 11 confirmed retained orders with featured Creme Bars is met by ad_127 with 22 confirmed outcomes and a 7.27% substitution rate below the 10% limit, ensuring compliance before funding unproven options."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_74",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_352"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_352"
+        },
+        "spend_usd": 77.56,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 55
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_352"
+        },
+        "spend_usd": 77.56,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_74",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-05, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_352",
+        "detail": "Eligible placement in Northeast (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_1708",
+        "detail": "Northeast qualifying outcome report for ad_127: 22 confirmed outcomes on $77.56 spend."
+      },
+      {
+        "source_id": "secondary-report_917",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 4 of 55 over 3 days (7.27%)."
+      },
+      {
+        "source_id": "outcome-report_1706",
+        "detail": "Northeast qualifying outcome report for ad_128: 13 confirmed outcomes on $77.56 spend."
+      },
+      {
+        "source_id": "secondary-report_918",
+        "detail": "featured_bar_substitution_rate for ad_128 in Northeast: 6 of 74 over 3 days (8.11%)."
+      },
+      {
+        "source_id": "ad-limit_74",
+        "detail": "Active limit for ad_128 in scope_352 (max spend $80): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_848",
+        "detail": "ad_127 ran in scope_352 on 2026-04-24: $77.56 spend, 4281 impressions, 144 clicks."
+      }
+    ],
+    "rationale": "The full $160 budget is allocated to ad_127 in scope_352 as per tool-assisted math, with zero unallocated budget. Both ads ad_127 and ad_128 pass all handoff and language rules, but ad_128 has an active spend cap of $80 which limits further allocation. The client’s requirement of at least 11 confirmed retained orders with featured Creme Bars is met by ad_127 with 22 confirmed outcomes and a 7.27% substitution rate below the 10% limit, ensuring compliance before funding unproven options."
+  }
+}

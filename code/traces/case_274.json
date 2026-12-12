@@ -1,0 +1,274 @@
+{
+  "case_id": "case_274",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:43.604325+00:00",
+  "duration_s": 2.984,
+  "evidence_summary": {
+    "campaign_id": "campaign_01",
+    "brief_file": "ikea.md",
+    "as_of": "2026-01-31",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 30,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_01",
+          "scope": {
+            "scope_id": "scope_1202"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_01",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_02",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_05",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_143",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_144",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_212",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_213",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:43.603519+00:00",
+        "case_id": "case_274",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10241,
+        "output_tokens": 187,
+        "total_tokens": 10428,
+        "cached_tokens": 1920,
+        "latency_s": 2.984,
+        "estimated_cost_usd": 0.0038196
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_274",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_1202"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2132",
+            "detail": "Reference delivery for past campaign report requested in question"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2132 lacks confirmed outcome data, so it is not a usable benchmark. The verified eligible kit request scope_1202 with ad_01 is recommended for full $120 spend, achieving a confirmed cost_per_outcome of $6.30 and a kit eligibility rejection rate of 9.09%, meeting the secondary guardrail of ≤12%. No budget remains unallocated, and no creative edits or tests are requested."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_274",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "spend_usd": 504.15,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1202"
+        },
+        "spend_usd": 504.15,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 325
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_274",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-01-31, limit kit_eligibility_rejection_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1202",
+        "detail": "Eligible placement in New York City (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_4472",
+        "detail": "New York City qualifying outcome report for ad_01: 80 confirmed outcomes on $504.15 spend."
+      },
+      {
+        "source_id": "secondary-report_2176",
+        "detail": "kit_eligibility_rejection_rate for ad_01 in New York City: 20 of 220 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_4474",
+        "detail": "New York City qualifying outcome report for ad_05: 60 confirmed outcomes on $504.15 spend."
+      },
+      {
+        "source_id": "secondary-report_2177",
+        "detail": "kit_eligibility_rejection_rate for ad_05 in New York City: 30 of 325 over 3 days (9.23%)."
+      },
+      {
+        "source_id": "delivery_2132",
+        "detail": "Reference delivery for past campaign report requested in question"
+      },
+      {
+        "source_id": "delivery_2129",
+        "detail": "ad_01 ran in scope_1202 on 2026-01-20: $504.15 spend, 37035 impressions, 645 clicks."
+      }
+    ],
+    "rationale": "The past campaign report delivery_2132 lacks confirmed outcome data, so it is not a usable benchmark. The verified eligible kit request scope_1202 with ad_01 is recommended for full $120 spend, achieving a confirmed cost_per_outcome of $6.30 and a kit eligibility rejection rate of 9.09%, meeting the secondary guardrail of ≤12%. No budget remains unallocated, and no creative edits or tests are requested."
+  }
+}

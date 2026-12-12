@@ -1,0 +1,357 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "question": "The account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:27.350970+00:00",
+  "duration_s": 8.657,
+  "evidence_summary": {
+    "campaign_id": "campaign_06",
+    "brief_file": "att.md",
+    "as_of": "2026-03-14",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_151",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals clearly promote four distinct phones and four lines as required; no active handoff restrictions."
+        },
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals clearly promote four distinct phones and four lines as required; no active handoff restrictions."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads clearly meet the requirement to promote four distinct phones and four lines with appropriate copy and visuals. No language or visual exclusions apply. No minimum confirmed outcomes or budget exclusivity rules stated in question or active limits."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_151",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals clearly promote four distinct phones and four lines as required; no active handoff restrictions."
+          },
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals clearly promote four distinct phones and four lines as required; no active handoff restrictions."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads clearly meet the requirement to promote four distinct phones and four lines with appropriate copy and visuals. No language or visual exclusions apply. No minimum confirmed outcomes or budget exclusivity rules stated in question or active limits."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_151",
+          "scope": {
+            "scope_id": "scope_148"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_151",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_152",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_28",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_31",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:27.347793+00:00",
+        "case_id": "case_317",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13757,
+        "output_tokens": 435,
+        "total_tokens": 14192,
+        "cached_tokens": 1920,
+        "latency_s": 5.141,
+        "estimated_cost_usd": 0.0056228
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_317",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_151",
+            "scope": {
+              "scope_id": "scope_148"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_317",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” vs Arm B adds opening line “Check all four devices before you start switching your household.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_151) outperformed Arm 01 (ad_28) with a cost_per_outcome of $4.40 vs $9.15 and both met the secondary guardrail with number_transfer_failure_rate 8.73% vs 8.57%. Both arms ran in Dallas–Fort Worth on Instagram feed on 2026-02-27 with confirmed outcomes and no handoff restrictions.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit adding the opening line “Check all four devices before you start switching your household.” in ad_151 is credited for improved cost_per_outcome ($4.40 vs $9.15) with both ads meeting the secondary guardrail (transfer failure rates under 10%). The recommended allocation is 100% of the $145 budget to ad_151 in scope_148 (Dallas–Fort Worth Instagram). This claim is supported by the confirmed A/B test ab-test_317 comparing ad_151 and ad_28 with no handoff restrictions."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_317",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 280
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” vs Arm B adds opening line “Check all four devices before you start switching your household.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_151) outperformed Arm 01 (ad_28) with a cost_per_outcome of $4.40 vs $9.15 and both met the secondary guardrail with number_transfer_failure_rate 8.73% vs 8.57%. Both arms ran in Dallas–Fort Worth on Instagram feed on 2026-02-27 with confirmed outcomes and no handoff restrictions.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_317",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-03-14, limit number_transfer_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible placement in Dallas–Fort Worth (Instagram). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_1168",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_151: 108 confirmed outcomes on $475.56 spend."
+      },
+      {
+        "source_id": "secondary-report_646",
+        "detail": "number_transfer_failure_rate for ad_151 in Dallas–Fort Worth: 44 of 504 over 3 days (8.73%)."
+      },
+      {
+        "source_id": "outcome-report_1166",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 52 confirmed outcomes on $475.56 spend."
+      },
+      {
+        "source_id": "secondary-report_645",
+        "detail": "number_transfer_failure_rate for ad_28 in Dallas–Fort Worth: 24 of 280 over 3 days (8.57%)."
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-09."
+      },
+      {
+        "source_id": "delivery_556",
+        "detail": "ad_151 ran in scope_148 on 2026-02-27: $475.56 spend, 31488 impressions, 1346 clicks."
+      }
+    ],
+    "rationale": "The single creative edit adding the opening line “Check all four devices before you start switching your household.” in ad_151 is credited for improved cost_per_outcome ($4.40 vs $9.15) with both ads meeting the secondary guardrail (transfer failure rates under 10%). The recommended allocation is 100% of the $145 budget to ad_151 in scope_148 (Dallas–Fort Worth Instagram). This claim is supported by the confirmed A/B test ab-test_317 comparing ad_151 and ad_28 with no handoff restrictions."
+  }
+}

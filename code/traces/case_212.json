@@ -1,0 +1,292 @@
+{
+  "case_id": "case_212",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "question": "The latest performance deck credits one creative for net contribution from retained Coastal Collection orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:31.625654+00:00",
+  "duration_s": 3.11,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_772"
+          },
+          "allocation_usd": 77.0
+        },
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_773"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 43.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 43.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:31.625654+00:00",
+        "case_id": "case_212",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8149,
+        "output_tokens": 190,
+        "total_tokens": 8339,
+        "cached_tokens": 1920,
+        "latency_s": 3.094,
+        "estimated_cost_usd": 0.0029876
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_212",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_772"
+            },
+            "allocation_usd": 77.0
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_773"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 43.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund ad_123 in US New York Facebook with $77 and ad_124 in US Massachusetts Facebook with $35, exactly matching available room and positive net value per dollar spend (4.99 and 1.47 respectively). Both meet the secondary guardrail of coastal_collection_return_rate under 8% (6.25% and 4.55%). The remaining $43 is unallocated due to scope caps and no further eligible candidates."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_212",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6158.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1056
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "spend_usd": 1233.76,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3386.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 756
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "spend_usd": 1310.87,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1923.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 726
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_212",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-18, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_772",
+        "detail": "Eligible placement in New York (Facebook). Spend cap $77."
+      },
+      {
+        "source_id": "scope_773",
+        "detail": "Eligible placement in Massachusetts (Facebook). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3149",
+        "detail": "New York qualifying outcome report for ad_123: 176 confirmed outcomes on $1233.76 spend."
+      },
+      {
+        "source_id": "secondary-report_1566",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 66 of 1056 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_3147",
+        "detail": "New York qualifying outcome report for ad_124: 110 confirmed outcomes on $1233.76 spend."
+      },
+      {
+        "source_id": "secondary-report_1565",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 42 of 756 over 7 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3151",
+        "detail": "Massachusetts qualifying outcome report for ad_124: 77 confirmed outcomes on $1310.87 spend."
+      },
+      {
+        "source_id": "secondary-report_1567",
+        "detail": "coastal_collection_return_rate for ad_124 in Massachusetts: 33 of 726 over 7 days (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_217",
+        "detail": "Active limit for ad_123 in scope_772 (max spend $77): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_216",
+        "detail": "Active limit for ad_124 in scope_772 (max spend $77): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1497",
+        "detail": "ad_123 ran in scope_772 on 2026-06-03: $1233.76 spend, 85315 impressions, 3800 clicks."
+      },
+      {
+        "source_id": "delivery_1498",
+        "detail": "ad_124 ran in scope_773 on 2026-06-03: $1310.87 spend, 96425 impressions, 2931 clicks."
+      }
+    ],
+    "rationale": "Fund ad_123 in US New York Facebook with $77 and ad_124 in US Massachusetts Facebook with $35, exactly matching available room and positive net value per dollar spend (4.99 and 1.47 respectively). Both meet the secondary guardrail of coastal_collection_return_rate under 8% (6.25% and 4.55%). The remaining $43 is unallocated due to scope caps and no further eligible candidates."
+  }
+}

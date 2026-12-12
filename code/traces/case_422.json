@@ -1,0 +1,308 @@
+{
+  "case_id": "case_422",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:15.490439+00:00",
+  "duration_s": 8.406,
+  "evidence_summary": {
+    "campaign_id": "campaign_01",
+    "brief_file": "ikea.md",
+    "as_of": "2026-01-27",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_01",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+        },
+        {
+          "ad_variant_id": "ad_05",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; active ad limit is a spend ceiling, not a creative exclusion."
+        }
+      ],
+      "min_confirmed_outcomes": 9,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No explicit trafficking handoff exclusions or mandatory visual/text requirements found for these ads. Both ads use English copy consistent with campaign language. Active ad limit on ad_05 is a spend cap, not a disqualifier. Minimum 9 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_01",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+          },
+          {
+            "ad_variant_id": "ad_05",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; active ad limit is a spend ceiling, not a creative exclusion."
+          }
+        ],
+        "min_confirmed_outcomes": 9,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No explicit trafficking handoff exclusions or mandatory visual/text requirements found for these ads. Both ads use English copy consistent with campaign language. Active ad limit on ad_05 is a spend cap, not a disqualifier. Minimum 9 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_01",
+          "scope": {
+            "scope_id": "scope_547"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_01",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_02",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_05",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_143",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_144",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_212",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_213",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:15.484579+00:00",
+        "case_id": "case_422",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9574,
+        "output_tokens": 307,
+        "total_tokens": 9881,
+        "cached_tokens": 1920,
+        "latency_s": 4.109,
+        "estimated_cost_usd": 0.0037448
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_422",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_01",
+            "scope": {
+              "scope_id": "scope_547"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_01",
+            "detail": "Image shows a woman holding a black electric power drill with crossed arms and a toddler playing with wooden blocks near a white dresser, emphasizing home child safety."
+          },
+          {
+            "source_id": "delivery_1146",
+            "detail": "Confirmed 20 eligible kit requests with cost_per_outcome $4.18 and kit_eligibility_rejection_rate 9.52% meeting the 12% limit."
+          },
+          {
+            "source_id": "ad-limit_111",
+            "detail": "Active spend cap of $60 on ad_05, not a creative exclusion."
+          }
+        ],
+        "rationale": "The entire $120 budget is allocated to ad_01 as per tool-assisted math, with zero unallocated budget. Both ad_01 and ad_05 pass all handoff and creative eligibility rules, but ad_05 has an active spend cap of $60 and fewer confirmed outcomes (11) than the required minimum of 9 for unproven options; ad_01 has 20 confirmed outcomes and a lower cost per outcome ($4.18) with a 9.52% rejection rate below the 12% limit, making it the verified eligible choice for full funding today."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_422",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 105
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_547"
+        },
+        "spend_usd": 83.53,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 81
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_422",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-01-27, limit kit_eligibility_rejection_rate <= 12%."
+      },
+      {
+        "source_id": "scope_547",
+        "detail": "Eligible placement in New York City (Facebook). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2393",
+        "detail": "New York City qualifying outcome report for ad_01: 20 confirmed outcomes on $83.53 spend."
+      },
+      {
+        "source_id": "secondary-report_1215",
+        "detail": "kit_eligibility_rejection_rate for ad_01 in New York City: 10 of 105 over 3 days (9.52%)."
+      },
+      {
+        "source_id": "outcome-report_2391",
+        "detail": "New York City qualifying outcome report for ad_05: 11 confirmed outcomes on $83.53 spend."
+      },
+      {
+        "source_id": "secondary-report_1216",
+        "detail": "kit_eligibility_rejection_rate for ad_05 in New York City: 8 of 81 over 3 days (9.88%)."
+      },
+      {
+        "source_id": "ad-limit_111",
+        "detail": "Active limit for ad_05 in scope_547 (max spend $60): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Image shows a woman holding a black electric power drill with crossed arms and a toddler playing with wooden blocks near a white dresser, emphasizing home child safety."
+      },
+      {
+        "source_id": "delivery_1146",
+        "detail": "Confirmed 20 eligible kit requests with cost_per_outcome $4.18 and kit_eligibility_rejection_rate 9.52% meeting the 12% limit."
+      }
+    ],
+    "rationale": "The entire $120 budget is allocated to ad_01 as per tool-assisted math, with zero unallocated budget. Both ad_01 and ad_05 pass all handoff and creative eligibility rules, but ad_05 has an active spend cap of $60 and fewer confirmed outcomes (11) than the required minimum of 9 for unproven options; ad_01 has 20 confirmed outcomes and a lower cost per outcome ($4.18) with a 9.52% rejection rate below the 12% limit, making it the verified eligible choice for full funding today."
+  }
+}

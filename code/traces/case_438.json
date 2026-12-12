@@ -1,0 +1,286 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:25.966072+00:00",
+  "duration_s": 5.157,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-10",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_163",
+          "scope": {
+            "scope_id": "scope_179"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:25.959386+00:00",
+        "case_id": "case_438",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8588,
+        "output_tokens": 420,
+        "total_tokens": 9008,
+        "cached_tokens": 1920,
+        "latency_s": 5.125,
+        "estimated_cost_usd": 0.0035312
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_438",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_163",
+            "scope": {
+              "scope_id": "scope_179"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_438",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: added opening line 'Open the preview and check both publishing destinations.' vs none",
+              "CTA label: 'Schedule a test post' vs 'Learn More'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_163) outperformed Arm 01 (ad_58) with a confirmed cost_per_outcome of $3.83 vs $8.30 and a two_channel_publication_failure_rate of 10.81% vs 11.24%, both meeting the secondary guardrail of <=12%. The improvement is attributed to the added opening line and changed CTA from 'Schedule a test post' to 'Learn More'.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit adding the opening line 'Open the preview and check both publishing destinations.' and changing the CTA to 'Learn More' in ad_163 led to a confirmed cost_per_outcome improvement from $8.30 to $3.83 and maintained the two_channel_publication_failure_rate below 12%. This improvement was verified in two-channel cross-posts in US Eastern (scope_179) and justifies allocating the full $135 budget to ad_163 for repeatability. No creative recommendations or new tests are proposed as the question focuses on claims and repeat allocation."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_438",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: added opening line 'Open the preview and check both publishing destinations.' vs none",
+          "CTA label: 'Schedule a test post' vs 'Learn More'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_163) outperformed Arm 01 (ad_58) with a confirmed cost_per_outcome of $3.83 vs $8.30 and a two_channel_publication_failure_rate of 10.81% vs 11.24%, both meeting the secondary guardrail of <=12%. The improvement is attributed to the added opening line and changed CTA from 'Schedule a test post' to 'Learn More'.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_438",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-10, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_179",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_1262",
+        "detail": "US Eastern qualifying outcome report for ad_163: 156 confirmed outcomes on $597.9 spend."
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "two_channel_publication_failure_rate for ad_163 in US Eastern: 72 of 666 over 3 days (10.81%)."
+      },
+      {
+        "source_id": "outcome-report_1260",
+        "detail": "US Eastern qualifying outcome report for ad_58: 72 confirmed outcomes on $597.9 spend."
+      },
+      {
+        "source_id": "secondary-report_694",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 60 of 534 over 3 days (11.24%)."
+      },
+      {
+        "source_id": "ab-test_438",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2025-10-08."
+      },
+      {
+        "source_id": "delivery_603",
+        "detail": "ad_163 ran in scope_179 on 2025-09-29: $597.9 spend, 46173 impressions, 1552 clicks."
+      }
+    ],
+    "rationale": "The single creative edit adding the opening line 'Open the preview and check both publishing destinations.' and changing the CTA to 'Learn More' in ad_163 led to a confirmed cost_per_outcome improvement from $8.30 to $3.83 and maintained the two_channel_publication_failure_rate below 12%. This improvement was verified in two-channel cross-posts in US Eastern (scope_179) and justifies allocating the full $135 budget to ad_163 for repeatability. No creative recommendations or new tests are proposed as the question focuses on claims and repeat allocation."
+  }
+}

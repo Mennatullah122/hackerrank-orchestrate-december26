@@ -1,0 +1,429 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for unique confirmed AI factory guide downloads. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:05.810500+00:00",
+  "duration_s": 12.812,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-19",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_338",
+          "ad_id": "ad_46",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_338"
+          },
+          "allocation_usd": 60.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 60.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 60.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:58.534379+00:00",
+        "case_id": "case_55",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8965,
+        "output_tokens": 432,
+        "total_tokens": 9397,
+        "cached_tokens": 1920,
+        "latency_s": 5.531,
+        "estimated_cost_usd": 0.0037012
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_55",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_338"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_46",
+            "element": "copy",
+            "proposed_change": "Revise the copy to better highlight benefits and include a clearer call to action to improve engagement and downloads.",
+            "reference": "\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\"",
+            "reason": "Current cohort for ad_46 has zero confirmed downloads, indicating poor performance and need for creative revision.",
+            "source_id": "ad_46"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_46",
+            "detail": "Zero confirmed qualifying outcomes and confirmed secondary metric 5.52% failed guide delivery rate below 8% guardrail."
+          },
+          {
+            "source_id": "ad_47",
+            "detail": "Confirmed 60 unique downloads at $5.28 cost per outcome with 5.31% failed guide delivery rate below 8% guardrail."
+          },
+          {
+            "source_id": "delivery_828",
+            "detail": "Delivery data for ad_46 showing zero confirmed downloads and secondary metric status."
+          },
+          {
+            "source_id": "delivery_829",
+            "detail": "Delivery data for ad_47 showing 60 confirmed downloads and cost per outcome $5.28."
+          },
+          {
+            "source_id": "ad-limit_72",
+            "detail": "Active ad limit of $60 USD for ad_47."
+          }
+        ],
+        "rationale": "Ad_46 has zero confirmed unique downloads and fails the zero-rollout guardrail, so it is filtered out and receives no allocation; ad_47 is allocated $60 USD with confirmed 60 downloads at $5.28 cost per outcome and passes the secondary guardrail at 5.31%. The remaining $60 USD is unallocated due to ad_46's zero confirmed outcomes. A creative revision is recommended for ad_46's copy to improve performance before any follow-up test, as no test pricing or deadline is provided."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:05.806745+00:00",
+        "case_id": "case_55",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9536,
+        "output_tokens": 590,
+        "total_tokens": 10126,
+        "cached_tokens": 8832,
+        "latency_s": 7.281,
+        "estimated_cost_usd": 0.0021088
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_55",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_338"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_46",
+            "element": "copy",
+            "proposed_change": "Revise the copy to better highlight benefits and include a clearer call to action to improve engagement and downloads.",
+            "reference": "\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\"",
+            "reason": "Current cohort for ad_46 has zero confirmed downloads, indicating poor performance and need for creative revision.",
+            "source_id": "ad_46"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "current ad_46 copy",
+              "revised ad_46 copy"
+            ],
+            "varied": [
+              "copy text from \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" to a clearer, benefit-focused call to action"
+            ],
+            "held_fixed": [
+              "visual elements of ad_46 including NVIDIA branding and data center imagery"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: failed_guide_delivery_rate <= 8.0%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_46",
+            "detail": "Zero confirmed qualifying outcomes and confirmed secondary metric 5.52% failed guide delivery rate below 8% guardrail."
+          },
+          {
+            "source_id": "ad_47",
+            "detail": "Confirmed 60 unique downloads at $5.28 cost per outcome with 5.31% failed guide delivery rate below 8% guardrail."
+          },
+          {
+            "source_id": "delivery_828",
+            "detail": "Delivery data for ad_46 showing zero confirmed downloads and secondary metric status."
+          },
+          {
+            "source_id": "delivery_829",
+            "detail": "Delivery data for ad_47 showing 60 confirmed downloads and cost per outcome $5.28."
+          },
+          {
+            "source_id": "ad-limit_72",
+            "detail": "Active ad limit of $60 USD for ad_47."
+          }
+        ],
+        "rationale": "Ad_46 has zero confirmed unique downloads and fails the zero-rollout guardrail, so it is filtered out and receives no allocation; ad_47 is allocated $60 with confirmed 60 downloads at $5.28 cost per outcome and passes the secondary guardrail at 5.31%. The remaining $60 is unallocated due to ad_46's zero confirmed outcomes. A follow-up creative copy test for ad_46 is proposed, revising the existing copy while preserving visual branding, with no test pricing or deadline provided."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_55",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 266.9,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 725
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 316.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 565
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "copy",
+        "proposed_change": "Revise the copy to better highlight benefits and include a clearer call to action to improve engagement and downloads.",
+        "reference": "\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\"",
+        "reason": "Current cohort for ad_46 has zero confirmed downloads, indicating poor performance and need for creative revision.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current ad_46 copy",
+          "revised ad_46 copy"
+        ],
+        "varied": [
+          "copy text from \"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\" to a clearer, benefit-focused call to action"
+        ],
+        "held_fixed": [
+          "visual elements of ad_46 including NVIDIA branding and data center imagery"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: failed_guide_delivery_rate <= 8.0%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_55",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-19, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_1661",
+        "detail": "Northeast qualifying outcome report for ad_46: 0 confirmed outcomes on $266.9 spend."
+      },
+      {
+        "source_id": "secondary-report_897",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 40 of 725 over 3 days (5.52%)."
+      },
+      {
+        "source_id": "outcome-report_1659",
+        "detail": "Northeast qualifying outcome report for ad_47: 60 confirmed outcomes on $316.95 spend."
+      },
+      {
+        "source_id": "secondary-report_898",
+        "detail": "failed_guide_delivery_rate for ad_47 in Northeast: 30 of 565 over 3 days (5.31%)."
+      },
+      {
+        "source_id": "ad-limit_72",
+        "detail": "Active limit for ad_47 in scope_338 (max spend $60): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Zero confirmed qualifying outcomes and confirmed secondary metric 5.52% failed guide delivery rate below 8% guardrail."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Confirmed 60 unique downloads at $5.28 cost per outcome with 5.31% failed guide delivery rate below 8% guardrail."
+      },
+      {
+        "source_id": "delivery_828",
+        "detail": "Delivery data for ad_46 showing zero confirmed downloads and secondary metric status."
+      },
+      {
+        "source_id": "delivery_829",
+        "detail": "Delivery data for ad_47 showing 60 confirmed downloads and cost per outcome $5.28."
+      }
+    ],
+    "rationale": "Ad_46 has zero confirmed unique downloads and fails the zero-rollout guardrail, so it is filtered out and receives no allocation; ad_47 is allocated $60 with confirmed 60 downloads at $5.28 cost per outcome and passes the secondary guardrail at 5.31%. The remaining $60 is unallocated due to ad_46's zero confirmed outcomes. A follow-up creative copy test for ad_46 is proposed, revising the existing copy while preserving visual branding, with no test pricing or deadline provided."
+  }
+}

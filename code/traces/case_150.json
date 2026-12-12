@@ -1,0 +1,323 @@
+{
+  "case_id": "case_150",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "question": "The latest performance deck credits one creative for net contribution from retained eligible playsets. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:29.954256+00:00",
+  "duration_s": 3.234,
+  "evidence_summary": {
+    "campaign_id": "campaign_11",
+    "brief_file": "barnes-and-noble.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_50",
+          "scope": {
+            "scope_id": "scope_723"
+          },
+          "allocation_usd": 62.0
+        },
+        {
+          "ad_variant_id": "ad_51",
+          "scope": {
+            "scope_id": "scope_724"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 28.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 28.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_159",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_50",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_51",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_52",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_53",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:29.952244+00:00",
+        "case_id": "case_150",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15599,
+        "output_tokens": 194,
+        "total_tokens": 15793,
+        "cached_tokens": 1920,
+        "latency_s": 3.219,
+        "estimated_cost_usd": 0.005974
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_150",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_723"
+            },
+            "allocation_usd": 62.0
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_724"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 28.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund ad_50 in US Northeast Instagram with $62 and ad_51 in US Midwest Instagram with $35, per tool-assisted math allocations totaling $97 and leaving $28 unallocated. Both ads meet the secondary guardrail of late gift delivery rate under 8% (5.88% and 5.43% respectively) and have confirmed positive net value contributions. No A/B tests or creative edits are requested or feasible within the current budget and timeline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_150",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4194.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 544
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2946.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "spend_usd": 626.0,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2286.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_150",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-17, limit late_gift_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_723",
+        "detail": "Eligible placement in Northeast (Instagram). Spend cap $62."
+      },
+      {
+        "source_id": "scope_724",
+        "detail": "Eligible placement in Midwest (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_2977",
+        "detail": "Northeast qualifying outcome report for ad_50: 184 confirmed outcomes on $589.2 spend."
+      },
+      {
+        "source_id": "secondary-report_1483",
+        "detail": "late_gift_delivery_rate for ad_50 in Northeast: 32 of 544 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_2979",
+        "detail": "Northeast qualifying outcome report for ad_51: 136 confirmed outcomes on $589.2 spend."
+      },
+      {
+        "source_id": "secondary-report_1484",
+        "detail": "late_gift_delivery_rate for ad_51 in Northeast: 36 of 660 over 3 days (5.45%)."
+      },
+      {
+        "source_id": "outcome-report_2981",
+        "detail": "Midwest qualifying outcome report for ad_51: 112 confirmed outcomes on $626 spend."
+      },
+      {
+        "source_id": "secondary-report_1485",
+        "detail": "late_gift_delivery_rate for ad_51 in Midwest: 49 of 903 over 3 days (5.43%)."
+      },
+      {
+        "source_id": "ad-limit_184",
+        "detail": "Active limit for ad_50 in scope_723 (max spend $62): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_185",
+        "detail": "Active limit for ad_51 in scope_723 (max spend $62): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1414",
+        "detail": "ad_50 ran in scope_723 on 2026-11-27: $589.2 spend, 54396 impressions, 1596 clicks."
+      },
+      {
+        "source_id": "delivery_1416",
+        "detail": "ad_51 ran in scope_724 on 2026-11-27: $626 spend, 36088 impressions, 2514 clicks."
+      }
+    ],
+    "rationale": "Fund ad_50 in US Northeast Instagram with $62 and ad_51 in US Midwest Instagram with $35, per tool-assisted math allocations totaling $97 and leaving $28 unallocated. Both ads meet the secondary guardrail of late gift delivery rate under 8% (5.88% and 5.43% respectively) and have confirmed positive net value contributions. No A/B tests or creative edits are requested or feasible within the current budget and timeline."
+  }
+}

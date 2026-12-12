@@ -1,0 +1,416 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:44.348559+00:00",
+  "duration_s": 7.016,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-05",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1383",
+          "ad_id": "ad_129",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_1383"
+          },
+          "allocation_usd": 95.0
+        },
+        {
+          "ad_variant_id": "ad_128",
+          "scope": {
+            "scope_id": "scope_1384"
+          },
+          "allocation_usd": 65.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:44.345533+00:00",
+        "case_id": "case_100",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14777,
+        "output_tokens": 512,
+        "total_tokens": 15289,
+        "cached_tokens": 1920,
+        "latency_s": 7.0,
+        "estimated_cost_usd": 0.006154
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_100",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_1383"
+            },
+            "allocation_usd": 95.0
+          },
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_1384"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_127",
+            "element": "video",
+            "proposed_change": "Test an isolated first-flavor shot focusing on the blonde woman with glasses eating the Hershey's bar in the subway car (00:00–00:02) to see if it improves qualified retained orders.",
+            "reference": "Video segment showing a blonde woman with glasses in a yellow top holding and biting into a Hershey's bar inside a moving subway car.",
+            "reason": "The client question asks if an isolated first-flavor shot could improve qualified orders; this segment is the earliest clear flavor-focused moment to isolate.",
+            "source_id": "ad_127"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current 15-second video ad with multiple people dancing and holding bars",
+              "New variant with isolated first-flavor shot focusing on the blonde woman eating the bar at 00:00–00:02"
+            ],
+            "varied": [
+              "Video creative first-flavor shot isolation at 00:00–00:02"
+            ],
+            "held_fixed": [
+              "All other creative elements and handoff cues preserved"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: featured_bar_substitution_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_127",
+            "detail": "Video segment 00:00–00:02 showing the blonde woman with glasses eating the Hershey's bar."
+          }
+        ],
+        "rationale": "Allocate $95 to ad_127 in US Northeast and $65 to ad_128 in US Midwest per active ad limits and guardrails, fully utilizing the $160 budget. The proposed creative test isolates the first-flavor shot at 00:00–00:02 in ad_127 to address the client's question about improving qualified orders, preserving all other handoff cues. No current A/B tests exist; the proposed test awaits approval and does not affect today's spend."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_100",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 815
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 78,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 840
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_127",
+        "element": "video",
+        "proposed_change": "Test an isolated first-flavor shot focusing on the blonde woman with glasses eating the Hershey's bar in the subway car (00:00–00:02) to see if it improves qualified retained orders.",
+        "reference": "Video segment showing a blonde woman with glasses in a yellow top holding and biting into a Hershey's bar inside a moving subway car.",
+        "reason": "The client question asks if an isolated first-flavor shot could improve qualified orders; this segment is the earliest clear flavor-focused moment to isolate.",
+        "source_id": "ad_127"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current 15-second video ad with multiple people dancing and holding bars",
+          "New variant with isolated first-flavor shot focusing on the blonde woman eating the bar at 00:00–00:02"
+        ],
+        "varied": [
+          "Video creative first-flavor shot isolation at 00:00–00:02"
+        ],
+        "held_fixed": [
+          "All other creative elements and handoff cues preserved"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: featured_bar_substitution_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_100",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-05, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1383",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "scope_1384",
+        "detail": "Eligible placement in Midwest (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_4992",
+        "detail": "Northeast qualifying outcome report for ad_127: 140 confirmed outcomes on $661.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2389",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 65 of 815 over 3 days (7.98%)."
+      },
+      {
+        "source_id": "outcome-report_4996",
+        "detail": "Northeast qualifying outcome report for ad_129: 196 confirmed outcomes on $661.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2391",
+        "detail": "featured_bar_substitution_rate for ad_129 in Northeast: 78 of 507 over 3 days (15.38%)."
+      },
+      {
+        "source_id": "outcome-report_4994",
+        "detail": "Midwest qualifying outcome report for ad_128: 91 confirmed outcomes on $661.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2390",
+        "detail": "featured_bar_substitution_rate for ad_128 in Midwest: 64 of 840 over 3 days (7.62%)."
+      },
+      {
+        "source_id": "ad-limit_494",
+        "detail": "Active limit for ad_127 in scope_1383 (max spend $95): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_495",
+        "detail": "Active limit for ad_128 in scope_1384 (max spend $90): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Video segment 00:00–00:02 showing the blonde woman with glasses eating the Hershey's bar."
+      },
+      {
+        "source_id": "delivery_2378",
+        "detail": "ad_127 ran in scope_1383 on 2026-04-24: $661.71 spend, 38057 impressions, 2068 clicks."
+      },
+      {
+        "source_id": "delivery_2379",
+        "detail": "ad_128 ran in scope_1384 on 2026-04-24: $661.71 spend, 52254 impressions, 2422 clicks."
+      }
+    ],
+    "rationale": "Allocate $95 to ad_127 in US Northeast and $65 to ad_128 in US Midwest per active ad limits and guardrails, fully utilizing the $160 budget. The proposed creative test isolates the first-flavor shot at 00:00–00:02 in ad_127 to address the client's question about improving qualified orders, preserving all other handoff cues. No current A/B tests exist; the proposed test awaits approval and does not affect today's spend."
+  }
+}

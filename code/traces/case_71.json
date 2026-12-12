@@ -1,0 +1,464 @@
+{
+  "case_id": "case_71",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "question": "JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we buy, what did the completed trial establish, and how would you test a single creative edit next? Count an eligible Soundgear Clips order once it is paid, fulfilled, and kept through the return window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:21.082107+00:00",
+  "duration_s": 14.813,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-16",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 69,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_200",
+          "verdict": "pass",
+          "reason": "Contains forward-facing outdoor running footage with training caption 'Signed up for a 5K with my runner sister... accidentally joined training camp' as required by trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_201",
+          "verdict": "fail",
+          "reason": "Lacks forward-facing outdoor running footage and training caption; only side profile and no on-screen training caption visible in played window."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_201"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads are subject to a signed trafficking handoff requiring forward-facing outdoor running footage with a training caption. Ad_200 meets this with visible caption and footage in its played window; ad_201 fails due to lack of required caption and footage in its played window, thus excluded."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_200",
+            "verdict": "pass",
+            "reason": "Contains forward-facing outdoor running footage with training caption 'Signed up for a 5K with my runner sister... accidentally joined training camp' as required by trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_201",
+            "verdict": "fail",
+            "reason": "Lacks forward-facing outdoor running footage and training caption; only side profile and no on-screen training caption visible in played window."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_201"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads are subject to a signed trafficking handoff requiring forward-facing outdoor running footage with a training caption. Ad_200 meets this with visible caption and footage in its played window; ad_201 fails due to lack of required caption and footage in its played window, thus excluded."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1094",
+          "ad_id": "ad_201",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_200",
+          "scope": {
+            "scope_id": "scope_1094"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "delivery_id": "delivery_1978",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4#0.4-4.4",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_201",
+      "delivery_id": "delivery_1979",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4#31.7-35.8",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:21.079274+00:00",
+        "case_id": "case_71",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 28722,
+        "output_tokens": 842,
+        "total_tokens": 29564,
+        "cached_tokens": 1920,
+        "latency_s": 11.313,
+        "estimated_cost_usd": 0.01226
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_71",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_200",
+            "scope": {
+              "scope_id": "scope_1094"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_200",
+            "element": "video segment",
+            "proposed_change": "Test a single creative edit changing the video segment from 00:00.4–00:04.4 to a new cut with the same approved cue, audience, placement, offer, destination, and CTA fixed.",
+            "reference": "Played video segment window 00:00.4–00:04.4 showing a woman in running gear with on-screen text 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+            "reason": "The completed trial established ad_200 passes trafficking handoff with required forward-facing outdoor running footage and training caption; ad_201 fails and is excluded. Testing a single video segment edit on the rollout-ready ad_200 is the next logical step to improve performance.",
+            "source_id": "video-segment_555"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_71",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:00.4–00:04.4 vs arm_02 00:31.7–00:35.8 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_200) spent $685.71 with 51 retained eligible Soundgear Clips orders at a cost_per_outcome of $13.45 and a return rate of 6.67%, meeting the secondary guardrail. Arm_02 (ad_201) spent $685.71 with 69 orders at a cost_per_outcome of $9.94 and a return rate of 6.35%, also meeting the guardrail. However, ad_201 fails trafficking handoff due to lack of required footage and caption and is excluded from rollout.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout-ready ad_200 video segment 00:00.4–00:04.4",
+              "Proposed single creative edit video segment with same approved cue and elements"
+            ],
+            "varied": [
+              "video segment cut"
+            ],
+            "held_fixed": [
+              "approved cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm with lower cost_per_outcome and return rate <= 10% to meet primary objective and secondary guardrail.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_555",
+            "detail": "Exact timestamp range 00:00.4–00:01.7 of ad_200's played video segment showing required forward-facing outdoor running footage and training caption."
+          }
+        ],
+        "rationale": "Only ad_200 is eligible for purchase today as it passes the trafficking handoff with forward-facing outdoor running footage and the training caption visible in the played window 00:00.4–00:04.4; ad_201 is excluded for lacking these. The completed trial (ab-test_71) shows ad_201 has a better cost_per_outcome ($9.94) but fails handoff, so only ad_200 ($13.45 cost_per_outcome, 6.67% return rate) can go live. A proposed follow-up A/B test is to try a single creative edit changing the video segment cut on ad_200 while keeping the approved cue, audience, placement, offer, destination, and CTA fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_71",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_200",
+        "element": "video segment",
+        "proposed_change": "Test a single creative edit changing the video segment from 00:00.4–00:04.4 to a new cut with the same approved cue, audience, placement, offer, destination, and CTA fixed.",
+        "reference": "Played video segment window 00:00.4–00:01.7 showing a woman in running gear with on-screen text 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+        "reason": "The completed trial established ad_200 passes trafficking handoff with required forward-facing outdoor running footage and training caption; ad_201 fails and is excluded. Testing a single video segment edit on the rollout-ready ad_200 is the next logical step to improve performance.",
+        "source_id": "video-segment_555"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_71",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "played video segment window (arm_01 00:00.4–00:04.4 vs arm_02 00:31.7–00:35.8 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_200) spent $685.71 with 51 retained eligible Soundgear Clips orders at a cost_per_outcome of $13.45 and a return rate of 6.67%, meeting the secondary guardrail. Arm_02 (ad_201) spent $685.71 with 69 orders at a cost_per_outcome of $9.94 and a return rate of 6.35%, also meeting the guardrail. However, ad_201 fails trafficking handoff due to lack of required footage and caption and is excluded from rollout.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout-ready ad_200 video segment 00:00.4–00:04.4",
+          "Proposed single creative edit video segment with same approved cue and elements"
+        ],
+        "varied": [
+          "video segment cut"
+        ],
+        "held_fixed": [
+          "approved cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the arm with lower cost_per_outcome and return rate <= 10% to meet primary objective and secondary guardrail.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_71",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-16, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1094",
+        "detail": "Eligible placement in California (Instagram). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_5234",
+        "detail": "California qualifying outcome report for ad_200: 51 confirmed outcomes on $685.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2044",
+        "detail": "eligible_soundgear_clips_return_rate for ad_200 in California: 20 of 300 over 7 days (6.67%)."
+      },
+      {
+        "source_id": "outcome-report_5235",
+        "detail": "California qualifying outcome report for ad_201: 69 confirmed outcomes on $685.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2045",
+        "detail": "eligible_soundgear_clips_return_rate for ad_201 in California: 20 of 315 over 7 days (6.35%)."
+      },
+      {
+        "source_id": "ad-limit_819",
+        "detail": "Active limit for ad_200 in scope_1094 (max spend $150): Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_820",
+        "detail": "Active limit for ad_201 in scope_1094 (max spend $150): Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_71",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-15."
+      },
+      {
+        "source_id": "video-segment_555",
+        "detail": "Exact timestamp range 00:00.4–00:01.7 of ad_200's played video segment showing required forward-facing outdoor running footage and training caption."
+      },
+      {
+        "source_id": "delivery_1978",
+        "detail": "ad_200 ran in scope_1094 on 2026-06-23: $685.71 spend, 58936 impressions, 1659 clicks."
+      }
+    ],
+    "rationale": "Only ad_200 is eligible for purchase today as it passes the trafficking handoff with forward-facing outdoor running footage and the training caption visible in the played window 00:00.4–00:04.4; ad_201 is excluded for lacking these. The completed trial (ab-test_71) shows ad_201 has a better cost_per_outcome ($9.94) but fails handoff, so only ad_200 ($13.45 cost_per_outcome, 6.67% return rate) can go live. A proposed follow-up A/B test is to try a single creative edit changing the video segment cut on ad_200 while keeping the approved cue, audience, placement, offer, destination, and CTA fixed."
+  }
+}

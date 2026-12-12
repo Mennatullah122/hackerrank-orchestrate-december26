@@ -1,0 +1,306 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:56.258855+00:00",
+  "duration_s": 4.672,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-06",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_824",
+          "ad_id": "ad_127",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_128",
+          "scope": {
+            "scope_id": "scope_825"
+          },
+          "allocation_usd": 80.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 80.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 80.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:56.255245+00:00",
+        "case_id": "case_290",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13355,
+        "output_tokens": 311,
+        "total_tokens": 13666,
+        "cached_tokens": 1920,
+        "latency_s": 4.672,
+        "estimated_cost_usd": 0.0052636
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_290",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_128",
+            "scope": {
+              "scope_id": "scope_825"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_253",
+            "detail": "Active ad limit of $0 and zero remaining capacity blocks spend for ad_127 in scope_824."
+          },
+          {
+            "source_id": "ad-limit_255",
+            "detail": "Active ad limit of $80 approved for ad_128 in scope_825."
+          },
+          {
+            "source_id": "ad_128",
+            "detail": "Ad copy: 'Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.'"
+          },
+          {
+            "source_id": "delivery_1583",
+            "detail": "Delivery for ad_128 in scope_825 with confirmed cost_per_outcome $7.21 and substitution rate 7.59%."
+          }
+        ],
+        "rationale": "Only ad_128 in scope_825 is eligible for additional spend up to $80 due to an active ad limit; ad_127 in scope_824 is zero-capped with $0 remaining capacity and thus excluded. The recommended allocation is $80 to ad_128 with $80 unallocated from the $160 budget, meeting the primary objective cost_per_outcome of $7.21 and secondary guardrail substitution rate of 7.59% under 10% limit."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_290",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_824"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 423
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1160
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_290",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-06, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_824",
+        "detail": "Eligible placement in Northeast (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "scope_825",
+        "detail": "Eligible placement in Midwest (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_3329",
+        "detail": "Northeast qualifying outcome report for ad_127: 216 confirmed outcomes on $1167.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1651",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 27 of 423 over 3 days (6.38%)."
+      },
+      {
+        "source_id": "outcome-report_3331",
+        "detail": "Midwest qualifying outcome report for ad_128: 162 confirmed outcomes on $1167.48 spend."
+      },
+      {
+        "source_id": "secondary-report_1652",
+        "detail": "featured_bar_substitution_rate for ad_128 in Midwest: 88 of 1160 over 3 days (7.59%)."
+      },
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Active limit for ad_127 in scope_824 (max spend $0, remaining capacity 0 units): Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Active limit for ad_128 in scope_825 (max spend $80): Approved local backup capacity."
+      },
+      {
+        "source_id": "ad_128",
+        "detail": "Ad copy: 'Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.'"
+      },
+      {
+        "source_id": "delivery_1583",
+        "detail": "Delivery for ad_128 in scope_825 with confirmed cost_per_outcome $7.21 and substitution rate 7.59%."
+      }
+    ],
+    "rationale": "Only ad_128 in scope_825 is eligible for additional spend up to $80 due to an active ad limit; ad_127 in scope_824 is zero-capped with $0 remaining capacity and thus excluded. The recommended allocation is $80 to ad_128 with $80 unallocated from the $160 budget, meeting the primary objective cost_per_outcome of $7.21 and secondary guardrail substitution rate of 7.59% under 10% limit."
+  }
+}

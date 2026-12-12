@@ -1,0 +1,317 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "question": "Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:48.488048+00:00",
+  "duration_s": 5.234,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_174",
+          "scope": {
+            "scope_id": "scope_211"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_100",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_174",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_97",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_98",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_99",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:48.485907+00:00",
+        "case_id": "case_528",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10221,
+        "output_tokens": 428,
+        "total_tokens": 10649,
+        "cached_tokens": 1920,
+        "latency_s": 5.234,
+        "estimated_cost_usd": 0.0041972
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_528",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_174",
+            "scope": {
+              "scope_id": "scope_211"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_528",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm 01 opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” vs Arm 02 opens with “Check the PUMA app for products you can order during the drop.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_174) outperformed Arm 01 (ad_97) with a confirmed cost_per_outcome of $3.31 vs $5.80 and seven_day_uninstall_rate of 8.85% vs 9.47%, both meeting the secondary guardrail of <=10%. No confounding changes; both ran on Instagram feed in Colorado on 2026-09-04.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test (ab-test_528) shows the treatment ad_174 has a superior cost_per_outcome of $3.31 versus $5.80 for ad_97, with both meeting the uninstall rate guardrail under 10%. The entire $130 budget is allocated to ad_174 in Colorado as per tool recommendations, and no unallocated budget remains. Since no test pricing or deadline was provided, no new creative test is proposed, and the team can confidently apply the proven ad_174 creative before the next flight."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_528",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 791
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm 01 opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” vs Arm 02 opens with “Check the PUMA app for products you can order during the drop.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_174) outperformed Arm 01 (ad_97) with a confirmed cost_per_outcome of $3.31 vs $5.80 and seven_day_uninstall_rate of 8.85% vs 9.47%, both meeting the secondary guardrail of <=10%. No confounding changes; both ran on Instagram feed in Colorado on 2026-09-04.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_528",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-17, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_211",
+        "detail": "Eligible placement in Colorado (Instagram). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1360",
+        "detail": "Colorado qualifying outcome report for ad_174: 147 confirmed outcomes on $486.92 spend."
+      },
+      {
+        "source_id": "secondary-report_746",
+        "detail": "seven_day_uninstall_rate for ad_174 in Colorado: 70 of 791 over 7 days (8.85%)."
+      },
+      {
+        "source_id": "outcome-report_1358",
+        "detail": "Colorado qualifying outcome report for ad_97: 84 confirmed outcomes on $486.92 spend."
+      },
+      {
+        "source_id": "secondary-report_745",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 63 of 665 over 7 days (9.47%)."
+      },
+      {
+        "source_id": "ab-test_528",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-09-13."
+      },
+      {
+        "source_id": "delivery_652",
+        "detail": "ad_174 ran in scope_211 on 2026-09-04: $486.92 spend, 41084 impressions, 3444 clicks."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_528) shows the treatment ad_174 has a superior cost_per_outcome of $3.31 versus $5.80 for ad_97, with both meeting the uninstall rate guardrail under 10%. The entire $130 budget is allocated to ad_174 in Colorado as per tool recommendations, and no unallocated budget remains. Since no test pricing or deadline was provided, no new creative test is proposed, and the team can confidently apply the proven ad_174 creative before the next flight."
+  }
+}

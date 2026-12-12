@@ -1,0 +1,320 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "question": "Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:26.838858+00:00",
+  "duration_s": 8.954,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-14",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 47,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_117",
+          "verdict": "pass",
+          "reason": "No exclusion or trafficking handoff conflicts; English copy matches campaign language; video shows JBL Soundgear Clips in blue and black colorways as required."
+        },
+        {
+          "ad_variant_id": "ad_118",
+          "verdict": "pass",
+          "reason": "No exclusion or trafficking handoff conflicts; English copy matches campaign language; video features JBL Soundgear Clips and approved visuals."
+        }
+      ],
+      "min_confirmed_outcomes": 9,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with trafficking handoffs and campaign brief; no explicit exclusions or language mismatches found; minimum 9 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_117",
+            "verdict": "pass",
+            "reason": "No exclusion or trafficking handoff conflicts; English copy matches campaign language; video shows JBL Soundgear Clips in blue and black colorways as required."
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "verdict": "pass",
+            "reason": "No exclusion or trafficking handoff conflicts; English copy matches campaign language; video features JBL Soundgear Clips and approved visuals."
+          }
+        ],
+        "min_confirmed_outcomes": 9,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with trafficking handoffs and campaign brief; no explicit exclusions or language mismatches found; minimum 9 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_487"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:26.833634+00:00",
+        "case_id": "case_315",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 26383,
+        "output_tokens": 317,
+        "total_tokens": 26700,
+        "cached_tokens": 1920,
+        "latency_s": 4.891,
+        "estimated_cost_usd": 0.0104844
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_315",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_487"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_117",
+            "detail": "Pass verdict: English copy matches campaign language; video shows JBL Soundgear Clips in blue and black colorways as required."
+          },
+          {
+            "source_id": "delivery_1056",
+            "detail": "Confirmed 20 retained Soundgear Clips orders with cost_per_outcome $4.26 and return rate 7.14% meeting guardrail."
+          },
+          {
+            "source_id": "ad-limit_103",
+            "detail": "Active ad limit of $75 on ad_118 restricts further spend despite 11 confirmed outcomes."
+          }
+        ],
+        "rationale": "The entire $150 budget is allocated to ad_117 per tool-assisted math, which passes all trafficking and creative checks and has 20 confirmed retained Soundgear Clips orders at a cost per outcome of $4.26 with a 7.14% return rate below the 10% guardrail. Ad_118, despite passing, is capped at $75 by an active ad limit and has only 11 confirmed outcomes with a higher cost per outcome of $7.74, so it is not funded today. The client’s requirement of at least 9 confirmed outcomes before funding unproven options is met by ad_117, allowing full allocation with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_315",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_315",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-14, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_487",
+        "detail": "Eligible placement in California (Instagram). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_2189",
+        "detail": "California qualifying outcome report for ad_117: 20 confirmed outcomes on $85.12 spend."
+      },
+      {
+        "source_id": "secondary-report_1125",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 2 of 28 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_2187",
+        "detail": "California qualifying outcome report for ad_118: 11 confirmed outcomes on $85.12 spend."
+      },
+      {
+        "source_id": "secondary-report_1126",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in California: 4 of 50 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "ad-limit_103",
+        "detail": "Active limit for ad_118 in scope_487 (max spend $75): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Pass verdict: English copy matches campaign language; video shows JBL Soundgear Clips in blue and black colorways as required."
+      },
+      {
+        "source_id": "delivery_1056",
+        "detail": "Confirmed 20 retained Soundgear Clips orders with cost_per_outcome $4.26 and return rate 7.14% meeting guardrail."
+      }
+    ],
+    "rationale": "The entire $150 budget is allocated to ad_117 per tool-assisted math, which passes all trafficking and creative checks and has 20 confirmed retained Soundgear Clips orders at a cost per outcome of $4.26 with a 7.14% return rate below the 10% guardrail. Ad_118, despite passing, is capped at $75 by an active ad limit and has only 11 confirmed outcomes with a higher cost per outcome of $7.74, so it is not funded today. The client’s requirement of at least 9 confirmed outcomes before funding unproven options is met by ad_117, allowing full allocation with zero unallocated budget."
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "case_id": "case_640",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "question": "Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:45.300580+00:00",
+  "duration_s": 9.594,
+  "evidence_summary": {
+    "campaign_id": "campaign_19",
+    "brief_file": "flipkart.md",
+    "as_of": "2026-11-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 61,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_189",
+          "verdict": "pass",
+          "reason": "Ad copy is in Telugu as required for Hyderabad Telugu audience."
+        },
+        {
+          "ad_variant_id": "ad_85",
+          "verdict": "fail",
+          "reason": "Ad copy is in English, does not meet Telugu language requirement for Hyderabad audience."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_85"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Telugu language required for Hyderabad scope; English ad fails language compliance and is excluded. No active ad limits or other restrictions."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_189",
+            "verdict": "pass",
+            "reason": "Ad copy is in Telugu as required for Hyderabad Telugu audience."
+          },
+          {
+            "ad_variant_id": "ad_85",
+            "verdict": "fail",
+            "reason": "Ad copy is in English, does not meet Telugu language requirement for Hyderabad audience."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_85"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Telugu language required for Hyderabad scope; English ad fails language compliance and is excluded. No active ad limits or other restrictions."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1458",
+          "ad_id": "ad_85",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_189",
+          "scope": {
+            "scope_id": "scope_1458"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_171",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_172",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_189",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_190",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_216",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_217",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_85",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_87",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_88",
+      "ad_source": "peer",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_89",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_91",
+      "ad_source": "peer",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:45.299263+00:00",
+        "case_id": "case_640",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16886,
+        "output_tokens": 413,
+        "total_tokens": 17299,
+        "cached_tokens": 1920,
+        "latency_s": 6.875,
+        "estimated_cost_usd": 0.0068392
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_640",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_189",
+            "scope": {
+              "scope_id": "scope_1458"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_640",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "body copy language (English vs Telugu)"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "destination",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 01 (English ad copy) had a cost_per_outcome of $7.21 with a first_order_delivery_failure_rate of 9.09%, meeting the guardrail. Arm 02 (Telugu ad copy) had a significantly better cost_per_outcome of $3.61 and the same failure rate of 9.09%, also meeting the guardrail. Both arms ran on Instagram feed in Hyderabad on 2026-10-11 with equal spend of $706.79. The Telugu translation clearly improved first-order results in Hyderabad.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The Telugu ad (ad_189) passed language compliance and earned a confirmed cost_per_outcome of $3.61 with a 9.09% delivery failure rate, both meeting the guardrail, while the English ad (ad_85) failed language compliance and had a higher cost_per_outcome of $7.21. The A/B test (ab-test_640) confirms the Telugu version's superior performance in Hyderabad. The full $120 budget should be allocated to the Telugu ad (ad_189) with no unallocated funds."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_640",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 847
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_640",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "body copy language (English vs Telugu)"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "destination",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (English ad copy) had a cost_per_outcome of $7.21 with a first_order_delivery_failure_rate of 9.09%, meeting the guardrail. Arm 02 (Telugu ad copy) had a significantly better cost_per_outcome of $3.61 and the same failure rate of 9.09%, also meeting the guardrail. Both arms ran on Instagram feed in Hyderabad on 2026-10-11 with equal spend of $706.79. The Telugu translation clearly improved first-order results in Hyderabad.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_640",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-11-20, limit first_order_delivery_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1458",
+        "detail": "Eligible placement in Hyderabad (Instagram). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_5190",
+        "detail": "Hyderabad qualifying outcome report for ad_189: 196 confirmed outcomes on $706.79 spend."
+      },
+      {
+        "source_id": "secondary-report_2488",
+        "detail": "first_order_delivery_failure_rate for ad_189 in Hyderabad: 77 of 847 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_5188",
+        "detail": "Hyderabad qualifying outcome report for ad_85: 98 confirmed outcomes on $706.79 spend."
+      },
+      {
+        "source_id": "secondary-report_2487",
+        "detail": "first_order_delivery_failure_rate for ad_85 in Hyderabad: 60 of 660 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "ab-test_640",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-10-20."
+      },
+      {
+        "source_id": "delivery_2477",
+        "detail": "ad_189 ran in scope_1458 on 2026-10-11: $706.79 spend, 103647 impressions, 3734 clicks."
+      }
+    ],
+    "rationale": "The Telugu ad (ad_189) passed language compliance and earned a confirmed cost_per_outcome of $3.61 with a 9.09% delivery failure rate, both meeting the guardrail, while the English ad (ad_85) failed language compliance and had a higher cost_per_outcome of $7.21. The A/B test (ab-test_640) confirms the Telugu version's superior performance in Hyderabad. The full $120 budget should be allocated to the Telugu ad (ad_189) with no unallocated funds."
+  }
+}

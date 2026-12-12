@@ -4,8 +4,8 @@
   "as_of": "2026-12-18",
   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:28:20.424598+00:00",
-  "duration_s": 9.516,
+  "recorded_at_utc": "2026-12-12T21:42:39.688676+00:00",
+  "duration_s": 10.062,
   "evidence_summary": {
     "campaign_id": "campaign_02",
     "brief_file": "target.md",
@@ -21,14 +21,23 @@
     "valid_source_ids_count": 42,
     "media_gating_reason": "question_visual_or_creative_cue",
     "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_09",
+          "verdict": "fail",
+          "reason": "Does not use AirPods Max 2 creative as required by placement approval."
+        },
+        {
+          "ad_variant_id": "ad_11",
+          "verdict": "pass",
+          "reason": "Uses AirPods Max 2 creative as required by placement approval."
+        }
+      ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [
-        "ad_06",
-        "ad_08",
-        "ad_09",
-        "ad_10",
-        "ad_145"
+        "ad_09"
       ],
       "excluded_scope_ids": [],
       "ad_unit_values": [],
@@ -40,17 +49,25 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Only ads using AirPods Max 2 creative are allowed per placement approval. Ads ad_07 and ad_11 show AirPods Max 2 creative. Ads ad_06, ad_08 (holiday assortment), ad_09 and ad_145 (Apple Watch), and ad_10 (Garmin) are excluded. No other explicit constraints or minimum outcomes stated."
+      "rule_notes": "Placement approval requires use of AirPods Max 2 creative; ad_09 fails this requirement, ad_11 passes. No other active ad limits or budget constraints apply."
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_09",
+            "verdict": "fail",
+            "reason": "Does not use AirPods Max 2 creative as required by placement approval."
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "verdict": "pass",
+            "reason": "Uses AirPods Max 2 creative as required by placement approval."
+          }
+        ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [
-          "ad_06",
-          "ad_08",
-          "ad_09",
-          "ad_10",
-          "ad_145"
+          "ad_09"
         ],
         "excluded_scope_ids": [],
         "ad_unit_values": [],
@@ -62,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Only ads using AirPods Max 2 creative are allowed per placement approval. Ads ad_07 and ad_11 show AirPods Max 2 creative. Ads ad_06, ad_08 (holiday assortment), ad_09 and ad_145 (Apple Watch), and ad_10 (Garmin) are excluded. No other explicit constraints or minimum outcomes stated."
+        "rule_notes": "Placement approval requires use of AirPods Max 2 creative; ad_09 fails this requirement, ad_11 passes. No other active ad limits or budget constraints apply."
       },
       "filtered_out_candidates": [
         {
@@ -97,6 +114,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_11",
       "ad_source": "campaign",
       "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
@@ -115,17 +138,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:28:20.420192+00:00",
+        "timestamp": "2026-12-12T21:42:39.681438+00:00",
         "case_id": "case_516",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 10933,
-        "output_tokens": 356,
-        "total_tokens": 11289,
+        "input_tokens": 12187,
+        "output_tokens": 412,
+        "total_tokens": 12599,
         "cached_tokens": 1920,
-        "latency_s": 5.266,
-        "estimated_cost_usd": 0.0043668
+        "latency_s": 6.281,
+        "estimated_cost_usd": 0.004958
       },
       "verification": {
         "passed": true,
@@ -148,10 +171,10 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_11",
-            "element": "visual",
-            "proposed_change": "Keep the clean, minimalist Apple brand aesthetic with centered product placement featuring multiple pairs of AirPods Max 2 headphones nested in different colors against a solid white background, ensuring the 'AirPods Max 2' text remains visible to emphasize the product.",
-            "reference": "Apple AirPods Max 2 headphones with 5 pairs nested in different colorways on solid white background, with 'AirPods Max 2' text visible",
-            "reason": "Placement approval requires using AirPods Max 2 creative; this visual clearly features the approved product and brand identity.",
+            "element": "visual and copy",
+            "proposed_change": "Keep the clean, minimalist Apple brand aesthetic with centered product placement featuring multiple pairs of AirPods Max 2 headphones in different colors against a solid white background; lead with the product and 'AirPods Max 2' text without adding holiday pickup availability text.",
+            "reference": "Clean, minimalist Apple brand aesthetic with centered product placement; On-screen text: 'AirPods Max 2'",
+            "reason": "Placement approval requires use of AirPods Max 2 creative; the ad should preserve its current visual focus and text without adding holiday pickup availability which is not present in this creative.",
             "source_id": "ad_11"
           }
         ],
@@ -159,18 +182,22 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad_11",
-            "detail": "AirPods Max 2 creative required by placement approval"
+            "detail": "Passes placement approval using AirPods Max 2 creative"
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Fails placement approval due to not using AirPods Max 2 creative"
           },
           {
             "source_id": "delivery_2299",
-            "detail": "Confirmed outcomes and secondary metric for ad_11"
+            "detail": "Delivery data for ad_11 with confirmed 170 net fulfilled units and 2.94% late gift fulfillment rate"
           },
           {
-            "source_id": "scope_1325",
-            "detail": "Eligible scope for allocation"
+            "source_id": "delivery_2298",
+            "detail": "Delivery data for ad_09 with confirmed 170 net fulfilled units and 4.17% late gift fulfillment rate"
           }
         ],
-        "rationale": "Only ad_11 is eligible and uses the required AirPods Max 2 creative, so it receives the full $125 budget with zero unallocated. The ad's clean visual featuring multiple AirPods Max 2 units should be kept visible to meet placement approval and highlight holiday pickup availability. Ad_09 and others are excluded per rules, and the secondary guardrail of late gift fulfillment rate is met at 2.94%, well below the 6% limit."
+        "rationale": "Only ad_11 passes the placement approval requiring AirPods Max 2 creative and is allocated the full $125 budget with zero unallocated. The ad's clean minimalist visual with multiple AirPods Max 2 pairs and 'AirPods Max 2' text should be preserved without adding holiday pickup availability, which is not part of this creative. Ad_09 is excluded due to failing the creative requirement despite similar performance metrics."
       }
     }
   ],
@@ -246,10 +273,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_11",
-        "element": "visual",
-        "proposed_change": "Keep the clean, minimalist Apple brand aesthetic with centered product placement featuring multiple pairs of AirPods Max 2 headphones nested in different colors against a solid white background, ensuring the 'AirPods Max 2' text remains visible to emphasize the product.",
-        "reference": "Apple AirPods Max 2 headphones with 5 pairs nested in different colorways on solid white background, with 'AirPods Max 2' text visible",
-        "reason": "Placement approval requires using AirPods Max 2 creative; this visual clearly features the approved product and brand identity.",
+        "element": "visual and copy",
+        "proposed_change": "Keep the clean, minimalist Apple brand aesthetic with centered product placement featuring multiple pairs of AirPods Max 2 headphones in different colors against a solid white background; lead with the product and 'AirPods Max 2' text without adding holiday pickup availability text.",
+        "reference": "Clean, minimalist Apple brand aesthetic with centered product placement; On-screen text: 'AirPods Max 2'",
+        "reason": "Placement approval requires use of AirPods Max 2 creative; the ad should preserve its current visual focus and text without adding holiday pickup availability which is not present in this creative.",
         "source_id": "ad_11"
       }
     ],
@@ -281,13 +308,21 @@
       },
       {
         "source_id": "ad_11",
-        "detail": "AirPods Max 2 creative required by placement approval"
+        "detail": "Passes placement approval using AirPods Max 2 creative"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Fails placement approval due to not using AirPods Max 2 creative"
       },
       {
         "source_id": "delivery_2299",
-        "detail": "Confirmed outcomes and secondary metric for ad_11"
+        "detail": "Delivery data for ad_11 with confirmed 170 net fulfilled units and 2.94% late gift fulfillment rate"
+      },
+      {
+        "source_id": "delivery_2298",
+        "detail": "Delivery data for ad_09 with confirmed 170 net fulfilled units and 4.17% late gift fulfillment rate"
       }
     ],
-    "rationale": "Only ad_11 is eligible and uses the required AirPods Max 2 creative, so it receives the full $125 budget with zero unallocated. The ad's clean visual featuring multiple AirPods Max 2 units should be kept visible to meet placement approval and highlight holiday pickup availability. Ad_09 and others are excluded per rules, and the secondary guardrail of late gift fulfillment rate is met at 2.94%, well below the 6% limit."
+    "rationale": "Only ad_11 passes the placement approval requiring AirPods Max 2 creative and is allocated the full $125 budget with zero unallocated. The ad's clean minimalist visual with multiple AirPods Max 2 pairs and 'AirPods Max 2' text should be preserved without adding holiday pickup availability, which is not part of this creative. Ad_09 is excluded due to failing the creative requirement despite similar performance metrics."
   }
 }

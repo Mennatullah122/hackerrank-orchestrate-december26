@@ -1,0 +1,230 @@
+{
+  "case_id": "case_151",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "question": "Which creative earns the next $155 when the client is optimizing for net contribution from retained Coastal Collection orders and caps the Coastal Collection return rate at 8%? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:31.142947+00:00",
+  "duration_s": 2.984,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-21",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_394",
+          "ad_id": "ad_123",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_394"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:31.141045+00:00",
+        "case_id": "case_151",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7117,
+        "output_tokens": 183,
+        "total_tokens": 7300,
+        "cached_tokens": 1920,
+        "latency_s": 2.984,
+        "estimated_cost_usd": 0.0025636
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_151",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_394"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The next $155 should be allocated fully to ad_124 in scope_394 as it meets the Coastal Collection return rate guardrail at 6% (below the 8% cap) and yields a confirmed net value of $2692.76 with a net value per dollar spend of 4.9752. Ad_123, despite higher net value per dollar spend (7.6912), fails the return rate guardrail at 9%. Thus, ad_124 is the only eligible candidate for allocation under the given constraints."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_151",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4162.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 36,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 2692.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_151",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-21, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_394",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_1859",
+        "detail": "New York qualifying outcome report for ad_123: 112 confirmed outcomes on $541.24 spend."
+      },
+      {
+        "source_id": "secondary-report_983",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 36 of 400 over 7 days (9.0%)."
+      },
+      {
+        "source_id": "outcome-report_1861",
+        "detail": "New York qualifying outcome report for ad_124: 77 confirmed outcomes on $541.24 spend."
+      },
+      {
+        "source_id": "secondary-report_984",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 18 of 300 over 7 days (6.0%)."
+      },
+      {
+        "source_id": "delivery_915",
+        "detail": "ad_124 ran in scope_394 on 2026-06-07: $541.24 spend, 31673 impressions, 944 clicks."
+      }
+    ],
+    "rationale": "The next $155 should be allocated fully to ad_124 in scope_394 as it meets the Coastal Collection return rate guardrail at 6% (below the 8% cap) and yields a confirmed net value of $2692.76 with a net value per dollar spend of 4.9752. Ad_123, despite higher net value per dollar spend (7.6912), fails the return rate guardrail at 9%. Thus, ad_124 is the only eligible candidate for allocation under the given constraints."
+  }
+}

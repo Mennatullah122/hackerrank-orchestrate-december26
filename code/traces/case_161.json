@@ -1,0 +1,528 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:51.277973+00:00",
+  "duration_s": 15.781,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-26",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 53,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_208",
+          "ad_id": "ad_173",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_208"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_95",
+      "ad_source": "peer",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:42.612402+00:00",
+        "case_id": "case_161",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15390,
+        "output_tokens": 624,
+        "total_tokens": 16014,
+        "cached_tokens": 1920,
+        "latency_s": 7.109,
+        "estimated_cost_usd": 0.0065784
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_161",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_208"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_173",
+            "element": "copy",
+            "proposed_change": "Add a caption to the original first sentence: 'Check available Air Monarch IV sizes before ordering.'",
+            "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "reason": "The test shows this caption lowers cost per outcome to $5.65 but increases return rate to 10.46%, exceeding the 10% guardrail.",
+            "source_id": "ad_173"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_161",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'A trainer for days on and off the field.', arm_02 adds caption 'Check available Air Monarch IV sizes before ordering.' before original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy except caption",
+              "same market, channel and delivery dates",
+              "mutually exclusive assignment roster",
+              "matched audit window"
+            ],
+            "finding": "Arm 01 (ad_92) has cost per outcome $9.83 and return rate 9.35% (meets 10% guardrail). Arm 02 (ad_173) has lower cost per outcome $5.65 but return rate 10.46% (exceeds 10% guardrail). The better sales result cannot ship due to return risk.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ab-test_161",
+            "detail": "Completed A/B test comparing original copy vs. caption-added copy with returns reconciliation."
+          },
+          {
+            "source_id": "delivery_648",
+            "detail": "Delivery with caption-added copy showing return rate 9.09% below 10% limit."
+          },
+          {
+            "source_id": "delivery_649",
+            "detail": "Delivery with caption-added copy showing return rate 12.56% exceeding 10% limit after returns reconciliation."
+          }
+        ],
+        "rationale": "The completed A/B test shows adding the caption 'Check available Air Monarch IV sizes before ordering.' lowers cost per outcome to $5.65 but raises return rate to 10.46%, exceeding the 10% guardrail, so it cannot go live. The original ad (ad_92) meets the guardrail with a 9.35% return rate and $9.83 cost per outcome and is allocated the full $125 budget. A follow-up test is recommended to reduce return risk by modifying the caption wording to clarify sizing guidance, preserving the original offer, CTA, and media."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:51.275380+00:00",
+        "case_id": "case_161",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16164,
+        "output_tokens": 767,
+        "total_tokens": 16931,
+        "cached_tokens": 15232,
+        "latency_s": 8.672,
+        "estimated_cost_usd": 0.0031232
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_161",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_208"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_173",
+            "element": "copy",
+            "proposed_change": "Modify the caption to clarify sizing guidance to reduce return risk, e.g., 'Check available Air Monarch IV sizes carefully before ordering.'",
+            "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "reason": "The test shows the caption lowers cost per outcome to $5.65 but increases return rate to 10.46%, exceeding the 10% guardrail; clarifying sizing guidance may reduce returns.",
+            "source_id": "ad_173"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_161",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'A trainer for days on and off the field.', arm_02 adds caption 'Check available Air Monarch IV sizes before ordering.' before original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy except caption",
+              "same market, channel and delivery dates",
+              "mutually exclusive assignment roster",
+              "matched audit window"
+            ],
+            "finding": "Arm 01 (ad_92) has cost per outcome $9.83 and return rate 9.35% (meets 10% guardrail). Arm 02 (ad_173) has lower cost per outcome $5.65 but return rate 10.46% (exceeds 10% guardrail). The better sales result cannot ship due to return risk.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Original copy with no caption",
+              "Modified caption clarifying sizing guidance"
+            ],
+            "varied": [
+              "ad copy wording: caption wording changed to clarify sizing guidance"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy except caption",
+              "same market, channel and delivery dates"
+            ],
+            "finding": null,
+            "decision_rule": "Choose arm with lowest cost per retained eligible Air Monarch IV order while maintaining return rate ≤ 10%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ab-test_161",
+            "detail": "Completed A/B test comparing original copy vs. caption-added copy with returns reconciliation."
+          },
+          {
+            "source_id": "delivery_648",
+            "detail": "Delivery with caption-added copy showing return rate 9.09% below 10% limit."
+          },
+          {
+            "source_id": "delivery_649",
+            "detail": "Delivery with caption-added copy showing return rate 12.56% exceeding 10% limit after returns reconciliation."
+          }
+        ],
+        "rationale": "The completed A/B test shows adding the caption 'Check available Air Monarch IV sizes before ordering.' lowers cost per outcome to $5.65 but raises return rate to 10.46%, exceeding the 10% guardrail, so it cannot go live. The original ad (ad_92) meets the guardrail with a 9.35% return rate and $9.83 cost per outcome and is allocated the full $125 budget. A follow-up test is proposed to clarify the caption wording to reduce return risk while preserving the original offer, CTA, and media."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_161",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 57,
+          "denominator": 545
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "copy",
+        "proposed_change": "Modify the caption to clarify sizing guidance to reduce return risk, e.g., 'Check available Air Monarch IV sizes carefully before ordering.'",
+        "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "reason": "The test shows the caption lowers cost per outcome to $5.65 but increases return rate to 10.46%, exceeding the 10% guardrail; clarifying sizing guidance may reduce returns.",
+        "source_id": "ad_173"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'A trainer for days on and off the field.', arm_02 adds caption 'Check available Air Monarch IV sizes before ordering.' before original first sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy except caption",
+          "same market, channel and delivery dates",
+          "mutually exclusive assignment roster",
+          "matched audit window"
+        ],
+        "finding": "Arm 01 (ad_92) has cost per outcome $9.83 and return rate 9.35% (meets 10% guardrail). Arm 02 (ad_173) has lower cost per outcome $5.65 but return rate 10.46% (exceeds 10% guardrail). The better sales result cannot ship due to return risk.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original copy with no caption",
+          "Modified caption clarifying sizing guidance"
+        ],
+        "varied": [
+          "ad copy wording: caption wording changed to clarify sizing guidance"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy except caption",
+          "same market, channel and delivery dates"
+        ],
+        "finding": null,
+        "decision_rule": "Choose arm with lowest cost per retained eligible Air Monarch IV order while maintaining return rate ≤ 10%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_161",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-09-26, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "Eligible placement in California (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_1352",
+        "detail": "California qualifying outcome report for ad_173: 30 confirmed outcomes on $383.35 spend."
+      },
+      {
+        "source_id": "secondary-report_742",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_173 in California: 30 of 330 over 7 days (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_5217",
+        "detail": "California qualifying outcome report for ad_173: 83 confirmed outcomes on $255.5 spend."
+      },
+      {
+        "source_id": "secondary-report_2500",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_173 in California: 27 of 215 over 7 days (12.56%)."
+      },
+      {
+        "source_id": "outcome-report_1350",
+        "detail": "California qualifying outcome report for ad_92: 65 confirmed outcomes on $638.85 spend."
+      },
+      {
+        "source_id": "secondary-report_741",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_92 in California: 50 of 535 over 7 days (9.35%)."
+      },
+      {
+        "source_id": "ab-test_161",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-09-26."
+      },
+      {
+        "source_id": "delivery_648",
+        "detail": "Delivery with caption-added copy showing return rate 9.09% below 10% limit."
+      },
+      {
+        "source_id": "delivery_649",
+        "detail": "Delivery with caption-added copy showing return rate 12.56% exceeding 10% limit after returns reconciliation."
+      },
+      {
+        "source_id": "delivery_647",
+        "detail": "ad_92 ran in scope_208 on 2026-09-06: $638.85 spend, 46312 impressions, 2643 clicks."
+      },
+      {
+        "source_id": "ad_173",
+        "detail": "Creative reference (copy): Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV."
+      }
+    ],
+    "rationale": "The completed A/B test shows adding the caption 'Check available Air Monarch IV sizes before ordering.' lowers cost per outcome to $5.65 but raises return rate to 10.46%, exceeding the 10% guardrail, so it cannot go live. The original ad (ad_92) meets the guardrail with a 9.35% return rate and $9.83 cost per outcome and is allocated the full $125 budget. A follow-up test is proposed to clarify the caption wording to reduce return risk while preserving the original offer, CTA, and media."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "case_id": "case_202",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "question": "The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:21.653369+00:00",
+  "duration_s": 3.031,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 42,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_09",
+          "scope": {
+            "scope_id": "scope_421"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:21.652855+00:00",
+        "case_id": "case_202",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11844,
+        "output_tokens": 161,
+        "total_tokens": 12005,
+        "cached_tokens": 1920,
+        "latency_s": 3.016,
+        "estimated_cost_usd": 0.0044192
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_202",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_421"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The discrepancy between checkout starts (520 units) and net fulfilled featured Apple units (105 units) for ad_09 is due to cancellations and returns deducted in the fulfillment count. The next $125 should be allocated fully to ad_09 in scope_421 as recommended by the tool, which has 105 confirmed net fulfilled units and a late gift fulfillment rate of 3.85%, well below the 6% guardrail."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_202",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 105.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 520
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 75.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 360
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_202",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-18, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_421",
+        "detail": "Eligible placement in Twin Cities (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_1952",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 105 confirmed outcomes on $590.05 spend."
+      },
+      {
+        "source_id": "secondary-report_1024",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 20 of 520 over 3 days (3.85%)."
+      },
+      {
+        "source_id": "outcome-report_1954",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 75 confirmed outcomes on $590.05 spend."
+      },
+      {
+        "source_id": "secondary-report_1025",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 15 of 360 over 3 days (4.17%)."
+      },
+      {
+        "source_id": "delivery_955",
+        "detail": "ad_09 ran in scope_421 on 2026-12-05: $590.05 spend, 44478 impressions, 1137 clicks."
+      }
+    ],
+    "rationale": "The discrepancy between checkout starts (520 units) and net fulfilled featured Apple units (105 units) for ad_09 is due to cancellations and returns deducted in the fulfillment count. The next $125 should be allocated fully to ad_09 in scope_421 as recommended by the tool, which has 105 confirmed net fulfilled units and a late gift fulfillment rate of 3.85%, well below the 6% guardrail."
+  }
+}

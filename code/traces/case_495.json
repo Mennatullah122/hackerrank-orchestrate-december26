@@ -1,0 +1,401 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "question": "The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $120. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:26.482162+00:00",
+  "duration_s": 11.594,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_131",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory creative/handoff rule violated; English copy and visuals comply with active spend clearance."
+        },
+        {
+          "ad_variant_id": "ad_132",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory creative/handoff rule violated; English copy and visuals comply with active spend clearance."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have current signed spend clearance with no exclusion wording. No mandatory language or visual requirements beyond English copy are specified. Budget caps apply but do not cause fail verdicts. Test terms specify 2 arms with no stated cost or deadlines."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_131",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory creative/handoff rule violated; English copy and visuals comply with active spend clearance."
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory creative/handoff rule violated; English copy and visuals comply with active spend clearance."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have current signed spend clearance with no exclusion wording. No mandatory language or visual requirements beyond English copy are specified. Budget caps apply but do not cause fail verdicts. Test terms specify 2 arms with no stated cost or deadlines."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_131",
+          "scope": {
+            "scope_id": "scope_1433"
+          },
+          "allocation_usd": 70.0
+        },
+        {
+          "ad_variant_id": "ad_132",
+          "scope": {
+            "scope_id": "scope_1434"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:26.479506+00:00",
+        "case_id": "case_495",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9429,
+        "output_tokens": 535,
+        "total_tokens": 9964,
+        "cached_tokens": 1920,
+        "latency_s": 6.922,
+        "estimated_cost_usd": 0.0040516
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_495",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_1433"
+            },
+            "allocation_usd": 70.0
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_1434"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": null,
+            "element": "copy placement",
+            "proposed_change": "Test moving the draft-to-publish step to appear before the high-level benefit in the ad copy.",
+            "reference": "Original copy: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'",
+            "reason": "To evaluate if repositioning the draft-to-publish step improves engagement and verified first sandbox campaign publishing.",
+            "source_id": "ad_131"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Original copy with draft-to-publish step after high-level benefit",
+              "Variant with draft-to-publish step before high-level benefit"
+            ],
+            "varied": [
+              "Placement of the draft-to-publish step in the ad copy"
+            ],
+            "held_fixed": [
+              "All other creative elements including visuals and CTA remain unchanged"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_sandbox_publish_failure_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_131",
+            "detail": "Creative facts and media inspection for ad_131 with English copy and visuals compliant with spend clearance."
+          },
+          {
+            "source_id": "ad_132",
+            "detail": "Creative facts and media inspection for ad_132 with English copy and visuals compliant with spend clearance."
+          },
+          {
+            "source_id": "ad-limit_590",
+            "detail": "Active ad limit of $70 for ad_131 effective 2026-08-24."
+          },
+          {
+            "source_id": "ad-limit_591",
+            "detail": "Active ad limit of $50 for ad_132 effective 2026-08-24."
+          }
+        ],
+        "rationale": "The full $120 budget is allocated as $70 to ad_131 and $50 to ad_132 per the binding tool-assisted math respecting the shared cap effective 2026-08-24. Both ads pass all creative and handoff rules with no exclusions. To test the draft-to-publish step placement, propose a copy A/B test varying only that element with no cost or deadline constraints specified."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_495",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "copy placement",
+        "proposed_change": "Test moving the draft-to-publish step to appear before the high-level benefit in the ad copy.",
+        "reference": "Original copy: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'",
+        "reason": "To evaluate if repositioning the draft-to-publish step improves engagement and verified first sandbox campaign publishing.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original copy with draft-to-publish step after high-level benefit",
+          "Variant with draft-to-publish step before high-level benefit"
+        ],
+        "varied": [
+          "Placement of the draft-to-publish step in the ad copy"
+        ],
+        "held_fixed": [
+          "All other creative elements including visuals and CTA remain unchanged"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_sandbox_publish_failure_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_495",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-25, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1433",
+        "detail": "Eligible placement in Texas (LinkedIn). Spend cap $105."
+      },
+      {
+        "source_id": "scope_1434",
+        "detail": "Eligible placement in New York (LinkedIn). Spend cap $85."
+      },
+      {
+        "source_id": "outcome-report_5118",
+        "detail": "Texas qualifying outcome report for ad_131: 84 confirmed outcomes on $546 spend."
+      },
+      {
+        "source_id": "secondary-report_2452",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 20 of 240 over 3 days (8.33%)."
+      },
+      {
+        "source_id": "outcome-report_5120",
+        "detail": "New York qualifying outcome report for ad_132: 60 confirmed outcomes on $546 spend."
+      },
+      {
+        "source_id": "secondary-report_2453",
+        "detail": "first_sandbox_publish_failure_rate for ad_132 in New York: 20 of 288 over 3 days (6.94%)."
+      },
+      {
+        "source_id": "ad-limit_590",
+        "detail": "Active limit for ad_131 in scope_1433 (max spend $70): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_591",
+        "detail": "Active limit for ad_132 in scope_1434 (max spend $50): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Creative facts and media inspection for ad_131 with English copy and visuals compliant with spend clearance."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Creative facts and media inspection for ad_132 with English copy and visuals compliant with spend clearance."
+      },
+      {
+        "source_id": "delivery_2441",
+        "detail": "ad_131 ran in scope_1433 on 2026-01-21: $546 spend, 30602 impressions, 835 clicks."
+      },
+      {
+        "source_id": "delivery_2442",
+        "detail": "ad_132 ran in scope_1434 on 2026-01-21: $546 spend, 35781 impressions, 1064 clicks."
+      }
+    ],
+    "rationale": "The full $120 budget is allocated as $70 to ad_131 and $50 to ad_132 per the binding tool-assisted math respecting the shared cap effective 2026-08-24. Both ads pass all creative and handoff rules with no exclusions. To test the draft-to-publish step placement, propose a copy A/B test varying only that element with no cost or deadline constraints specified."
+  }
+}

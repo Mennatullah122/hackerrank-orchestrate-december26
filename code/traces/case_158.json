@@ -1,0 +1,270 @@
+{
+  "case_id": "case_158",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:40.556743+00:00",
+  "duration_s": 6.375,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-17",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 17,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_123",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; English copy and visuals meet requirements."
+        },
+        {
+          "ad_variant_id": "ad_124",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; English copy and video meet requirements."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_123",
+          "unit_value_usd": 22.0,
+          "effective_on": "2026-06-16",
+          "source_note": "question"
+        },
+        {
+          "ad_id": "ad_124",
+          "unit_value_usd": 25.0,
+          "effective_on": "2026-06-16",
+          "source_note": "question"
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads have English copy and appropriate visuals. Contribution per unit values are explicitly stated in the question and effective before as_of date."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_123",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; English copy and visuals meet requirements."
+          },
+          {
+            "ad_variant_id": "ad_124",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; English copy and video meet requirements."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_123",
+            "unit_value_usd": 22.0,
+            "effective_on": "2026-06-16",
+            "source_note": "question"
+          },
+          {
+            "ad_id": "ad_124",
+            "unit_value_usd": 25.0,
+            "effective_on": "2026-06-16",
+            "source_note": "question"
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads have English copy and appropriate visuals. Contribution per unit values are explicitly stated in the question and effective before as_of date."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_1387"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:40.552940+00:00",
+        "case_id": "case_158",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 6877,
+        "output_tokens": 174,
+        "total_tokens": 7051,
+        "cached_tokens": 1920,
+        "latency_s": 2.407,
+        "estimated_cost_usd": 0.0024532
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_158",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_123",
+            "scope": {
+              "scope_id": "scope_1387"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The tool-assisted math recommends allocating the full $155 budget to ad_123, which has a higher net value per dollar spend of 3.8549 compared to 3.4135 for ad_124, maximizing contribution from retained eligible units. Both ads pass all handoff and creative requirements with English copy and appropriate visuals, and both meet the secondary guardrail of return rate under 8%. Therefore, ad_123 should lead with 100% allocation and no unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_158",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 3843.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 858
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1387"
+        },
+        "spend_usd": 996.93,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 3403.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 720
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_158",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-17, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1387",
+        "detail": "Eligible placement in New York (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_5002",
+        "detail": "New York qualifying outcome report for ad_123: 220 confirmed outcomes on $996.93 spend."
+      },
+      {
+        "source_id": "secondary-report_2394",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 44 of 858 over 7 days (5.13%)."
+      },
+      {
+        "source_id": "outcome-report_5004",
+        "detail": "New York qualifying outcome report for ad_124: 176 confirmed outcomes on $996.93 spend."
+      },
+      {
+        "source_id": "secondary-report_2395",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 30 of 720 over 7 days (4.17%)."
+      },
+      {
+        "source_id": "delivery_2383",
+        "detail": "ad_123 ran in scope_1387 on 2026-05-31: $996.93 spend, 69096 impressions, 3457 clicks."
+      }
+    ],
+    "rationale": "The tool-assisted math recommends allocating the full $155 budget to ad_123, which has a higher net value per dollar spend of 3.8549 compared to 3.4135 for ad_124, maximizing contribution from retained eligible units. Both ads pass all handoff and creative requirements with English copy and appropriate visuals, and both meet the secondary guardrail of return rate under 8%. Therefore, ad_123 should lead with 100% allocation and no unallocated budget."
+  }
+}

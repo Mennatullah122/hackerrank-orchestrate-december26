@@ -1,0 +1,295 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:35.024128+00:00",
+  "duration_s": 8.171,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-09",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_58",
+          "verdict": "fail",
+          "reason": "Missing required scheduled-post preview wording with checklist in ad copy."
+        },
+        {
+          "ad_variant_id": "ad_61",
+          "verdict": "pass",
+          "reason": "Contains scheduled-post preview wording and scheduling checklist as required."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_58"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Ad 'ad_61' meets the placement approval requirement for scheduled-post preview wording with checklist; 'ad_58' lacks this and fails. No active ad limits or exclusions apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_58",
+            "verdict": "fail",
+            "reason": "Missing required scheduled-post preview wording with checklist in ad copy."
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "verdict": "pass",
+            "reason": "Contains scheduled-post preview wording and scheduling checklist as required."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_58"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Ad 'ad_61' meets the placement approval requirement for scheduled-post preview wording with checklist; 'ad_58' lacks this and fails. No active ad limits or exclusions apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1240",
+          "ad_id": "ad_58",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_61",
+          "scope": {
+            "scope_id": "scope_1240"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:35.022715+00:00",
+        "case_id": "case_326",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7299,
+        "output_tokens": 347,
+        "total_tokens": 7646,
+        "cached_tokens": 1920,
+        "latency_s": 4.937,
+        "estimated_cost_usd": 0.0028988
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_326",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_1240"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_61",
+            "element": "copy",
+            "proposed_change": "Preserve the scheduled-post preview wording and scheduling checklist exactly as in the current ad copy: \"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\".",
+            "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+            "reason": "This copy meets the placement approval requirement for scheduled-post preview wording with checklist.",
+            "source_id": "ad_61"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_61",
+            "detail": "Ad copy contains required scheduled-post preview wording and scheduling checklist."
+          },
+          {
+            "source_id": "ad_58",
+            "detail": "Ad copy lacks required scheduled-post preview wording and checklist, failing placement approval."
+          },
+          {
+            "source_id": "delivery_2182",
+            "detail": "Delivery of ad_61 with confirmed primary metric cost_per_outcome 4.81 USD and secondary metric failure rate 8.2% meeting guardrail."
+          }
+        ],
+        "rationale": "Only ad_61 passes the placement approval with required scheduled-post preview wording and checklist in its copy, so it should be fully funded with the entire $135 budget and zero unallocated. The instruction should point to preserving the exact copy lines \"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\" from ad_61. Ad_58 fails due to missing required wording and is excluded from funding."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_326",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "copy",
+        "proposed_change": "Preserve the scheduled-post preview wording and scheduling checklist exactly as in the current ad copy: \"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\".",
+        "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "reason": "This copy meets the placement approval requirement for scheduled-post preview wording with checklist.",
+        "source_id": "ad_61"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_326",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-09, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1240",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4582",
+        "detail": "US Eastern qualifying outcome report for ad_58: 45 confirmed outcomes on $216.54 spend."
+      },
+      {
+        "source_id": "secondary-report_2218",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 18 of 186 over 3 days (9.68%)."
+      },
+      {
+        "source_id": "outcome-report_4584",
+        "detail": "US Eastern qualifying outcome report for ad_61: 45 confirmed outcomes on $216.54 spend."
+      },
+      {
+        "source_id": "secondary-report_2219",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Eastern: 15 of 183 over 3 days (8.2%)."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad copy contains required scheduled-post preview wording and scheduling checklist."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Ad copy lacks required scheduled-post preview wording and checklist, failing placement approval."
+      },
+      {
+        "source_id": "delivery_2182",
+        "detail": "Delivery of ad_61 with confirmed primary metric cost_per_outcome 4.81 USD and secondary metric failure rate 8.2% meeting guardrail."
+      }
+    ],
+    "rationale": "Only ad_61 passes the placement approval with required scheduled-post preview wording and checklist in its copy, so it should be fully funded with the entire $135 budget and zero unallocated. The instruction should point to preserving the exact copy lines \"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\" from ad_61. Ad_58 fails due to missing required wording and is excluded from funding."
+  }
+}

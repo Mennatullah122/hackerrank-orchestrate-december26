@@ -1,0 +1,310 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "question": "Can we commit the last $125 today? The client needs net contribution from retained eligible playsets and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:19.695705+00:00",
+  "duration_s": 8.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_11",
+    "brief_file": "barnes-and-noble.md",
+    "as_of": "2026-12-16",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 18,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_50",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory handoff restrictions; English copy matches case language; video shows required product and branding clearly within played scenes."
+        },
+        {
+          "ad_variant_id": "ad_51",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory handoff restrictions; English copy matches case language; video shows required product and branding clearly within played scenes; active ad limit noted but no creative disqualifications."
+        }
+      ],
+      "min_confirmed_outcomes": 11,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": true,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with trafficking handoff and creative requirements; question requires at least 11 confirmed outcomes before funding; no explicit ad unit values or exclusions; positive net value required per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_50",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory handoff restrictions; English copy matches case language; video shows required product and branding clearly within played scenes."
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory handoff restrictions; English copy matches case language; video shows required product and branding clearly within played scenes; active ad limit noted but no creative disqualifications."
+          }
+        ],
+        "min_confirmed_outcomes": 11,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": true,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with trafficking handoff and creative requirements; question requires at least 11 confirmed outcomes before funding; no explicit ad unit values or exclusions; positive net value required per question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_622",
+          "ad_id": "ad_50",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "below_min_confirmed_outcomes_11",
+            "non_positive_net_value"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_51",
+          "scope": {
+            "scope_id": "scope_622"
+          },
+          "allocation_usd": 62.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 63.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 63.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_159",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_50",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_51",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_52",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_53",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:19.690292+00:00",
+        "case_id": "case_559",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13528,
+        "output_tokens": 280,
+        "total_tokens": 13808,
+        "cached_tokens": 1920,
+        "latency_s": 4.297,
+        "estimated_cost_usd": 0.0052832
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_559",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_51",
+            "scope": {
+              "scope_id": "scope_622"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_121",
+            "detail": "Active ad limit of $62.0 USD for ad_51 in scope_622."
+          },
+          {
+            "source_id": "ad_51",
+            "detail": "Holiday-themed video with festive snow overlay, Christmas tree, and bilingual product name overlay."
+          },
+          {
+            "source_id": "delivery_1263",
+            "detail": "Confirmed 13 retained eligible playset orders with net value $222.94 and late gift delivery rate 5.68%."
+          }
+        ],
+        "rationale": "Only ad_51 passes all handoff and guardrail rules with 13 confirmed outcomes exceeding the minimum 11 required, positive net value of $222.94, and late gift delivery rate 5.68% below the 8% limit. Ad_51 is capped by an active ad limit at $62.0, so we allocate $62.0 to it and leave $63.0 unallocated as per tool-assisted math. Ad_50 fails due to pending outcomes and non-positive net value, so it is excluded from funding today."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_559",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 222.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_559",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-16, limit late_gift_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_622",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_2651",
+        "detail": "Northeast qualifying outcome report for ad_50 pending until 2026-12-20."
+      },
+      {
+        "source_id": "secondary-report_1331",
+        "detail": "late_gift_delivery_rate for ad_50 in Northeast: 6 of 99 over 3 days (6.06%)."
+      },
+      {
+        "source_id": "outcome-report_2650",
+        "detail": "Northeast qualifying outcome report for ad_51: 13 confirmed outcomes on $115.06 spend."
+      },
+      {
+        "source_id": "secondary-report_1332",
+        "detail": "late_gift_delivery_rate for ad_51 in Northeast: 5 of 88 over 3 days (5.68%)."
+      },
+      {
+        "source_id": "ad-limit_121",
+        "detail": "Active limit for ad_51 in scope_622 (max spend $62): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_51",
+        "detail": "Holiday-themed video with festive snow overlay, Christmas tree, and bilingual product name overlay."
+      },
+      {
+        "source_id": "delivery_1263",
+        "detail": "Confirmed 13 retained eligible playset orders with net value $222.94 and late gift delivery rate 5.68%."
+      },
+      {
+        "source_id": "delivery_1262",
+        "detail": "ad_50 ran in scope_622 on 2026-12-05: $115.06 spend, 7753 impressions, 326 clicks."
+      }
+    ],
+    "rationale": "Only ad_51 passes all handoff and guardrail rules with 13 confirmed outcomes exceeding the minimum 11 required, positive net value of $222.94, and late gift delivery rate 5.68% below the 8% limit. Ad_51 is capped by an active ad limit at $62.0, so we allocate $62.0 to it and leave $63.0 unallocated as per tool-assisted math. Ad_50 fails due to pending outcomes and non-positive net value, so it is excluded from funding today."
+  }
+}

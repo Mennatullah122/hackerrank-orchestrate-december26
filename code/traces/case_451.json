@@ -1,0 +1,314 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:41.835639+00:00",
+  "duration_s": 9.234,
+  "evidence_summary": {
+    "campaign_id": "campaign_11",
+    "brief_file": "barnes-and-noble.md",
+    "as_of": "2026-12-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_50",
+          "verdict": "pass",
+          "reason": "Ad copy includes Cozy Cottage playset and gift-focused copy as required by placement approval."
+        },
+        {
+          "ad_variant_id": "ad_51",
+          "verdict": "fail",
+          "reason": "Ad copy and visuals focus on Country Home playset, not Cozy Cottage as required by placement approval."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_51"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Placement approval requires shipped creative to use Cozy Cottage unboxing or gift-focused copy. Only ad_50 meets this requirement; ad_51 focuses on Country Home and thus fails."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_50",
+            "verdict": "pass",
+            "reason": "Ad copy includes Cozy Cottage playset and gift-focused copy as required by placement approval."
+          },
+          {
+            "ad_variant_id": "ad_51",
+            "verdict": "fail",
+            "reason": "Ad copy and visuals focus on Country Home playset, not Cozy Cottage as required by placement approval."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_51"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Placement approval requires shipped creative to use Cozy Cottage unboxing or gift-focused copy. Only ad_50 meets this requirement; ad_51 focuses on Country Home and thus fails."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1294",
+          "ad_id": "ad_51",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_50",
+          "scope": {
+            "scope_id": "scope_1294"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_159",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_50",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_51",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_52",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_53",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:41.832826+00:00",
+        "case_id": "case_451",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13972,
+        "output_tokens": 413,
+        "total_tokens": 14385,
+        "cached_tokens": 1920,
+        "latency_s": 5.203,
+        "estimated_cost_usd": 0.0056736
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_451",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1294"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_50",
+            "element": "visual and copy",
+            "proposed_change": "Preserve the Cozy Cottage unboxing visuals including the boy opening the front door, the girl smiling on the balcony, and the final boxed set reveal; keep the gift-focused copy line 'Take a closer look at the Cozy Cottage playset and check delivery before you order.'",
+            "reference": "Ad copy: 'Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.'; Visual elements: boy opening door and girl smiling on balcony, final product reveal with boxed set (delivery_2256)",
+            "reason": "Placement approval requires Cozy Cottage unboxing or gift-focused copy, which ad_50 satisfies with these key visuals and copy.",
+            "source_id": "ad_50"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2256",
+            "detail": "Delivery with Cozy Cottage ad_50 meeting placement approval with confirmed net_value 1568.88 USD and late_gift_delivery_rate 5.77% under 8% limit."
+          }
+        ],
+        "rationale": "Only ad_50 passes placement approval requiring Cozy Cottage unboxing or gift-focused copy, so allocate full 125 USD to ad_50 with zero unallocated budget. Preserve key Cozy Cottage visuals including the boy opening the door, girl smiling on balcony, and final boxed set reveal, plus the gift-focused copy line 'Take a closer look at the Cozy Cottage playset and check delivery before you order.' Delivery_2256 confirms net_value 1568.88 USD and late gift delivery rate 5.77% below 8% limit, supporting this choice; ad_51 fails due to Country Home focus."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_451",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_50",
+        "element": "visual and copy",
+        "proposed_change": "Preserve the Cozy Cottage unboxing visuals including the boy opening the front door, the girl smiling on the balcony, and the final boxed set reveal; keep the gift-focused copy line 'Take a closer look at the Cozy Cottage playset and check delivery before you order.'",
+        "reference": "Ad copy: 'Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.'; Visual elements: boy opening door and girl smiling on balcony, final product reveal with boxed set (delivery_2256)",
+        "reason": "Placement approval requires Cozy Cottage unboxing or gift-focused copy, which ad_50 satisfies with these key visuals and copy.",
+        "source_id": "ad_50"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_451",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-18, limit late_gift_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1294",
+        "detail": "Eligible placement in Northeast (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4741",
+        "detail": "Northeast qualifying outcome report for ad_50: 88 confirmed outcomes on $719.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2281",
+        "detail": "late_gift_delivery_rate for ad_50 in Northeast: 24 of 416 over 3 days (5.77%)."
+      },
+      {
+        "source_id": "outcome-report_4743",
+        "detail": "Northeast qualifying outcome report for ad_51: 88 confirmed outcomes on $719.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2282",
+        "detail": "late_gift_delivery_rate for ad_51 in Northeast: 24 of 488 over 3 days (4.92%)."
+      },
+      {
+        "source_id": "delivery_2256",
+        "detail": "Delivery with Cozy Cottage ad_50 meeting placement approval with confirmed net_value 1568.88 USD and late_gift_delivery_rate 5.77% under 8% limit."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Creative reference (visual and copy): Ad copy: 'Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.'; Visual elements: boy opening door and girl smiling on balcony, final product reveal with boxed set (delivery_2256)"
+      }
+    ],
+    "rationale": "Only ad_50 passes placement approval requiring Cozy Cottage unboxing or gift-focused copy, so allocate full 125 USD to ad_50 with zero unallocated budget. Preserve key Cozy Cottage visuals including the boy opening the door, girl smiling on balcony, and final boxed set reveal, plus the gift-focused copy line 'Take a closer look at the Cozy Cottage playset and check delivery before you order.' Delivery_2256 confirms net_value 1568.88 USD and late gift delivery rate 5.77% below 8% limit, supporting this choice; ad_51 fails due to Country Home focus."
+  }
+}

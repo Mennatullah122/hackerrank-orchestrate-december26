@@ -1,0 +1,279 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:29.823497+00:00",
+  "duration_s": 8.188,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-16",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 19,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_67",
+          "verdict": "pass",
+          "reason": "No exclusion in handoff; English copy matches; featured multipack shown; no banned content."
+        },
+        {
+          "ad_variant_id": "ad_68",
+          "verdict": "pass",
+          "reason": "No exclusion in handoff; English copy matches; featured multipack shown; no banned content."
+        }
+      ],
+      "min_confirmed_outcomes": 11,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with trafficking handoff and question requirements; no explicit exclusions or language mismatches; minimum 11 confirmed outcomes required before funding unproven options."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_67",
+            "verdict": "pass",
+            "reason": "No exclusion in handoff; English copy matches; featured multipack shown; no banned content."
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "verdict": "pass",
+            "reason": "No exclusion in handoff; English copy matches; featured multipack shown; no banned content."
+          }
+        ],
+        "min_confirmed_outcomes": 11,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with trafficking handoff and question requirements; no explicit exclusions or language mismatches; minimum 11 confirmed outcomes required before funding unproven options."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_67",
+          "scope": {
+            "scope_id": "scope_453"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_166",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_67",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_68",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_69",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_70",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:29.821290+00:00",
+        "case_id": "case_253",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10674,
+        "output_tokens": 177,
+        "total_tokens": 10851,
+        "cached_tokens": 1920,
+        "latency_s": 3.203,
+        "estimated_cost_usd": 0.0039768
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_253",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_453"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $145 budget is allocated to ad_67 in scope_453 as per tool-assisted math, fully utilizing the budget with zero unallocated. Both ads pass trafficking handoff and meet the secondary guardrail of stock-related cancellation rate under 8%, but ad_67 has a lower confirmed cost per outcome ($4.75) and sufficient confirmed outcomes (22) exceeding the minimum 11 required. Therefore, committing fully to ad_67 meets the client's objective and deadline without funding unproven options."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_253",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_253",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-16, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_453",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_2066",
+        "detail": "Greater London qualifying outcome report for ad_67: 22 confirmed outcomes on $104.45 spend."
+      },
+      {
+        "source_id": "secondary-report_1072",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 6 of 96 over 3 days (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_2064",
+        "detail": "Greater London qualifying outcome report for ad_68: 13 confirmed outcomes on $104.45 spend."
+      },
+      {
+        "source_id": "secondary-report_1073",
+        "detail": "stock_related_cancellation_rate for ad_68 in Greater London: 4 of 74 over 3 days (5.41%)."
+      },
+      {
+        "source_id": "ad-limit_96",
+        "detail": "Active limit for ad_68 in scope_453 (max spend $72): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1003",
+        "detail": "ad_67 ran in scope_453 on 2026-12-05: $104.45 spend, 12991 impressions, 343 clicks."
+      }
+    ],
+    "rationale": "The entire $145 budget is allocated to ad_67 in scope_453 as per tool-assisted math, fully utilizing the budget with zero unallocated. Both ads pass trafficking handoff and meet the secondary guardrail of stock-related cancellation rate under 8%, but ad_67 has a lower confirmed cost per outcome ($4.75) and sufficient confirmed outcomes (22) exceeding the minimum 11 required. Therefore, committing fully to ad_67 meets the client's objective and deadline without funding unproven options."
+  }
+}

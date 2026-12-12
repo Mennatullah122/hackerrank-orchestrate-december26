@@ -1,0 +1,299 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "question": "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters. Use the current source audit and pick the lowest-cost eligible cut, or leave the budget open if neither qualifies. Count an eligible gift claim once it is confirmed for dispatch. The audited rate must be at least 85%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:21.115752+00:00",
+  "duration_s": 7.578,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-11",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 47,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_21",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy allowed; visual and on-screen text comply with campaign brief and question."
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy allowed; visual and on-screen text comply with campaign brief and question."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [
+        "scope_522"
+      ],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads use English copy matching campaign language; only scope_522 is excluded due to ineligibility; question requires counting confirmed gift claims and audited QR session rate >=85%, but no explicit minimum confirmed outcomes or unit values stated; budget is open to lowest-cost eligible cut or left unallocated if none qualify."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_21",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy allowed; visual and on-screen text comply with campaign brief and question."
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy allowed; visual and on-screen text comply with campaign brief and question."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [
+          "scope_522"
+        ],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads use English copy matching campaign language; only scope_522 is excluded due to ineligibility; question requires counting confirmed gift claims and audited QR session rate >=85%, but no explicit minimum confirmed outcomes or unit values stated; budget is open to lowest-cost eligible cut or left unallocated if none qualify."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_521",
+          "ad_id": "ad_23",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_521"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_20",
+      "ad_source": "peer",
+      "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:21.112680+00:00",
+        "case_id": "case_380",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16254,
+        "output_tokens": 169,
+        "total_tokens": 16423,
+        "cached_tokens": 1920,
+        "latency_s": 3.703,
+        "estimated_cost_usd": 0.006196
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_380",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_521"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_21 passes the secondary guardrail with an approved poster share of 88.33% (above the 85% threshold), while ad_23 fails with 81.67%. The budget of $135 is fully allocated to ad_21, the lowest-cost eligible cut with a confirmed cost per outcome of $9.62 and 56 confirmed gifts. Scope_522 is excluded as ineligible, and no A/B tests or creative changes are proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_380",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": true,
+          "numerator": 106,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "spend_usd": 538.79,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 81.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 85.0,
+          "meets_limit": false,
+          "numerator": 98,
+          "denominator": 120
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_380",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-12-11, limit approved_poster_share_of_qr_entries >= 85%."
+      },
+      {
+        "source_id": "scope_521",
+        "detail": "Eligible placement in Greater London (YouTube). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_2306",
+        "detail": "Greater London qualifying outcome report for ad_21: 56 confirmed outcomes on $538.79 spend."
+      },
+      {
+        "source_id": "secondary-report_2513",
+        "detail": "approved_poster_share_of_qr_entries for ad_21 in Greater London: 106 of 120 over 7 days (88.33%)."
+      },
+      {
+        "source_id": "outcome-report_2305",
+        "detail": "Greater London qualifying outcome report for ad_23: 84 confirmed outcomes on $538.79 spend."
+      },
+      {
+        "source_id": "secondary-report_2514",
+        "detail": "approved_poster_share_of_qr_entries for ad_23 in Greater London: 98 of 120 over 7 days (81.67%)."
+      },
+      {
+        "source_id": "delivery_1107",
+        "detail": "ad_21 ran in scope_521 on 2026-11-25: $538.79 spend, 52718 impressions, 1710 clicks."
+      }
+    ],
+    "rationale": "Only ad_21 passes the secondary guardrail with an approved poster share of 88.33% (above the 85% threshold), while ad_23 fails with 81.67%. The budget of $135 is fully allocated to ad_21, the lowest-cost eligible cut with a confirmed cost per outcome of $9.62 and 56 confirmed gifts. Scope_522 is excluded as ineligible, and no A/B tests or creative changes are proposed."
+  }
+}

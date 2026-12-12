@@ -1,0 +1,286 @@
+{
+  "case_id": "case_139",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "question": "Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:25.636596+00:00",
+  "duration_s": 6.421,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-24",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_41",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy matches campaign language; no required visual or text missing."
+        },
+        {
+          "ad_variant_id": "ad_42",
+          "verdict": "pass",
+          "reason": "No exclusion in active handoff; English copy and on-screen text present; video scenes show required product and branding; no banned content."
+        }
+      ],
+      "min_confirmed_outcomes": 9,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No explicit exclusions or substitutions in active handoffs; both ads comply with English copy and visual requirements; minimum 9 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_41",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy matches campaign language; no required visual or text missing."
+          },
+          {
+            "ad_variant_id": "ad_42",
+            "verdict": "pass",
+            "reason": "No exclusion in active handoff; English copy and on-screen text present; video scenes show required product and branding; no banned content."
+          }
+        ],
+        "min_confirmed_outcomes": 9,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No explicit exclusions or substitutions in active handoffs; both ads comply with English copy and visual requirements; minimum 9 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_386",
+          "ad_id": "ad_41",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "below_min_confirmed_outcomes_9"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_42",
+          "scope": {
+            "scope_id": "scope_386"
+          },
+          "allocation_usd": 80.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 80.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 80.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:25.632240+00:00",
+        "case_id": "case_139",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15491,
+        "output_tokens": 184,
+        "total_tokens": 15675,
+        "cached_tokens": 1920,
+        "latency_s": 2.86,
+        "estimated_cost_usd": 0.0059148
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_139",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_42",
+            "scope": {
+              "scope_id": "scope_386"
+            },
+            "allocation_usd": 80.0
+          }
+        ],
+        "unallocated_budget_usd": 80.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_42 passes all handoff and guardrail checks with 11 confirmed outcomes, a cost per outcome of $6.62, and a return rate of 7.41% under the 10% limit; ad_41 is excluded due to pending outcomes and failing the minimum 9 confirmed outcomes rule. The tool recommends allocating $80 to ad_42 with $80 unallocated, respecting the active ad limit and client budget. No creative edits or tests are proposed as the question only requests commitment of remaining budget with confirmed outcomes."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_139",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 27
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_139",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-24, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_386",
+        "detail": "Eligible placement in California (Instagram). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1832",
+        "detail": "California qualifying outcome report for ad_41 pending until 2026-03-28."
+      },
+      {
+        "source_id": "secondary-report_970",
+        "detail": "eligible_fold8_return_rate for ad_41 in California: 2 of 28 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_1831",
+        "detail": "California qualifying outcome report for ad_42: 11 confirmed outcomes on $72.82 spend."
+      },
+      {
+        "source_id": "secondary-report_971",
+        "detail": "eligible_fold8_return_rate for ad_42 in California: 2 of 27 over 7 days (7.41%)."
+      },
+      {
+        "source_id": "ad-limit_85",
+        "detail": "Active limit for ad_42 in scope_386 (max spend $80): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_901",
+        "detail": "ad_41 ran in scope_386 on 2026-03-13: $72.82 spend, 4712 impressions, 126 clicks."
+      },
+      {
+        "source_id": "delivery_902",
+        "detail": "ad_42 ran in scope_386 on 2026-03-13: $72.82 spend, 7598 impressions, 187 clicks."
+      }
+    ],
+    "rationale": "Only ad_42 passes all handoff and guardrail checks with 11 confirmed outcomes, a cost per outcome of $6.62, and a return rate of 7.41% under the 10% limit; ad_41 is excluded due to pending outcomes and failing the minimum 9 confirmed outcomes rule. The tool recommends allocating $80 to ad_42 with $80 unallocated, respecting the active ad limit and client budget. No creative edits or tests are proposed as the question only requests commitment of remaining budget with confirmed outcomes."
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "question": "Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2024 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:16.787612+00:00",
+  "duration_s": 6.531,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 43,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_09",
+          "scope": {
+            "scope_id": "scope_1125"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:16.787612+00:00",
+        "case_id": "case_131",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11956,
+        "output_tokens": 330,
+        "total_tokens": 12286,
+        "cached_tokens": 1920,
+        "latency_s": 4.609,
+        "estimated_cost_usd": 0.0047344
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_131",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1125"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_10",
+            "element": "visual_elements",
+            "proposed_change": "Incorporate the prominent $250 savings yellow price tag and holiday-themed blue background with ornaments from Best Buy's Garmin ad to enhance holiday sale appeal.",
+            "reference": "Prominent monetary discount offer of $250 savings displayed in top left; Holiday-themed background design indicating a seasonal sale",
+            "reason": "This visual detail from peer delivery_2024 inspired a festive and value-focused creative idea to boost engagement.",
+            "source_id": "ad_10"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2024",
+            "detail": "Best Buy peer delivery used as reference for creative inspiration"
+          },
+          {
+            "source_id": "ad_10",
+            "detail": "Best Buy Garmin ad visual elements and notable creative details inspiring the recommendation"
+          }
+        ],
+        "rationale": "The entire $125 budget is allocated to ad_09 in scope_1125 per tool-assisted math, which clears guardrails with 200 net fulfilled Apple units and a 2.7% late fulfillment rate under the 6% limit. Best Buy's delivery_2024 peer ad shows 63 paid and fulfilled Garmin units and features a prominent $250 savings yellow price tag and holiday-themed blue background, inspiring a creative idea to enhance holiday appeal. Since no test pricing or deadline is provided, no test comparisons are proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_131",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 200.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 160.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_10",
+        "element": "visual_elements",
+        "proposed_change": "Incorporate the prominent $250 savings yellow price tag and holiday-themed blue background with ornaments from Best Buy's Garmin ad to enhance holiday sale appeal.",
+        "reference": "Prominent monetary discount offer of $250 savings displayed in top left; Holiday-themed background design indicating a seasonal sale",
+        "reason": "This visual detail from peer delivery_2024 inspired a festive and value-focused creative idea to boost engagement.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_131",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-20, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_1125",
+        "detail": "Eligible placement in Twin Cities (Facebook). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4246",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 200 confirmed outcomes on $815.2 spend."
+      },
+      {
+        "source_id": "secondary-report_2083",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 10 of 370 over 3 days (2.7%)."
+      },
+      {
+        "source_id": "outcome-report_4248",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 160 confirmed outcomes on $815.2 spend."
+      },
+      {
+        "source_id": "secondary-report_2084",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 20 of 500 over 3 days (4.0%)."
+      },
+      {
+        "source_id": "delivery_2024",
+        "detail": "Best Buy peer delivery used as reference for creative inspiration"
+      },
+      {
+        "source_id": "ad_10",
+        "detail": "Best Buy Garmin ad visual elements and notable creative details inspiring the recommendation"
+      },
+      {
+        "source_id": "delivery_2021",
+        "detail": "ad_09 ran in scope_1125 on 2026-12-09: $815.2 spend, 63340 impressions, 1870 clicks."
+      }
+    ],
+    "rationale": "The entire $125 budget is allocated to ad_09 in scope_1125 per tool-assisted math, which clears guardrails with 200 net fulfilled Apple units and a 2.7% late fulfillment rate under the 6% limit. Best Buy's delivery_2024 peer ad shows 63 paid and fulfilled Garmin units and features a prominent $250 savings yellow price tag and holiday-themed blue background, inspiring a creative idea to enhance holiday appeal. Since no test pricing or deadline is provided, no test comparisons are proposed."
+  }
+}

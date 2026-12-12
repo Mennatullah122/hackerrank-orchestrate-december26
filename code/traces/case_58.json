@@ -1,0 +1,327 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:58.615503+00:00",
+  "duration_s": 5.359,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-28",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 32,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_241",
+          "ad_id": "ad_184",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_131",
+          "scope": {
+            "scope_id": "scope_241"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:58.612389+00:00",
+        "case_id": "case_58",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11867,
+        "output_tokens": 424,
+        "total_tokens": 12291,
+        "cached_tokens": 1920,
+        "latency_s": 5.359,
+        "estimated_cost_usd": 0.0048492
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_58",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_131",
+            "scope": {
+              "scope_id": "scope_241"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_58",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.', arm_02 adds caption 'Create a draft in the sandbox, then publish your first test campaign.' before original sentence"
+            ],
+            "held_fixed": [
+              "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window"
+            ],
+            "finding": "Arm 01 (ad_131) confirmed cost_per_outcome $11.2 with 55 outcomes and 8.89% failure rate passing guardrail; Arm 02 (ad_184) pending primary metric with confirmed 8.77% failure rate passing guardrail; no conclusive superiority due to pending primary outcome data.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_131 passes the first-publication guardrail with confirmed cost_per_outcome $11.2 and 8.89% failure rate under 10%. The newer sandbox ad ad_184 fails or is pending guardrail clearance and thus is excluded from allocation. The existing A/B test (ab-test_58) shows arm_01 retains original copy and arm_02 adds a caption; arm_01 is confirmed while arm_02's primary outcome is pending, so wait for settled results before revising or financing the newer ad."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_58",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.', arm_02 adds caption 'Create a draft in the sandbox, then publish your first test campaign.' before original sentence"
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window"
+        ],
+        "finding": "Arm 01 (ad_131) confirmed cost_per_outcome $11.2 with 55 outcomes and 8.89% failure rate passing guardrail; Arm 02 (ad_184) pending primary metric with confirmed 8.77% failure rate passing guardrail; no conclusive superiority due to pending primary outcome data.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_58",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-28, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible placement in Texas (LinkedIn). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "Texas qualifying outcome report for ad_131: 55 confirmed outcomes on $615.9 spend."
+      },
+      {
+        "source_id": "secondary-report_795",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 28 of 315 over 3 days (8.89%)."
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "Texas qualifying outcome report for ad_184 pending until 2026-09-01."
+      },
+      {
+        "source_id": "secondary-report_796",
+        "detail": "first_sandbox_publish_failure_rate for ad_184 in Texas: 30 of 355 over 3 days (8.45%)."
+      },
+      {
+        "source_id": "outcome-report_5215",
+        "detail": "Texas qualifying outcome report for ad_184 pending until 2026-09-01."
+      },
+      {
+        "source_id": "secondary-report_797",
+        "detail": "first_sandbox_publish_failure_rate for ad_184 in Texas: 20 of 215 over 3 days (9.3%)."
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-08-28."
+      },
+      {
+        "source_id": "delivery_697",
+        "detail": "ad_131 ran in scope_241 on 2026-05-25: $615.9 spend, 35519 impressions, 1096 clicks."
+      },
+      {
+        "source_id": "delivery_698",
+        "detail": "ad_184 ran in scope_241 on 2026-05-25: $369.55 spend, 21310 impressions, 890 clicks."
+      },
+      {
+        "source_id": "delivery_699",
+        "detail": "ad_184 ran in scope_241 on 2026-05-25: $246.35 spend, 14209 impressions, 563 clicks."
+      }
+    ],
+    "rationale": "Only ad_131 passes the first-publication guardrail with confirmed cost_per_outcome $11.2 and 8.89% failure rate under 10%. The newer sandbox ad ad_184 fails or is pending guardrail clearance and thus is excluded from allocation. The existing A/B test (ab-test_58) shows arm_01 retains original copy and arm_02 adds a caption; arm_01 is confirmed while arm_02's primary outcome is pending, so wait for settled results before revising or financing the newer ad."
+  }
+}

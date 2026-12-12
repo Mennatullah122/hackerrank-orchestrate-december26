@@ -1,0 +1,356 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "question": "We need to book the Renault dealer-calendar placement in Greater London today. Compare the copy and artwork of both apparently eligible units to the signed conditions. Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork? Count one attended test drive in the featured electric trim per eligible business.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:30.965632+00:00",
+  "duration_s": 10.844,
+  "evidence_summary": {
+    "campaign_id": "campaign_17",
+    "brief_file": "renault.md",
+    "as_of": "2026-04-24",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 5,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 53,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_75",
+          "verdict": "fail",
+          "reason": "Does not show the exact E-Tech Electric trim in artwork; caption alone insufficient per trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_76",
+          "verdict": "pass",
+          "reason": "Shows exact E-Tech Electric trim in artwork with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and uses 'Book Now' CTA as required."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_75"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active trafficking handoff requires exact E-Tech Electric trim visible in artwork for direct-booking flights using 'Book Now'. Ad 'ad_75' fails because it only shows a white Kangoo van without the exact E-Tech Electric trim visible; caption alone is insufficient. Ad 'ad_76' passes as it shows the exact E-Tech Electric trim with correct on-screen text and CTA."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_75",
+            "verdict": "fail",
+            "reason": "Does not show the exact E-Tech Electric trim in artwork; caption alone insufficient per trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_76",
+            "verdict": "pass",
+            "reason": "Shows exact E-Tech Electric trim in artwork with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and uses 'Book Now' CTA as required."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_75"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active trafficking handoff requires exact E-Tech Electric trim visible in artwork for direct-booking flights using 'Book Now'. Ad 'ad_75' fails because it only shows a white Kangoo van without the exact E-Tech Electric trim visible; caption alone is insufficient. Ad 'ad_76' passes as it shows the exact E-Tech Electric trim with correct on-screen text and CTA."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1375",
+          "ad_id": "ad_75",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_1375"
+          },
+          "allocation_usd": 128.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 27.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 27.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_168",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_169",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_75",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_76",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_77",
+      "ad_source": "peer",
+      "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_78",
+      "ad_source": "peer",
+      "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_79",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_80",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:30.961288+00:00",
+        "case_id": "case_625",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14691,
+        "output_tokens": 446,
+        "total_tokens": 15137,
+        "cached_tokens": 1920,
+        "latency_s": 5.813,
+        "estimated_cost_usd": 0.006014
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_625",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_1375"
+            },
+            "allocation_usd": 128.0
+          }
+        ],
+        "unallocated_budget_usd": 27.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_76",
+            "element": "visual artwork",
+            "proposed_change": "Preserve the exact E-Tech Electric trim visible in the artwork with the on-screen text 'RENAULT KANGOO E-TECH ELECTRIC' and the 'Book Now' CTA for future dealer-calendar placements.",
+            "reference": "Shows exact E-Tech Electric trim in artwork with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and uses 'Book Now' CTA as required.",
+            "reason": "This ad passes the trafficking handoff requiring exact E-Tech Electric trim visibility and correct CTA, unlike ad_75 which fails due to lack of exact trim in artwork.",
+            "source_id": "ad_76"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_75",
+            "detail": "Fails trafficking handoff due to missing exact E-Tech Electric trim in artwork; caption alone insufficient."
+          },
+          {
+            "source_id": "ad_76",
+            "detail": "Passes trafficking handoff with exact E-Tech Electric trim visible and correct 'Book Now' CTA."
+          },
+          {
+            "source_id": "ad-limit_692",
+            "detail": "Active ad limit for ad_76 at 128 USD with trafficking handoff reason."
+          },
+          {
+            "source_id": "ad-limit_695",
+            "detail": "Active ad limit for ad_75 at 155 USD with trafficking handoff reason."
+          }
+        ],
+        "rationale": "Only ad_76 can be reserved as it passes the trafficking handoff by showing the exact E-Tech Electric trim with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and 'Book Now' CTA; ad_75 fails due to lack of exact trim in artwork. The recommended allocation is 128 USD to ad_76 with 27 USD unallocated, matching tool-assisted math. Future dealer-calendar artwork must preserve the exact E-Tech Electric trim visible in ad_76's image and the 'Book Now' CTA to comply with signed conditions."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_625",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 128.0
+      }
+    ],
+    "unallocated_budget_usd": 27.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 250
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 203
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "visual artwork",
+        "proposed_change": "Preserve the exact E-Tech Electric trim visible in the artwork with the on-screen text 'RENAULT KANGOO E-TECH ELECTRIC' and the 'Book Now' CTA for future dealer-calendar placements.",
+        "reference": "Shows exact E-Tech Electric trim in artwork with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and uses 'Book Now' CTA as required.",
+        "reason": "This ad passes the trafficking handoff requiring exact E-Tech Electric trim visibility and correct CTA, unlike ad_75 which fails due to lack of exact trim in artwork.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_625",
+        "detail": "Budget $155, objective cost_per_outcome, cutoff 2026-04-24, limit dealer_no_show_rate <= 18%."
+      },
+      {
+        "source_id": "scope_1375",
+        "detail": "Eligible placement in Greater London (Google Ads). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_4968",
+        "detail": "Greater London qualifying outcome report for ad_75: 60 confirmed outcomes on $376.3 spend."
+      },
+      {
+        "source_id": "secondary-report_2377",
+        "detail": "dealer_no_show_rate for ad_75 in Greater London: 35 of 250 over 3 days (14.0%)."
+      },
+      {
+        "source_id": "outcome-report_4970",
+        "detail": "Greater London qualifying outcome report for ad_76: 60 confirmed outcomes on $376.3 spend."
+      },
+      {
+        "source_id": "secondary-report_2378",
+        "detail": "dealer_no_show_rate for ad_76 in Greater London: 29 of 203 over 3 days (14.29%)."
+      },
+      {
+        "source_id": "ad-limit_695",
+        "detail": "Active limit for ad_75 in scope_1375 (max spend $155): Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation."
+      },
+      {
+        "source_id": "ad-limit_692",
+        "detail": "Active limit for ad_76 in scope_1375 (max spend $128): This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Fails trafficking handoff due to missing exact E-Tech Electric trim in artwork; caption alone insufficient."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Passes trafficking handoff with exact E-Tech Electric trim visible and correct 'Book Now' CTA."
+      },
+      {
+        "source_id": "delivery_2367",
+        "detail": "ad_76 ran in scope_1375 on 2026-02-26: $376.3 spend, 45207 impressions, 869 clicks."
+      }
+    ],
+    "rationale": "Only ad_76 can be reserved as it passes the trafficking handoff by showing the exact E-Tech Electric trim with 'RENAULT KANGOO E-TECH ELECTRIC' on-screen text and 'Book Now' CTA; ad_75 fails due to lack of exact trim in artwork. The recommended allocation is 128 USD to ad_76 with 27 USD unallocated, matching tool-assisted math. Future dealer-calendar artwork must preserve the exact E-Tech Electric trim visible in ad_76's image and the 'Book Now' CTA to comply with signed conditions."
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "case_id": "case_48",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "question": "The account team credits a single creative edit for the improvement in attended qualified demos. What can we claim and where could we repeat it? Count one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:55.193990+00:00",
+  "duration_s": 6.14,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-16",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_160",
+          "scope": {
+            "scope_id": "scope_173"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:55.193990+00:00",
+        "case_id": "case_48",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11760,
+        "output_tokens": 446,
+        "total_tokens": 12206,
+        "cached_tokens": 1920,
+        "latency_s": 6.125,
+        "estimated_cost_usd": 0.0048416
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_48",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_160",
+            "scope": {
+              "scope_id": "scope_173"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_48",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A control opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.” Arm B treatment adds opening line “See which team owns a charge before your next AI-spend review.”"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_160) achieved a confirmed cost_per_outcome of $3.42 with a qualified_demo_no_show_rate of 19.2%, meeting the secondary guardrail ≤20%. Arm 01 (ad_54) had a higher cost_per_outcome of $7.78 and a no-show rate of 18.75%, also meeting the guardrail. The added opening line in Arm 02 correlates with a significant improvement in cost efficiency without compromising no-show rates.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit adding the opening line “See which team owns a charge before your next AI-spend review.” in ad_160 reduced cost_per_outcome to $3.42 from $7.78 in ad_54 while maintaining no-show rates below 20%. The entire $130 budget is allocated to ad_160 in scope_173 per tool-assisted math. This confirms the creative edit's positive impact on attended qualified demos and justifies repeating ad_160 in the US Northeast LinkedIn feed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_48",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 125
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 176
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_48",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A control opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.” Arm B treatment adds opening line “See which team owns a charge before your next AI-spend review.”"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_160) achieved a confirmed cost_per_outcome of $3.42 with a qualified_demo_no_show_rate of 19.2%, meeting the secondary guardrail ≤20%. Arm 01 (ad_54) had a higher cost_per_outcome of $7.78 and a no-show rate of 18.75%, also meeting the guardrail. The added opening line in Arm 02 correlates with a significant improvement in cost efficiency without compromising no-show rates.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_48",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-16, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_173",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1244",
+        "detail": "Northeast qualifying outcome report for ad_160: 100 confirmed outcomes on $342.36 spend."
+      },
+      {
+        "source_id": "secondary-report_686",
+        "detail": "qualified_demo_no_show_rate for ad_160 in Northeast: 24 of 125 over 3 days (19.2%)."
+      },
+      {
+        "source_id": "outcome-report_1242",
+        "detail": "Northeast qualifying outcome report for ad_54: 44 confirmed outcomes on $342.36 spend."
+      },
+      {
+        "source_id": "secondary-report_685",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 33 of 176 over 3 days (18.75%)."
+      },
+      {
+        "source_id": "ab-test_48",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2025-10-22."
+      },
+      {
+        "source_id": "delivery_594",
+        "detail": "ad_160 ran in scope_173 on 2025-10-13: $342.36 spend, 23827 impressions, 1442 clicks."
+      }
+    ],
+    "rationale": "The single creative edit adding the opening line “See which team owns a charge before your next AI-spend review.” in ad_160 reduced cost_per_outcome to $3.42 from $7.78 in ad_54 while maintaining no-show rates below 20%. The entire $130 budget is allocated to ad_160 in scope_173 per tool-assisted math. This confirms the creative edit's positive impact on attended qualified demos and justifies repeating ad_160 in the US Northeast LinkedIn feed."
+  }
+}

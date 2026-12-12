@@ -1,0 +1,329 @@
+{
+  "case_id": "case_393",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "question": "The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:36.978788+00:00",
+  "duration_s": 5.422,
+  "evidence_summary": {
+    "campaign_id": "campaign_01",
+    "brief_file": "ikea.md",
+    "as_of": "2026-01-30",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_144",
+          "scope": {
+            "scope_id": "scope_129"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_01",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_02",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_05",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_143",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_144",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_212",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_213",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:36.975953+00:00",
+        "case_id": "case_393",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11142,
+        "output_tokens": 399,
+        "total_tokens": 11541,
+        "cached_tokens": 1920,
+        "latency_s": 5.391,
+        "estimated_cost_usd": 0.0045192
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_393",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_144",
+            "scope": {
+              "scope_id": "scope_129"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_393",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: added opening line 'Check your dresser model before requesting the free anchoring kit.'",
+              "CTA label changed from 'Learn More' to 'See Details'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_144) outperformed Arm 01 (ad_01) with a confirmed cost_per_outcome of $3.57 vs $7.74 and a kit_eligibility_rejection_rate of 10.89% vs 10.71%, both meeting the secondary guardrail of <=12%. The improvement is attributed to the added opening line and CTA change, confirming the creative edit's positive impact on eligible kit requests.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The verified A/B test shows the creative edit adding the opening line and changing the CTA to 'See Details' reduced cost_per_outcome from $7.74 to $3.57 while maintaining the kit eligibility rejection rate below 12%. The entire $120 budget is allocated to ad_144 in scope_129 per tool-assisted math. We can claim this creative edit improved verified eligible kit requests and should repeat it in the same New York City Instagram feed scope."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_393",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 505
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: added opening line 'Check your dresser model before requesting the free anchoring kit.'",
+          "CTA label changed from 'Learn More' to 'See Details'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_144) outperformed Arm 01 (ad_01) with a confirmed cost_per_outcome of $3.57 vs $7.74 and a kit_eligibility_rejection_rate of 10.89% vs 10.71%, both meeting the secondary guardrail of <=12%. The improvement is attributed to the added opening line and CTA change, confirming the creative edit's positive impact on eligible kit requests.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_393",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-01-30, limit kit_eligibility_rejection_rate <= 12%."
+      },
+      {
+        "source_id": "scope_129",
+        "detail": "Eligible placement in New York City (Instagram). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_1108",
+        "detail": "New York City qualifying outcome report for ad_01: 60 confirmed outcomes on $464.45 spend."
+      },
+      {
+        "source_id": "secondary-report_615",
+        "detail": "kit_eligibility_rejection_rate for ad_01 in New York City: 45 of 420 over 3 days (10.71%)."
+      },
+      {
+        "source_id": "outcome-report_1110",
+        "detail": "New York City qualifying outcome report for ad_144: 130 confirmed outcomes on $464.45 spend."
+      },
+      {
+        "source_id": "secondary-report_616",
+        "detail": "kit_eligibility_rejection_rate for ad_144 in New York City: 55 of 505 over 3 days (10.89%)."
+      },
+      {
+        "source_id": "ab-test_393",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2025-12-15."
+      },
+      {
+        "source_id": "delivery_527",
+        "detail": "ad_144 ran in scope_129 on 2025-12-06: $464.45 spend, 27504 impressions, 1245 clicks."
+      }
+    ],
+    "rationale": "The verified A/B test shows the creative edit adding the opening line and changing the CTA to 'See Details' reduced cost_per_outcome from $7.74 to $3.57 while maintaining the kit eligibility rejection rate below 12%. The entire $120 budget is allocated to ad_144 in scope_129 per tool-assisted math. We can claim this creative edit improved verified eligible kit requests and should repeat it in the same New York City Instagram feed scope."
+  }
+}

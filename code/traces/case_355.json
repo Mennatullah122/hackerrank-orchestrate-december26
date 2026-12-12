@@ -1,0 +1,358 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "question": "For the Northeast GitHub exercise, reconstruct the opening-line experiment before we assign the next spend. Does the new line improve verified completion for this cohort, and what part of the design would you change if the evidence is inconclusive? Credit a developer’s first verified result for the assigned workflow after installation.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:57.554808+00:00",
+  "duration_s": 7.125,
+  "evidence_summary": {
+    "campaign_id": "campaign_30",
+    "brief_file": "github.md",
+    "as_of": "2026-11-14",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 31,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_187",
+          "scope": {
+            "scope_id": "scope_248"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_139",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_140",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_141",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_142",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_187",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_203",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:57.552763+00:00",
+        "case_id": "case_355",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18849,
+        "output_tokens": 596,
+        "total_tokens": 19445,
+        "cached_tokens": 1920,
+        "latency_s": 7.125,
+        "estimated_cost_usd": 0.0079172
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_355",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_187",
+            "scope": {
+              "scope_id": "scope_248"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_355",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.', arm_02 adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy",
+              "same market",
+              "channel and delivery dates",
+              "mutually exclusive assignment roster",
+              "matched audit window"
+            ],
+            "finding": "Arm 01 (ad_139) had a cost_per_outcome of $6.55 with a 10.87% workflow_verification_failure_rate; Arm 02 (ad_187) had a significantly better cost_per_outcome of $3.55 pooled across deliveries 708 and 709 with a 10.48% failure rate, both meeting the secondary guardrail of <=12%. The added opening line in Arm 02 improves verified completion for this cohort.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ab-test_355",
+            "detail": "A/B test comparing original vs. new opening line with verified outcomes and failure rates."
+          },
+          {
+            "source_id": "delivery_707",
+            "detail": "Control delivery with original opening line, cost_per_outcome $6.55, failure rate 10.87%."
+          },
+          {
+            "source_id": "delivery_708",
+            "detail": "Treatment delivery part 1 with new opening line, cost_per_outcome $8.52, failure rate 11.11%."
+          },
+          {
+            "source_id": "delivery_709",
+            "detail": "Treatment delivery part 2 with new opening line, cost_per_outcome $1.89, failure rate 9.8%."
+          }
+        ],
+        "rationale": "The A/B test (ab-test_355) shows the new opening line in ad_187 improves verified completion with a pooled cost_per_outcome of $3.55 versus $6.55 for the original (ad_139), both meeting the secondary guardrail of <=12% failure rate. The new line adds the phrase 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence, which is the key design difference. Since the evidence is conclusive, no creative changes are recommended before next spend allocation of $130 to ad_187 in scope_248."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_355",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 525
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.', arm_02 adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market",
+          "channel and delivery dates",
+          "mutually exclusive assignment roster",
+          "matched audit window"
+        ],
+        "finding": "Arm 01 (ad_139) had a cost_per_outcome of $6.55 with a 10.87% workflow_verification_failure_rate; Arm 02 (ad_187) had a significantly better cost_per_outcome of $3.55 pooled across deliveries 708 and 709 with a 10.48% failure rate, both meeting the secondary guardrail of <=12%. The added opening line in Arm 02 improves verified completion for this cohort.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_355",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-11-14, limit workflow_verification_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1470",
+        "detail": "Northeast qualifying outcome report for ad_139: 65 confirmed outcomes on $425.85 spend."
+      },
+      {
+        "source_id": "secondary-report_805",
+        "detail": "workflow_verification_failure_rate for ad_139 in Northeast: 30 of 276 over 3 days (10.87%)."
+      },
+      {
+        "source_id": "outcome-report_1472",
+        "detail": "Northeast qualifying outcome report for ad_187: 30 confirmed outcomes on $255.5 spend."
+      },
+      {
+        "source_id": "secondary-report_806",
+        "detail": "workflow_verification_failure_rate for ad_187 in Northeast: 30 of 270 over 3 days (11.11%)."
+      },
+      {
+        "source_id": "outcome-report_1474",
+        "detail": "Northeast qualifying outcome report for ad_187: 90 confirmed outcomes on $170.35 spend."
+      },
+      {
+        "source_id": "secondary-report_807",
+        "detail": "workflow_verification_failure_rate for ad_187 in Northeast: 25 of 255 over 3 days (9.8%)."
+      },
+      {
+        "source_id": "ab-test_355",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-11-14."
+      },
+      {
+        "source_id": "delivery_707",
+        "detail": "Control delivery with original opening line, cost_per_outcome $6.55, failure rate 10.87%."
+      },
+      {
+        "source_id": "delivery_708",
+        "detail": "Treatment delivery part 1 with new opening line, cost_per_outcome $8.52, failure rate 11.11%."
+      },
+      {
+        "source_id": "delivery_709",
+        "detail": "Treatment delivery part 2 with new opening line, cost_per_outcome $1.89, failure rate 9.8%."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_355) shows the new opening line in ad_187 improves verified completion with a pooled cost_per_outcome of $3.55 versus $6.55 for the original (ad_139), both meeting the secondary guardrail of <=12% failure rate. The new line adds the phrase 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence, which is the key design difference. Since the evidence is conclusive, no creative changes are recommended before next spend allocation of $130 to ad_187 in scope_248."
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "question": "Which additional spend can we actually use for net contribution from retained eligible playsets before the next operating cutoff? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:44.372350+00:00",
+  "duration_s": 3.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_11",
+    "brief_file": "barnes-and-noble.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_50",
+          "scope": {
+            "scope_id": "scope_1037"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_159",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_50",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_51",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_52",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_53",
+      "ad_source": "campaign",
+      "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:44.370042+00:00",
+        "case_id": "case_589",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13967,
+        "output_tokens": 169,
+        "total_tokens": 14136,
+        "cached_tokens": 1920,
+        "latency_s": 3.203,
+        "estimated_cost_usd": 0.0052812
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_589",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_50",
+            "scope": {
+              "scope_id": "scope_1037"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $125 budget is allocated to ad_50 in scope_1037 as per tool-assisted math, which respects the active ad limit of $125 and clears the secondary guardrail with a late gift delivery rate of 5.19% (below the 8% limit). Ad_51 in scope_1038 is capped at $62 and thus not allocated here, ensuring all spend is usable for net contribution from retained eligible playsets before the cutoff."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_589",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 352,
+        "primary": {
+          "name": "net_value",
+          "value": 7505.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1038"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "net_value",
+          "value": 5009.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 630
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_589",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-17, limit late_gift_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1037",
+        "detail": "Eligible placement in Northeast (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1038",
+        "detail": "Eligible placement in Midwest (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_3971",
+        "detail": "Northeast qualifying outcome report for ad_50: 352 confirmed outcomes on $1646.88 spend."
+      },
+      {
+        "source_id": "secondary-report_1957",
+        "detail": "late_gift_delivery_rate for ad_50 in Northeast: 49 of 945 over 3 days (5.19%)."
+      },
+      {
+        "source_id": "outcome-report_3973",
+        "detail": "Midwest qualifying outcome report for ad_51: 256 confirmed outcomes on $1646.88 spend."
+      },
+      {
+        "source_id": "secondary-report_1958",
+        "detail": "late_gift_delivery_rate for ad_51 in Midwest: 35 of 630 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "ad-limit_461",
+        "detail": "Active limit for ad_50 in scope_1037 (max spend $125): Updated operations approval for playset SKU stock before the gift-delivery promise. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_463",
+        "detail": "Active limit for ad_51 in scope_1038 (max spend $62): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1888",
+        "detail": "ad_50 ran in scope_1037 on 2026-12-03: $1646.88 spend, 153380 impressions, 4814 clicks."
+      }
+    ],
+    "rationale": "The entire $125 budget is allocated to ad_50 in scope_1037 as per tool-assisted math, which respects the active ad limit of $125 and clears the secondary guardrail with a late gift delivery rate of 5.19% (below the 8% limit). Ad_51 in scope_1038 is capped at $62 and thus not allocated here, ensuring all spend is usable for net contribution from retained eligible playsets before the cutoff."
+  }
+}

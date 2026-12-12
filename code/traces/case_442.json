@@ -1,0 +1,366 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. There is also a 12% uninstall cap in every funded market. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:30.838826+00:00",
+  "duration_s": 5.11,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-02",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 1,
+    "valid_source_ids_count": 47,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_293",
+          "ad_id": "ad_12",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_293"
+          },
+          "allocation_usd": 62.0
+        },
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_294"
+          },
+          "allocation_usd": 58.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:30.834737+00:00",
+        "case_id": "case_442",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17112,
+        "output_tokens": 351,
+        "total_tokens": 17463,
+        "cached_tokens": 1920,
+        "latency_s": 5.078,
+        "estimated_cost_usd": 0.0068304
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_442",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_293"
+            },
+            "allocation_usd": 62.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_294"
+            },
+            "allocation_usd": 58.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_19",
+            "detail": "Active ad limit of $62 on ad_13 in Seattle scope_293"
+          },
+          {
+            "source_id": "delivery_759",
+            "detail": "Seattle delivery for ad_13 with 23 confirmed orders, 8.0% uninstall rate"
+          },
+          {
+            "source_id": "delivery_760",
+            "detail": "Boston delivery for ad_12 with 18 confirmed orders, 8.33% uninstall rate"
+          },
+          {
+            "source_id": "scope_293",
+            "detail": "Seattle market scope with max spend $80"
+          },
+          {
+            "source_id": "scope_294",
+            "detail": "Boston market scope with max spend $64"
+          }
+        ],
+        "rationale": "The recommended booking is to spend $62 on Seattle ad_13 (scope_293) and $58 on Boston ad_12 (scope_294), fully utilizing the $120 budget with no unallocated funds. Both ads meet the 10% uninstall secondary guardrail, with Seattle ad_13 at 8.0% and Boston ad_12 at 8.33%, while the excluded Seattle ad_12 candidate fails the 12% uninstall cap at 12.07%. This allocation maximizes expected first fulfilled app orders with 23 in Seattle and 18 in Boston as projected by the fixed booking options and active ad limits."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_442",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 58.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 30.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 58
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 23.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_442",
+        "detail": "Budget $120, objective max_confirmed_outcomes, cutoff 2026-06-02, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_293",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $80."
+      },
+      {
+        "source_id": "scope_294",
+        "detail": "Eligible placement in Boston (Facebook). Spend cap $64."
+      },
+      {
+        "source_id": "outcome-report_1521",
+        "detail": "Seattle qualifying outcome report for ad_12: 30 confirmed outcomes on $105 spend."
+      },
+      {
+        "source_id": "secondary-report_830",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle: 7 of 58 over 7 days (12.07%)."
+      },
+      {
+        "source_id": "outcome-report_1517",
+        "detail": "Seattle qualifying outcome report for ad_13: 23 confirmed outcomes on $105 spend."
+      },
+      {
+        "source_id": "secondary-report_828",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 4 of 50 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_1519",
+        "detail": "Boston qualifying outcome report for ad_12: 18 confirmed outcomes on $105 spend."
+      },
+      {
+        "source_id": "secondary-report_829",
+        "detail": "seven_day_uninstall_rate for ad_12 in Boston: 4 of 48 over 7 days (8.33%)."
+      },
+      {
+        "source_id": "ad-limit_19",
+        "detail": "Active limit for ad_13 in scope_293 (max spend $62): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_759",
+        "detail": "Seattle delivery for ad_13 with 23 confirmed orders, 8.0% uninstall rate"
+      },
+      {
+        "source_id": "delivery_760",
+        "detail": "Boston delivery for ad_12 with 18 confirmed orders, 8.33% uninstall rate"
+      }
+    ],
+    "rationale": "The recommended booking is to spend $62 on Seattle ad_13 (scope_293) and $58 on Boston ad_12 (scope_294), fully utilizing the $120 budget with no unallocated funds. Both ads meet the 10% uninstall secondary guardrail, with Seattle ad_13 at 8.0% and Boston ad_12 at 8.33%, while the excluded Seattle ad_12 candidate fails the 12% uninstall cap at 12.07%. This allocation maximizes expected first fulfilled app orders with 23 in Seattle and 18 in Boston as projected by the fixed booking options and active ad limits."
+  }
+}

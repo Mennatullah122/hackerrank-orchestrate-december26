@@ -1,0 +1,472 @@
+{
+  "case_id": "case_268",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "question": "The Northeast GitHub Copilot exercise has an available creative slot. Reconcile the served cut with the live brief, summarize the completed comparison, and propose a clean next edit that keeps the required screen. Credit the first verified assigned workflow result after installation, once per eligible developer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:54.411973+00:00",
+  "duration_s": 17.859,
+  "evidence_summary": {
+    "campaign_id": "campaign_30",
+    "brief_file": "github.md",
+    "as_of": "2026-11-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": true,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_202",
+          "verdict": "fail",
+          "reason": "Missing required actual automation setup dialog and trigger fields; only shows new automation creation screen without full setup dialog as required by handoff reason."
+        },
+        {
+          "ad_variant_id": "ad_203",
+          "verdict": "pass",
+          "reason": "Includes actual automation setup dialog with trigger fields and release notes draft as required by handoff reason; footage matches approved package requirements."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_202"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with the signed trafficking handoff requiring the actual automation setup dialog and trigger fields visible in their respective clipped video footage windows. No exclusions or language issues found. No explicit minimum confirmed outcomes or unit values stated. | Tie-break (all_passed): The handoff requires the actual automation setup dialog and trigger fields to be shown in the played footage. Variant ad_202 only shows the initial new automation button and partial setup but lacks the full setup dialog and trigger fields, thus fails. Variant ad_203 shows the full automation setup dialog with trigger fields and release notes draft, meeting all requirements and passes."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_202",
+            "verdict": "fail",
+            "reason": "Missing required actual automation setup dialog and trigger fields; only shows new automation creation screen without full setup dialog as required by handoff reason."
+          },
+          {
+            "ad_variant_id": "ad_203",
+            "verdict": "pass",
+            "reason": "Includes actual automation setup dialog with trigger fields and release notes draft as required by handoff reason; footage matches approved package requirements."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_202"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with the signed trafficking handoff requiring the actual automation setup dialog and trigger fields visible in their respective clipped video footage windows. No exclusions or language issues found. No explicit minimum confirmed outcomes or unit values stated. | Tie-break (all_passed): The handoff requires the actual automation setup dialog and trigger fields to be shown in the played footage. Variant ad_202 only shows the initial new automation button and partial setup but lacks the full setup dialog and trigger fields, thus fails. Variant ad_203 shows the full automation setup dialog with trigger fields and release notes draft, meeting all requirements and passes."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1196",
+          "ad_id": "ad_202",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_203",
+          "scope": {
+            "scope_id": "scope_1196"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_139",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_140",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_141",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_142",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_187",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_203",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "delivery_id": "delivery_2122",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4#2.7-6.2",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_203",
+      "delivery_id": "delivery_2123",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4#8.7-11.6",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:54.409946+00:00",
+        "case_id": "case_268",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19034,
+        "output_tokens": 858,
+        "total_tokens": 19892,
+        "cached_tokens": 1920,
+        "latency_s": 9.672,
+        "estimated_cost_usd": 0.0084104
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_268",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_203",
+            "scope": {
+              "scope_id": "scope_1196"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_203",
+            "element": "video segment",
+            "proposed_change": "Trim the video to emphasize the automation setup dialog and trigger fields between 00:08.7–00:11.6, preserving the approved cue 'Put repetitive work on auto-repeat.'",
+            "reference": "Played video segment 00:08.7–00:11.6 showing full automation setup dialog with trigger fields and release notes draft.",
+            "reason": "This segment meets the handoff requirements and maintains the required screen and branding cues.",
+            "source_id": "video-segment_567"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_268",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:08.7–00:11.6 vs arm_02 00:02.7–00:06.2 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": "Arm_01 (ad_203) shows the full automation setup dialog with trigger fields and release notes draft in 00:08.7–00:11.6, achieving a cost_per_outcome of $6.55 and workflow_verification_failure_rate of 8.16%, both confirmed and within guardrails. Arm_02 (ad_202) shows only partial setup without full dialog in 00:02.7–00:06.2, with a higher cost_per_outcome of $8.92 and failure rate 8.2%, also within guardrails but fails handoff requirements. The test confirms ad_203's superiority and compliance.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout-ready creative trimmed to 00:08.7–00:11.6 segment",
+              "Variant with added emphasis on the 'Trigger: Weekly, 10:00 AM, Friday' text highlight"
+            ],
+            "varied": [
+              "video segment trimmed to emphasize automation setup dialog and trigger fields",
+              "highlighted on-screen text 'Trigger: Weekly, 10:00 AM, Friday'"
+            ],
+            "held_fixed": [
+              "approved cue 'Put repetitive work on auto-repeat.'",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 12%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_567",
+            "detail": "Exact video segment 00:08.7–00:09.6 showing automation setup dialog and trigger fields in ad_203 delivery_2123."
+          },
+          {
+            "source_id": "delivery_2123",
+            "detail": "Delivery of ad_203 with full automation setup dialog and trigger fields, confirming handoff compliance."
+          }
+        ],
+        "rationale": "Only ad_203 passes the handoff by showing the full automation setup dialog and trigger fields in the 00:08.7–00:11.6 segment, while ad_202 fails by showing only partial setup in 00:02.7–00:06.2. The completed A/B test (ab-test_268) confirms ad_203's superior cost_per_outcome of $6.55 versus $8.92 for ad_202, both within the 12% failure rate guardrail. The proposed next test trims ad_203 to emphasize the automation setup dialog and trigger fields, preserving the approved cue and fixed elements, to further optimize performance."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_268",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 305
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 294
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "video segment",
+        "proposed_change": "Trim the video to emphasize the automation setup dialog and trigger fields between 00:08.7–00:11.6, preserving the approved cue 'Put repetitive work on auto-repeat.'",
+        "reference": "Played video segment 00:08.7–00:09.6 showing full automation setup dialog with trigger fields and release notes draft.",
+        "reason": "This segment meets the handoff requirements and maintains the required screen and branding cues.",
+        "source_id": "video-segment_567"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_268",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "played video segment window (arm_01 00:08.7–00:11.6 vs arm_02 00:02.7–00:06.2 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "Arm_01 (ad_203) shows the full automation setup dialog with trigger fields and release notes draft in 00:08.7–00:11.6, achieving a cost_per_outcome of $6.55 and workflow_verification_failure_rate of 8.16%, both confirmed and within guardrails. Arm_02 (ad_202) shows only partial setup without full dialog in 00:02.7–00:06.2, with a higher cost_per_outcome of $8.92 and failure rate 8.2%, also within guardrails but fails handoff requirements. The test confirms ad_203's superiority and compliance.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout-ready creative trimmed to 00:08.7–00:11.6 segment",
+          "Variant with added emphasis on the 'Trigger: Weekly, 10:00 AM, Friday' text highlight"
+        ],
+        "varied": [
+          "video segment trimmed to emphasize automation setup dialog and trigger fields",
+          "highlighted on-screen text 'Trigger: Weekly, 10:00 AM, Friday'"
+        ],
+        "held_fixed": [
+          "approved cue 'Put repetitive work on auto-repeat.'",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 12%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_268",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-11-13, limit workflow_verification_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1196",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_5238",
+        "detail": "Northeast qualifying outcome report for ad_202: 47 confirmed outcomes on $419.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2170",
+        "detail": "workflow_verification_failure_rate for ad_202 in Northeast: 25 of 305 over 3 days (8.2%)."
+      },
+      {
+        "source_id": "outcome-report_5239",
+        "detail": "Northeast qualifying outcome report for ad_203: 64 confirmed outcomes on $419.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2171",
+        "detail": "workflow_verification_failure_rate for ad_203 in Northeast: 24 of 294 over 3 days (8.16%)."
+      },
+      {
+        "source_id": "ad-limit_831",
+        "detail": "Active limit for ad_202 in scope_1196 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_832",
+        "detail": "Active limit for ad_203 in scope_1196 (max spend $130): Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_268",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-11-12."
+      },
+      {
+        "source_id": "video-segment_567",
+        "detail": "Exact video segment 00:08.7–00:09.6 showing automation setup dialog and trigger fields in ad_203 delivery_2123."
+      },
+      {
+        "source_id": "delivery_2123",
+        "detail": "Delivery of ad_203 with full automation setup dialog and trigger fields, confirming handoff compliance."
+      }
+    ],
+    "rationale": "Only ad_203 passes the handoff by showing the full automation setup dialog and trigger fields in the 00:08.7–00:11.6 segment, while ad_202 fails by showing only partial setup in 00:02.7–00:06.2. The completed A/B test (ab-test_268) confirms ad_203's superior cost_per_outcome of $6.55 versus $8.92 for ad_202, both within the 12% failure rate guardrail. The proposed next test trims ad_203 to emphasize the automation setup dialog and trigger fields, preserving the approved cue and fixed elements, to further optimize performance."
+  }
+}

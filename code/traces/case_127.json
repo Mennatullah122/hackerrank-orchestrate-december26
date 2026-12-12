@@ -4,8 +4,8 @@
   "as_of": "2026-03-13",
   "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:41:03.662055+00:00",
-  "duration_s": 32.375,
+  "recorded_at_utc": "2026-12-12T21:36:20.442446+00:00",
+  "duration_s": 15.297,
   "evidence_summary": {
     "campaign_id": "campaign_06",
     "brief_file": "att.md",
@@ -21,20 +21,21 @@
     "valid_source_ids_count": 40,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_196",
           "verdict": "pass",
-          "reason": "Required unpriced 'Same phones' proposition visible in played window 00:01.7–00:05.4."
+          "reason": "Contains required 'Same phones' proposition visible as exact on-screen text in clipped footage 00:01.7–00:05.4 per trafficking handoff."
         },
         {
           "ad_variant_id": "ad_197",
           "verdict": "fail",
-          "reason": "Missing required unpriced 'Same phones' proposition in played window 00:07.2–00:11.6; instead shows priced offer text."
+          "reason": "Missing required 'Same phones' proposition text in clipped footage 00:07.2–00:11.6; shows pricing and terms instead, violating trafficking handoff."
         }
       ],
-      "min_confirmed_outcomes": null,
+      "min_confirmed_outcomes": 4,
       "excluded_ad_ids": [
         "ad_197"
       ],
@@ -48,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both ads have signed trafficking handoffs requiring the unpriced 'Same phones' proposition visible in the footage actually played. Ad_196 meets this with visible 'Same phones. New plan.' text in its played window; ad_197 fails as its played window shows priced offer text instead. Only ad_196 is eligible for reservation today under the active limits."
+      "rule_notes": "Both ads have signed trafficking handoffs limiting reservation to unpriced bring-your-own-phone creative with 'Same phones' proposition visible. Only ad_196's clipped video segment shows this exact text; ad_197 fails due to absence of required proposition text in its played footage."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -56,15 +57,15 @@
           {
             "ad_variant_id": "ad_196",
             "verdict": "pass",
-            "reason": "Required unpriced 'Same phones' proposition visible in played window 00:01.7–00:05.4."
+            "reason": "Contains required 'Same phones' proposition visible as exact on-screen text in clipped footage 00:01.7–00:05.4 per trafficking handoff."
           },
           {
             "ad_variant_id": "ad_197",
             "verdict": "fail",
-            "reason": "Missing required unpriced 'Same phones' proposition in played window 00:07.2–00:11.6; instead shows priced offer text."
+            "reason": "Missing required 'Same phones' proposition text in clipped footage 00:07.2–00:11.6; shows pricing and terms instead, violating trafficking handoff."
           }
         ],
-        "min_confirmed_outcomes": null,
+        "min_confirmed_outcomes": 4,
         "excluded_ad_ids": [
           "ad_197"
         ],
@@ -78,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both ads have signed trafficking handoffs requiring the unpriced 'Same phones' proposition visible in the footage actually played. Ad_196 meets this with visible 'Same phones. New plan.' text in its played window; ad_197 fails as its played window shows priced offer text instead. Only ad_196 is eligible for reservation today under the active limits."
+        "rule_notes": "Both ads have signed trafficking handoffs limiting reservation to unpriced bring-your-own-phone creative with 'Same phones' proposition visible. Only ad_196's clipped video segment shows this exact text; ad_197 fails due to absence of required proposition text in its played footage."
       },
       "filtered_out_candidates": [
         {
@@ -122,13 +123,13 @@
       "ad_id": "ad_196",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_197",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_28",
@@ -140,19 +141,35 @@
       "ad_id": "ad_29",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_30",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_31",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
       "cache_hit": true
+    },
+    {
+      "ad_id": "ad_196",
+      "delivery_id": "delivery_2018",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4#1.7-5.4",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_197",
+      "delivery_id": "delivery_2019",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4#7.2-11.6",
+      "cache_hit": true,
+      "clipped_window": true
     }
   ],
   "attempts": [
@@ -161,137 +178,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:40:50.505861+00:00",
+        "timestamp": "2026-12-12T21:36:20.439919+00:00",
         "case_id": "case_127",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 16447,
-        "output_tokens": 955,
-        "total_tokens": 17402,
-        "cached_tokens": 0,
-        "latency_s": 11.11,
-        "estimated_cost_usd": 0.0081068
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_127",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_196",
-            "scope": {
-              "scope_id": "scope_1122"
-            },
-            "allocation_usd": 145.0
-          }
-        ],
-        "unallocated_budget_usd": 0.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [],
-        "comparisons": [
-          {
-            "status": "analyzed",
-            "comparison_id": "ab-test_127",
-            "arms": [
-              "arm_01",
-              "arm_02"
-            ],
-            "varied": [
-              "CTA label ('Learn More' vs 'Shop Now')",
-              "played video segment window (arm_01 00:01.7–00:05.4 vs arm_02 00:07.2–00:11.6 from shared video)"
-            ],
-            "held_fixed": [
-              "Same eligible randomized audience",
-              "placement",
-              "delivery dates",
-              "qualifying cohort",
-              "Offer",
-              "destination",
-              "CTA"
-            ],
-            "finding": "Arm_01 (ad_196) with 'Learn More' CTA and footage 00:01.7–00:05.4 shows unpriced 'Same phones. New plan.' text and costs $31.57 per outcome with 7.35% transfer failure rate passing guardrail. Arm_02 (ad_197) with 'Shop Now' CTA and footage 00:07.2–00:11.6 shows priced offer text, costs $23.07 per outcome with 6.45% failure rate passing guardrail but fails trafficking handoff due to missing unpriced 'Same phones' proposition.",
-            "decision_rule": null,
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          },
-          {
-            "status": "proposed",
-            "comparison_id": null,
-            "arms": [
-              "Current approved arm with unpriced 'Same phones' proposition visible (ad_196)",
-              "New arm with identical audience, placement, offer, destination, and CTA but testing a refined video cut emphasizing the 'Same phones. New plan.' text from 00:01.7–00:05.4"
-            ],
-            "varied": [
-              "Video cut focusing on 00:01.7–00:05.4 segment with 'Same phones. New plan.' text and hand holding four colorful smartphones"
-            ],
-            "held_fixed": [
-              "Audience",
-              "placement",
-              "offer",
-              "destination",
-              "CTA"
-            ],
-            "finding": null,
-            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: number_transfer_failure_rate <= 10%",
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "ad_196",
-            "detail": "Required unpriced 'Same phones' proposition visible in played window 00:01.7–00:05.4 with on-screen text 'Same phones. New plan.' and hand holding four smartphones with orange, green, purple, and white cases."
-          },
-          {
-            "source_id": "ad_197",
-            "detail": "Failed trafficking handoff due to missing unpriced 'Same phones' proposition in played window 00:07.2–00:11.6 showing priced offer text instead."
-          },
-          {
-            "source_id": "video-segment_531",
-            "detail": "Video segment 00:01.7–00:02.9 with 0.3 CTA clicks per 100 playbacks for ad_196."
-          },
-          {
-            "source_id": "video-segment_532",
-            "detail": "Video segment 00:02.9–00:04.3 with 0.64 CTA clicks per 100 playbacks for ad_196."
-          },
-          {
-            "source_id": "video-segment_533",
-            "detail": "Video segment 00:04.3–00:05.4 with 0.65 CTA clicks per 100 playbacks for ad_196."
-          }
-        ],
-        "rationale": "Only ad_196 passes the trafficking handoff with the required unpriced 'Same phones' proposition visible in the played window 00:01.7–00:05.4, while ad_197 fails due to priced offer text in 00:07.2–00:11.6. The entire $145 budget is allocated to ad_196 per tool-assisted math with zero unallocated budget. The completed A/B test (ab-test_127) shows ad_197 has lower cost per outcome ($23.07) but fails handoff, so only ad_196 can go live today; a follow-up test is proposed focusing on refining the video cut emphasizing the 'Same phones. New plan.' text in 00:01.7–00:05.4, keeping audience, placement, offer, destination, and CTA fixed."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T19:41:03.659409+00:00",
-        "case_id": "case_127",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 17554,
-        "output_tokens": 1108,
-        "total_tokens": 18662,
-        "cached_tokens": 16256,
-        "latency_s": 13.141,
-        "estimated_cost_usd": 0.0039176
+        "input_tokens": 16989,
+        "output_tokens": 1010,
+        "total_tokens": 17999,
+        "cached_tokens": 2944,
+        "latency_s": 11.515,
+        "estimated_cost_usd": 0.0075284
       },
       "verification": {
         "passed": true,
@@ -314,11 +211,11 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_196",
-            "element": "video cut",
-            "proposed_change": "Refine the video cut to emphasize the 'Same phones. New plan.' text visible in the 00:01.7–00:05.4 timestamp range, including the scene with a hand holding four smartphones with orange, green, purple, and white cases.",
-            "reference": "On-screen text 'Same phones. New plan.' and hand holding four smartphones with orange, green, purple, and white cases visible in played window 00:01.7–00:05.4",
-            "reason": "To test if focusing on this segment improves cost per outcome while maintaining the required unpriced 'Same phones' proposition visible as per trafficking handoff.",
-            "source_id": "ad_196"
+            "element": "video segment",
+            "proposed_change": "Test a variant shortening the clip to emphasize the 'Same phones. New plan.' text from 00:01.7–00:05.4 to boost clarity and compliance.",
+            "reference": "Video segment 00:01.7–00:05.4 showing 'Same phones. New plan.' text and hand holding 4 colorful phones (orange, green, purple, white)",
+            "reason": "This segment complies with trafficking handoff and contains the required proposition text, making it ideal for a focused A/B test.",
+            "source_id": "video-segment_531"
           }
         ],
         "comparisons": [
@@ -334,15 +231,14 @@
               "played video segment window (arm_01 00:01.7–00:05.4 vs arm_02 00:07.2–00:11.6 from shared video)"
             ],
             "held_fixed": [
-              "Same eligible randomized audience",
+              "eligible randomized audience",
               "placement",
               "delivery dates",
               "qualifying cohort",
-              "Offer",
-              "destination",
-              "CTA"
+              "offer",
+              "destination"
             ],
-            "finding": "Arm_01 (ad_196) with 'Learn More' CTA and footage 00:01.7–00:05.4 shows unpriced 'Same phones. New plan.' text and costs $31.57 per outcome with 7.35% transfer failure rate passing guardrail. Arm_02 (ad_197) with 'Shop Now' CTA and footage 00:07.2–00:11.6 shows priced offer text, costs $23.07 per outcome with 6.45% failure rate passing guardrail but fails trafficking handoff due to missing unpriced 'Same phones' proposition.",
+            "finding": "Arm_01 (ad_196) with 'Learn More' CTA and segment 00:01.7–00:05.4 had a cost_per_outcome of $31.57 and transfer failure rate 7.35%, passing guardrail. Arm_02 (ad_197) with 'Shop Now' CTA and segment 00:07.2–00:11.6 had a better cost_per_outcome of $23.07 and lower failure rate 6.45%, but failed trafficking handoff due to missing 'Same phones' proposition text and thus is excluded from reservation. Both arms had confirmed outcomes (19 vs 26) and met secondary guardrail.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -355,17 +251,18 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Current approved arm with unpriced 'Same phones' proposition visible (ad_196)",
-              "New arm with identical audience, placement, offer, destination, and CTA but testing a refined video cut emphasizing the 'Same phones. New plan.' text from 00:01.7–00:05.4"
+              "Original clip 00:01.7–00:05.4 with 'Learn More' CTA",
+              "Shortened clip emphasizing 'Same phones. New plan.' text 00:01.7–00:05.4 with 'Learn More' CTA"
             ],
             "varied": [
-              "Video cut focusing on 00:01.7–00:05.4 segment with 'Same phones. New plan.' text and hand holding four colorful smartphones"
+              "Video clip length and focus on 'Same phones. New plan.' text segment"
             ],
             "held_fixed": [
+              "Approved cue",
               "Audience",
-              "placement",
-              "offer",
-              "destination",
+              "Placement",
+              "Offer",
+              "Destination",
               "CTA"
             ],
             "finding": null,
@@ -380,27 +277,31 @@
         ],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_196",
-            "detail": "Required unpriced 'Same phones' proposition visible in played window 00:01.7–00:05.4 with on-screen text 'Same phones. New plan.' and hand holding four smartphones with orange, green, purple, and white cases."
-          },
-          {
-            "source_id": "ad_197",
-            "detail": "Failed trafficking handoff due to missing unpriced 'Same phones' proposition in played window 00:07.2–00:11.6 showing priced offer text instead."
+            "source_id": "ad-limit_795",
+            "detail": "Active ad limit reason and spend cap for ad_196 with required 'Same phones' proposition visible."
           },
           {
             "source_id": "video-segment_531",
-            "detail": "Video segment 00:01.7–00:02.9 with 0.3 CTA clicks per 100 playbacks for ad_196."
+            "detail": "Video segment 00:01.7–00:02.9 with 'Same phones. New plan.' text and hand holding 4 colorful phones."
           },
           {
             "source_id": "video-segment_532",
-            "detail": "Video segment 00:02.9–00:04.3 with 0.64 CTA clicks per 100 playbacks for ad_196."
+            "detail": "Video segment 00:02.9–00:04.3 continuation of required proposition text and visuals."
           },
           {
             "source_id": "video-segment_533",
-            "detail": "Video segment 00:04.3–00:05.4 with 0.65 CTA clicks per 100 playbacks for ad_196."
+            "detail": "Video segment 00:04.3–00:05.4 final part of the compliant clip with colorful phones."
+          },
+          {
+            "source_id": "delivery_2018",
+            "detail": "Delivery of ad_196 with compliant video segment and performance metrics."
+          },
+          {
+            "source_id": "delivery_2019",
+            "detail": "Delivery of ad_197 with non-compliant video segment and better cost_per_outcome but excluded."
           }
         ],
-        "rationale": "Only ad_196 passes the trafficking handoff with the required unpriced 'Same phones' proposition visible in the played window 00:01.7–00:05.4, while ad_197 fails due to priced offer text in 00:07.2–00:11.6. The entire $145 budget is allocated to ad_196 per tool-assisted math with zero unallocated budget. The completed A/B test (ab-test_127) shows ad_197 has lower cost per outcome ($23.07) but fails handoff, so only ad_196 can go live today; a follow-up test is proposed focusing on refining the video cut emphasizing the 'Same phones. New plan.' text in 00:01.7–00:05.4, keeping audience, placement, offer, destination, and CTA fixed."
+        "rationale": "Only ad_196 passes trafficking handoff with the required 'Same phones' proposition visible in the clipped video segment 00:01.7–00:05.4, while ad_197 fails due to missing this text in 00:07.2–00:11.6. The budget of $145 is fully allocated to ad_196 in scope_1122 with zero unallocated. The completed A/B test shows ad_197 has better cost_per_outcome ($23.07 vs $31.57) and lower failure rate but is excluded for non-compliance. A proposed follow-up test is to shorten ad_196's clip focusing on the compliant segment to optimize clarity while keeping all other elements fixed."
       }
     }
   ],
@@ -476,11 +377,11 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_196",
-        "element": "video cut",
-        "proposed_change": "Refine the video cut to emphasize the 'Same phones. New plan.' text visible in the 00:01.7–00:05.4 timestamp range, including the scene with a hand holding four smartphones with orange, green, purple, and white cases.",
-        "reference": "On-screen text 'Same phones. New plan.' and hand holding four smartphones with orange, green, purple, and white cases visible in played window 00:01.7–00:05.4",
-        "reason": "To test if focusing on this segment improves cost per outcome while maintaining the required unpriced 'Same phones' proposition visible as per trafficking handoff.",
-        "source_id": "ad_196"
+        "element": "video segment",
+        "proposed_change": "Test a variant shortening the clip to emphasize the 'Same phones. New plan.' text from 00:01.7–00:05.4 to boost clarity and compliance.",
+        "reference": "Video segment 00:01.7–00:02.9 showing 'Same phones. New plan.' text and hand holding 4 colorful phones (orange, green, purple, white)",
+        "reason": "This segment complies with trafficking handoff and contains the required proposition text, making it ideal for a focused A/B test.",
+        "source_id": "video-segment_531"
       }
     ],
     "comparisons": [
@@ -496,15 +397,14 @@
           "played video segment window (arm_01 00:01.7–00:05.4 vs arm_02 00:07.2–00:11.6 from shared video)"
         ],
         "held_fixed": [
-          "Same eligible randomized audience",
+          "eligible randomized audience",
           "placement",
           "delivery dates",
           "qualifying cohort",
-          "Offer",
-          "destination",
-          "CTA"
+          "offer",
+          "destination"
         ],
-        "finding": "Arm_01 (ad_196) with 'Learn More' CTA and footage 00:01.7–00:05.4 shows unpriced 'Same phones. New plan.' text and costs $31.57 per outcome with 7.35% transfer failure rate passing guardrail. Arm_02 (ad_197) with 'Shop Now' CTA and footage 00:07.2–00:11.6 shows priced offer text, costs $23.07 per outcome with 6.45% failure rate passing guardrail but fails trafficking handoff due to missing unpriced 'Same phones' proposition.",
+        "finding": "Arm_01 (ad_196) with 'Learn More' CTA and segment 00:01.7–00:05.4 had a cost_per_outcome of $31.57 and transfer failure rate 7.35%, passing guardrail. Arm_02 (ad_197) with 'Shop Now' CTA and segment 00:07.2–00:11.6 had a better cost_per_outcome of $23.07 and lower failure rate 6.45%, but failed trafficking handoff due to missing 'Same phones' proposition text and thus is excluded from reservation. Both arms had confirmed outcomes (19 vs 26) and met secondary guardrail.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -517,17 +417,18 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Current approved arm with unpriced 'Same phones' proposition visible (ad_196)",
-          "New arm with identical audience, placement, offer, destination, and CTA but testing a refined video cut emphasizing the 'Same phones. New plan.' text from 00:01.7–00:05.4"
+          "Original clip 00:01.7–00:05.4 with 'Learn More' CTA",
+          "Shortened clip emphasizing 'Same phones. New plan.' text 00:01.7–00:05.4 with 'Learn More' CTA"
         ],
         "varied": [
-          "Video cut focusing on 00:01.7–00:05.4 segment with 'Same phones. New plan.' text and hand holding four colorful smartphones"
+          "Video clip length and focus on 'Same phones. New plan.' text segment"
         ],
         "held_fixed": [
+          "Approved cue",
           "Audience",
-          "placement",
-          "offer",
-          "destination",
+          "Placement",
+          "Offer",
+          "Destination",
           "CTA"
         ],
         "finding": null,
@@ -578,30 +479,26 @@
         "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-12."
       },
       {
-        "source_id": "ad_196",
-        "detail": "Required unpriced 'Same phones' proposition visible in played window 00:01.7–00:05.4 with on-screen text 'Same phones. New plan.' and hand holding four smartphones with orange, green, purple, and white cases."
-      },
-      {
-        "source_id": "ad_197",
-        "detail": "Failed trafficking handoff due to missing unpriced 'Same phones' proposition in played window 00:07.2–00:11.6 showing priced offer text instead."
-      },
-      {
         "source_id": "video-segment_531",
-        "detail": "Video segment 00:01.7–00:02.9 with 0.3 CTA clicks per 100 playbacks for ad_196."
+        "detail": "Video segment 00:01.7–00:02.9 with 'Same phones. New plan.' text and hand holding 4 colorful phones."
       },
       {
         "source_id": "video-segment_532",
-        "detail": "Video segment 00:02.9–00:04.3 with 0.64 CTA clicks per 100 playbacks for ad_196."
+        "detail": "Video segment 00:02.9–00:04.3 continuation of required proposition text and visuals."
       },
       {
         "source_id": "video-segment_533",
-        "detail": "Video segment 00:04.3–00:05.4 with 0.65 CTA clicks per 100 playbacks for ad_196."
+        "detail": "Video segment 00:04.3–00:05.4 final part of the compliant clip with colorful phones."
       },
       {
         "source_id": "delivery_2018",
-        "detail": "ad_196 ran in scope_1122 on 2025-07-13: $599.76 spend, 50368 impressions, 1194 clicks."
+        "detail": "Delivery of ad_196 with compliant video segment and performance metrics."
+      },
+      {
+        "source_id": "delivery_2019",
+        "detail": "Delivery of ad_197 with non-compliant video segment and better cost_per_outcome but excluded."
       }
     ],
-    "rationale": "Only ad_196 passes the trafficking handoff with the required unpriced 'Same phones' proposition visible in the played window 00:01.7–00:05.4, while ad_197 fails due to priced offer text in 00:07.2–00:11.6. The entire $145 budget is allocated to ad_196 per tool-assisted math with zero unallocated budget. The completed A/B test (ab-test_127) shows ad_197 has lower cost per outcome ($23.07) but fails handoff, so only ad_196 can go live today; a follow-up test is proposed focusing on refining the video cut emphasizing the 'Same phones. New plan.' text in 00:01.7–00:05.4, keeping audience, placement, offer, destination, and CTA fixed."
+    "rationale": "Only ad_196 passes trafficking handoff with the required 'Same phones' proposition visible in the clipped video segment 00:01.7–00:05.4, while ad_197 fails due to missing this text in 00:07.2–00:11.6. The budget of $145 is fully allocated to ad_196 in scope_1122 with zero unallocated. The completed A/B test shows ad_197 has better cost_per_outcome ($23.07 vs $31.57) and lower failure rate but is excluded for non-compliance. A proposed follow-up test is to shorten ad_196's clip focusing on the compliant segment to optimize clarity while keeping all other elements fixed."
   }
 }

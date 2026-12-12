@@ -1,0 +1,271 @@
+{
+  "case_id": "case_443",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "question": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:28.946702+00:00",
+  "duration_s": 2.984,
+  "evidence_summary": {
+    "campaign_id": "campaign_14",
+    "brief_file": "draftkings.md",
+    "as_of": "2026-09-16",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_63",
+          "scope": {
+            "scope_id": "scope_923"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_164",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_165",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_63",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_64",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_65",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_66",
+      "ad_source": "campaign",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:28.942736+00:00",
+        "case_id": "case_443",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11197,
+        "output_tokens": 170,
+        "total_tokens": 11367,
+        "cached_tokens": 1920,
+        "latency_s": 2.953,
+        "estimated_cost_usd": 0.0041748
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_443",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_63",
+            "scope": {
+              "scope_id": "scope_923"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $140 budget is allocated to ad_63 in scope_923 as per tool-assisted math, fully utilizing the eligible spend with no unallocated funds. Ad_63 meets the primary objective with a confirmed cost per eligible first app open of $4.27 and satisfies the secondary guardrail with an install eligibility rejection rate of 2.54%, well below the 5% limit. No other eligible ads or tests are recommended given the budget and guardrail constraints."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_443",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_923"
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 708
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_924"
+        },
+        "spend_usd": 986.15,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 936
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_443",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-09-16, limit install_eligibility_rejection_rate <= 5%."
+      },
+      {
+        "source_id": "scope_923",
+        "detail": "Eligible placement in designated area A (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "scope_924",
+        "detail": "Eligible placement in designated area B (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_3626",
+        "detail": "designated area A qualifying outcome report for ad_63: 231 confirmed outcomes on $986.15 spend."
+      },
+      {
+        "source_id": "secondary-report_1794",
+        "detail": "install_eligibility_rejection_rate for ad_63 in designated area A: 18 of 708 over 3 days (2.54%)."
+      },
+      {
+        "source_id": "outcome-report_3628",
+        "detail": "designated area B qualifying outcome report for ad_64: 165 confirmed outcomes on $986.15 spend."
+      },
+      {
+        "source_id": "secondary-report_1795",
+        "detail": "install_eligibility_rejection_rate for ad_64 in designated area B: 18 of 936 over 3 days (1.92%)."
+      },
+      {
+        "source_id": "ad-limit_347",
+        "detail": "Active limit for ad_63 in scope_923 (max spend $140): Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_349",
+        "detail": "Active limit for ad_64 in scope_924 (max spend $70): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1725",
+        "detail": "ad_63 ran in scope_923 on 2026-08-30: $986.15 spend, 68726 impressions, 2381 clicks."
+      }
+    ],
+    "rationale": "The entire $140 budget is allocated to ad_63 in scope_923 as per tool-assisted math, fully utilizing the eligible spend with no unallocated funds. Ad_63 meets the primary objective with a confirmed cost per eligible first app open of $4.27 and satisfies the secondary guardrail with an install eligibility rejection rate of 2.54%, well below the 5% limit. No other eligible ads or tests are recommended given the budget and guardrail constraints."
+  }
+}

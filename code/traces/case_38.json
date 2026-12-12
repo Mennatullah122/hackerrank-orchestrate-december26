@@ -1,0 +1,222 @@
+{
+  "case_id": "case_38",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:45.125931+00:00",
+  "duration_s": 3.328,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_67",
+          "scope": {
+            "scope_id": "scope_329"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:45.123190+00:00",
+        "case_id": "case_38",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 6978,
+        "output_tokens": 163,
+        "total_tokens": 7141,
+        "cached_tokens": 1920,
+        "latency_s": 3.297,
+        "estimated_cost_usd": 0.002476
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_38",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_329"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The next $145 should be allocated fully to ad_67 in scope_329, as it has a confirmed cost_per_outcome of $2.62 and meets the stock-related cancellation rate guardrail exactly at 8.0%. Ad_68, while also eligible, has a higher cost_per_outcome of $3.31. No active caps or exclusions prevent this allocation, and no A/B tests or creative changes are requested."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_38",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "spend_usd": 1007.36,
+        "qualifying_outcomes": 384,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 82,
+          "denominator": 1025
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_329"
+        },
+        "spend_usd": 1007.36,
+        "qualifying_outcomes": 304,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_38",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-20, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_329",
+        "detail": "Eligible placement in Greater London (YouTube). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_1628",
+        "detail": "Greater London qualifying outcome report for ad_67: 384 confirmed outcomes on $1007.36 spend."
+      },
+      {
+        "source_id": "secondary-report_883",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 82 of 1025 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_1630",
+        "detail": "Greater London qualifying outcome report for ad_68: 304 confirmed outcomes on $1007.36 spend."
+      },
+      {
+        "source_id": "secondary-report_884",
+        "detail": "stock_related_cancellation_rate for ad_68 in Greater London: 48 of 800 over 3 days (6.0%)."
+      },
+      {
+        "source_id": "delivery_814",
+        "detail": "ad_67 ran in scope_329 on 2026-12-04: $1007.36 spend, 103468 impressions, 2906 clicks."
+      }
+    ],
+    "rationale": "The next $145 should be allocated fully to ad_67 in scope_329, as it has a confirmed cost_per_outcome of $2.62 and meets the stock-related cancellation rate guardrail exactly at 8.0%. Ad_68, while also eligible, has a higher cost_per_outcome of $3.31. No active caps or exclusions prevent this allocation, and no A/B tests or creative changes are requested."
+  }
+}

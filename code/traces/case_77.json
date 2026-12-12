@@ -1,0 +1,332 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "question": "The account team credits a single creative edit for the improvement in unique confirmed AI factory guide downloads. What can we claim and where could we repeat it? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:21.355222+00:00",
+  "duration_s": 8.094,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-22",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_158",
+          "scope": {
+            "scope_id": "scope_167"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_47",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_48",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:21.355222+00:00",
+        "case_id": "case_77",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10674,
+        "output_tokens": 465,
+        "total_tokens": 11139,
+        "cached_tokens": 1920,
+        "latency_s": 6.14,
+        "estimated_cost_usd": 0.0044376
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_77",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_158",
+            "scope": {
+              "scope_id": "scope_167"
+            },
+            "allocation_usd": 120.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_77",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: added opening line 'Start here if you are planning AI factory infrastructure.'",
+              "CTA label changed from 'Learn more' to 'See Details'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_158) outperformed Arm 01 (ad_46) with a confirmed cost_per_outcome of $4.45 vs $9.23 and equal failed_guide_delivery_rate at 7.14%, both meeting the secondary guardrail of <=8%. The improvement is credited to the added opening line and CTA change, with no confounding factors.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ab-test_77",
+            "detail": "A/B test confirming the creative edit impact on cost_per_outcome and secondary guardrail."
+          },
+          {
+            "source_id": "delivery_585",
+            "detail": "First confirmed delivery of ad_158 with improved cost_per_outcome and acceptable failed_guide_delivery_rate."
+          }
+        ],
+        "rationale": "The single confirmed creative edit adding the opening line 'Start here if you are planning AI factory infrastructure.' and changing the CTA to 'See Details' in ad_158 reduced cost_per_outcome from $9.23 to $4.45 while maintaining the failed_guide_delivery_rate at 7.14%, meeting the <=8% guardrail. This improvement was first confirmed in delivery_585 and the ab-test_77 analysis supports crediting this edit. To repeat the success, allocate the full $120 budget to ad_158 in scope_167 as recommended."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_77",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 672
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 504
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: added opening line 'Start here if you are planning AI factory infrastructure.'",
+          "CTA label changed from 'Learn more' to 'See Details'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_158) outperformed Arm 01 (ad_46) with a confirmed cost_per_outcome of $4.45 vs $9.23 and equal failed_guide_delivery_rate at 7.14%, both meeting the secondary guardrail of <=8%. The improvement is credited to the added opening line and CTA change, with no confounding factors.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_77",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-22, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_167",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_1226",
+        "detail": "Northeast qualifying outcome report for ad_158: 162 confirmed outcomes on $720.12 spend."
+      },
+      {
+        "source_id": "secondary-report_676",
+        "detail": "failed_guide_delivery_rate for ad_158 in Northeast: 48 of 672 over 3 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_1224",
+        "detail": "Northeast qualifying outcome report for ad_46: 78 confirmed outcomes on $720.12 spend."
+      },
+      {
+        "source_id": "secondary-report_675",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 36 of 504 over 3 days (7.14%)."
+      },
+      {
+        "source_id": "ab-test_77",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-04-08."
+      },
+      {
+        "source_id": "delivery_585",
+        "detail": "First confirmed delivery of ad_158 with improved cost_per_outcome and acceptable failed_guide_delivery_rate."
+      }
+    ],
+    "rationale": "The single confirmed creative edit adding the opening line 'Start here if you are planning AI factory infrastructure.' and changing the CTA to 'See Details' in ad_158 reduced cost_per_outcome from $9.23 to $4.45 while maintaining the failed_guide_delivery_rate at 7.14%, meeting the <=8% guardrail. This improvement was first confirmed in delivery_585 and the ab-test_77 analysis supports crediting this edit. To repeat the success, allocate the full $120 budget to ad_158 in scope_167 as recommended."
+  }
+}

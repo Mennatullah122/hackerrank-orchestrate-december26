@@ -1,0 +1,425 @@
+{
+  "case_id": "case_119",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for attended qualified demos. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_54 only if the current cohort has a settled count of zero. Count one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:08.766901+00:00",
+  "duration_s": 11.875,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_377",
+          "ad_id": "ad_54",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_377"
+          },
+          "allocation_usd": 65.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 65.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 65.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:02.386864+00:00",
+        "case_id": "case_119",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10641,
+        "output_tokens": 367,
+        "total_tokens": 11008,
+        "cached_tokens": 1920,
+        "latency_s": 5.484,
+        "estimated_cost_usd": 0.0042676
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_119",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_377"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 65.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_54",
+            "element": "copy",
+            "proposed_change": "Revise the creative to improve engagement since the current cohort has zero attended demos; consider emphasizing demo benefits more clearly.",
+            "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+            "reason": "Current delivery (delivery_887) for ad_54 has zero confirmed attended qualified demos, indicating a disappointing launch and need for creative revision.",
+            "source_id": "ad_54"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_887",
+            "detail": "Delivery for ad_54 with zero attended qualified demos and confirmed secondary metric meeting guardrail."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Creative with blurred green background, Ramp logo, and UI cards showing spend analytics including '$884K spent this week', 'Claude Opus 4.6', '$598,400', and '984M Total tokens consumed'."
+          },
+          {
+            "source_id": "ad-limit_82",
+            "detail": "Active ad limit capping ad_55 at $65.0 spend."
+          }
+        ],
+        "rationale": "The only eligible allocation is $65.0 to ad_55 with $65.0 unallocated, matching tool recommendations. Ad_54 had zero attended demos confirmed, so a creative revision is advised to improve engagement. No test is proposed since no test pricing or deadline was provided, and ad_54 is currently filtered out due to zero outcomes and guardrail failure."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:08.758905+00:00",
+        "case_id": "case_119",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11140,
+        "output_tokens": 495,
+        "total_tokens": 11635,
+        "cached_tokens": 0,
+        "latency_s": 6.36,
+        "estimated_cost_usd": 0.005248
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_119",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_377"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 65.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_54",
+            "element": "copy",
+            "proposed_change": "Revise the creative to improve engagement since the current cohort has zero attended demos; consider emphasizing demo benefits more clearly.",
+            "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+            "reason": "Current delivery (delivery_887) for ad_54 has zero confirmed attended qualified demos, indicating a disappointing launch and need for creative revision.",
+            "source_id": "ad_54"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad_54 creative",
+              "Revised ad_54 creative with improved messaging"
+            ],
+            "varied": [
+              "ad_copy messaging emphasizing demo benefits"
+            ],
+            "held_fixed": [
+              "audience targeting",
+              "platform",
+              "budget"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: qualified_demo_no_show_rate <= 20%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_887",
+            "detail": "Delivery for ad_54 with zero attended qualified demos and confirmed secondary metric meeting guardrail."
+          },
+          {
+            "source_id": "ad_54",
+            "detail": "Creative with blurred green background, Ramp logo, and UI cards showing spend analytics including '$884K spent this week', 'Claude Opus 4.6', '$598,400', and '984M Total tokens consumed'."
+          },
+          {
+            "source_id": "ad-limit_82",
+            "detail": "Active ad limit capping ad_55 at $65.0 spend."
+          }
+        ],
+        "rationale": "The binding tool math allocates $65.0 to ad_55 with $65.0 unallocated, matching the exact budget of $130. Ad_54 has zero confirmed attended demos, warranting a creative revision to improve engagement. A follow-up A/B test for ad_54 is proposed since the current cohort outcome count is zero, aligning with the client's request despite no test pricing or deadline provided."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_119",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "spend_usd": 268.44,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 153
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "spend_usd": 318.78,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 216
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "copy",
+        "proposed_change": "Revise the creative to improve engagement since the current cohort has zero attended demos; consider emphasizing demo benefits more clearly.",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "reason": "Current delivery (delivery_887) for ad_54 has zero confirmed attended qualified demos, indicating a disappointing launch and need for creative revision.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_54 creative",
+          "Revised ad_54 creative with improved messaging"
+        ],
+        "varied": [
+          "ad_copy messaging emphasizing demo benefits"
+        ],
+        "held_fixed": [
+          "audience targeting",
+          "platform",
+          "budget"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: qualified_demo_no_show_rate <= 20%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_119",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-13, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_377",
+        "detail": "Eligible placement in Northeast (Facebook). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_1799",
+        "detail": "Northeast qualifying outcome report for ad_54: 0 confirmed outcomes on $268.44 spend."
+      },
+      {
+        "source_id": "secondary-report_956",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 27 of 153 over 3 days (17.65%)."
+      },
+      {
+        "source_id": "outcome-report_1797",
+        "detail": "Northeast qualifying outcome report for ad_55: 30 confirmed outcomes on $318.78 spend."
+      },
+      {
+        "source_id": "secondary-report_957",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 39 of 216 over 3 days (18.06%)."
+      },
+      {
+        "source_id": "ad-limit_82",
+        "detail": "Active limit for ad_55 in scope_377 (max spend $65): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_887",
+        "detail": "Delivery for ad_54 with zero attended qualified demos and confirmed secondary metric meeting guardrail."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Creative with blurred green background, Ramp logo, and UI cards showing spend analytics including '$884K spent this week', 'Claude Opus 4.6', '$598,400', and '984M Total tokens consumed'."
+      },
+      {
+        "source_id": "delivery_888",
+        "detail": "ad_55 ran in scope_377 on 2025-12-29: $318.78 spend, 23631 impressions, 812 clicks."
+      }
+    ],
+    "rationale": "The binding tool math allocates $65.0 to ad_55 with $65.0 unallocated, matching the exact budget of $130. Ad_54 has zero confirmed attended demos, warranting a creative revision to improve engagement. A follow-up A/B test for ad_54 is proposed since the current cohort outcome count is zero, aligning with the client's request despite no test pricing or deadline provided."
+  }
+}

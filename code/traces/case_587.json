@@ -1,0 +1,235 @@
+{
+  "case_id": "case_587",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_2335 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:41.162222+00:00",
+  "duration_s": 3.734,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-11",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_58",
+          "scope": {
+            "scope_id": "scope_1351"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:41.158298+00:00",
+        "case_id": "case_587",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7726,
+        "output_tokens": 229,
+        "total_tokens": 7955,
+        "cached_tokens": 1920,
+        "latency_s": 3.734,
+        "estimated_cost_usd": 0.0028808
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_587",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_1351"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2335",
+            "detail": "Reference extract for past campaign report review"
+          },
+          {
+            "source_id": "delivery_2332",
+            "detail": "Confirmed delivery with cost_per_outcome $3.77 and failure rate 10.42% within limit"
+          }
+        ],
+        "rationale": "The past campaign report from delivery_2335 is unavailable for primary and secondary metrics, so it does not provide a usable benchmark. The best verified benchmark is delivery_2332 with a confirmed cost_per_outcome of $3.77 and a two_channel_publication_failure_rate of 10.42%, which meets the 12% limit. The entire $135 budget should be allocated to ad_58 in scope_1351 for first verified two-channel cross-posts, with no unallocated budget remaining."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_587",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 288
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1351"
+        },
+        "spend_usd": 338.94,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_587",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-11, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1351",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4897",
+        "detail": "US Eastern qualifying outcome report for ad_58: 90 confirmed outcomes on $338.94 spend."
+      },
+      {
+        "source_id": "secondary-report_2347",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 30 of 288 over 3 days (10.42%)."
+      },
+      {
+        "source_id": "outcome-report_4899",
+        "detail": "US Eastern qualifying outcome report for ad_61: 66 confirmed outcomes on $338.94 spend."
+      },
+      {
+        "source_id": "secondary-report_2348",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Eastern: 30 of 306 over 3 days (9.8%)."
+      },
+      {
+        "source_id": "delivery_2335",
+        "detail": "Reference extract for past campaign report review"
+      },
+      {
+        "source_id": "delivery_2332",
+        "detail": "Confirmed delivery with cost_per_outcome $3.77 and failure rate 10.42% within limit"
+      }
+    ],
+    "rationale": "The past campaign report from delivery_2335 is unavailable for primary and secondary metrics, so it does not provide a usable benchmark. The best verified benchmark is delivery_2332 with a confirmed cost_per_outcome of $3.77 and a two_channel_publication_failure_rate of 10.42%, which meets the 12% limit. The entire $135 budget should be allocated to ad_58 in scope_1351 for first verified two-channel cross-posts, with no unallocated budget remaining."
+  }
+}

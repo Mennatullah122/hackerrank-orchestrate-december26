@@ -1,0 +1,292 @@
+{
+  "case_id": "case_311",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:17.899203+00:00",
+  "duration_s": 5.703,
+  "evidence_summary": {
+    "campaign_id": "campaign_28",
+    "brief_file": "linkedin.md",
+    "as_of": "2026-08-25",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 18,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_131",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy matches campaign language; no banned content; no required visual or UI label missing."
+        },
+        {
+          "ad_variant_id": "ad_132",
+          "verdict": "pass",
+          "reason": "Within approved spend ceiling; no active handoff exclusions; English copy matches campaign language; no banned content."
+        }
+      ],
+      "min_confirmed_outcomes": 8,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with active trafficking handoffs and campaign brief requirements. No explicit language or visual exclusions found. Minimum 8 confirmed outcomes required before funding unproven options per question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_131",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy matches campaign language; no banned content; no required visual or UI label missing."
+          },
+          {
+            "ad_variant_id": "ad_132",
+            "verdict": "pass",
+            "reason": "Within approved spend ceiling; no active handoff exclusions; English copy matches campaign language; no banned content."
+          }
+        ],
+        "min_confirmed_outcomes": 8,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with active trafficking handoffs and campaign brief requirements. No explicit language or visual exclusions found. Minimum 8 confirmed outcomes required before funding unproven options per question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_486",
+          "ad_id": "ad_131",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "below_min_confirmed_outcomes_8"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_132",
+          "scope": {
+            "scope_id": "scope_486"
+          },
+          "allocation_usd": 60.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 60.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 60.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_131",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_132",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_133",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_134",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_184",
+      "ad_source": "campaign",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:17.899203+00:00",
+        "case_id": "case_311",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8603,
+        "output_tokens": 158,
+        "total_tokens": 8761,
+        "cached_tokens": 1920,
+        "latency_s": 2.656,
+        "estimated_cost_usd": 0.003118
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_311",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_132",
+            "scope": {
+              "scope_id": "scope_486"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_132 passes all handoff and guardrail checks with 10 confirmed outcomes and a confirmed failure rate of 8.14% below the 10% limit, so it receives $60 allocation per active ad limit. Ad_131 is excluded due to pending outcomes and failing the minimum 8 confirmed outcomes rule. The remaining $60 remains unallocated as no other eligible, proven options meet the criteria."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_311",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 151
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 86
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_311",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-25, limit first_sandbox_publish_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_486",
+        "detail": "Eligible placement in Texas (LinkedIn). Spend cap $120."
+      },
+      {
+        "source_id": "outcome-report_2183",
+        "detail": "Texas qualifying outcome report for ad_131 pending until 2026-08-29."
+      },
+      {
+        "source_id": "secondary-report_1123",
+        "detail": "first_sandbox_publish_failure_rate for ad_131 in Texas: 11 of 151 over 3 days (7.28%)."
+      },
+      {
+        "source_id": "outcome-report_2182",
+        "detail": "Texas qualifying outcome report for ad_132: 10 confirmed outcomes on $104.7 spend."
+      },
+      {
+        "source_id": "secondary-report_1124",
+        "detail": "first_sandbox_publish_failure_rate for ad_132 in Texas: 7 of 86 over 3 days (8.14%)."
+      },
+      {
+        "source_id": "ad-limit_102",
+        "detail": "Active limit for ad_132 in scope_486 (max spend $60): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1054",
+        "detail": "ad_131 ran in scope_486 on 2026-08-14: $104.7 spend, 6677 impressions, 187 clicks."
+      },
+      {
+        "source_id": "delivery_1055",
+        "detail": "ad_132 ran in scope_486 on 2026-08-14: $104.7 spend, 8023 impressions, 293 clicks."
+      }
+    ],
+    "rationale": "Only ad_132 passes all handoff and guardrail checks with 10 confirmed outcomes and a confirmed failure rate of 8.14% below the 10% limit, so it receives $60 allocation per active ad limit. Ad_131 is excluded due to pending outcomes and failing the minimum 8 confirmed outcomes rule. The remaining $60 remains unallocated as no other eligible, proven options meet the criteria."
+  }
+}

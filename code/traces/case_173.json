@@ -1,0 +1,253 @@
+{
+  "case_id": "case_173",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:55.790587+00:00",
+  "duration_s": 2.672,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-19",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 35,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_68",
+          "scope": {
+            "scope_id": "scope_736"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_166",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_67",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_68",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_69",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_70",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:55.785878+00:00",
+        "case_id": "case_173",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12569,
+        "output_tokens": 181,
+        "total_tokens": 12750,
+        "cached_tokens": 1920,
+        "latency_s": 2.656,
+        "estimated_cost_usd": 0.0047412
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_173",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_736"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $145 budget should be allocated to ad_68 in scope_736, as it delivers the most efficient cost per fulfilled featured multipack order at $4.43, well below the secondary guardrail of 8% stock-related cancellation rate (5.38%). The relevant breakdown is by scope and ad variant within Greater London desktop Facebook feed, where ad_68 outperforms ad_67's $11.62 cost per outcome. No A/B tests or creative changes are recommended given the question and available data."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_173",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 612
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "spend_usd": 929.6,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 744
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_173",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-19, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_736",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_3023",
+        "detail": "Greater London qualifying outcome report for ad_67: 80 confirmed outcomes on $929.6 spend."
+      },
+      {
+        "source_id": "secondary-report_1505",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 34 of 612 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3025",
+        "detail": "Greater London qualifying outcome report for ad_68: 210 confirmed outcomes on $929.6 spend."
+      },
+      {
+        "source_id": "secondary-report_1506",
+        "detail": "stock_related_cancellation_rate for ad_68 in Greater London: 40 of 744 over 3 days (5.38%)."
+      },
+      {
+        "source_id": "delivery_1437",
+        "detail": "ad_68 ran in scope_736 on 2026-12-03: $929.6 spend, 54163 impressions, 2193 clicks."
+      }
+    ],
+    "rationale": "The entire $145 budget should be allocated to ad_68 in scope_736, as it delivers the most efficient cost per fulfilled featured multipack order at $4.43, well below the secondary guardrail of 8% stock-related cancellation rate (5.38%). The relevant breakdown is by scope and ad variant within Greater London desktop Facebook feed, where ad_68 outperforms ad_67's $11.62 cost per outcome. No A/B tests or creative changes are recommended given the question and available data."
+  }
+}

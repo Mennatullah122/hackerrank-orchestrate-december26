@@ -1,0 +1,381 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "question": "Cadbury’s Secret Santa team wants to try an earlier prompt to find a participating poster. Fund the supported London and West Midlands rollout first. Price the London video experiment from the signed production note and say whether both arms can settle by December 13. Count a gift claim once an eligible participant receives confirmation that their bar will be sent.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:25.589293+00:00",
+  "duration_s": 8.547,
+  "evidence_summary": {
+    "campaign_id": "campaign_04",
+    "brief_file": "cadbury.md",
+    "as_of": "2026-12-09",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 45,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_21",
+          "verdict": "pass",
+          "reason": "Ad is cleared for rollout in London scope with signed placement clearance and matches question's supported rollout; English copy and required on-screen text present in video scenes."
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "verdict": "fail",
+          "reason": "Ad_23 is not cleared by any active ad limit or trafficking handoff for scope_295 or scope_296; question restricts funding to supported London and West Midlands rollout with signed clearance only for ad_21."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_23"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_21",
+          "unit_value_usd": 23.0,
+          "effective_on": "2026-12-08",
+          "source_note": "Signed placement clearance note states media is $23 per arm with no setup charge."
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 23.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": "2026-12-13",
+      "rule_notes": "Only ad_21 has signed trafficking clearance for the London rollout per active_ad_limits; ad_23 lacks clearance and is excluded. The question requires funding supported London and West Midlands rollout first, but only London ad_21 has signed clearance. Test pricing is $23 per arm with no setup fee; results must settle by Dec 13 per question and trafficking note."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_21",
+            "verdict": "pass",
+            "reason": "Ad is cleared for rollout in London scope with signed placement clearance and matches question's supported rollout; English copy and required on-screen text present in video scenes."
+          },
+          {
+            "ad_variant_id": "ad_23",
+            "verdict": "fail",
+            "reason": "Ad_23 is not cleared by any active ad limit or trafficking handoff for scope_295 or scope_296; question restricts funding to supported London and West Midlands rollout with signed clearance only for ad_21."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_23"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_21",
+            "unit_value_usd": 23.0,
+            "effective_on": "2026-12-08",
+            "source_note": "Signed placement clearance note states media is $23 per arm with no setup charge."
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 23.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": "2026-12-13",
+        "rule_notes": "Only ad_21 has signed trafficking clearance for the London rollout per active_ad_limits; ad_23 lacks clearance and is excluded. The question requires funding supported London and West Midlands rollout first, but only London ad_21 has signed clearance. Test pricing is $23 per arm with no setup fee; results must settle by Dec 13 per question and trafficking note."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_296",
+          "ad_id": "ad_23",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        },
+        {
+          "scope_id": "scope_295",
+          "ad_id": "ad_23",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap",
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_295"
+          },
+          "allocation_usd": 58.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 123.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 123.0,
+        "secondary_window_days": 3,
+        "per_arm_cost_usd": 23.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 0.0,
+        "estimated_cost_usd": 46.0,
+        "fits_budget": true,
+        "surplus_or_shortfall_usd": 77.0,
+        "affordable_per_arm_usd": 61.5,
+        "test_delivery_days": null,
+        "test_result_deadline": "2026-12-13",
+        "total_days_needed": 3,
+        "earliest_settle_date": "2026-12-12",
+        "fits_deadline": true
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_147",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_148",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_18",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_19",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_21",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_23",
+      "ad_source": "campaign",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:25.587470+00:00",
+        "case_id": "case_138",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17471,
+        "output_tokens": 233,
+        "total_tokens": 17704,
+        "cached_tokens": 1920,
+        "latency_s": 3.547,
+        "estimated_cost_usd": 0.0067852
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_138",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_21",
+            "scope": {
+              "scope_id": "scope_295"
+            },
+            "allocation_usd": 58.0
+          }
+        ],
+        "unallocated_budget_usd": 123.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_22",
+            "detail": "Signed placement clearance for London rollout with $23 per arm media cost and no setup fee."
+          },
+          {
+            "source_id": "ad_21",
+            "detail": "Video ad with postal worker holding 'Send a free gift secretly' sign, English copy, and required on-screen text."
+          }
+        ],
+        "rationale": "Only ad_21 is cleared for funding in the supported London rollout with a signed placement clearance and matches the question's scope; ad_23 is excluded due to lack of clearance. The recommended allocation is $58 to ad_21 in scope_295, leaving $123 unallocated from the $181 budget. The London video experiment costs $23 per arm with no setup fee, fits the $123 available test budget, and can settle by December 13 as required."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_138",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "allocation_usd": 58.0
+      }
+    ],
+    "unallocated_budget_usd": 123.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 51
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 59
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "spend_usd": 112.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 48
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_138",
+        "detail": "Budget $181, objective cost_per_outcome, cutoff 2026-12-09, limit rejected_eligible_area_claim_rate <= 8%."
+      },
+      {
+        "source_id": "scope_295",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $76."
+      },
+      {
+        "source_id": "scope_296",
+        "detail": "Eligible placement in West Midlands (Facebook). Spend cap $77."
+      },
+      {
+        "source_id": "outcome-report_1523",
+        "detail": "Greater London qualifying outcome report for ad_21: 24 confirmed outcomes on $112 spend."
+      },
+      {
+        "source_id": "secondary-report_831",
+        "detail": "rejected_eligible_area_claim_rate for ad_21 in Greater London: 3 of 51 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_1527",
+        "detail": "Greater London qualifying outcome report for ad_23: 31 confirmed outcomes on $112 spend."
+      },
+      {
+        "source_id": "secondary-report_833",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in Greater London: 6 of 59 over 3 days (10.17%)."
+      },
+      {
+        "source_id": "outcome-report_1525",
+        "detail": "West Midlands qualifying outcome report for ad_23: 18 confirmed outcomes on $112 spend."
+      },
+      {
+        "source_id": "secondary-report_832",
+        "detail": "rejected_eligible_area_claim_rate for ad_23 in West Midlands: 3 of 48 over 3 days (6.25%)."
+      },
+      {
+        "source_id": "ad-limit_22",
+        "detail": "Active limit for ad_21 in scope_295 (max spend $58): Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Video ad with postal worker holding 'Send a free gift secretly' sign, English copy, and required on-screen text."
+      },
+      {
+        "source_id": "delivery_762",
+        "detail": "ad_21 ran in scope_295 on 2026-11-28: $112 spend, 6010 impressions, 186 clicks."
+      }
+    ],
+    "rationale": "Only ad_21 is cleared for funding in the supported London rollout with a signed placement clearance and matches the question's scope; ad_23 is excluded due to lack of clearance. The recommended allocation is $58 to ad_21 in scope_295, leaving $123 unallocated from the $181 budget. The London video experiment costs $23 per arm with no setup fee, fits the $123 available test budget, and can settle by December 13 as required."
+  }
+}

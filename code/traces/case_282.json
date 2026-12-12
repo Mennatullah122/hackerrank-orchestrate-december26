@@ -1,0 +1,429 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "question": "Mumbai asks which DailyObjects ad supports the stronger net contribution after offer credits and media. Compare the two signed reservations with the return ceiling and leave the money open if neither has positive value. Credit only paid and fulfilled eligible Stack Leatherette orders still kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:51.237052+00:00",
+  "duration_s": 7.625,
+  "evidence_summary": {
+    "campaign_id": "campaign_07",
+    "brief_file": "dailyobjects.md",
+    "as_of": "2026-05-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_33",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals comply with language and product requirements; no exclusion or substitution noted."
+        },
+        {
+          "ad_variant_id": "ad_34",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals comply with language and product requirements; no exclusion or substitution noted."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_33",
+          "unit_value_usd": 6.0,
+          "effective_on": "2026-05-14",
+          "source_note": "Signed account finance terms for this full $150 booking."
+        },
+        {
+          "ad_id": "ad_34",
+          "unit_value_usd": 9.4,
+          "effective_on": "2026-05-14",
+          "source_note": "Signed account finance terms for this full $150 booking."
+        }
+      ],
+      "full_budget_exclusive_alternative": true,
+      "require_positive_net_value": true,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with all trafficking handoff terms and language requirements. The question mandates using at most one full-budget alternative with positive net value; no exclusions or holds apply to eligible scope."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_33",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals comply with language and product requirements; no exclusion or substitution noted."
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals comply with language and product requirements; no exclusion or substitution noted."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_33",
+            "unit_value_usd": 6.0,
+            "effective_on": "2026-05-14",
+            "source_note": "Signed account finance terms for this full $150 booking."
+          },
+          {
+            "ad_id": "ad_34",
+            "unit_value_usd": 9.4,
+            "effective_on": "2026-05-14",
+            "source_note": "Signed account finance terms for this full $150 booking."
+          }
+        ],
+        "full_budget_exclusive_alternative": true,
+        "require_positive_net_value": true,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with all trafficking handoff terms and language requirements. The question mandates using at most one full-budget alternative with positive net value; no exclusions or holds apply to eligible scope."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_34",
+          "scope": {
+            "scope_id": "scope_471"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_34",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:51.237052+00:00",
+        "case_id": "case_282",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17508,
+        "output_tokens": 172,
+        "total_tokens": 17680,
+        "cached_tokens": 1920,
+        "latency_s": 3.015,
+        "estimated_cost_usd": 0.0067024
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_282",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_471"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Between the two full-budget alternatives, ad_34 offers a higher positive projected net value of $68.75 versus ad_33's $21.2, both passing the secondary guardrail with return rates below 10%. Both ads comply with trafficking and language requirements, but only ad_34 is recommended for the full $150 allocation with zero unallocated budget, per binding tool-assisted math. Therefore, the budget is fully allocated to ad_34, leaving no funds unallocated."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_282",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": 21.2,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 826
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 68.75,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 483
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_282",
+        "detail": "Budget $150, objective net_value, cutoff 2026-05-15, limit eligible_case_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_471",
+        "detail": "Eligible placement in Mumbai (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_2130",
+        "detail": "Mumbai qualifying outcome report for ad_33: 196 confirmed outcomes on $904.12 spend."
+      },
+      {
+        "source_id": "secondary-report_1100",
+        "detail": "eligible_case_return_rate for ad_33 in Mumbai: 63 of 826 over 7 days (7.63%)."
+      },
+      {
+        "source_id": "outcome-report_2132",
+        "detail": "Mumbai qualifying outcome report for ad_34: 154 confirmed outcomes on $904.12 spend."
+      },
+      {
+        "source_id": "secondary-report_1101",
+        "detail": "eligible_case_return_rate for ad_34 in Mumbai: 35 of 483 over 7 days (7.25%)."
+      },
+      {
+        "source_id": "ad-limit_746",
+        "detail": "Active limit for ad_33 in scope_471 (max spend $150): Signed account finance terms for this full $150 booking. Contribution is $6.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "ad-limit_748",
+        "detail": "Active limit for ad_34 in scope_471 (max spend $150): Signed account finance terms for this full $150 booking. Contribution is $9.40 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "delivery_1032",
+        "detail": "ad_34 ran in scope_471 on 2026-05-04: $904.12 spend, 128939 impressions, 4128 clicks."
+      }
+    ],
+    "rationale": "Between the two full-budget alternatives, ad_34 offers a higher positive projected net value of $68.75 versus ad_33's $21.2, both passing the secondary guardrail with return rates below 10%. Both ads comply with trafficking and language requirements, but only ad_34 is recommended for the full $150 allocation with zero unallocated budget, per binding tool-assisted math. Therefore, the budget is fully allocated to ad_34, leaving no funds unallocated."
+  }
+}

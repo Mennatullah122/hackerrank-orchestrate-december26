@@ -1,0 +1,292 @@
+{
+  "case_id": "case_287",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2151 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:51.575535+00:00",
+  "duration_s": 4.094,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-23",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_72",
+          "scope": {
+            "scope_id": "scope_1216"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:51.575535+00:00",
+        "case_id": "case_287",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11129,
+        "output_tokens": 311,
+        "total_tokens": 11440,
+        "cached_tokens": 1920,
+        "latency_s": 4.078,
+        "estimated_cost_usd": 0.0043732
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_287",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1216"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2151",
+            "detail": "Past campaign report used as reference for review"
+          },
+          {
+            "source_id": "delivery_2148",
+            "detail": "Delivery with confirmed cost_per_outcome $5.52 and invalid_campaign_code_rate 7.5% in Parbhani"
+          },
+          {
+            "source_id": "delivery_2149",
+            "detail": "Delivery with cost_per_outcome $7.53 and invalid_campaign_code_rate 7.69% in Nashik"
+          },
+          {
+            "source_id": "ad_72",
+            "detail": "Creative highlighting Amul Parlour opening in Parbhani with mascot and location details"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2151 is unavailable for primary metrics but serves as a reference. Among eligible scopes, scope_1216 (Parbhani) shows a confirmed cost_per_outcome of $5.52 with a 7.5% invalid campaign code rate, meeting the secondary guardrail, while scope_1217 (Nashik) has a higher cost_per_outcome of $7.53 and similar guardrail compliance. The entire $150 budget is allocated to ad_72 in scope_1216, aligning with the best confirmed cost efficiency and guardrail compliance."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_287",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1216"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 160
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1217"
+        },
+        "spend_usd": 331.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 247
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_287",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-23, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1216",
+        "detail": "Eligible placement in Parbhani (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1217",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4511",
+        "detail": "Parbhani qualifying outcome report for ad_72: 60 confirmed outcomes on $331.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2191",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 12 of 160 over 3 days (7.5%)."
+      },
+      {
+        "source_id": "outcome-report_4513",
+        "detail": "Nashik qualifying outcome report for ad_71: 44 confirmed outcomes on $331.12 spend."
+      },
+      {
+        "source_id": "secondary-report_2192",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 19 of 247 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "delivery_2151",
+        "detail": "Past campaign report used as reference for review"
+      },
+      {
+        "source_id": "delivery_2148",
+        "detail": "Delivery with confirmed cost_per_outcome $5.52 and invalid_campaign_code_rate 7.5% in Parbhani"
+      },
+      {
+        "source_id": "delivery_2149",
+        "detail": "Delivery with cost_per_outcome $7.53 and invalid_campaign_code_rate 7.69% in Nashik"
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Creative highlighting Amul Parlour opening in Parbhani with mascot and location details"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2151 is unavailable for primary metrics but serves as a reference. Among eligible scopes, scope_1216 (Parbhani) shows a confirmed cost_per_outcome of $5.52 with a 7.5% invalid campaign code rate, meeting the secondary guardrail, while scope_1217 (Nashik) has a higher cost_per_outcome of $7.53 and similar guardrail compliance. The entire $150 budget is allocated to ad_72 in scope_1216, aligning with the best confirmed cost efficiency and guardrail compliance."
+  }
+}

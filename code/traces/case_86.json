@@ -4,8 +4,8 @@
   "as_of": "2026-05-07",
   "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T20:25:29.148818+00:00",
-  "duration_s": 19.578,
+  "recorded_at_utc": "2026-12-12T21:35:45.348460+00:00",
+  "duration_s": 23.86,
   "evidence_summary": {
     "campaign_id": "campaign_27",
     "brief_file": "hersheys.md",
@@ -21,18 +21,18 @@
     "valid_source_ids_count": 39,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
-    "handoff_tiebreak_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_208",
           "verdict": "pass",
-          "reason": "Shows a blonde woman with glasses visibly holding and biting into a Hershey's bar inside a moving subway car, matching the commuter-story placement requirement."
+          "reason": "Video shows train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1 as required by trafficking handoff."
         },
         {
           "ad_variant_id": "ad_209",
           "verdict": "fail",
-          "reason": "Only shows a close-up of a manicured hand holding the bar (isolated pack shot), which is explicitly excluded by the handoff limit."
+          "reason": "Video shows only isolated pack shots held by hand, no train rider visibly holding the bar as required by trafficking handoff."
         }
       ],
       "min_confirmed_outcomes": null,
@@ -49,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both ads fail because the signed trafficking handoff requires the commuter-story placement to show the train rider visibly holding the Hershey's Creme Bar, which is not present in the played video window scenes for either ad variant. | Tie-break (all_failed): The handoff requires the bar to be introduced with the train rider visibly holding it in a commuter-story placement. Variant ad_208 meets this by showing a woman holding and biting the bar inside a subway car. Variant ad_209 shows only an isolated close-up hand shot, which is explicitly excluded."
+      "rule_notes": "Both ads subject to signed trafficking handoff requiring train rider visibly holding the bar. Ad_208 meets this with video footage of rider holding and eating the bar. Ad_209 fails as it only shows isolated pack shots held by hand, violating the handoff. No other language or visual exclusions apply."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -57,12 +57,12 @@
           {
             "ad_variant_id": "ad_208",
             "verdict": "pass",
-            "reason": "Shows a blonde woman with glasses visibly holding and biting into a Hershey's bar inside a moving subway car, matching the commuter-story placement requirement."
+            "reason": "Video shows train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1 as required by trafficking handoff."
           },
           {
             "ad_variant_id": "ad_209",
             "verdict": "fail",
-            "reason": "Only shows a close-up of a manicured hand holding the bar (isolated pack shot), which is explicitly excluded by the handoff limit."
+            "reason": "Video shows only isolated pack shots held by hand, no train rider visibly holding the bar as required by trafficking handoff."
           }
         ],
         "min_confirmed_outcomes": null,
@@ -79,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both ads fail because the signed trafficking handoff requires the commuter-story placement to show the train rider visibly holding the Hershey's Creme Bar, which is not present in the played video window scenes for either ad variant. | Tie-break (all_failed): The handoff requires the bar to be introduced with the train rider visibly holding it in a commuter-story placement. Variant ad_208 meets this by showing a woman holding and biting the bar inside a subway car. Variant ad_209 shows only an isolated close-up hand shot, which is explicitly excluded."
+        "rule_notes": "Both ads subject to signed trafficking handoff requiring train rider visibly holding the bar. Ad_208 meets this with video footage of rider holding and eating the bar. Ad_209 fails as it only shows isolated pack shots held by hand, violating the handoff. No other language or visual exclusions apply."
       },
       "filtered_out_candidates": [
         {
@@ -148,6 +148,22 @@
       "ad_source": "campaign",
       "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
       "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "delivery_id": "delivery_1995",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4#0.0-3.1",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_209",
+      "delivery_id": "delivery_1996",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4#0.0-3.1",
+      "cache_hit": true,
+      "clipped_window": true
     }
   ],
   "attempts": [
@@ -156,17 +172,106 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T20:25:29.148818+00:00",
+        "timestamp": "2026-12-12T21:35:34.722008+00:00",
         "case_id": "case_86",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 17118,
-        "output_tokens": 797,
-        "total_tokens": 17915,
+        "input_tokens": 17418,
+        "output_tokens": 697,
+        "total_tokens": 18115,
         "cached_tokens": 2944,
-        "latency_s": 11.625,
-        "estimated_cost_usd": 0.0072392
+        "latency_s": 9.313,
+        "estimated_cost_usd": 0.0071992
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_86",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_208",
+            "scope": {
+              "scope_id": "scope_1106"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_208",
+            "element": "video opening scene",
+            "proposed_change": "Preserve the opening 00:00–00:03.1 clip showing the blonde woman in a yellow top and glasses visibly holding and consuming the Hershey's bar on the subway train.",
+            "reference": "Video shows train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1 as required by trafficking handoff.",
+            "reason": "This clip meets the trafficking handoff requirement and supports the approved context for the Northeast retail partner.",
+            "source_id": "ad_208"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_86",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (creme-bars-6s-1071196952278470.mp4 vs creme-bars-15s-1419606686685883.mp4)"
+            ],
+            "held_fixed": [
+              "Same eligible randomized audience, placement, delivery dates and qualifying cohort",
+              "Offer and destination held fixed"
+            ],
+            "finding": "Arm_02 (ad_208) outperforms Arm_01 (ad_209) with a lower cost_per_outcome of $7.84 vs $10.55 and a lower featured_bar_substitution_rate of 6.52% vs 7.41%, both meeting the secondary guardrail of <=10%. The key difference is that ad_208 shows a train rider visibly holding and consuming the bar (00:00–00:03.1), while ad_209 only shows isolated pack shots without a rider holding the bar, violating the trafficking handoff.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_208",
+            "detail": "Video clip 00:00–00:03.1 showing blonde woman visibly holding and consuming the Hershey's bar in subway train."
+          },
+          {
+            "source_id": "delivery_1995",
+            "detail": "Delivery of ad_208 with confirmed qualifying outcomes and metrics."
+          },
+          {
+            "source_id": "ab-test_86",
+            "detail": "Completed A/B test comparing ad_208 vs ad_209 in scope_1106."
+          }
+        ],
+        "rationale": "Only ad_208 passes the trafficking handoff by showing the train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1, so allocate the full $160 budget to ad_208 with zero unallocated. The completed A/B test (ab-test_86) confirms ad_208's superior cost_per_outcome of $7.84 vs $10.55 and lower substitution rate of 6.52% vs 7.41%, both within the 10% guardrail. Preserve the approved opening clip 00:00–00:03.1 for rollout and propose a follow-up A/B test on a rollout-ready creative with the same audience, placement, offer, and CTA fixed, varying only a single creative element."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:45.342358+00:00",
+        "case_id": "case_86",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18261,
+        "output_tokens": 853,
+        "total_tokens": 19114,
+        "cached_tokens": 17280,
+        "latency_s": 10.625,
+        "estimated_cost_usd": 0.0034852
       },
       "verification": {
         "passed": true,
@@ -190,9 +295,9 @@
           {
             "ad_variant_id": "ad_208",
             "element": "video opening scene",
-            "proposed_change": "Preserve the opening scene showing the blonde woman with glasses holding and biting into the Hershey's bar inside the subway car.",
-            "reference": "Blonde woman with glasses in a yellow top holding and biting into a Hershey's bar inside a moving subway car.",
-            "reason": "This scene matches the approved commuter-story placement requirement and passes the handoff rule.",
+            "proposed_change": "Preserve the opening 00:00–00:03.1 clip showing the blonde woman in a yellow top and glasses visibly holding and consuming the Hershey's bar on the subway train.",
+            "reference": "Video shows train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1 as required by trafficking handoff.",
+            "reason": "This clip meets the trafficking handoff requirement and supports the approved context for the Northeast retail partner.",
             "source_id": "ad_208"
           }
         ],
@@ -211,7 +316,7 @@
               "Same eligible randomized audience, placement, delivery dates and qualifying cohort",
               "Offer and destination held fixed"
             ],
-            "finding": "Arm 02 (ad_208) outperforms Arm 01 (ad_209) with a confirmed cost_per_outcome of $7.84 vs $10.55 and a lower featured_bar_substitution_rate of 6.52% vs 7.41%, both meeting the secondary guardrail of <=10%. The key difference is that ad_208 shows a woman visibly holding and biting the bar inside a subway car (timestamp 00:00–00:02), while ad_209 shows only a close-up hand holding the bar, which fails the handoff requirement.",
+            "finding": "Arm_02 (ad_208) outperforms Arm_01 (ad_209) with a lower cost_per_outcome of $7.84 vs $10.55 and a lower featured_bar_substitution_rate of 6.52% vs 7.41%, both meeting the secondary guardrail of <=10%. The key difference is that ad_208 shows a train rider visibly holding and consuming the bar (00:00–00:03.1), while ad_209 only shows isolated pack shots without a rider holding the bar, violating the trafficking handoff.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -224,21 +329,18 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Current rollout-ready creative with opening scene of woman holding and biting the bar (ad_208)",
-              "Variant with a subtle copy tweak emphasizing 'featured HERSHEY’S Creme Bars' in the opening line"
+              "Current rollout-ready creative with opening 00:00–00:03.1 clip",
+              "Variant with a single creative element changed (e.g., alternate product close-up or color grading)"
             ],
             "varied": [
-              "copy language in opening line from 'Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' to a more engaging phrasing"
+              "single creative element in video opening scene"
             ],
             "held_fixed": [
-              "Approved commuter-story placement",
-              "Audience",
-              "Offer",
-              "Destination",
-              "CTA"
+              "Approved cue of train rider visibly holding the bar",
+              "Same audience, placement, offer, destination, and CTA"
             ],
             "finding": null,
-            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: featured_bar_substitution_rate <= 10%",
+            "decision_rule": "Select variant with lower cost_per_outcome and featured_bar_substitution_rate <= 10% guardrail",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -250,14 +352,18 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad_208",
-            "detail": "Opening scene with blonde woman holding and biting the Hershey's bar inside subway car (00:00–00:02) matching handoff requirement."
+            "detail": "Video clip 00:00–00:03.1 showing blonde woman visibly holding and consuming the Hershey's bar in subway train."
           },
           {
             "source_id": "delivery_1995",
-            "detail": "Delivery of ad_208 with played window 00:00–00:03.1 and confirmed metrics."
+            "detail": "Delivery of ad_208 with confirmed qualifying outcomes and metrics."
+          },
+          {
+            "source_id": "ab-test_86",
+            "detail": "Completed A/B test comparing ad_208 vs ad_209 in scope_1106."
           }
         ],
-        "rationale": "Only ad_208 passes the handoff rule by showing a woman visibly holding and biting the Hershey's bar inside the subway car at 00:00–00:02, while ad_209 fails with only a close-up hand shot. The completed A/B test (ab-test_86) confirms ad_208's superior cost_per_outcome of $7.84 versus $10.55 for ad_209, both meeting the substitution rate guardrail. Recommend launching ad_208 preserving its opening scene and propose a follow-up A/B test on a copy tweak in the opening line, keeping all other elements fixed."
+        "rationale": "Only ad_208 passes the trafficking handoff by showing the train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1, so allocate the full $160 budget to ad_208 with zero unallocated. The completed A/B test (ab-test_86) confirms ad_208's superior cost_per_outcome of $7.84 vs $10.55 and lower substitution rate of 6.52% vs 7.41%, both within the 10% guardrail. Preserve the approved opening clip 00:00–00:03.1 for rollout and propose a follow-up A/B test varying a single creative element in the video opening scene while holding the approved cue, audience, placement, offer, destination, and CTA fixed."
       }
     }
   ],
@@ -334,9 +440,9 @@
       {
         "ad_variant_id": "ad_208",
         "element": "video opening scene",
-        "proposed_change": "Preserve the opening scene showing the blonde woman with glasses holding and biting into the Hershey's bar inside the subway car.",
-        "reference": "Blonde woman with glasses in a yellow top holding and biting into a Hershey's bar inside a moving subway car.",
-        "reason": "This scene matches the approved commuter-story placement requirement and passes the handoff rule.",
+        "proposed_change": "Preserve the opening 00:00–00:03.1 clip showing the blonde woman in a yellow top and glasses visibly holding and consuming the Hershey's bar on the subway train.",
+        "reference": "Video shows train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1 as required by trafficking handoff.",
+        "reason": "This clip meets the trafficking handoff requirement and supports the approved context for the Northeast retail partner.",
         "source_id": "ad_208"
       }
     ],
@@ -355,7 +461,7 @@
           "Same eligible randomized audience, placement, delivery dates and qualifying cohort",
           "Offer and destination held fixed"
         ],
-        "finding": "Arm 02 (ad_208) outperforms Arm 01 (ad_209) with a confirmed cost_per_outcome of $7.84 vs $10.55 and a lower featured_bar_substitution_rate of 6.52% vs 7.41%, both meeting the secondary guardrail of <=10%. The key difference is that ad_208 shows a woman visibly holding and biting the bar inside a subway car (timestamp 00:00–00:02), while ad_209 shows only a close-up hand holding the bar, which fails the handoff requirement.",
+        "finding": "Arm_02 (ad_208) outperforms Arm_01 (ad_209) with a lower cost_per_outcome of $7.84 vs $10.55 and a lower featured_bar_substitution_rate of 6.52% vs 7.41%, both meeting the secondary guardrail of <=10%. The key difference is that ad_208 shows a train rider visibly holding and consuming the bar (00:00–00:03.1), while ad_209 only shows isolated pack shots without a rider holding the bar, violating the trafficking handoff.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -368,21 +474,18 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Current rollout-ready creative with opening scene of woman holding and biting the bar (ad_208)",
-          "Variant with a subtle copy tweak emphasizing 'featured HERSHEY’S Creme Bars' in the opening line"
+          "Current rollout-ready creative with opening 00:00–00:03.1 clip",
+          "Variant with a single creative element changed (e.g., alternate product close-up or color grading)"
         ],
         "varied": [
-          "copy language in opening line from 'Check which featured HERSHEY’S Creme Bars are available at a participating retailer.' to a more engaging phrasing"
+          "single creative element in video opening scene"
         ],
         "held_fixed": [
-          "Approved commuter-story placement",
-          "Audience",
-          "Offer",
-          "Destination",
-          "CTA"
+          "Approved cue of train rider visibly holding the bar",
+          "Same audience, placement, offer, destination, and CTA"
         ],
         "finding": null,
-        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: featured_bar_substitution_rate <= 10%",
+        "decision_rule": "Select variant with lower cost_per_outcome and featured_bar_substitution_rate <= 10% guardrail",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -430,13 +533,13 @@
       },
       {
         "source_id": "ad_208",
-        "detail": "Opening scene with blonde woman holding and biting the Hershey's bar inside subway car (00:00–00:02) matching handoff requirement."
+        "detail": "Video clip 00:00–00:03.1 showing blonde woman visibly holding and consuming the Hershey's bar in subway train."
       },
       {
         "source_id": "delivery_1995",
-        "detail": "Delivery of ad_208 with played window 00:00–00:03.1 and confirmed metrics."
+        "detail": "Delivery of ad_208 with confirmed qualifying outcomes and metrics."
       }
     ],
-    "rationale": "Only ad_208 passes the handoff rule by showing a woman visibly holding and biting the Hershey's bar inside the subway car at 00:00–00:02, while ad_209 fails with only a close-up hand shot. The completed A/B test (ab-test_86) confirms ad_208's superior cost_per_outcome of $7.84 versus $10.55 for ad_209, both meeting the substitution rate guardrail. Recommend launching ad_208 preserving its opening scene and propose a follow-up A/B test on a copy tweak in the opening line, keeping all other elements fixed."
+    "rationale": "Only ad_208 passes the trafficking handoff by showing the train rider visibly holding and consuming the Hershey's bar within 00:00–00:03.1, so allocate the full $160 budget to ad_208 with zero unallocated. The completed A/B test (ab-test_86) confirms ad_208's superior cost_per_outcome of $7.84 vs $10.55 and lower substitution rate of 6.52% vs 7.41%, both within the 10% guardrail. Preserve the approved opening clip 00:00–00:03.1 for rollout and propose a follow-up A/B test varying a single creative element in the video opening scene while holding the approved cue, audience, placement, offer, destination, and CTA fixed."
   }
 }

@@ -1,0 +1,394 @@
+{
+  "case_id": "case_517",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2304 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:35.047065+00:00",
+  "duration_s": 4.157,
+  "evidence_summary": {
+    "campaign_id": "campaign_07",
+    "brief_file": "dailyobjects.md",
+    "as_of": "2026-05-17",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_33",
+          "scope": {
+            "scope_id": "scope_1328"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_34",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:35.044224+00:00",
+        "case_id": "case_517",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16592,
+        "output_tokens": 270,
+        "total_tokens": 16862,
+        "cached_tokens": 1920,
+        "latency_s": 4.125,
+        "estimated_cost_usd": 0.0064928
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_517",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_1328"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2304",
+            "detail": "Reference delivery for past campaign report requested"
+          },
+          {
+            "source_id": "delivery_2301",
+            "detail": "Confirmed cost_per_outcome $3.66 and return rate 6.06% for ad_33 in scope_1328"
+          },
+          {
+            "source_id": "delivery_2302",
+            "detail": "Confirmed cost_per_outcome $4.57 and return rate 6.82% for ad_34 in scope_1328"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2304 lacks confirmed retained eligible case order data, so it is unusable as a benchmark. The best available benchmark is delivery_2301 with ad_33 in scope_1328, showing a confirmed cost_per_outcome of $3.66 and a return rate of 6.06%, both within guardrails. Therefore, allocate the full $150 budget to ad_33 in scope_1328 as recommended by tool-assisted math, with zero unallocated budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_517",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 297
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 396
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_517",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-17, limit eligible_case_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1328",
+        "detail": "Eligible placement in Mumbai (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_4833",
+        "detail": "Mumbai qualifying outcome report for ad_33: 180 confirmed outcomes on $658.62 spend."
+      },
+      {
+        "source_id": "secondary-report_2320",
+        "detail": "eligible_case_return_rate for ad_33 in Mumbai: 18 of 297 over 7 days (6.06%)."
+      },
+      {
+        "source_id": "outcome-report_4835",
+        "detail": "Mumbai qualifying outcome report for ad_34: 144 confirmed outcomes on $658.62 spend."
+      },
+      {
+        "source_id": "secondary-report_2321",
+        "detail": "eligible_case_return_rate for ad_34 in Mumbai: 27 of 396 over 7 days (6.82%)."
+      },
+      {
+        "source_id": "delivery_2304",
+        "detail": "Reference delivery for past campaign report requested"
+      },
+      {
+        "source_id": "delivery_2301",
+        "detail": "Confirmed cost_per_outcome $3.66 and return rate 6.06% for ad_33 in scope_1328"
+      },
+      {
+        "source_id": "delivery_2302",
+        "detail": "Confirmed cost_per_outcome $4.57 and return rate 6.82% for ad_34 in scope_1328"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2304 lacks confirmed retained eligible case order data, so it is unusable as a benchmark. The best available benchmark is delivery_2301 with ad_33 in scope_1328, showing a confirmed cost_per_outcome of $3.66 and a return rate of 6.06%, both within guardrails. Therefore, allocate the full $150 budget to ad_33 in scope_1328 as recommended by tool-assisted math, with zero unallocated budget."
+  }
+}

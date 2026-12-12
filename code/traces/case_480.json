@@ -1,0 +1,234 @@
+{
+  "case_id": "case_480",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:06.749230+00:00",
+  "duration_s": 3.047,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-08",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 24,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_58",
+          "scope": {
+            "scope_id": "scope_955"
+          },
+          "allocation_usd": 135.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:06.746148+00:00",
+        "case_id": "case_480",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7326,
+        "output_tokens": 168,
+        "total_tokens": 7494,
+        "cached_tokens": 1920,
+        "latency_s": 3.031,
+        "estimated_cost_usd": 0.0026232
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_480",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_955"
+            },
+            "allocation_usd": 135.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $135 budget can be allocated to ad_58 in scope_955, as it meets the secondary guardrail with an 8.75% failure rate below the 12% limit and has an active ad limit of $135. The other candidate ad_61 in scope_956 is capped at $67 and thus cannot fully utilize the remaining budget. Therefore, no additional spend beyond ad_58's $135 allocation is feasible before the next cutoff."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_480",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 320
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_956"
+        },
+        "spend_usd": 392.72,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 304
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_480",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-04-08, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_955",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "scope_956",
+        "detail": "Eligible placement in US Pacific (Fanout). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_3726",
+        "detail": "US Eastern qualifying outcome report for ad_58: 76 confirmed outcomes on $392.72 spend."
+      },
+      {
+        "source_id": "secondary-report_1842",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 28 of 320 over 3 days (8.75%)."
+      },
+      {
+        "source_id": "outcome-report_3728",
+        "detail": "US Pacific qualifying outcome report for ad_61: 52 confirmed outcomes on $392.72 spend."
+      },
+      {
+        "source_id": "secondary-report_1843",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Pacific: 28 of 304 over 3 days (9.21%)."
+      },
+      {
+        "source_id": "ad-limit_379",
+        "detail": "Active limit for ad_58 in scope_955 (max spend $135): Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_381",
+        "detail": "Active limit for ad_61 in scope_956 (max spend $67): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1773",
+        "detail": "ad_58 ran in scope_955 on 2025-07-31: $392.72 spend, 32536 impressions, 1113 clicks."
+      }
+    ],
+    "rationale": "The entire $135 budget can be allocated to ad_58 in scope_955, as it meets the secondary guardrail with an 8.75% failure rate below the 12% limit and has an active ad limit of $135. The other candidate ad_61 in scope_956 is capped at $67 and thus cannot fully utilize the remaining budget. Therefore, no additional spend beyond ad_58's $135 allocation is feasible before the next cutoff."
+  }
+}

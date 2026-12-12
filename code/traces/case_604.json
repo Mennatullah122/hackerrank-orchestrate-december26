@@ -1,0 +1,263 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:04.341024+00:00",
+  "duration_s": 3.172,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-21",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_644"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:04.338023+00:00",
+        "case_id": "case_604",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10460,
+        "output_tokens": 195,
+        "total_tokens": 10655,
+        "cached_tokens": 1920,
+        "latency_s": 3.157,
+        "estimated_cost_usd": 0.00392
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_604",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_644"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The parlour directions taps and final verified in-store purchases disagree because scope_643 (Parbhani) has 200 taps but only 30 verified purchases, while scope_644 (Nashik) has 225 taps and 42 purchases, indicating better conversion in Nashik. Given the budget of $150 and the superior cost per outcome of $3.93 in Nashik versus $5.51 in Parbhani, the entire $150 should be allocated to ad_71 in scope_644. Both scopes meet the secondary guardrail with invalid campaign code rates below 10%."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_604",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_604",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-21, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_643",
+        "detail": "Eligible placement in Parbhani (Instagram). Spend cap $150."
+      },
+      {
+        "source_id": "scope_644",
+        "detail": "Eligible placement in Nashik (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2726",
+        "detail": "Parbhani qualifying outcome report for ad_72: 30 confirmed outcomes on $165.21 spend."
+      },
+      {
+        "source_id": "secondary-report_1364",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 16 of 200 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_2725",
+        "detail": "Nashik qualifying outcome report for ad_71: 42 confirmed outcomes on $165.21 spend."
+      },
+      {
+        "source_id": "secondary-report_1365",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 15 of 225 over 3 days (6.67%)."
+      },
+      {
+        "source_id": "delivery_1296",
+        "detail": "ad_71 ran in scope_644 on 2026-01-14: $165.21 spend, 28737 impressions, 976 clicks."
+      }
+    ],
+    "rationale": "The parlour directions taps and final verified in-store purchases disagree because scope_643 (Parbhani) has 200 taps but only 30 verified purchases, while scope_644 (Nashik) has 225 taps and 42 purchases, indicating better conversion in Nashik. Given the budget of $150 and the superior cost per outcome of $3.93 in Nashik versus $5.51 in Parbhani, the entire $150 should be allocated to ad_71 in scope_644. Both scopes meet the secondary guardrail with invalid campaign code rates below 10%."
+  }
+}

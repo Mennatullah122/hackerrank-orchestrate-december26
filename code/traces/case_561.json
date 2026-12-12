@@ -1,0 +1,329 @@
+{
+  "case_id": "case_561",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "question": "Review the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:17.248450+00:00",
+  "duration_s": 5.86,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-19",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_187",
+          "ad_id": "ad_166",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_67",
+          "scope": {
+            "scope_id": "scope_187"
+          },
+          "allocation_usd": 145.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_166",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_67",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_68",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_69",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_70",
+      "ad_source": "campaign",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:17.241371+00:00",
+        "case_id": "case_561",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12243,
+        "output_tokens": 459,
+        "total_tokens": 12702,
+        "cached_tokens": 1920,
+        "latency_s": 5.828,
+        "estimated_cost_usd": 0.0050556
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_561",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_187"
+            },
+            "allocation_usd": 145.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_561",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm 01 copy is 'Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.' vs Arm 02 copy adds opening line 'Check participating retailers for the featured multipack before the holidays.'"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm 02 (ad_166) outperformed Arm 01 (ad_67) with a lower cost_per_outcome of $3.98 vs $6.54 and higher qualifying outcomes (161 vs 98). Arm 02's secondary metric stock_related_cancellation_rate is pending with no confirmed value, while Arm 01's is confirmed at 7.29%, meeting the 8.0% limit. Both arms shared all other fixed factors and ran on Instagram feed in Greater London on 2026-12-05.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test shows the proposed creative edit (ad_166) in Greater London significantly lowers cost_per_outcome to $3.98 from $6.54 with 161 vs 98 fulfilled featured multipack orders. The secondary guardrail for stock_related_cancellation_rate is pending for ad_166 but confirmed passing at 7.29% for ad_67. The tool math excludes ad_166 due to pending guardrail, so only ad_67 is allocated the full $145 budget. No test pricing or deadline is given, so no new test is proposed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_561",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 636
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_561",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm 01 copy is 'Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.' vs Arm 02 copy adds opening line 'Check participating retailers for the featured multipack before the holidays.'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_166) outperformed Arm 01 (ad_67) with a lower cost_per_outcome of $3.98 vs $6.54 and higher qualifying outcomes (161 vs 98). Arm 02's secondary metric stock_related_cancellation_rate is pending with no confirmed value, while Arm 01's is confirmed at 7.29%, meeting the 8.0% limit. Both arms shared all other fixed factors and ran on Instagram feed in Greater London on 2026-12-05.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_561",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-12-19, limit stock_related_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_187",
+        "detail": "Eligible placement in Greater London (Instagram). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_1286",
+        "detail": "Greater London qualifying outcome report for ad_166: 161 confirmed outcomes on $641.41 spend."
+      },
+      {
+        "source_id": "secondary-report_707",
+        "detail": "stock_related_cancellation_rate for ad_166 in Greater London pending until 2026-12-23."
+      },
+      {
+        "source_id": "outcome-report_1284",
+        "detail": "Greater London qualifying outcome report for ad_67: 98 confirmed outcomes on $641.41 spend."
+      },
+      {
+        "source_id": "secondary-report_706",
+        "detail": "stock_related_cancellation_rate for ad_67 in Greater London: 49 of 672 over 3 days (7.29%)."
+      },
+      {
+        "source_id": "ab-test_561",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-12-17."
+      },
+      {
+        "source_id": "delivery_615",
+        "detail": "ad_166 ran in scope_187 on 2026-12-05: $641.41 spend, 53365 impressions, 2525 clicks."
+      },
+      {
+        "source_id": "delivery_614",
+        "detail": "ad_67 ran in scope_187 on 2026-12-05: $641.41 spend, 53365 impressions, 2048 clicks."
+      }
+    ],
+    "rationale": "The A/B test shows the proposed creative edit (ad_166) in Greater London significantly lowers cost_per_outcome to $3.98 from $6.54 with 161 vs 98 fulfilled featured multipack orders. The secondary guardrail for stock_related_cancellation_rate is pending for ad_166 but confirmed passing at 7.29% for ad_67. The tool math excludes ad_166 due to pending guardrail, so only ad_67 is allocated the full $145 budget. No test pricing or deadline is given, so no new test is proposed."
+  }
+}

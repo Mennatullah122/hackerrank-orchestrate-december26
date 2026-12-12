@@ -1,0 +1,600 @@
+{
+  "case_id": "case_394",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "question": "Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually establish? Check what played in the placement and the current creative handoff. Credit one first paid app order after an attributed new install, once a participating store fulfills it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:57.172480+00:00",
+  "duration_s": 25.094,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-05",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 72,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_192",
+          "verdict": "fail",
+          "reason": "Missing visible working pickup-time selector in played window 00:00–00:03.9 as required by trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_193",
+          "verdict": "pass",
+          "reason": "Visible working pickup-time selector present in played window 00:00–00:10.0 per trafficking handoff requirement."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_192"
+      ],
+      "excluded_scope_ids": [
+        "scope_895",
+        "scope_897"
+      ],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have signed trafficking handoffs requiring a visible working pickup-time selector. Ad_192's clipped footage (00:00–00:03.9) lacks this UI element, failing compliance. Ad_193's footage (00:00–00:10.0) clearly shows the pickup-time selector UI, passing compliance. Only scope_896 is eligible; others are excluded."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_192",
+            "verdict": "fail",
+            "reason": "Missing visible working pickup-time selector in played window 00:00–00:03.9 as required by trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_193",
+            "verdict": "pass",
+            "reason": "Visible working pickup-time selector present in played window 00:00–00:10.0 per trafficking handoff requirement."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_192"
+        ],
+        "excluded_scope_ids": [
+          "scope_895",
+          "scope_897"
+        ],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have signed trafficking handoffs requiring a visible working pickup-time selector. Ad_192's clipped footage (00:00–00:03.9) lacks this UI element, failing compliance. Ad_193's footage (00:00–00:10.0) clearly shows the pickup-time selector UI, passing compliance. Only scope_896 is eligible; others are excluded."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_896",
+          "ad_id": "ad_192",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_193",
+          "scope": {
+            "scope_id": "scope_896"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "delivery_id": "delivery_1689",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-3.9",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_193",
+      "delivery_id": "delivery_1690",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:45.475886+00:00",
+        "case_id": "case_394",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 23354,
+        "output_tokens": 825,
+        "total_tokens": 24179,
+        "cached_tokens": 1920,
+        "latency_s": 9.516,
+        "estimated_cost_usd": 0.0100856
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_394",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_193",
+            "scope": {
+              "scope_id": "scope_896"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_193",
+            "element": "video segment",
+            "proposed_change": "Test a shorter cut removing the last segment (00:07.1–00:10.0) to assess impact on engagement and cost per outcome while preserving the visible working pickup-time selector.",
+            "reference": "Played video segment 00:00–00:10.0 showing pickup time UI and app ordering",
+            "reason": "To optimize engagement and cost efficiency while maintaining compliance with the trafficking handoff requiring visible working pickup-time selector.",
+            "source_id": "video-segment_513"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_394",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Install Now' vs 'Learn More')",
+              "played video segment window (arm_01 00:00–00:10.0 vs arm_02 00:00–00:03.9 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_193) spent $593.44 with 38 outcomes at $15.62 cost_per_outcome and 6.54% uninstall rate passing guardrail; Arm_02 (ad_192) spent $593.44 with 28 outcomes at $21.19 cost_per_outcome and 5.13% uninstall rate passing guardrail. Arm_01 shows better cost efficiency and compliance with visible pickup-time selector in full 00:00–00:10.0 segment, while Arm_02 failed handoff due to missing pickup-time selector in clipped 00:00–00:03.9 segment.",
+            "decision_rule": "Choose arm with lower cost_per_outcome and passing secondary guardrail of seven_day_uninstall_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_777",
+            "detail": "Active ad limit for ad_192 with max spend $130 and failed handoff due to missing pickup-time selector in clipped footage."
+          },
+          {
+            "source_id": "ad-limit_778",
+            "detail": "Active ad limit for ad_193 with max spend $130 and passing handoff with visible pickup-time selector in full footage."
+          },
+          {
+            "source_id": "delivery_1689",
+            "detail": "Delivery of ad_192 with clipped played window 00:00–00:03.9 lacking visible pickup-time selector."
+          },
+          {
+            "source_id": "delivery_1690",
+            "detail": "Delivery of ad_193 with played window 00:00–00:10.0 showing visible pickup-time selector UI."
+          },
+          {
+            "source_id": "video-segment_513",
+            "detail": "Video segment 00:00–00:03.2 of ad_193 showing pickup time UI and app ordering."
+          }
+        ],
+        "rationale": "Only ad_193 passes the trafficking handoff with visible working pickup-time selector in the full 00:00–00:10.0 video segment, while ad_192 fails due to missing this UI in its clipped 00:00–00:03.9 segment. The completed A/B test (ab-test_394) confirms ad_193's superior cost per outcome ($15.62 vs $21.19) and acceptable uninstall rate (6.54% vs 5.13%), so allocate the full $130 budget to ad_193. Propose a follow-up A/B test on ad_193 with a shorter cut removing the last segment (00:07.1–00:10.0) to optimize engagement while preserving the approved pickup-time selector cue."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:57.168653+00:00",
+        "case_id": "case_394",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 24339,
+        "output_tokens": 990,
+        "total_tokens": 25329,
+        "cached_tokens": 23168,
+        "latency_s": 11.688,
+        "estimated_cost_usd": 0.0043692
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_394",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_193",
+            "scope": {
+              "scope_id": "scope_896"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_193",
+            "element": "video segment",
+            "proposed_change": "Test a shorter cut removing the last segment (00:07.1–00:10.0) to assess impact on engagement and cost per outcome while preserving the visible working pickup-time selector.",
+            "reference": "Played video segment 00:00–00:10.0 showing pickup time UI and app ordering",
+            "reason": "To optimize engagement and cost efficiency while maintaining compliance with the trafficking handoff requiring visible working pickup-time selector.",
+            "source_id": "video-segment_513"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_394",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Install Now' vs 'Learn More')",
+              "played video segment window (arm_01 00:00–00:10.0 vs arm_02 00:00–00:03.9 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_193) spent $593.44 with 38 outcomes at $15.62 cost_per_outcome and 6.54% uninstall rate passing guardrail; Arm_02 (ad_192) spent $593.44 with 28 outcomes at $21.19 cost_per_outcome and 5.13% uninstall rate passing guardrail. Arm_01 shows better cost efficiency and compliance with visible pickup-time selector in full 00:00–00:10.0 segment, while Arm_02 failed handoff due to missing pickup-time selector in clipped 00:00–00:03.9 segment.",
+            "decision_rule": "Choose arm with lower cost_per_outcome and passing secondary guardrail of seven_day_uninstall_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Full 00:00–00:10.0 video segment (current ad_193)",
+              "Shorter cut removing last segment 00:07.1–00:10.0"
+            ],
+            "varied": [
+              "played video segment length and content"
+            ],
+            "held_fixed": [
+              "approved pickup-time selector cue",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 0.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_777",
+            "detail": "Active ad limit for ad_192 with max spend $130 and failed handoff due to missing pickup-time selector in clipped footage."
+          },
+          {
+            "source_id": "ad-limit_778",
+            "detail": "Active ad limit for ad_193 with max spend $130 and passing handoff with visible pickup-time selector in full footage."
+          },
+          {
+            "source_id": "delivery_1689",
+            "detail": "Delivery of ad_192 with clipped played window 00:00–00:03.9 lacking visible pickup-time selector."
+          },
+          {
+            "source_id": "delivery_1690",
+            "detail": "Delivery of ad_193 with played window 00:00–00:10.0 showing visible pickup-time selector UI."
+          },
+          {
+            "source_id": "video-segment_513",
+            "detail": "Video segment 00:00–00:03.2 of ad_193 showing pickup time UI and app ordering."
+          }
+        ],
+        "rationale": "Ad_193 passes the trafficking handoff with visible working pickup-time selector in the full 00:00–00:10.0 video segment, while ad_192 fails due to missing this UI in its clipped 00:00–00:03.9 segment. The completed A/B test (ab-test_394) confirms ad_193's superior cost per outcome ($15.62 vs $21.19) and acceptable uninstall rate (6.54% vs 5.13%), so allocate the full $130 budget to ad_193. Propose a follow-up A/B test on ad_193 comparing the full 00:00–00:10.0 segment to a shorter cut removing the last segment (00:07.1–00:10.0) to optimize engagement while preserving the approved pickup-time selector cue."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_394",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "video segment",
+        "proposed_change": "Test a shorter cut removing the last segment (00:07.1–00:10.0) to assess impact on engagement and cost per outcome while preserving the visible working pickup-time selector.",
+        "reference": "Played video segment 00:00–00:03.2 showing pickup time UI and app ordering",
+        "reason": "To optimize engagement and cost efficiency while maintaining compliance with the trafficking handoff requiring visible working pickup-time selector.",
+        "source_id": "video-segment_513"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_394",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA label ('Install Now' vs 'Learn More')",
+          "played video segment window (arm_01 00:00–00:10.0 vs arm_02 00:00–00:03.9 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_193) spent $593.44 with 38 outcomes at $15.62 cost_per_outcome and 6.54% uninstall rate passing guardrail; Arm_02 (ad_192) spent $593.44 with 28 outcomes at $21.19 cost_per_outcome and 5.13% uninstall rate passing guardrail. Arm_01 shows better cost efficiency and compliance with visible pickup-time selector in full 00:00–00:10.0 segment, while Arm_02 failed handoff due to missing pickup-time selector in clipped 00:00–00:03.9 segment.",
+        "decision_rule": "Choose arm with lower cost_per_outcome and passing secondary guardrail of seven_day_uninstall_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Full 00:00–00:10.0 video segment (current ad_193)",
+          "Shorter cut removing last segment 00:07.1–00:10.0"
+        ],
+        "varied": [
+          "played video segment length and content"
+        ],
+        "held_fixed": [
+          "approved pickup-time selector cue",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: seven_day_uninstall_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_394",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_896",
+        "detail": "Eligible placement in Seattle (Instagram). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_5220",
+        "detail": "Seattle qualifying outcome report for ad_192: 28 confirmed outcomes on $593.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1758",
+        "detail": "seven_day_uninstall_rate for ad_192 in Seattle: 16 of 312 over 7 days (5.13%)."
+      },
+      {
+        "source_id": "outcome-report_5221",
+        "detail": "Seattle qualifying outcome report for ad_193: 38 confirmed outcomes on $593.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1759",
+        "detail": "seven_day_uninstall_rate for ad_193 in Seattle: 35 of 535 over 7 days (6.54%)."
+      },
+      {
+        "source_id": "ad-limit_777",
+        "detail": "Active limit for ad_192 in scope_896 (max spend $130): Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_778",
+        "detail": "Active limit for ad_193 in scope_896 (max spend $130): Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_394",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-04."
+      },
+      {
+        "source_id": "delivery_1689",
+        "detail": "Delivery of ad_192 with clipped played window 00:00–00:03.9 lacking visible pickup-time selector."
+      },
+      {
+        "source_id": "delivery_1690",
+        "detail": "Delivery of ad_193 with played window 00:00–00:10.0 showing visible pickup-time selector UI."
+      },
+      {
+        "source_id": "video-segment_513",
+        "detail": "Video segment 00:00–00:03.2 of ad_193 showing pickup time UI and app ordering."
+      }
+    ],
+    "rationale": "Ad_193 passes the trafficking handoff with visible working pickup-time selector in the full 00:00–00:10.0 video segment, while ad_192 fails due to missing this UI in its clipped 00:00–00:03.9 segment. The completed A/B test (ab-test_394) confirms ad_193's superior cost per outcome ($15.62 vs $21.19) and acceptable uninstall rate (6.54% vs 5.13%), so allocate the full $130 budget to ad_193. Propose a follow-up A/B test on ad_193 comparing the full 00:00–00:10.0 segment to a shorter cut removing the last segment (00:07.1–00:10.0) to optimize engagement while preserving the approved pickup-time selector cue."
+  }
+}

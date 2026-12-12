@@ -1,0 +1,411 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "question": "The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $150. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:40.705371+00:00",
+  "duration_s": 11.578,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-19",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_72",
+          "verdict": "pass",
+          "reason": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required; no exclusion or handoff conflicts."
+        },
+        {
+          "ad_variant_id": "ad_71",
+          "verdict": "pass",
+          "reason": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required; no exclusion or handoff conflicts."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with current signed spend clearance and show correct parlour names and locations in English. No explicit exclusions or language conflicts found. Shared cap of $150 applies to ad_71 and ad_72 combined."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_72",
+            "verdict": "pass",
+            "reason": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required; no exclusion or handoff conflicts."
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "verdict": "pass",
+            "reason": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required; no exclusion or handoff conflicts."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with current signed spend clearance and show correct parlour names and locations in English. No explicit exclusions or language conflicts found. Shared cap of $150 applies to ad_71 and ad_72 combined."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_72",
+          "scope": {
+            "scope_id": "scope_1437"
+          },
+          "allocation_usd": 85.0
+        },
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_1438"
+          },
+          "allocation_usd": 65.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:40.701123+00:00",
+        "case_id": "case_515",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11020,
+        "output_tokens": 581,
+        "total_tokens": 11601,
+        "cached_tokens": 1920,
+        "latency_s": 6.781,
+        "estimated_cost_usd": 0.0047616
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_515",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_72",
+            "scope": {
+              "scope_id": "scope_1437"
+            },
+            "allocation_usd": 85.0
+          },
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_1438"
+            },
+            "allocation_usd": 65.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_71",
+            "element": "ad_copy",
+            "proposed_change": "Test showing the correct parlour name first in the ad copy to reduce location errors.",
+            "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "reason": "To address the draft creative question about reducing location errors by adjusting parlour name placement in the copy.",
+            "source_id": "ad_71"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Original ad copy with current parlour name placement",
+              "Modified ad copy showing the correct parlour name first"
+            ],
+            "varied": [
+              "ad_copy text order focusing on parlour name placement"
+            ],
+            "held_fixed": [
+              "media_path",
+              "visual elements",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: invalid_campaign_code_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_71",
+            "detail": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required."
+          },
+          {
+            "source_id": "ad-limit_598",
+            "detail": "Current signed spend clearance for ad_72 placement with max spend $85."
+          },
+          {
+            "source_id": "ad-limit_599",
+            "detail": "Current signed spend clearance for ad_71 placement with max spend $65."
+          },
+          {
+            "source_id": "delivery_2445",
+            "detail": "Delivery data for ad_72 in Parbhani with confirmed cost_per_outcome $5.11 and invalid_campaign_code_rate 8.0%."
+          },
+          {
+            "source_id": "delivery_2446",
+            "detail": "Delivery data for ad_71 in Nashik with confirmed cost_per_outcome $6.65 and invalid_campaign_code_rate 9.09%."
+          }
+        ],
+        "rationale": "The full $150 budget is allocated with $85 to ad_72 and $65 to ad_71 respecting the shared cap effective 2026-05-18. Both ads pass all handoff and guardrail checks with invalid_campaign_code_rate under 10%. To test the draft creative question on parlour name placement, propose an A/B test varying the ad copy text order for ad_71, holding media and CTA fixed, with no test cost or deadline specified."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_515",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "allocation_usd": 85.0
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 132
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "ad_copy",
+        "proposed_change": "Test showing the correct parlour name first in the ad copy to reduce location errors.",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "reason": "To address the draft creative question about reducing location errors by adjusting parlour name placement in the copy.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original ad copy with current parlour name placement",
+          "Modified ad copy showing the correct parlour name first"
+        ],
+        "varied": [
+          "ad_copy text order focusing on parlour name placement"
+        ],
+        "held_fixed": [
+          "media_path",
+          "visual elements",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: invalid_campaign_code_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_515",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-19, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1437",
+        "detail": "Eligible placement in Parbhani (Google Ads). No scope spend cap."
+      },
+      {
+        "source_id": "scope_1438",
+        "detail": "Eligible placement in Nashik (Google Ads). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_5126",
+        "detail": "Parbhani qualifying outcome report for ad_72: 104 confirmed outcomes on $531.88 spend."
+      },
+      {
+        "source_id": "secondary-report_2456",
+        "detail": "invalid_campaign_code_rate for ad_72 in Parbhani: 24 of 300 over 3 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_5128",
+        "detail": "Nashik qualifying outcome report for ad_71: 80 confirmed outcomes on $531.88 spend."
+      },
+      {
+        "source_id": "secondary-report_2457",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 12 of 132 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "ad-limit_598",
+        "detail": "Active limit for ad_72 in scope_1437 (max spend $85): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_599",
+        "detail": "Active limit for ad_71 in scope_1438 (max spend $65): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Ad copy and on-screen text correctly show Amul parlour name and location in English as required."
+      },
+      {
+        "source_id": "delivery_2445",
+        "detail": "Delivery data for ad_72 in Parbhani with confirmed cost_per_outcome $5.11 and invalid_campaign_code_rate 8.0%."
+      },
+      {
+        "source_id": "delivery_2446",
+        "detail": "Delivery data for ad_71 in Nashik with confirmed cost_per_outcome $6.65 and invalid_campaign_code_rate 9.09%."
+      }
+    ],
+    "rationale": "The full $150 budget is allocated with $85 to ad_72 and $65 to ad_71 respecting the shared cap effective 2026-05-18. Both ads pass all handoff and guardrail checks with invalid_campaign_code_rate under 10%. To test the draft creative question on parlour name placement, propose an A/B test varying the ad copy text order for ad_71, holding media and CTA fixed, with no test cost or deadline specified."
+  }
+}

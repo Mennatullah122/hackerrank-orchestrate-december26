@@ -1,0 +1,285 @@
+{
+  "case_id": "case_80",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "question": "The account team credits a single creative edit for the improvement in first completed assigned test-mode checkouts. What can we claim and where could we repeat it? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:21.485228+00:00",
+  "duration_s": 3.969,
+  "evidence_summary": {
+    "campaign_id": "campaign_23",
+    "brief_file": "stripe.md",
+    "as_of": "2026-10-24",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 59,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_178",
+          "scope": {
+            "scope_id": "scope_221"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_107",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_108",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_111",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_112",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_177",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_178",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_191",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_204",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_205",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:21.483707+00:00",
+        "case_id": "case_80",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 42539,
+        "output_tokens": 211,
+        "total_tokens": 42750,
+        "cached_tokens": 0,
+        "latency_s": 3.953,
+        "estimated_cost_usd": 0.0173532
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": [
+          "Case has visible completed ab_tests ['ab-test_80'] but comparisons_json has no 'analyzed' entry."
+        ]
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_80",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_178",
+            "scope": {
+              "scope_id": "scope_221"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The single creative edit credited is the addition of the opening line “Open the assigned Payment Link in test mode before starting checkout.” and the CTA change from “Sign Up” to “Learn More” in ad_178, which achieved a confirmed cost_per_outcome of $4.40 versus $8.81 for ad_107 in the same scope (scope_221). This improvement is attributed to the ad copy wording and CTA label changes as confirmed by the completed A/B test (ab-test_80). The entire $140 budget is allocated to ad_178 with no unallocated funds, and no repeat test is proposed due to zero available test budget and no test deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": [
+      "Case has visible completed ab_tests ['ab-test_80'] but comparisons_json has no 'analyzed' entry."
+    ]
+  },
+  "final_plan": {
+    "case_id": "case_80",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "spend_usd": 369.9,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 303
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_221"
+        },
+        "spend_usd": 369.9,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_80",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-10-24, limit live_mode_misrouting_rate <= 2%."
+      },
+      {
+        "source_id": "scope_221",
+        "detail": "Eligible placement in US Eastern (LinkedIn). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_1388",
+        "detail": "US Eastern qualifying outcome report for ad_107: 42 confirmed outcomes on $369.9 spend."
+      },
+      {
+        "source_id": "secondary-report_761",
+        "detail": "live_mode_misrouting_rate for ad_107 in US Eastern: 3 of 303 over 3 days (0.99%)."
+      },
+      {
+        "source_id": "outcome-report_1390",
+        "detail": "US Eastern qualifying outcome report for ad_178: 84 confirmed outcomes on $369.9 spend."
+      },
+      {
+        "source_id": "secondary-report_762",
+        "detail": "live_mode_misrouting_rate for ad_178 in US Eastern: 3 of 315 over 3 days (0.95%)."
+      },
+      {
+        "source_id": "ab-test_80",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-01-03."
+      },
+      {
+        "source_id": "delivery_667",
+        "detail": "ad_178 ran in scope_221 on 2025-12-25: $369.9 spend, 20005 impressions, 864 clicks."
+      }
+    ],
+    "rationale": "The single creative edit credited is the addition of the opening line “Open the assigned Payment Link in test mode before starting checkout.” and the CTA change from “Sign Up” to “Learn More” in ad_178, which achieved a confirmed cost_per_outcome of $4.40 versus $8.81 for ad_107 in the same scope (scope_221). This improvement is attributed to the ad copy wording and CTA label changes as confirmed by the completed A/B test (ab-test_80). The entire $140 budget is allocated to ad_178 with no unallocated funds, and no repeat test is proposed due to zero available test budget and no test deadline."
+  }
+}

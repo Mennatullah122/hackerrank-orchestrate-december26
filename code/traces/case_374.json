@@ -1,0 +1,667 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "question": "DailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:19.875737+00:00",
+  "duration_s": 17.875,
+  "evidence_summary": {
+    "campaign_id": "campaign_07",
+    "brief_file": "dailyobjects.md",
+    "as_of": "2026-05-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_33",
+          "verdict": "pass",
+          "reason": "Ad copy explicitly instructs to check phone model before picking color, matching question requirement; active ad limit clearance present."
+        },
+        {
+          "ad_variant_id": "ad_34",
+          "verdict": "pass",
+          "reason": "Ad copy instructs to check phone model before picking color; no active ad limit restrictions; English copy matches language requirement."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 20.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 16.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No explicit exclusions or trafficking handoff restrictions found. Both ads comply with the requirement to instruct buyers to check phone model before color choice. Test terms extracted from question specify $20 media cost per arm and $16 setup fee."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_33",
+            "verdict": "pass",
+            "reason": "Ad copy explicitly instructs to check phone model before picking color, matching question requirement; active ad limit clearance present."
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "verdict": "pass",
+            "reason": "Ad copy instructs to check phone model before picking color; no active ad limit restrictions; English copy matches language requirement."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 20.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 16.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No explicit exclusions or trafficking handoff restrictions found. Both ads comply with the requirement to instruct buyers to check phone model before color choice. Test terms extracted from question specify $20 media cost per arm and $16 setup fee."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_305",
+          "ad_id": "ad_34",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_33",
+          "scope": {
+            "scope_id": "scope_305"
+          },
+          "allocation_usd": 88.0
+        },
+        {
+          "ad_variant_id": "ad_34",
+          "scope": {
+            "scope_id": "scope_306"
+          },
+          "allocation_usd": 82.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 37.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 37.0,
+        "secondary_window_days": 7,
+        "per_arm_cost_usd": 20.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 16.0,
+        "estimated_cost_usd": 56.0,
+        "fits_budget": false,
+        "surplus_or_shortfall_usd": -19.0,
+        "affordable_per_arm_usd": 10.5
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_153",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_33",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_34",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_36",
+      "ad_source": "campaign",
+      "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:12.499444+00:00",
+        "case_id": "case_374",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17181,
+        "output_tokens": 494,
+        "total_tokens": 17675,
+        "cached_tokens": 1920,
+        "latency_s": 6.953,
+        "estimated_cost_usd": 0.0070868
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_374",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "allocation_usd": 88.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "allocation_usd": 82.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "ad_33 in Mumbai rollout",
+              "ad_34 in Mumbai test slot"
+            ],
+            "varied": [
+              "ad copy wording: both say 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'"
+            ],
+            "held_fixed": [
+              "platform: Facebook",
+              "device: mobile",
+              "language: English",
+              "objective: cost_per_outcome",
+              "secondary guardrail: eligible_case_return_rate <= 10%"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective is cost_per_outcome with secondary guardrail eligible_case_return_rate <= 10%. Switch if the test arm with phone model compatibility lead shows significantly better cost_per_outcome and meets the return rate guardrail.",
+            "estimated_cost_usd": 56.0,
+            "available_for_test_usd": 37.0,
+            "fits_budget": false,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_33",
+            "detail": "Ad copy explicitly instructs to check phone model before picking color, matching question requirement."
+          },
+          {
+            "source_id": "ad_34",
+            "detail": "Ad copy instructs to check phone model before picking color; no active ad limit restrictions."
+          },
+          {
+            "source_id": "delivery_777",
+            "detail": "Active ad limit caps ad_33 in Mumbai at $88 rollout allocation."
+          },
+          {
+            "source_id": "delivery_778",
+            "detail": "Ad_34 in Delhi NCR allocated $82 rollout allocation."
+          }
+        ],
+        "rationale": "Allocated $88 to ad_33 in Mumbai and $82 to ad_34 in Delhi NCR per rollout caps, leaving $37 unallocated for a Mumbai test slot. Both ads pass handoff rules with explicit phone model check instructions. Proposed a 2-arm A/B test in Mumbai comparing ad_33 rollout vs. ad_34 test slot with $20 media per arm plus $16 setup fee; budget insufficient to fully fund test ($37 available vs. $56 needed), and no test deadline given."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:19.874195+00:00",
+        "case_id": "case_374",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17810,
+        "output_tokens": 597,
+        "total_tokens": 18407,
+        "cached_tokens": 17024,
+        "latency_s": 7.375,
+        "estimated_cost_usd": 0.002972
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_374",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_33",
+            "scope": {
+              "scope_id": "scope_305"
+            },
+            "allocation_usd": 88.0
+          },
+          {
+            "ad_variant_id": "ad_34",
+            "scope": {
+              "scope_id": "scope_306"
+            },
+            "allocation_usd": 82.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_33",
+            "element": "ad copy wording",
+            "proposed_change": "Use the existing copy 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' as the phone model compatibility lead in the rollout placement.",
+            "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+            "reason": "This copy explicitly instructs buyers to check their phone model before picking a colour, matching the test requirement.",
+            "source_id": "ad_33"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "ad_33 in Mumbai rollout",
+              "ad_34 in Mumbai test slot"
+            ],
+            "varied": [
+              "ad copy wording: both say 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'"
+            ],
+            "held_fixed": [
+              "platform: Facebook",
+              "device: mobile",
+              "language: English",
+              "objective: cost_per_outcome",
+              "secondary guardrail: eligible_case_return_rate <= 10%"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective is cost_per_outcome with secondary guardrail eligible_case_return_rate <= 10%. Switch if the test arm with phone model compatibility lead shows significantly better cost_per_outcome and meets the return rate guardrail.",
+            "estimated_cost_usd": 56.0,
+            "available_for_test_usd": 37.0,
+            "fits_budget": false,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_33",
+            "detail": "Ad copy explicitly instructs to check phone model before picking color, matching question requirement."
+          },
+          {
+            "source_id": "ad_34",
+            "detail": "Ad copy instructs to check phone model before picking color; no active ad limit restrictions."
+          },
+          {
+            "source_id": "delivery_777",
+            "detail": "Active ad limit caps ad_33 in Mumbai at $88 rollout allocation."
+          },
+          {
+            "source_id": "delivery_778",
+            "detail": "Ad_34 in Delhi NCR allocated $82 rollout allocation."
+          }
+        ],
+        "rationale": "Allocated $88 to ad_33 in Mumbai and $82 to ad_34 in Delhi NCR per rollout caps, leaving $37 unallocated for a Mumbai test slot. Both ads pass handoff rules with explicit phone model check instructions. Proposed a 2-arm A/B test in Mumbai comparing ad_33 rollout vs. ad_34 test slot with $20 media per arm plus $16 setup fee; budget insufficient to fully fund test ($37 available vs. $56 needed), and no test deadline given."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_374",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "allocation_usd": 88.0
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "allocation_usd": 82.0
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "ad copy wording",
+        "proposed_change": "Use the existing copy 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' as the phone model compatibility lead in the rollout placement.",
+        "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "reason": "This copy explicitly instructs buyers to check their phone model before picking a colour, matching the test requirement.",
+        "source_id": "ad_33"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_33 in Mumbai rollout",
+          "ad_34 in Mumbai test slot"
+        ],
+        "varied": [
+          "ad copy wording: both say 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'"
+        ],
+        "held_fixed": [
+          "platform: Facebook",
+          "device: mobile",
+          "language: English",
+          "objective: cost_per_outcome",
+          "secondary guardrail: eligible_case_return_rate <= 10%"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective is cost_per_outcome with secondary guardrail eligible_case_return_rate <= 10%. Switch if the test arm with phone model compatibility lead shows significantly better cost_per_outcome and meets the return rate guardrail.",
+        "estimated_cost_usd": 56.0,
+        "available_for_test_usd": 37.0,
+        "fits_budget": false,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_374",
+        "detail": "Budget $207, objective cost_per_outcome, cutoff 2026-05-13, limit eligible_case_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_305",
+        "detail": "Eligible placement in Mumbai (Facebook). Spend cap $106."
+      },
+      {
+        "source_id": "scope_306",
+        "detail": "Eligible placement in Delhi NCR (Facebook). Spend cap $82."
+      },
+      {
+        "source_id": "outcome-report_1553",
+        "detail": "Mumbai qualifying outcome report for ad_33: 20 confirmed outcomes on $100 spend."
+      },
+      {
+        "source_id": "secondary-report_846",
+        "detail": "eligible_case_return_rate for ad_33 in Mumbai: 3 of 47 over 7 days (6.38%)."
+      },
+      {
+        "source_id": "outcome-report_1557",
+        "detail": "Mumbai qualifying outcome report for ad_34: 27 confirmed outcomes on $100 spend."
+      },
+      {
+        "source_id": "secondary-report_848",
+        "detail": "eligible_case_return_rate for ad_34 in Mumbai: 7 of 55 over 7 days (12.73%)."
+      },
+      {
+        "source_id": "outcome-report_1555",
+        "detail": "Delhi NCR qualifying outcome report for ad_34: 14 confirmed outcomes on $100 spend."
+      },
+      {
+        "source_id": "secondary-report_847",
+        "detail": "eligible_case_return_rate for ad_34 in Delhi NCR: 3 of 44 over 7 days (6.82%)."
+      },
+      {
+        "source_id": "ad-limit_37",
+        "detail": "Active limit for ad_33 in scope_305 (max spend $88): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Ad copy explicitly instructs to check phone model before picking color, matching question requirement."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Ad copy instructs to check phone model before picking color; no active ad limit restrictions."
+      },
+      {
+        "source_id": "delivery_777",
+        "detail": "Active ad limit caps ad_33 in Mumbai at $88 rollout allocation."
+      },
+      {
+        "source_id": "delivery_778",
+        "detail": "Ad_34 in Delhi NCR allocated $82 rollout allocation."
+      }
+    ],
+    "rationale": "Allocated $88 to ad_33 in Mumbai and $82 to ad_34 in Delhi NCR per rollout caps, leaving $37 unallocated for a Mumbai test slot. Both ads pass handoff rules with explicit phone model check instructions. Proposed a 2-arm A/B test in Mumbai comparing ad_33 rollout vs. ad_34 test slot with $20 media per arm plus $16 setup fee; budget insufficient to fully fund test ($37 available vs. $56 needed), and no test deadline given."
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "question": "Which additional spend can we actually use for net fulfilled featured Apple units before the next operating cutoff? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:56.426628+00:00",
+  "duration_s": 4.516,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 42,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_09",
+          "scope": {
+            "scope_id": "scope_704"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:56.425872+00:00",
+        "case_id": "case_115",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11941,
+        "output_tokens": 273,
+        "total_tokens": 12214,
+        "cached_tokens": 1920,
+        "latency_s": 4.516,
+        "estimated_cost_usd": 0.0046372
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_115",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_704"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_155",
+            "detail": "Active ad limit for ad_09 in scope_704 with max spend 125.0 USD"
+          },
+          {
+            "source_id": "delivery_1391",
+            "detail": "Delivery for ad_09 in scope_704 with 128 confirmed net fulfilled featured Apple units and 1.96% late gift fulfillment rate"
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Creative details for ad_09 featuring Apple Watch Series 12 with red 'New' badge and health tracking headline"
+          }
+        ],
+        "rationale": "The entire 125 USD budget can be allocated to ad_09 in scope_704, which has an active ad limit of 125 USD and meets the secondary guardrail with a late gift fulfillment rate of 1.96% (below the 6% limit). Ad_11 in scope_705 is capped at 62 USD and thus cannot fully utilize the 125 USD budget. No additional spend is unallocated, and no creative or test recommendations are requested or applicable."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_115",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 408
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 553
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_115",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-17, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_704",
+        "detail": "Eligible placement in Twin Cities (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "scope_705",
+        "detail": "Eligible placement in Chicago (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2930",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 128 confirmed outcomes on $801.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1460",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 8 of 408 over 3 days (1.96%)."
+      },
+      {
+        "source_id": "outcome-report_2932",
+        "detail": "Chicago qualifying outcome report for ad_11: 80 confirmed outcomes on $801.44 spend."
+      },
+      {
+        "source_id": "secondary-report_1461",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Chicago: 14 of 553 over 3 days (2.53%)."
+      },
+      {
+        "source_id": "ad-limit_155",
+        "detail": "Active limit for ad_09 in scope_704 (max spend $125): Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_157",
+        "detail": "Active limit for ad_11 in scope_705 (max spend $62): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1391",
+        "detail": "Delivery for ad_09 in scope_704 with 128 confirmed net fulfilled featured Apple units and 1.96% late gift fulfillment rate"
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Creative details for ad_09 featuring Apple Watch Series 12 with red 'New' badge and health tracking headline"
+      }
+    ],
+    "rationale": "The entire 125 USD budget can be allocated to ad_09 in scope_704, which has an active ad limit of 125 USD and meets the secondary guardrail with a late gift fulfillment rate of 1.96% (below the 6% limit). Ad_11 in scope_705 is capped at 62 USD and thus cannot fully utilize the 125 USD budget. No additional spend is unallocated, and no creative or test recommendations are requested or applicable."
+  }
+}

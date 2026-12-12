@@ -1,0 +1,402 @@
+{
+  "case_id": "case_113",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "question": "Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:58.962627+00:00",
+  "duration_s": 9.11,
+  "evidence_summary": {
+    "campaign_id": "campaign_13",
+    "brief_file": "fanout.md",
+    "as_of": "2026-04-07",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_58",
+          "verdict": "pass",
+          "reason": "Ad copy is English as required; no exclusion or substitution noted in handoff."
+        },
+        {
+          "ad_variant_id": "ad_61",
+          "verdict": "pass",
+          "reason": "Ad copy is English as required; no exclusion or substitution noted in handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 24.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No explicit exclusion or substitution in active handoff; both ads use English copy as required. Test requires at least $24 media per arm, consistent with parsed test terms. No scope exclusions or positive net value requirement stated."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_58",
+            "verdict": "pass",
+            "reason": "Ad copy is English as required; no exclusion or substitution noted in handoff."
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "verdict": "pass",
+            "reason": "Ad copy is English as required; no exclusion or substitution noted in handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 24.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No explicit exclusion or substitution in active handoff; both ads use English copy as required. Test requires at least $24 media per arm, consistent with parsed test terms. No scope exclusions or positive net value requirement stated."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_311",
+          "ad_id": "ad_61",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_58",
+          "scope": {
+            "scope_id": "scope_311"
+          },
+          "allocation_usd": 45.0
+        },
+        {
+          "ad_variant_id": "ad_61",
+          "scope": {
+            "scope_id": "scope_312"
+          },
+          "allocation_usd": 64.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 65.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 65.0,
+        "secondary_window_days": 3,
+        "per_arm_cost_usd": 24.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 0.0,
+        "estimated_cost_usd": 48.0,
+        "fits_budget": true,
+        "surplus_or_shortfall_usd": 17.0,
+        "affordable_per_arm_usd": 32.5
+      }
+    }
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:58.957534+00:00",
+        "case_id": "case_113",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8040,
+        "output_tokens": 505,
+        "total_tokens": 8545,
+        "cached_tokens": 1920,
+        "latency_s": 6.203,
+        "estimated_cost_usd": 0.003448
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_113",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_58",
+            "scope": {
+              "scope_id": "scope_311"
+            },
+            "allocation_usd": 45.0
+          },
+          {
+            "ad_variant_id": "ad_61",
+            "scope": {
+              "scope_id": "scope_312"
+            },
+            "allocation_usd": 64.0
+          }
+        ],
+        "unallocated_budget_usd": 65.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": null,
+            "element": "copy",
+            "proposed_change": "Create a text-only A/B test for the workspace prompt with two variants differing only in the workspace prompt text encouraging first-time workspaces to publish to both channels.",
+            "reference": null,
+            "reason": "Client requests a text-only A/B test for the workspace prompt to improve first confirmed two-channel cross-post outcomes.",
+            "source_id": null
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "workspace prompt text variant A",
+              "workspace prompt text variant B"
+            ],
+            "varied": [
+              "workspace prompt text"
+            ],
+            "held_fixed": [
+              "ad placement in US Eastern rollout scope_311"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: two_channel_publication_failure_rate <= 12%",
+            "estimated_cost_usd": 48.0,
+            "available_for_test_usd": 65.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_786",
+            "detail": "Approved rollout placement in US Eastern with ad_58 capped at $45.0 per active ad limit."
+          },
+          {
+            "source_id": "delivery_787",
+            "detail": "Approved rollout placement in US Pacific with ad_61 allocated $64.0."
+          },
+          {
+            "source_id": "ad-limit_46",
+            "detail": "Active ad limit for ad_58 in scope_311 at $45.0 cap."
+          }
+        ],
+        "rationale": "The recommended allocations fund approved rollout placements with $45.0 to ad_58 in US Eastern and $64.0 to ad_61 in US Pacific, leaving $65.0 unallocated for testing. A text-only A/B test on the workspace prompt is proposed in US Eastern using the $65.0 balance, meeting the $24 per arm minimum and fitting the budget; no test deadline is specified. Both ads pass handoff rules with English copy, and the test decision rule prioritizes cost_per_outcome with a secondary guardrail of failure rate ≤12%."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_113",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "allocation_usd": 45.0
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "allocation_usd": 64.0
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "copy",
+        "proposed_change": "Create a text-only A/B test for the workspace prompt with two variants differing only in the workspace prompt text encouraging first-time workspaces to publish to both channels.",
+        "reference": null,
+        "reason": "Client requests a text-only A/B test for the workspace prompt to improve first confirmed two-channel cross-post outcomes.",
+        "source_id": null
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "workspace prompt text variant A",
+          "workspace prompt text variant B"
+        ],
+        "varied": [
+          "workspace prompt text"
+        ],
+        "held_fixed": [
+          "ad placement in US Eastern rollout scope_311"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: two_channel_publication_failure_rate <= 12%",
+        "estimated_cost_usd": 48.0,
+        "available_for_test_usd": 65.0,
+        "fits_budget": true,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_113",
+        "detail": "Budget $174, objective cost_per_outcome, cutoff 2026-04-07, limit two_channel_publication_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_311",
+        "detail": "Eligible placement in US Eastern (Fanout). Spend cap $101."
+      },
+      {
+        "source_id": "scope_312",
+        "detail": "Eligible placement in US Pacific (Fanout). Spend cap $64."
+      },
+      {
+        "source_id": "outcome-report_1571",
+        "detail": "US Eastern qualifying outcome report for ad_58: 26 confirmed outcomes on $109 spend."
+      },
+      {
+        "source_id": "secondary-report_855",
+        "detail": "two_channel_publication_failure_rate for ad_58 in US Eastern: 5 of 53 over 3 days (9.43%)."
+      },
+      {
+        "source_id": "outcome-report_1575",
+        "detail": "US Eastern qualifying outcome report for ad_61: 33 confirmed outcomes on $109 spend."
+      },
+      {
+        "source_id": "secondary-report_857",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Eastern: 9 of 61 over 3 days (14.75%)."
+      },
+      {
+        "source_id": "outcome-report_1573",
+        "detail": "US Pacific qualifying outcome report for ad_61: 20 confirmed outcomes on $109 spend."
+      },
+      {
+        "source_id": "secondary-report_856",
+        "detail": "two_channel_publication_failure_rate for ad_61 in US Pacific: 5 of 50 over 3 days (10.0%)."
+      },
+      {
+        "source_id": "ad-limit_46",
+        "detail": "Active limit for ad_58 in scope_311 (max spend $45): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_786",
+        "detail": "Approved rollout placement in US Eastern with ad_58 capped at $45.0 per active ad limit."
+      },
+      {
+        "source_id": "delivery_787",
+        "detail": "Approved rollout placement in US Pacific with ad_61 allocated $64.0."
+      }
+    ],
+    "rationale": "The recommended allocations fund approved rollout placements with $45.0 to ad_58 in US Eastern and $64.0 to ad_61 in US Pacific, leaving $65.0 unallocated for testing. A text-only A/B test on the workspace prompt is proposed in US Eastern using the $65.0 balance, meeting the $24 per arm minimum and fitting the budget; no test deadline is specified. Both ads pass handoff rules with English copy, and the test decision rule prioritizes cost_per_outcome with a secondary guardrail of failure rate ≤12%."
+  }
+}

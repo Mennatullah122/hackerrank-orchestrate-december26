@@ -1,0 +1,398 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "question": "How should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:26.908739+00:00",
+  "duration_s": 5.969,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-14",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 54,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1407",
+          "ad_id": "ad_121",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_1407"
+          },
+          "allocation_usd": 55.0
+        },
+        {
+          "ad_variant_id": "ad_118",
+          "scope": {
+            "scope_id": "scope_1408"
+          },
+          "allocation_usd": 85.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 10.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 10.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:26.907160+00:00",
+        "case_id": "case_320",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 30067,
+        "output_tokens": 437,
+        "total_tokens": 30504,
+        "cached_tokens": 1920,
+        "latency_s": 5.969,
+        "estimated_cost_usd": 0.01215
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_320",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_117",
+            "scope": {
+              "scope_id": "scope_1407"
+            },
+            "allocation_usd": 55.0
+          },
+          {
+            "ad_variant_id": "ad_118",
+            "scope": {
+              "scope_id": "scope_1408"
+            },
+            "allocation_usd": 85.0
+          }
+        ],
+        "unallocated_budget_usd": 10.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_117",
+            "element": "video shot",
+            "proposed_change": "Edit the first shot to explicitly show the JBL Soundgear Clips ear fit while holding the use case fixed to improve clarity on product fit.",
+            "reference": "Video ad 'Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.'",
+            "reason": "The client’s draft creative question asks if the first shot can show the ear fit while keeping the use case fixed, which is not currently explicit in the existing video.",
+            "source_id": "ad_117"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_117",
+            "detail": "Current approved ad variant in scope_1407 with active ad limit of $55."
+          },
+          {
+            "source_id": "ad_118",
+            "detail": "Current approved ad variant in scope_1408 with active ad limit of $85."
+          },
+          {
+            "source_id": "ad-limit_538",
+            "detail": "Active ad limit for ad_117 in scope_1407."
+          },
+          {
+            "source_id": "ad-limit_539",
+            "detail": "Active ad limit for ad_118 in scope_1408."
+          }
+        ],
+        "rationale": "The $150 budget is allocated as $55 to ad_117 in California (scope_1407) and $85 to ad_118 in Florida (scope_1408), with $10 unallocated per tool-assisted math. The proposed creative test to show the ear fit in the first shot of ad_117 addresses the client’s question and should be considered separately from today's spend as it awaits approval. Both allocated ads pass guardrails with return rates under 10%, while the excluded ad_121 fails the secondary guardrail with a 14.94% return rate."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_320",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85.0
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 155
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 65,
+          "denominator": 435
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "video shot",
+        "proposed_change": "Edit the first shot to explicitly show the JBL Soundgear Clips ear fit while holding the use case fixed to improve clarity on product fit.",
+        "reference": "Video ad 'Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.'",
+        "reason": "The client’s draft creative question asks if the first shot can show the ear fit while keeping the use case fixed, which is not currently explicit in the existing video.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_320",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-14, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1407",
+        "detail": "Eligible placement in California (Instagram). No scope spend cap."
+      },
+      {
+        "source_id": "scope_1408",
+        "detail": "Eligible placement in Florida (Instagram). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_5056",
+        "detail": "California qualifying outcome report for ad_117: 110 confirmed outcomes on $349.35 spend."
+      },
+      {
+        "source_id": "secondary-report_2421",
+        "detail": "eligible_soundgear_clips_return_rate for ad_117 in California: 10 of 155 over 7 days (6.45%)."
+      },
+      {
+        "source_id": "outcome-report_5060",
+        "detail": "California qualifying outcome report for ad_121: 150 confirmed outcomes on $349.35 spend."
+      },
+      {
+        "source_id": "secondary-report_2423",
+        "detail": "eligible_soundgear_clips_return_rate for ad_121 in California: 65 of 435 over 7 days (14.94%)."
+      },
+      {
+        "source_id": "outcome-report_5058",
+        "detail": "Florida qualifying outcome report for ad_118: 75 confirmed outcomes on $349.35 spend."
+      },
+      {
+        "source_id": "secondary-report_2422",
+        "detail": "eligible_soundgear_clips_return_rate for ad_118 in Florida: 15 of 225 over 7 days (6.67%)."
+      },
+      {
+        "source_id": "ad-limit_538",
+        "detail": "Active limit for ad_117 in scope_1407 (max spend $55): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_539",
+        "detail": "Active limit for ad_118 in scope_1408 (max spend $85): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Current approved ad variant in scope_1407 with active ad limit of $55."
+      },
+      {
+        "source_id": "ad_118",
+        "detail": "Current approved ad variant in scope_1408 with active ad limit of $85."
+      },
+      {
+        "source_id": "delivery_2410",
+        "detail": "ad_117 ran in scope_1407 on 2026-07-03: $349.35 spend, 23572 impressions, 840 clicks."
+      },
+      {
+        "source_id": "delivery_2411",
+        "detail": "ad_118 ran in scope_1408 on 2026-07-03: $349.35 spend, 20822 impressions, 1105 clicks."
+      }
+    ],
+    "rationale": "The $150 budget is allocated as $55 to ad_117 in California (scope_1407) and $85 to ad_118 in Florida (scope_1408), with $10 unallocated per tool-assisted math. The proposed creative test to show the ear fit in the first shot of ad_117 addresses the client’s question and should be considered separately from today's spend as it awaits approval. Both allocated ads pass guardrails with return rates under 10%, while the excluded ad_121 fails the secondary guardrail with a 14.94% return rate."
+  }
+}

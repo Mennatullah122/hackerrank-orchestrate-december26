@@ -1,0 +1,317 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "question": "Samsung has a strong Fold8 challenger result. Decide which version earns the next California booking and which part of the gain can be carried forward. Use the experiment delivery and household eligibility audit to specify any rerun. Count the first paid and fulfilled switcher order still kept after the return window, once per eligible household.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:51.621340+00:00",
+  "duration_s": 5.031,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-27",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 50,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_156",
+          "scope": {
+            "scope_id": "scope_160"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:51.621340+00:00",
+        "case_id": "case_107",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 17375,
+        "output_tokens": 390,
+        "total_tokens": 17765,
+        "cached_tokens": 1920,
+        "latency_s": 5.031,
+        "estimated_cost_usd": 0.006998
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_107",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_156",
+            "scope": {
+              "scope_id": "scope_160"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_107",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_02 adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy",
+              "same market, channel and delivery dates",
+              "mutually exclusive assignment roster",
+              "matched audit window"
+            ],
+            "finding": "Arm_02 (ad_156) outperformed Arm_01 (ad_41) with a cost_per_outcome of $3.47 vs $7.28 and a return rate of 8.55% vs 8.7%, both meeting the secondary guardrail of <=10%. The experiment had disjoint eligible subjects and confirmed one eligible assignment per subject, ensuring valid comparison.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The recommended allocation is 100% ($160) to ad_156 in scope_160 per tool-assisted math, with zero unallocated budget. The A/B test ab-test_107 shows ad_156's copy variant yields a superior cost_per_outcome of $3.47 versus $7.28 for ad_41, both meeting the secondary return rate guardrail under 10%. No rerun or new test is feasible given zero available test budget and no test deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_107",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 936
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_107",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_02 adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates",
+          "mutually exclusive assignment roster",
+          "matched audit window"
+        ],
+        "finding": "Arm_02 (ad_156) outperformed Arm_01 (ad_41) with a cost_per_outcome of $3.47 vs $7.28 and a return rate of 8.55% vs 8.7%, both meeting the secondary guardrail of <=10%. The experiment had disjoint eligible subjects and confirmed one eligible assignment per subject, ensuring valid comparison.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_107",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-27, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_160",
+        "detail": "Eligible placement in California (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1204",
+        "detail": "California qualifying outcome report for ad_156: 40 confirmed outcomes on $349.44 spend."
+      },
+      {
+        "source_id": "secondary-report_665",
+        "detail": "eligible_fold8_return_rate for ad_156 in California: 48 of 600 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_1206",
+        "detail": "California qualifying outcome report for ad_156: 128 confirmed outcomes on $233.04 spend."
+      },
+      {
+        "source_id": "secondary-report_666",
+        "detail": "eligible_fold8_return_rate for ad_156 in California: 32 of 336 over 7 days (9.52%)."
+      },
+      {
+        "source_id": "outcome-report_1202",
+        "detail": "California qualifying outcome report for ad_41: 80 confirmed outcomes on $582.48 spend."
+      },
+      {
+        "source_id": "secondary-report_664",
+        "detail": "eligible_fold8_return_rate for ad_41 in California: 48 of 552 over 7 days (8.7%)."
+      },
+      {
+        "source_id": "ab-test_107",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-27."
+      },
+      {
+        "source_id": "delivery_574",
+        "detail": "ad_156 ran in scope_160 on 2026-03-13: $349.44 spend, 25500 impressions, 1383 clicks."
+      },
+      {
+        "source_id": "delivery_575",
+        "detail": "ad_156 ran in scope_160 on 2026-03-13: $233.04 spend, 16997 impressions, 840 clicks."
+      }
+    ],
+    "rationale": "The recommended allocation is 100% ($160) to ad_156 in scope_160 per tool-assisted math, with zero unallocated budget. The A/B test ab-test_107 shows ad_156's copy variant yields a superior cost_per_outcome of $3.47 versus $7.28 for ad_41, both meeting the secondary return rate guardrail under 10%. No rerun or new test is feasible given zero available test budget and no test deadline."
+  }
+}

@@ -4,8 +4,8 @@
   "as_of": "2026-01-29",
   "question": "IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T20:14:42.662556+00:00",
-  "duration_s": 18.094,
+  "recorded_at_utc": "2026-12-12T21:41:07.076112+00:00",
+  "duration_s": 13.938,
   "evidence_summary": {
     "campaign_id": "campaign_01",
     "brief_file": "ikea.md",
@@ -21,27 +21,25 @@
     "valid_source_ids_count": 35,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
-    "handoff_tiebreak_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_212",
           "verdict": "pass",
-          "reason": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers."
+          "reason": "Image shows tilted dresser with all four drawers open as required by trafficking handoff; approved package uses delivered ad and associated asset, caption, and CTA."
         },
         {
           "ad_variant_id": "ad_213",
           "verdict": "fail",
-          "reason": "Image does not show tilted dresser with open drawers; only a white dresser with closed drawers is visible, failing the trafficking handoff requirement."
+          "reason": "Ad shows woman holding drill but dresser drawers are closed; trafficking handoff requires tilted dresser with open drawers; headline-only comparison asset is outside this slot."
         }
       ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [
         "ad_213"
       ],
-      "excluded_scope_ids": [
-        "scope_1282"
-      ],
+      "excluded_scope_ids": [],
       "ad_unit_values": [],
       "full_budget_exclusive_alternative": false,
       "require_positive_net_value": false,
@@ -51,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both ads comply with the signed trafficking handoff requiring demonstration inventory showing tilted dresser and open drawers; headline-only comparison asset is excluded but not present. Only scope_1282 is excluded due to ineligibility. No explicit per-ad unit values or test cost/delivery deadlines stated in question or active limits. | Tie-break: The trafficking handoff requires demonstration inventory showing a tilted dresser with open drawers. Only ad_212 meets this visual requirement. Ad_213 shows a dresser but with drawers closed, thus excluded. The headline-only comparison asset is not present in either variant. Scope_1282 is excluded as per initial rules."
+      "rule_notes": "Trafficking handoff requires demonstration inventory showing tilted dresser with open drawers; headline-only comparison asset is excluded. Ad_212 meets this visual requirement and is approved; ad_213 fails due to closed drawers and is excluded."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -59,21 +57,19 @@
           {
             "ad_variant_id": "ad_212",
             "verdict": "pass",
-            "reason": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers."
+            "reason": "Image shows tilted dresser with all four drawers open as required by trafficking handoff; approved package uses delivered ad and associated asset, caption, and CTA."
           },
           {
             "ad_variant_id": "ad_213",
             "verdict": "fail",
-            "reason": "Image does not show tilted dresser with open drawers; only a white dresser with closed drawers is visible, failing the trafficking handoff requirement."
+            "reason": "Ad shows woman holding drill but dresser drawers are closed; trafficking handoff requires tilted dresser with open drawers; headline-only comparison asset is outside this slot."
           }
         ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [
           "ad_213"
         ],
-        "excluded_scope_ids": [
-          "scope_1282"
-        ],
+        "excluded_scope_ids": [],
         "ad_unit_values": [],
         "full_budget_exclusive_alternative": false,
         "require_positive_net_value": false,
@@ -83,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both ads comply with the signed trafficking handoff requiring demonstration inventory showing tilted dresser and open drawers; headline-only comparison asset is excluded but not present. Only scope_1282 is excluded due to ineligibility. No explicit per-ad unit values or test cost/delivery deadlines stated in question or active limits. | Tie-break: The trafficking handoff requires demonstration inventory showing a tilted dresser with open drawers. Only ad_212 meets this visual requirement. Ad_213 shows a dresser but with drawers closed, thus excluded. The headline-only comparison asset is not present in either variant. Scope_1282 is excluded as per initial rules."
+        "rule_notes": "Trafficking handoff requires demonstration inventory showing tilted dresser with open drawers; headline-only comparison asset is excluded. Ad_212 meets this visual requirement and is approved; ad_213 fails due to closed drawers and is excluded."
       },
       "filtered_out_candidates": [
         {
@@ -160,17 +156,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T20:14:42.662042+00:00",
+        "timestamp": "2026-12-12T21:41:07.074730+00:00",
         "case_id": "case_409",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 12978,
-        "output_tokens": 868,
-        "total_tokens": 13846,
+        "input_tokens": 12810,
+        "output_tokens": 792,
+        "total_tokens": 13602,
         "cached_tokens": 1920,
-        "latency_s": 10.406,
-        "estimated_cost_usd": 0.006004
+        "latency_s": 10.172,
+        "estimated_cost_usd": 0.0058152
       },
       "verification": {
         "passed": true,
@@ -193,10 +189,10 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_212",
-            "element": "image",
-            "proposed_change": "Test a variant with the same tilted white chest of drawers but with only two drawers open instead of all four to assess impact on kit requests.",
-            "reference": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers.",
-            "reason": "To explore if a less cluttered visual with fewer open drawers maintains effectiveness while preserving the approved tilted dresser cue.",
+            "element": "visual",
+            "proposed_change": "Test a variant with the dresser drawers closed to compare against the approved open-drawer image, preserving the current caption and CTA.",
+            "reference": "Image shows tilted dresser with all four drawers open as required by trafficking handoff",
+            "reason": "The current approved ad (ad_212) shows the tilted dresser with open drawers as required; testing closed drawers can validate the trafficking note's impact.",
             "source_id": "ad_212"
           }
         ],
@@ -219,7 +215,7 @@
               "offer",
               "destination"
             ],
-            "finding": "Arm 01 (ad_213) shows a woman holding a drill with a white dresser with closed drawers in the background, costing $14.07 per eligible kit request with an 8.82% rejection rate meeting the 12% guardrail. Arm 02 (ad_212) shows a woman gesturing to a tilted white chest of drawers with all four drawers open, costing $19.15 per eligible kit request with a 9.8% rejection rate also within guardrail. The trafficking handoff requires demonstration inventory with tilted dresser and open drawers, which only ad_212 meets; ad_213 fails this visual requirement and is excluded from live allocation.",
+            "finding": "Arm 01 (ad_213) with closed drawers had a cost_per_outcome of $14.07 and kit_eligibility_rejection_rate of 8.82%, meeting the guardrail. Arm 02 (ad_212) with open drawers had a cost_per_outcome of $19.15 and rejection rate of 9.8%, also meeting the guardrail. The key change was the visual product render; all else was held fixed.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -232,14 +228,14 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Current approved image with all four drawers open",
-              "Variant with only two drawers open"
+              "Current approved ad with open drawers",
+              "Variant with dresser drawers closed"
             ],
             "varied": [
-              "number of open drawers in the tilted white chest of drawers image"
+              "visual element: dresser drawers open vs closed"
             ],
             "held_fixed": [
-              "approved trafficking cue of tilted dresser",
+              "approved cue",
               "audience",
               "placement",
               "offer",
@@ -259,26 +255,26 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad_212",
-            "detail": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers."
+            "detail": "Approved ad image showing tilted dresser with all four drawers open as required by trafficking handoff."
           },
           {
             "source_id": "ad_213",
-            "detail": "Image does not show tilted dresser with open drawers; only a white dresser with closed drawers is visible, failing the trafficking handoff requirement."
+            "detail": "Excluded ad image showing woman holding drill but dresser drawers closed, failing trafficking handoff."
           },
           {
             "source_id": "delivery_2239",
-            "detail": "Delivery of ad_212 with tilted dresser and open drawers."
+            "detail": "Delivery of approved ad_212 with open drawers."
           },
           {
             "source_id": "delivery_2238",
-            "detail": "Delivery of ad_213 with dresser drawers closed, excluded from allocation."
+            "detail": "Delivery of excluded ad_213 with closed drawers."
           },
           {
             "source_id": "ab-test_409",
-            "detail": "Completed A/B test comparing ad_213 vs ad_212 with detailed cost and guardrail metrics."
+            "detail": "Completed A/B test comparing ad_213 (closed drawers) vs ad_212 (open drawers) in New York City placement."
           }
         ],
-        "rationale": "Only ad_212 passes the trafficking handoff showing a tilted dresser with all four drawers open, while ad_213 fails due to closed drawers and is excluded. The completed A/B test shows ad_213 costs $14.07 per eligible kit request with 8.82% rejection, and ad_212 costs $19.15 with 9.8% rejection, both within the 12% guardrail. The full $120 budget is allocated to ad_212, and a follow-up test is proposed varying the number of open drawers (all four vs two) while keeping the approved tilted dresser cue fixed."
+        "rationale": "Only ad_212 passes trafficking rules showing a tilted dresser with all drawers open; ad_213 fails due to closed drawers and is excluded. The completed A/B test (ab-test_409) shows ad_213 (closed drawers) has a lower cost_per_outcome ($14.07) and lower rejection rate (8.82%) than ad_212 (open drawers) with $19.15 and 9.8%, both meeting guardrails. Allocate full $120 to ad_212 today per trafficking handoff; propose testing a variant with drawers closed against the approved open-drawer creative, keeping all else fixed."
       }
     }
   ],
@@ -354,10 +350,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_212",
-        "element": "image",
-        "proposed_change": "Test a variant with the same tilted white chest of drawers but with only two drawers open instead of all four to assess impact on kit requests.",
-        "reference": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers.",
-        "reason": "To explore if a less cluttered visual with fewer open drawers maintains effectiveness while preserving the approved tilted dresser cue.",
+        "element": "visual",
+        "proposed_change": "Test a variant with the dresser drawers closed to compare against the approved open-drawer image, preserving the current caption and CTA.",
+        "reference": "Image shows tilted dresser with all four drawers open as required by trafficking handoff",
+        "reason": "The current approved ad (ad_212) shows the tilted dresser with open drawers as required; testing closed drawers can validate the trafficking note's impact.",
         "source_id": "ad_212"
       }
     ],
@@ -380,7 +376,7 @@
           "offer",
           "destination"
         ],
-        "finding": "Arm 01 (ad_213) shows a woman holding a drill with a white dresser with closed drawers in the background, costing $14.07 per eligible kit request with an 8.82% rejection rate meeting the 12% guardrail. Arm 02 (ad_212) shows a woman gesturing to a tilted white chest of drawers with all four drawers open, costing $19.15 per eligible kit request with a 9.8% rejection rate also within guardrail. The trafficking handoff requires demonstration inventory with tilted dresser and open drawers, which only ad_212 meets; ad_213 fails this visual requirement and is excluded from live allocation.",
+        "finding": "Arm 01 (ad_213) with closed drawers had a cost_per_outcome of $14.07 and kit_eligibility_rejection_rate of 8.82%, meeting the guardrail. Arm 02 (ad_212) with open drawers had a cost_per_outcome of $19.15 and rejection rate of 9.8%, also meeting the guardrail. The key change was the visual product render; all else was held fixed.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -393,14 +389,14 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Current approved image with all four drawers open",
-          "Variant with only two drawers open"
+          "Current approved ad with open drawers",
+          "Variant with dresser drawers closed"
         ],
         "varied": [
-          "number of open drawers in the tilted white chest of drawers image"
+          "visual element: dresser drawers open vs closed"
         ],
         "held_fixed": [
-          "approved trafficking cue of tilted dresser",
+          "approved cue",
           "audience",
           "placement",
           "offer",
@@ -456,21 +452,21 @@
       },
       {
         "source_id": "ad_212",
-        "detail": "Image clearly shows a white chest of drawers with all four drawers open, matching the trafficking handoff requirement for tilted dresser and open drawers."
+        "detail": "Approved ad image showing tilted dresser with all four drawers open as required by trafficking handoff."
       },
       {
         "source_id": "ad_213",
-        "detail": "Image does not show tilted dresser with open drawers; only a white dresser with closed drawers is visible, failing the trafficking handoff requirement."
+        "detail": "Excluded ad image showing woman holding drill but dresser drawers closed, failing trafficking handoff."
       },
       {
         "source_id": "delivery_2239",
-        "detail": "Delivery of ad_212 with tilted dresser and open drawers."
+        "detail": "Delivery of approved ad_212 with open drawers."
       },
       {
         "source_id": "delivery_2238",
-        "detail": "Delivery of ad_213 with dresser drawers closed, excluded from allocation."
+        "detail": "Delivery of excluded ad_213 with closed drawers."
       }
     ],
-    "rationale": "Only ad_212 passes the trafficking handoff showing a tilted dresser with all four drawers open, while ad_213 fails due to closed drawers and is excluded. The completed A/B test shows ad_213 costs $14.07 per eligible kit request with 8.82% rejection, and ad_212 costs $19.15 with 9.8% rejection, both within the 12% guardrail. The full $120 budget is allocated to ad_212, and a follow-up test is proposed varying the number of open drawers (all four vs two) while keeping the approved tilted dresser cue fixed."
+    "rationale": "Only ad_212 passes trafficking rules showing a tilted dresser with all drawers open; ad_213 fails due to closed drawers and is excluded. The completed A/B test (ab-test_409) shows ad_213 (closed drawers) has a lower cost_per_outcome ($14.07) and lower rejection rate (8.82%) than ad_212 (open drawers) with $19.15 and 9.8%, both meeting guardrails. Allocate full $120 to ad_212 today per trafficking handoff; propose testing a variant with drawers closed against the approved open-drawer creative, keeping all else fixed."
   }
 }

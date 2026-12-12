@@ -1,0 +1,320 @@
+{
+  "case_id": "case_170",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "question": "Can we use Square to set an engagement target for the next creative test? Which client spend still makes sense for first completed assigned test-mode checkouts? Use delivery_2057 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:58.467694+00:00",
+  "duration_s": 11.344,
+  "evidence_summary": {
+    "campaign_id": "campaign_23",
+    "brief_file": "stripe.md",
+    "as_of": "2026-10-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 57,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_107",
+          "scope": {
+            "scope_id": "scope_1149"
+          },
+          "allocation_usd": 140.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_107",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_108",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_109",
+      "ad_source": "peer",
+      "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_110",
+      "ad_source": "peer",
+      "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_111",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_112",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_177",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_178",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_191",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_204",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_205",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:58.465674+00:00",
+        "case_id": "case_170",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 39250,
+        "output_tokens": 368,
+        "total_tokens": 39618,
+        "cached_tokens": 1920,
+        "latency_s": 5.422,
+        "estimated_cost_usd": 0.0157128
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_170",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_107",
+            "scope": {
+              "scope_id": "scope_1149"
+            },
+            "allocation_usd": 140.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_109",
+            "element": "visual",
+            "proposed_change": "Incorporate the real-world checkout scenario with a redhead female cashier and a customer paying via Square Reader at the counter to inspire trust and relatability.",
+            "reference": "Photo depicts a real-world checkout scenario in a hospitality setting with a redhead female cashier wearing glasses and a light top behind a wooden counter and a customer inserting a card into a Square Reader on the counter.",
+            "reason": "This visual detail from peer delivery_743's ad_109 inspired the idea to enhance merchant trust by showing an authentic payment interaction.",
+            "source_id": "ad_109"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2057",
+            "detail": "Reference delivery for peer Square creative with 2140 clicks and 2680 interactions, highlighting verified first merchant payments (90) credited on assigned Payment Link in test mode."
+          }
+        ],
+        "rationale": "The entire $140 budget is allocated to ad_107 in scope_1149 per tool-assisted math with zero unallocated budget. The client spend for first completed assigned test-mode checkouts is best referenced by delivery_2054 with 90 confirmed outcomes and a cost per outcome of $4.75, meeting the secondary guardrail of 0% misrouting. The peer creative from delivery_2057 (Square) shows 90 verified first merchant payments and inspired a recommendation to incorporate a real-world checkout scene featuring a redhead female cashier and customer paying via Square Reader to enhance engagement and trust."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_170",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 175
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 230
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_109",
+        "element": "visual",
+        "proposed_change": "Incorporate the real-world checkout scenario with a redhead female cashier and a customer paying via Square Reader at the counter to inspire trust and relatability.",
+        "reference": "Photo depicts a real-world checkout scenario in a hospitality setting with a redhead female cashier wearing glasses and a light top behind a wooden counter and a customer inserting a card into a Square Reader on the counter.",
+        "reason": "This visual detail from peer delivery_743's ad_109 inspired the idea to enhance merchant trust by showing an authentic payment interaction.",
+        "source_id": "ad_109"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_170",
+        "detail": "Budget $140, objective cost_per_outcome, cutoff 2026-10-25, limit live_mode_misrouting_rate <= 2%."
+      },
+      {
+        "source_id": "scope_1149",
+        "detail": "Eligible placement in US Eastern (Facebook). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_4316",
+        "detail": "US Eastern qualifying outcome report for ad_107: 90 confirmed outcomes on $427.85 spend."
+      },
+      {
+        "source_id": "secondary-report_2110",
+        "detail": "live_mode_misrouting_rate for ad_107 in US Eastern: 0 of 175 over 3 days (0.0%)."
+      },
+      {
+        "source_id": "outcome-report_4318",
+        "detail": "US Eastern qualifying outcome report for ad_108: 70 confirmed outcomes on $427.85 spend."
+      },
+      {
+        "source_id": "secondary-report_2111",
+        "detail": "live_mode_misrouting_rate for ad_108 in US Eastern: 0 of 230 over 3 days (0.0%)."
+      },
+      {
+        "source_id": "delivery_2057",
+        "detail": "Reference delivery for peer Square creative with 2140 clicks and 2680 interactions, highlighting verified first merchant payments (90) credited on assigned Payment Link in test mode."
+      },
+      {
+        "source_id": "delivery_2054",
+        "detail": "ad_107 ran in scope_1149 on 2026-10-14: $427.85 spend, 23870 impressions, 530 clicks."
+      },
+      {
+        "source_id": "ad_109",
+        "detail": "Creative reference (visual): Photo depicts a real-world checkout scenario in a hospitality setting with a redhead female cashier wearing glasses and a light top behind a wooden counter and a customer inserting a card into a Square Reader on the counter."
+      }
+    ],
+    "rationale": "The entire $140 budget is allocated to ad_107 in scope_1149 per tool-assisted math with zero unallocated budget. The client spend for first completed assigned test-mode checkouts is best referenced by delivery_2054 with 90 confirmed outcomes and a cost per outcome of $4.75, meeting the secondary guardrail of 0% misrouting. The peer creative from delivery_2057 (Square) shows 90 verified first merchant payments and inspired a recommendation to incorporate a real-world checkout scene featuring a redhead female cashier and customer paying via Square Reader to enhance engagement and trust."
+  }
+}

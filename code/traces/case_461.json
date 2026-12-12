@@ -1,0 +1,253 @@
+{
+  "case_id": "case_461",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "question": "Which creative earns the next $130 when the client is optimizing for fulfilled first app orders and caps the seven-day uninstall rate at 10%? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:54.131737+00:00",
+  "duration_s": 3.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-18",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 22,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_97",
+          "scope": {
+            "scope_id": "scope_560"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_100",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_174",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_97",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_98",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_99",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:54.126093+00:00",
+        "case_id": "case_461",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8583,
+        "output_tokens": 184,
+        "total_tokens": 8767,
+        "cached_tokens": 1920,
+        "latency_s": 3.188,
+        "estimated_cost_usd": 0.0031516
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_461",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_560"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The recommended allocation is $130 to ad_97 in scope_560, which has a confirmed cost per fulfilled first app order of $3.69 and meets the seven-day uninstall rate guardrail exactly at 10%. Ad_98, while also eligible, has a higher cost per outcome of $4.85 and a lower uninstall rate of 8%, but the budget allocation favors the more cost-efficient ad_97. No A/B tests or creative changes are proposed as the question only requests the next best earning creative under the specified constraints."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_461",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 67,
+          "denominator": 670
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_461",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-18, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_560",
+        "detail": "Eligible placement in Colorado (Google Ads). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2437",
+        "detail": "Colorado qualifying outcome report for ad_97: 210 confirmed outcomes on $775.4 spend."
+      },
+      {
+        "source_id": "secondary-report_1235",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 67 of 670 over 7 days (10.0%)."
+      },
+      {
+        "source_id": "outcome-report_2439",
+        "detail": "Colorado qualifying outcome report for ad_98: 160 confirmed outcomes on $775.4 spend."
+      },
+      {
+        "source_id": "secondary-report_1236",
+        "detail": "seven_day_uninstall_rate for ad_98 in Colorado: 40 of 500 over 7 days (8.0%)."
+      },
+      {
+        "source_id": "delivery_1166",
+        "detail": "ad_97 ran in scope_560 on 2026-06-23: $775.4 spend, 73501 impressions, 2129 clicks."
+      }
+    ],
+    "rationale": "The recommended allocation is $130 to ad_97 in scope_560, which has a confirmed cost per fulfilled first app order of $3.69 and meets the seven-day uninstall rate guardrail exactly at 10%. Ad_98, while also eligible, has a higher cost per outcome of $4.85 and a lower uninstall rate of 8%, but the budget allocation favors the more cost-efficient ad_97. No A/B tests or creative changes are proposed as the question only requests the next best earning creative under the specified constraints."
+  }
+}

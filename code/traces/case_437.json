@@ -1,0 +1,341 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:25.723313+00:00",
+  "duration_s": 5.75,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-08",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_237",
+          "ad_id": "ad_183",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_237"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:25.719231+00:00",
+        "case_id": "case_437",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14822,
+        "output_tokens": 453,
+        "total_tokens": 15275,
+        "cached_tokens": 1920,
+        "latency_s": 5.735,
+        "estimated_cost_usd": 0.0060776
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_437",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_237"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_437",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: Arm A copy starts with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.” vs. Arm B copy adds “Look for the Affogato Creme Bar in your retailer’s current stock.” opening line"
+            ],
+            "held_fixed": [
+              "audience eligibility",
+              "platform and placement",
+              "delivery dates",
+              "media asset",
+              "offer",
+              "original body copy",
+              "CTA label",
+              "total arm spend"
+            ],
+            "finding": "Arm B (ad_183) outperformed Arm A (ad_127) with a lower cost_per_outcome of $3.55 vs. $5.83 and higher qualifying outcomes (184 vs. 112). Arm A met the secondary guardrail with a featured_bar_substitution_rate of 8.79% (limit 10%), while Arm B's secondary metric is pending with a 3-day window and settles after the decision deadline. Both arms shared all other factors fixed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [],
+        "rationale": "The A/B test shows Arm B (ad_183) has a confirmed cost_per_outcome of $3.55 with 184 outcomes, outperforming Arm A's $5.83 with 112 outcomes. Arm A meets the secondary guardrail at 8.79% substitution rate, while Arm B's secondary metric is pending and settles after the decision deadline, so the proposed creative edit in Northeast cannot be applied before the next flight. The entire $160 budget is allocated to ad_127 per tool-assisted math, with no unallocated funds."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_437",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 728
+        }
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 798
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: Arm A copy starts with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.” vs. Arm B copy adds “Look for the Affogato Creme Bar in your retailer’s current stock.” opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm B (ad_183) outperformed Arm A (ad_127) with a lower cost_per_outcome of $3.55 vs. $5.83 and higher qualifying outcomes (184 vs. 112). Arm A met the secondary guardrail with a featured_bar_substitution_rate of 8.79% (limit 10%), while Arm B's secondary metric is pending with a 3-day window and settles after the decision deadline. Both arms shared all other factors fixed.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_437",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-08, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_237",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1436",
+        "detail": "Northeast qualifying outcome report for ad_127: 112 confirmed outcomes on $652.88 spend."
+      },
+      {
+        "source_id": "secondary-report_787",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 64 of 728 over 3 days (8.79%)."
+      },
+      {
+        "source_id": "outcome-report_1438",
+        "detail": "Northeast qualifying outcome report for ad_183: 184 confirmed outcomes on $652.88 spend."
+      },
+      {
+        "source_id": "secondary-report_788",
+        "detail": "featured_bar_substitution_rate for ad_183 in Northeast pending until 2026-05-13."
+      },
+      {
+        "source_id": "ab-test_437",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-05-06."
+      },
+      {
+        "source_id": "delivery_690",
+        "detail": "ad_127 ran in scope_237 on 2026-04-25: $652.88 spend, 48101 impressions, 2118 clicks."
+      },
+      {
+        "source_id": "delivery_691",
+        "detail": "ad_183 ran in scope_237 on 2026-04-25: $652.88 spend, 48101 impressions, 2563 clicks."
+      }
+    ],
+    "rationale": "The A/B test shows Arm B (ad_183) has a confirmed cost_per_outcome of $3.55 with 184 outcomes, outperforming Arm A's $5.83 with 112 outcomes. Arm A meets the secondary guardrail at 8.79% substitution rate, while Arm B's secondary metric is pending and settles after the decision deadline, so the proposed creative edit in Northeast cannot be applied before the next flight. The entire $160 budget is allocated to ad_127 per tool-assisted math, with no unallocated funds."
+  }
+}

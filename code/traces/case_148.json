@@ -1,0 +1,324 @@
+{
+  "case_id": "case_148",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "question": "Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:31.283418+00:00",
+  "duration_s": 5.687,
+  "evidence_summary": {
+    "campaign_id": "campaign_10",
+    "brief_file": "nvidia.md",
+    "as_of": "2026-08-20",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_721",
+          "ad_id": "ad_46",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_722"
+          },
+          "allocation_usd": 60.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 60.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 60.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_157",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_158",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_46",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_47",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_48",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_49",
+      "ad_source": "campaign",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:31.280121+00:00",
+        "case_id": "case_148",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9364,
+        "output_tokens": 457,
+        "total_tokens": 9821,
+        "cached_tokens": 1920,
+        "latency_s": 5.672,
+        "estimated_cost_usd": 0.0039008
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_148",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_47",
+            "scope": {
+              "scope_id": "scope_722"
+            },
+            "allocation_usd": 60.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_181",
+            "detail": "Active ad limit blocks spend for ad_46 in scope_721 with max_spend_usd 0 and remaining_capacity 0."
+          },
+          {
+            "source_id": "ad-limit_182",
+            "detail": "Upcoming ad limit for ad_46 in scope_721 increases max_spend_usd to 120 effective 2026-08-24."
+          },
+          {
+            "source_id": "ad-limit_183",
+            "detail": "Active ad limit for ad_47 in scope_722 allows max_spend_usd 60 with approved local backup capacity."
+          },
+          {
+            "source_id": "delivery_1412",
+            "detail": "Delivery for ad_46 in scope_721 with confirmed cost_per_outcome 5.52 and failed_guide_delivery_rate 5.56%."
+          },
+          {
+            "source_id": "delivery_1413",
+            "detail": "Delivery for ad_47 in scope_722 with confirmed cost_per_outcome 8.28 and failed_guide_delivery_rate 5.73%."
+          },
+          {
+            "source_id": "ad_46",
+            "detail": "Creative for ad_46 blocked by active ad limit; image shows woman with red braided hair interacting with NVIDIA server rack."
+          },
+          {
+            "source_id": "ad_47",
+            "detail": "Creative for ad_47 allocated; image shows modern server room aisle with rows of server racks and no text overlays."
+          }
+        ],
+        "rationale": "Only ad_47 in scope_722 is eligible for additional spend with a forward cap of $60 and confirmed cost_per_outcome $8.28 and failed_guide_delivery_rate 5.73% below the 8% limit. Ad_46 in scope_721 is blocked by an active ad limit with zero remaining capacity and max_spend_usd 0, so no spend is allocated there; upcoming limit for ad_46 activates after the decision deadline. Therefore, $60 is allocated to ad_47 and $60 remains unallocated from the $120 budget."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_148",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_721"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_148",
+        "detail": "Budget $120, objective cost_per_outcome, cutoff 2026-08-20, limit failed_guide_delivery_rate <= 8%."
+      },
+      {
+        "source_id": "scope_721",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $80."
+      },
+      {
+        "source_id": "scope_722",
+        "detail": "Eligible placement in West Coast (LinkedIn). Spend cap $95."
+      },
+      {
+        "source_id": "outcome-report_2973",
+        "detail": "Northeast qualifying outcome report for ad_46: 90 confirmed outcomes on $496.85 spend."
+      },
+      {
+        "source_id": "secondary-report_1481",
+        "detail": "failed_guide_delivery_rate for ad_46 in Northeast: 18 of 324 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_2975",
+        "detail": "West Coast qualifying outcome report for ad_47: 60 confirmed outcomes on $496.85 spend."
+      },
+      {
+        "source_id": "secondary-report_1482",
+        "detail": "failed_guide_delivery_rate for ad_47 in West Coast: 22 of 384 over 3 days (5.73%)."
+      },
+      {
+        "source_id": "ad-limit_181",
+        "detail": "Active limit for ad_46 in scope_721 (max spend $0, remaining capacity 0 units): Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_183",
+        "detail": "Active limit for ad_47 in scope_722 (max spend $60): Approved local backup capacity."
+      },
+      {
+        "source_id": "ad-limit_182",
+        "detail": "Upcoming ad limit for ad_46 in scope_721 increases max_spend_usd to 120 effective 2026-08-24."
+      },
+      {
+        "source_id": "delivery_1412",
+        "detail": "Delivery for ad_46 in scope_721 with confirmed cost_per_outcome 5.52 and failed_guide_delivery_rate 5.56%."
+      },
+      {
+        "source_id": "delivery_1413",
+        "detail": "Delivery for ad_47 in scope_722 with confirmed cost_per_outcome 8.28 and failed_guide_delivery_rate 5.73%."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Creative for ad_46 blocked by active ad limit; image shows woman with red braided hair interacting with NVIDIA server rack."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Creative for ad_47 allocated; image shows modern server room aisle with rows of server racks and no text overlays."
+      }
+    ],
+    "rationale": "Only ad_47 in scope_722 is eligible for additional spend with a forward cap of $60 and confirmed cost_per_outcome $8.28 and failed_guide_delivery_rate 5.73% below the 8% limit. Ad_46 in scope_721 is blocked by an active ad limit with zero remaining capacity and max_spend_usd 0, so no spend is allocated there; upcoming limit for ad_46 activates after the decision deadline. Therefore, $60 is allocated to ad_47 and $60 remains unallocated from the $120 budget."
+  }
+}

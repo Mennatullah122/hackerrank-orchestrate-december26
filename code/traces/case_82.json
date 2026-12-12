@@ -1,0 +1,427 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "question": "The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $110. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:31.027201+00:00",
+  "duration_s": 11.125,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-06",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_135",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements unmet; English copy and video scenes consistent with question and active limits."
+        },
+        {
+          "ad_variant_id": "ad_136",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory visual/text requirements unmet; English copy and video scenes consistent with question and active limits."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have current signed spend clearance with no exclusion wording. No explicit mandatory visual or copy language requirements in question or active limits. Both ads pass compliance. Shared cap and budget constraints noted but do not cause fail verdicts."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_135",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements unmet; English copy and video scenes consistent with question and active limits."
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory visual/text requirements unmet; English copy and video scenes consistent with question and active limits."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have current signed spend clearance with no exclusion wording. No explicit mandatory visual or copy language requirements in question or active limits. Both ads pass compliance. Shared cap and budget constraints noted but do not cause fail verdicts."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_135",
+          "scope": {
+            "scope_id": "scope_1381"
+          },
+          "allocation_usd": 72.0
+        },
+        {
+          "ad_variant_id": "ad_136",
+          "scope": {
+            "scope_id": "scope_1382"
+          },
+          "allocation_usd": 53.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_135",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_136",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_138",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_185",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_186",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:31.027201+00:00",
+        "case_id": "case_82",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14873,
+        "output_tokens": 605,
+        "total_tokens": 15478,
+        "cached_tokens": 1920,
+        "latency_s": 7.562,
+        "estimated_cost_usd": 0.0063412
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_82",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_1381"
+            },
+            "allocation_usd": 72.0
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_1382"
+            },
+            "allocation_usd": 53.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_136",
+            "element": "copy",
+            "proposed_change": "Add a visual or text overlay showing a passing test result before the demo preview to reinforce the test success message.",
+            "reference": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+            "reason": "To address the draft creative question about showing a passing test result before the demo preview, enhancing clarity and user confidence.",
+            "source_id": "ad_136"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad_136 variant",
+              "Ad_136 variant with passing test result shown before demo preview"
+            ],
+            "varied": [
+              "Visual/text overlay showing passing test result before demo preview"
+            ],
+            "held_fixed": [
+              "All other creative elements including talking head style and Cursor branding"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12.0",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_490",
+            "detail": "Current signed spend clearance for ad_135 with max spend $72 effective 2026-10-05"
+          },
+          {
+            "source_id": "ad-limit_491",
+            "detail": "Current signed spend clearance for ad_136 with max spend $53 effective 2026-10-05"
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Ad copy and video consistent with question and active limits, passing compliance"
+          },
+          {
+            "source_id": "ad_136",
+            "detail": "Ad copy and video consistent with question and active limits, passing compliance"
+          },
+          {
+            "source_id": "delivery_2376",
+            "detail": "Delivery data for ad_135 in US Northeast with confirmed cost_per_outcome $5.09 and secondary metric 9.09%"
+          },
+          {
+            "source_id": "delivery_2377",
+            "detail": "Delivery data for ad_136 in US West Coast with confirmed cost_per_outcome $8.15 and secondary metric 10.47%"
+          }
+        ],
+        "rationale": "The full $125 budget is allocated exactly as recommended: $72 to ad_135 and $53 to ad_136, respecting the shared cap effective 2026-10-05. Both ads pass all compliance checks with no exclusions. To test the draft creative question, propose a comparison adding a passing test result overlay before the demo preview on ad_136, holding all else fixed, with no test pricing or deadline given."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_82",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 53.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "copy",
+        "proposed_change": "Add a visual or text overlay showing a passing test result before the demo preview to reinforce the test success message.",
+        "reference": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "reason": "To address the draft creative question about showing a passing test result before the demo preview, enhancing clarity and user confidence.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_136 variant",
+          "Ad_136 variant with passing test result shown before demo preview"
+        ],
+        "varied": [
+          "Visual/text overlay showing passing test result before demo preview"
+        ],
+        "held_fixed": [
+          "All other creative elements including talking head style and Cursor branding"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12.0",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_82",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-10-06, limit first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1381",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1382",
+        "detail": "Eligible placement in West Coast (LinkedIn). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4988",
+        "detail": "Northeast qualifying outcome report for ad_135: 80 confirmed outcomes on $407.45 spend."
+      },
+      {
+        "source_id": "secondary-report_2387",
+        "detail": "first_exercise_test_failure_rate for ad_135 in Northeast: 60 of 660 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_4990",
+        "detail": "West Coast qualifying outcome report for ad_136: 50 confirmed outcomes on $407.45 spend."
+      },
+      {
+        "source_id": "secondary-report_2388",
+        "detail": "first_exercise_test_failure_rate for ad_136 in West Coast: 36 of 344 over 3 days (10.47%)."
+      },
+      {
+        "source_id": "ad-limit_490",
+        "detail": "Active limit for ad_135 in scope_1381 (max spend $72): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad-limit_491",
+        "detail": "Active limit for ad_136 in scope_1382 (max spend $53): Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Ad copy and video consistent with question and active limits, passing compliance"
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad copy and video consistent with question and active limits, passing compliance"
+      },
+      {
+        "source_id": "delivery_2376",
+        "detail": "Delivery data for ad_135 in US Northeast with confirmed cost_per_outcome $5.09 and secondary metric 9.09%"
+      },
+      {
+        "source_id": "delivery_2377",
+        "detail": "Delivery data for ad_136 in US West Coast with confirmed cost_per_outcome $8.15 and secondary metric 10.47%"
+      }
+    ],
+    "rationale": "The full $125 budget is allocated exactly as recommended: $72 to ad_135 and $53 to ad_136, respecting the shared cap effective 2026-10-05. Both ads pass all compliance checks with no exclusions. To test the draft creative question, propose a comparison adding a passing test result overlay before the demo preview on ad_136, holding all else fixed, with no test pricing or deadline given."
+  }
+}

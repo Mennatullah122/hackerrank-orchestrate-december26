@@ -1,0 +1,299 @@
+{
+  "case_id": "case_358",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "question": "Which GitHub creative can we extend for developers in the Northeast? The practice workspace quality floor governs eligibility. Then rank on cost per verified first assigned workflow after an attributed install. The audited rate must be at least 82%. Divide audited first workflow starts in the developer’s assigned practice organization by all audited first workflow starts after attributed installs. The audit includes starts that never reach verification.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:39:57.913199+00:00",
+  "duration_s": 6.109,
+  "evidence_summary": {
+    "campaign_id": "campaign_30",
+    "brief_file": "github.md",
+    "as_of": "2026-11-13",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_139",
+          "verdict": "pass",
+          "reason": "No active ad limits or handoff exclusions; English copy and video content meet question criteria."
+        },
+        {
+          "ad_variant_id": "ad_140",
+          "verdict": "pass",
+          "reason": "No active ad limits or handoff exclusions; English copy and video content meet question criteria."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [
+        "scope_510"
+      ],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads are in English and demonstrate relevant GitHub Copilot workflows. Only scope_510 is excluded due to ineligibility. No explicit minimum confirmed outcomes or unit values stated in question or active limits."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_139",
+            "verdict": "pass",
+            "reason": "No active ad limits or handoff exclusions; English copy and video content meet question criteria."
+          },
+          {
+            "ad_variant_id": "ad_140",
+            "verdict": "pass",
+            "reason": "No active ad limits or handoff exclusions; English copy and video content meet question criteria."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [
+          "scope_510"
+        ],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict either ad. Both ads are in English and demonstrate relevant GitHub Copilot workflows. Only scope_510 is excluded due to ineligibility. No explicit minimum confirmed outcomes or unit values stated in question or active limits."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_509",
+          "ad_id": "ad_139",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_140",
+          "scope": {
+            "scope_id": "scope_509"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_139",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_140",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_141",
+      "ad_source": "campaign",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_142",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_187",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_202",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_203",
+      "ad_source": "campaign",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:39:57.911463+00:00",
+        "case_id": "case_358",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15354,
+        "output_tokens": 147,
+        "total_tokens": 15501,
+        "cached_tokens": 1920,
+        "latency_s": 2.406,
+        "estimated_cost_usd": 0.0058008
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_358",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_140",
+            "scope": {
+              "scope_id": "scope_509"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_140 passes the practice workspace quality floor guardrail with a confirmed audited rate of 84.44% (above the 82% threshold), while ad_139 fails with 78.16%. Therefore, allocate the full $130 budget to ad_140 in scope_509 as per tool-assisted math, excluding scope_510 as ineligible."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_358",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 78.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": false,
+          "numerator": 68,
+          "denominator": 87
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 84.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 76,
+          "denominator": 90
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_358",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-11-13, limit correct_practice_org_share_of_workflow_starts >= 82%."
+      },
+      {
+        "source_id": "scope_509",
+        "detail": "Eligible placement in Northeast (YouTube). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_2263",
+        "detail": "Northeast qualifying outcome report for ad_139: 120 confirmed outcomes on $496 spend."
+      },
+      {
+        "source_id": "secondary-report_2520",
+        "detail": "correct_practice_org_share_of_workflow_starts for ad_139 in Northeast: 68 of 87 over 7 days (78.16%)."
+      },
+      {
+        "source_id": "outcome-report_2265",
+        "detail": "Northeast qualifying outcome report for ad_140: 90 confirmed outcomes on $496 spend."
+      },
+      {
+        "source_id": "secondary-report_2521",
+        "detail": "correct_practice_org_share_of_workflow_starts for ad_140 in Northeast: 76 of 90 over 7 days (84.44%)."
+      },
+      {
+        "source_id": "delivery_1090",
+        "detail": "ad_140 ran in scope_509 on 2026-10-29: $496 spend, 34139 impressions, 893 clicks."
+      }
+    ],
+    "rationale": "Only ad_140 passes the practice workspace quality floor guardrail with a confirmed audited rate of 84.44% (above the 82% threshold), while ad_139 fails with 78.16%. Therefore, allocate the full $130 budget to ad_140 in scope_509 as per tool-assisted math, excluding scope_510 as ineligible."
+  }
+}

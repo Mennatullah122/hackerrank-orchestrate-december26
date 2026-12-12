@@ -1,0 +1,283 @@
+{
+  "case_id": "case_398",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "question": "Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:43.030366+00:00",
+  "duration_s": 3.219,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-07",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_135",
+          "scope": {
+            "scope_id": "scope_900"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_135",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_136",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_138",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_185",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_186",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:43.028582+00:00",
+        "case_id": "case_398",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14449,
+        "output_tokens": 171,
+        "total_tokens": 14620,
+        "cached_tokens": 1920,
+        "latency_s": 3.203,
+        "estimated_cost_usd": 0.0054772
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_398",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_900"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $125 budget can be allocated to ad_135 in scope_900 as per tool-assisted math, respecting the active ad limit of $125 and passing the secondary guardrail with a 9.72% failure rate below the 12% limit. No additional spend is feasible for scope_901 due to its $62 active cap and the $125 budget fully allocated to scope_900. No A/B tests or creative changes are requested or feasible before the next cutoff."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_398",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_901"
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 377
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_398",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-10-07, limit first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_900",
+        "detail": "Eligible placement in Northeast (Facebook). No scope spend cap."
+      },
+      {
+        "source_id": "scope_901",
+        "detail": "Eligible placement in West Coast (Facebook). Spend cap $75."
+      },
+      {
+        "source_id": "outcome-report_3565",
+        "detail": "Northeast qualifying outcome report for ad_135: 110 confirmed outcomes on $446.95 spend."
+      },
+      {
+        "source_id": "secondary-report_1765",
+        "detail": "first_exercise_test_failure_rate for ad_135 in Northeast: 49 of 504 over 3 days (9.72%)."
+      },
+      {
+        "source_id": "outcome-report_3567",
+        "detail": "West Coast qualifying outcome report for ad_136: 80 confirmed outcomes on $446.95 spend."
+      },
+      {
+        "source_id": "secondary-report_1766",
+        "detail": "first_exercise_test_failure_rate for ad_136 in West Coast: 39 of 377 over 3 days (10.34%)."
+      },
+      {
+        "source_id": "ad-limit_321",
+        "detail": "Active limit for ad_135 in scope_900 (max spend $125): Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_323",
+        "detail": "Active limit for ad_136 in scope_901 (max spend $62): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1696",
+        "detail": "ad_135 ran in scope_900 on 2026-09-24: $446.95 spend, 37957 impressions, 1264 clicks."
+      }
+    ],
+    "rationale": "The entire $125 budget can be allocated to ad_135 in scope_900 as per tool-assisted math, respecting the active ad limit of $125 and passing the secondary guardrail with a 9.72% failure rate below the 12% limit. No additional spend is feasible for scope_901 due to its $62 active cap and the $125 budget fully allocated to scope_900. No A/B tests or creative changes are requested or feasible before the next cutoff."
+  }
+}

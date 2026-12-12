@@ -1,0 +1,472 @@
+{
+  "case_id": "case_246",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "question": "The Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current production clearance. Interpret the existing experiment and propose one change the client could actually test. Count one first submitted review of the assigned agent change after it passes the starter tests. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:27.343761+00:00",
+  "duration_s": 16.547,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-08",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 40,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_206",
+          "verdict": "pass",
+          "reason": "Complies with trafficking handoff requiring green-sweater discussion shot with laptop out of frame; video clip 00:00–00:02.9 shows man in olive green sweater without laptop visible."
+        },
+        {
+          "ad_variant_id": "ad_207",
+          "verdict": "fail",
+          "reason": "Fails trafficking handoff requiring green-sweater discussion shot with laptop out of frame; video clip 00:00–00:03 shows man in dark blue sweater with open laptop visible, violating handoff."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_207"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads are subject to a signed trafficking handoff requiring the green-sweater discussion shot with the laptop out of frame. Ad_206 complies by showing the man in an olive green sweater without a laptop visible in the clipped video window. Ad_207 fails because its clipped video window shows a man in a dark blue sweater with an open laptop visible, violating the handoff. No other explicit language or budget rules apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_206",
+            "verdict": "pass",
+            "reason": "Complies with trafficking handoff requiring green-sweater discussion shot with laptop out of frame; video clip 00:00–00:02.9 shows man in olive green sweater without laptop visible."
+          },
+          {
+            "ad_variant_id": "ad_207",
+            "verdict": "fail",
+            "reason": "Fails trafficking handoff requiring green-sweater discussion shot with laptop out of frame; video clip 00:00–00:03 shows man in dark blue sweater with open laptop visible, violating handoff."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_207"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads are subject to a signed trafficking handoff requiring the green-sweater discussion shot with the laptop out of frame. Ad_206 complies by showing the man in an olive green sweater without a laptop visible in the clipped video window. Ad_207 fails because its clipped video window shows a man in a dark blue sweater with an open laptop visible, violating the handoff. No other explicit language or budget rules apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1190",
+          "ad_id": "ad_207",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_206",
+          "scope": {
+            "scope_id": "scope_1190"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_135",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_136",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_138",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_185",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_186",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "delivery_id": "delivery_2113",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4#0.0-2.9",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_207",
+      "delivery_id": "delivery_2114",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4#0.0-3.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:27.343761+00:00",
+        "case_id": "case_246",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18352,
+        "output_tokens": 890,
+        "total_tokens": 19242,
+        "cached_tokens": 2944,
+        "latency_s": 10.532,
+        "estimated_cost_usd": 0.0078816
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_246",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_206",
+            "scope": {
+              "scope_id": "scope_1190"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_206",
+            "element": "video clip",
+            "proposed_change": "Test a shorter cut focusing on the first 2.1 seconds to emphasize the man in the olive green sweater without the laptop visible, preserving the approved green-sweater discussion shot.",
+            "reference": "Video segment video-segment_595 timestamp 00:00.9–00:02.1",
+            "reason": "This segment has the highest CTA clicks per 100 playbacks (0.6) and maintains compliance with the trafficking handoff requiring the laptop out of frame.",
+            "source_id": "video-segment_595"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_246",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Sign Up' vs 'Open the starter exercise')",
+              "visual creative / product render (demo-first-review-1533986461599660.mp4 vs review-agent-work-faster-1594766782215046.mp4)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_207) has a confirmed cost_per_outcome of $11.27 with a 8.7% test failure rate meeting the 12% guardrail; Arm 02 (ad_206) has a confirmed cost_per_outcome of $15.26 with an 8.96% failure rate also within guardrail. Arm 01 fails trafficking handoff due to visible laptop (00:00–00:03), Arm 02 passes with laptop out of frame (00:00–00:02.9). Both arms held audience, placement, offer, destination, and CTA fixed except for the varied CTA label and visual creative.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current full 2.9s green-sweater clip with 'Open the starter exercise' CTA",
+              "Shortened 2.1s green-sweater clip focusing on segment with highest CTA clicks per 100 playbacks"
+            ],
+            "varied": [
+              "video clip length and focus (00:00–00:02.9 vs 00:00.9–00:02.1)"
+            ],
+            "held_fixed": [
+              "green-sweater discussion shot with laptop out of frame",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA label 'Open the starter exercise'"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_595",
+            "detail": "Highest CTA clicks per 100 playbacks segment in ad_206's compliant green-sweater clip (00:00.9–00:02.1)"
+          }
+        ],
+        "rationale": "Only ad_206 passes the trafficking handoff requiring the green-sweater discussion shot with laptop out of frame, confirmed by video clip 00:00–00:02.9 showing no laptop; ad_207 fails due to visible laptop in 00:00–00:03. The existing A/B test (ab-test_246) shows ad_207 has a better cost_per_outcome ($11.27) but fails handoff, while ad_206 passes handoff with $15.26 cost_per_outcome. A proposed test is to shorten ad_206's clip to the 00:00.9–00:02.1 segment with highest CTA clicks per 100 playbacks (0.6) to optimize engagement while preserving the approved handoff cue and fixed audience, placement, offer, destination, and CTA label."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_246",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_206",
+        "element": "video clip",
+        "proposed_change": "Test a shorter cut focusing on the first 2.1 seconds to emphasize the man in the olive green sweater without the laptop visible, preserving the approved green-sweater discussion shot.",
+        "reference": "Video segment video-segment_595 timestamp 00:00.9–00:02.1",
+        "reason": "This segment has the highest CTA clicks per 100 playbacks (0.6) and maintains compliance with the trafficking handoff requiring the laptop out of frame.",
+        "source_id": "video-segment_595"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_246",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA label ('Sign Up' vs 'Open the starter exercise')",
+          "visual creative / product render (demo-first-review-1533986461599660.mp4 vs review-agent-work-faster-1594766782215046.mp4)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_207) has a confirmed cost_per_outcome of $11.27 with a 8.7% test failure rate meeting the 12% guardrail; Arm 02 (ad_206) has a confirmed cost_per_outcome of $15.26 with an 8.96% failure rate also within guardrail. Arm 01 fails trafficking handoff due to visible laptop (00:00–00:03), Arm 02 passes with laptop out of frame (00:00–00:02.9). Both arms held audience, placement, offer, destination, and CTA fixed except for the varied CTA label and visual creative.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current full 2.9s green-sweater clip with 'Open the starter exercise' CTA",
+          "Shortened 2.1s green-sweater clip focusing on segment with highest CTA clicks per 100 playbacks"
+        ],
+        "varied": [
+          "video clip length and focus (00:00–00:02.9 vs 00:00.9–00:02.1)"
+        ],
+        "held_fixed": [
+          "green-sweater discussion shot with laptop out of frame",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA label 'Open the starter exercise'"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_246",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-10-08, limit first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1190",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_5246",
+        "detail": "Northeast qualifying outcome report for ad_206: 31 confirmed outcomes on $473.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2161",
+        "detail": "first_exercise_test_failure_rate for ad_206 in Northeast: 36 of 402 over 3 days (8.96%)."
+      },
+      {
+        "source_id": "outcome-report_5247",
+        "detail": "Northeast qualifying outcome report for ad_207: 42 confirmed outcomes on $473.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2162",
+        "detail": "first_exercise_test_failure_rate for ad_207 in Northeast: 36 of 414 over 3 days (8.7%)."
+      },
+      {
+        "source_id": "ad-limit_855",
+        "detail": "Active limit for ad_206 in scope_1190 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_856",
+        "detail": "Active limit for ad_207 in scope_1190 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_246",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-10-07."
+      },
+      {
+        "source_id": "video-segment_595",
+        "detail": "Highest CTA clicks per 100 playbacks segment in ad_206's compliant green-sweater clip (00:00.9–00:02.1)"
+      },
+      {
+        "source_id": "delivery_2113",
+        "detail": "ad_206 ran in scope_1190 on 2026-09-18: $473.16 spend, 32013 impressions, 710 clicks."
+      }
+    ],
+    "rationale": "Only ad_206 passes the trafficking handoff requiring the green-sweater discussion shot with laptop out of frame, confirmed by video clip 00:00–00:02.9 showing no laptop; ad_207 fails due to visible laptop in 00:00–00:03. The existing A/B test (ab-test_246) shows ad_207 has a better cost_per_outcome ($11.27) but fails handoff, while ad_206 passes handoff with $15.26 cost_per_outcome. A proposed test is to shorten ad_206's clip to the 00:00.9–00:02.1 segment with highest CTA clicks per 100 playbacks (0.6) to optimize engagement while preserving the approved handoff cue and fixed audience, placement, offer, destination, and CTA label."
+  }
+}

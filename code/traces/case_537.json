@@ -1,0 +1,329 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "question": "The latest performance deck credits one creative for attended qualified demos. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one attended Token Spend Management demo per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:55.742100+00:00",
+  "duration_s": 3.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-14",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_996"
+          },
+          "allocation_usd": 65.0
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_997"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 30.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 30.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:55.733757+00:00",
+        "case_id": "case_537",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11514,
+        "output_tokens": 194,
+        "total_tokens": 11708,
+        "cached_tokens": 1920,
+        "latency_s": 3.203,
+        "estimated_cost_usd": 0.00434
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_537",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_996"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_997"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Fund only ad_55 in both approved markets: $65 in US Northeast (scope_996) and $35 in US West Coast (scope_997), per tool-assisted math and active caps. Ad_55 shows superior cost_per_outcome ($7.39) versus ad_54 ($13.72) in Northeast and meets the secondary guardrail (no-show rate ≤20%). The remaining $30 remains unallocated due to budget constraints and scope caps."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_537",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 256
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 135
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "spend_usd": 510.15,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_537",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-14, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_996",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $65."
+      },
+      {
+        "source_id": "scope_997",
+        "detail": "Eligible placement in West Coast (LinkedIn). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3844",
+        "detail": "Northeast qualifying outcome report for ad_54: 35 confirmed outcomes on $480.15 spend."
+      },
+      {
+        "source_id": "secondary-report_1898",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 46 of 256 over 3 days (17.97%)."
+      },
+      {
+        "source_id": "outcome-report_3846",
+        "detail": "Northeast qualifying outcome report for ad_55: 65 confirmed outcomes on $480.15 spend."
+      },
+      {
+        "source_id": "secondary-report_1899",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 21 of 135 over 3 days (15.56%)."
+      },
+      {
+        "source_id": "outcome-report_3848",
+        "detail": "West Coast qualifying outcome report for ad_55: 20 confirmed outcomes on $510.15 spend."
+      },
+      {
+        "source_id": "secondary-report_1900",
+        "detail": "qualified_demo_no_show_rate for ad_55 in West Coast: 51 of 288 over 3 days (17.71%)."
+      },
+      {
+        "source_id": "ad-limit_414",
+        "detail": "Active limit for ad_54 in scope_996 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_415",
+        "detail": "Active limit for ad_55 in scope_996 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1830",
+        "detail": "ad_55 ran in scope_996 on 2026-01-02: $480.15 spend, 22079 impressions, 581 clicks."
+      },
+      {
+        "source_id": "delivery_1831",
+        "detail": "ad_55 ran in scope_997 on 2026-01-02: $510.15 spend, 34856 impressions, 1044 clicks."
+      }
+    ],
+    "rationale": "Fund only ad_55 in both approved markets: $65 in US Northeast (scope_996) and $35 in US West Coast (scope_997), per tool-assisted math and active caps. Ad_55 shows superior cost_per_outcome ($7.39) versus ad_54 ($13.72) in Northeast and meets the secondary guardrail (no-show rate ≤20%). The remaining $30 remains unallocated due to budget constraints and scope caps."
+  }
+}

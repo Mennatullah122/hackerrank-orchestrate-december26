@@ -1,0 +1,323 @@
+{
+  "case_id": "case_547",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders? Explain which breakdown matters. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:02.979574+00:00",
+  "duration_s": 2.906,
+  "evidence_summary": {
+    "campaign_id": "campaign_26",
+    "brief_file": "bose.md",
+    "as_of": "2026-06-20",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 6,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 35,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_1011"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_123",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_124",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_125",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_126",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_182",
+      "ad_source": "campaign",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:02.973372+00:00",
+        "case_id": "case_547",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13635,
+        "output_tokens": 183,
+        "total_tokens": 13818,
+        "cached_tokens": 1920,
+        "latency_s": 2.875,
+        "estimated_cost_usd": 0.0051708
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_547",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_124",
+            "scope": {
+              "scope_id": "scope_1011"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $155 budget is allocated to ad_124 in scope_1011, as it delivers the highest net value per dollar spent at 11.9753 with a confirmed net value of $8062.72 and a return rate of 5.0%, well below the 8% guardrail. The relevant breakdown is by scope and ad variant, specifically US New York desktop Facebook (scope_1011) with ad_124, which outperforms other candidates in net contribution and meets the secondary return rate limit."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_547",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1010"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6718.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 884
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1010"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4030.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 544
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3694.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 695
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 8062.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 320
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_547",
+        "detail": "Budget $155, objective net_value, cutoff 2026-06-20, limit coastal_collection_return_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1010",
+        "detail": "Eligible placement in New York (Facebook). Spend cap $0."
+      },
+      {
+        "source_id": "scope_1011",
+        "detail": "Eligible placement in New York (Facebook). Spend cap $155."
+      },
+      {
+        "source_id": "outcome-report_3893",
+        "detail": "New York qualifying outcome report for ad_123: 176 confirmed outcomes on $673.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1921",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 51 of 884 over 7 days (5.77%)."
+      },
+      {
+        "source_id": "outcome-report_3895",
+        "detail": "New York qualifying outcome report for ad_124: 112 confirmed outcomes on $673.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1922",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 24 of 544 over 7 days (4.41%)."
+      },
+      {
+        "source_id": "outcome-report_3897",
+        "detail": "New York qualifying outcome report for ad_123: 104 confirmed outcomes on $673.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1923",
+        "detail": "coastal_collection_return_rate for ad_123 in New York: 40 of 695 over 7 days (5.76%)."
+      },
+      {
+        "source_id": "outcome-report_3899",
+        "detail": "New York qualifying outcome report for ad_124: 208 confirmed outcomes on $673.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1924",
+        "detail": "coastal_collection_return_rate for ad_124 in New York: 16 of 320 over 7 days (5.0%)."
+      },
+      {
+        "source_id": "delivery_1855",
+        "detail": "ad_124 ran in scope_1011 on 2026-06-02: $673.28 spend, 50209 impressions, 1402 clicks."
+      }
+    ],
+    "rationale": "The entire $155 budget is allocated to ad_124 in scope_1011, as it delivers the highest net value per dollar spent at 11.9753 with a confirmed net value of $8062.72 and a return rate of 5.0%, well below the 8% guardrail. The relevant breakdown is by scope and ad variant, specifically US New York desktop Facebook (scope_1011) with ad_124, which outperforms other candidates in net contribution and meets the secondary return rate limit."
+  }
+}

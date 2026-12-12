@@ -1,0 +1,332 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "question": "Finance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and what should remain in the artwork? Check the current sign-off against both the artwork and CTA. Count an attended Token Spend Management demo once per qualifying company.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:51.894329+00:00",
+  "duration_s": 7.531,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_54",
+          "verdict": "fail",
+          "reason": "CTA is 'Learn More' but reserved destination requires 'Request a demo' per active ad limit."
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "verdict": "pass",
+          "reason": "CTA is 'Request a demo' as required; artwork uses provider and model dimensions for tracing AI spend."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_54"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active ad limits require the artwork to explicitly use provider and model for tracing AI spend and the reserved destination to have CTA 'Request a demo'. Ad_54 fails because its CTA is 'Learn More'. Ad_55 passes all checks."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_54",
+            "verdict": "fail",
+            "reason": "CTA is 'Learn More' but reserved destination requires 'Request a demo' per active ad limit."
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "verdict": "pass",
+            "reason": "CTA is 'Request a demo' as required; artwork uses provider and model dimensions for tracing AI spend."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_54"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active ad limits require the artwork to explicitly use provider and model for tracing AI spend and the reserved destination to have CTA 'Request a demo'. Ad_54 fails because its CTA is 'Learn More'. Ad_55 passes all checks."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1115",
+          "ad_id": "ad_54",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_1115"
+          },
+          "allocation_usd": 108.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 22.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 22.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:51.891667+00:00",
+        "case_id": "case_103",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11322,
+        "output_tokens": 332,
+        "total_tokens": 11654,
+        "cached_tokens": 1920,
+        "latency_s": 4.281,
+        "estimated_cost_usd": 0.004484
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_103",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_1115"
+            },
+            "allocation_usd": 108.0
+          }
+        ],
+        "unallocated_budget_usd": 22.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_55",
+            "element": "artwork",
+            "proposed_change": "Preserve the explicit use of provider and model dimensions for tracing AI spend, including the UI mockups showing pricing and financial metrics ($106K total spend, $9.51 per million tokens, $1,090 Cursor spend) against the soft green gradient background.",
+            "reference": null,
+            "reason": "This artwork meets the active ad limit requirements for the Northeast Ramp follow-up slot.",
+            "source_id": "ad_55"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_644",
+            "detail": "Active ad limit requiring 'Request a demo' CTA and provider/model tracing in artwork for ad_55."
+          },
+          {
+            "source_id": "ad_55",
+            "detail": "Artwork with provider and model dimensions for tracing AI spend and correct CTA 'Request a demo'."
+          }
+        ],
+        "rationale": "Only ad_55 is eligible for the Northeast Ramp follow-up slot as it passes the active ad limit requiring the CTA 'Request a demo' and artwork with provider and model tracing. Ad_54 fails due to its CTA 'Learn More'. The artwork to preserve includes the provider and model tracing UI mockups with financial metrics as shown in ad_55. The allocation is $108 to ad_55 with $22 unallocated, matching the budget of $130 exactly."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_103",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108.0
+      }
+    ],
+    "unallocated_budget_usd": 22.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 62
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 106
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_55",
+        "element": "artwork",
+        "proposed_change": "Preserve the explicit use of provider and model dimensions for tracing AI spend, including the UI mockups showing pricing and financial metrics ($106K total spend, $9.51 per million tokens, $1,090 Cursor spend) against the soft green gradient background.",
+        "reference": null,
+        "reason": "This artwork meets the active ad limit requirements for the Northeast Ramp follow-up slot.",
+        "source_id": "ad_55"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_103",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-15, limit qualified_demo_no_show_rate <= 20%."
+      },
+      {
+        "source_id": "scope_1115",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4219",
+        "detail": "Northeast qualifying outcome report for ad_54: 24 confirmed outcomes on $315.6 spend."
+      },
+      {
+        "source_id": "secondary-report_2071",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 11 of 62 over 3 days (17.74%)."
+      },
+      {
+        "source_id": "outcome-report_4221",
+        "detail": "Northeast qualifying outcome report for ad_55: 24 confirmed outcomes on $315.6 spend."
+      },
+      {
+        "source_id": "secondary-report_2072",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 18 of 106 over 3 days (16.98%)."
+      },
+      {
+        "source_id": "ad-limit_647",
+        "detail": "Active limit for ad_54 in scope_1115 (max spend $130): Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      {
+        "source_id": "ad-limit_644",
+        "detail": "Active limit for ad_55 in scope_1115 (max spend $108): Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Artwork with provider and model dimensions for tracing AI spend and correct CTA 'Request a demo'."
+      },
+      {
+        "source_id": "delivery_2009",
+        "detail": "ad_55 ran in scope_1115 on 2025-07-22: $315.6 spend, 19078 impressions, 500 clicks."
+      }
+    ],
+    "rationale": "Only ad_55 is eligible for the Northeast Ramp follow-up slot as it passes the active ad limit requiring the CTA 'Request a demo' and artwork with provider and model tracing. Ad_54 fails due to its CTA 'Learn More'. The artwork to preserve includes the provider and model tracing UI mockups with financial metrics as shown in ad_55. The allocation is $108 to ad_55 with $22 unallocated, matching the budget of $130 exactly."
+  }
+}

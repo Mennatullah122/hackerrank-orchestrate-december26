@@ -1,0 +1,289 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "question": "Sales signed off on a minimum share of relevant companies in the booking sample. Which Northeast Ramp ad should get the next budget at the lowest cost per attended qualifying demo? Each eligible company counts once after attendance. The audited rate must be at least 75%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:40:31.554092+00:00",
+  "duration_s": 5.813,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_54",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy matches question language; visual and text content appropriate."
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "verdict": "pass",
+          "reason": "No active handoff exclusions; English copy matches question language; visual and text content appropriate."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads are in English as required and have no disqualifying visual or copy elements. No minimum confirmed outcomes or positive net value requirements stated in question."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_54",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy matches question language; visual and text content appropriate."
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "verdict": "pass",
+            "reason": "No active handoff exclusions; English copy matches question language; visual and text content appropriate."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict these ads. Both ads are in English as required and have no disqualifying visual or copy elements. No minimum confirmed outcomes or positive net value requirements stated in question."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_527",
+          "ad_id": "ad_55",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_54",
+          "scope": {
+            "scope_id": "scope_527"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:31.548819+00:00",
+        "case_id": "case_389",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10863,
+        "output_tokens": 167,
+        "total_tokens": 11030,
+        "cached_tokens": 1920,
+        "latency_s": 2.735,
+        "estimated_cost_usd": 0.0040364
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_389",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_54",
+            "scope": {
+              "scope_id": "scope_527"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_54 passes the secondary guardrail with a 75.0% audited booking share meeting the 75% minimum, while ad_55 fails with 72.0%. Ad_54's cost per attended qualifying demo is $4.17, making it the eligible Northeast Ramp ad with the lowest cost per outcome that meets the audited rate requirement. Therefore, the entire $130 budget should be allocated to ad_54 with no unallocated funds."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_389",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 75.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 80
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 72.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": false,
+          "numerator": 72,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_389",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-15, limit target_company_share_of_booked_demos >= 75%."
+      },
+      {
+        "source_id": "scope_527",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_2327",
+        "detail": "Northeast qualifying outcome report for ad_54: 45 confirmed outcomes on $187.77 spend."
+      },
+      {
+        "source_id": "secondary-report_2509",
+        "detail": "target_company_share_of_booked_demos for ad_54 in Northeast: 60 of 80 over 7 days (75.0%)."
+      },
+      {
+        "source_id": "outcome-report_2326",
+        "detail": "Northeast qualifying outcome report for ad_55: 57 confirmed outcomes on $187.77 spend."
+      },
+      {
+        "source_id": "secondary-report_2510",
+        "detail": "target_company_share_of_booked_demos for ad_55 in Northeast: 72 of 100 over 7 days (72.0%)."
+      },
+      {
+        "source_id": "delivery_1116",
+        "detail": "ad_54 ran in scope_527 on 2026-01-01: $187.77 spend, 13352 impressions, 381 clicks."
+      }
+    ],
+    "rationale": "Only ad_54 passes the secondary guardrail with a 75.0% audited booking share meeting the 75% minimum, while ad_55 fails with 72.0%. Ad_54's cost per attended qualifying demo is $4.17, making it the eligible Northeast Ramp ad with the lowest cost per outcome that meets the audited rate requirement. Therefore, the entire $130 budget should be allocated to ad_54 with no unallocated funds."
+  }
+}

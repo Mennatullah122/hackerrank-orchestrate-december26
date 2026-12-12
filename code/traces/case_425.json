@@ -1,0 +1,274 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:12.875839+00:00",
+  "duration_s": 3.844,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-18",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 27,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_97",
+          "scope": {
+            "scope_id": "scope_1287"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_100",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_174",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_97",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_98",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_99",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:12.867865+00:00",
+        "case_id": "case_425",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9360,
+        "output_tokens": 252,
+        "total_tokens": 9612,
+        "cached_tokens": 1920,
+        "latency_s": 3.812,
+        "estimated_cost_usd": 0.0035712
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_425",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_1287"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2248",
+            "detail": "Reference delivery for past campaign report requested"
+          },
+          {
+            "source_id": "delivery_2245",
+            "detail": "Delivery of ad_97 in eligible scope with confirmed cost_per_outcome $5.66 and uninstall rate 8.51%"
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "Creative with Puma logo in upper left corner, retro lifestyle setting, no prices or offers shown"
+          }
+        ],
+        "rationale": "The past campaign report from delivery_2248 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best current eligible candidate is ad_97 in scope_1287 with a confirmed cost_per_outcome of $5.66 and a seven_day_uninstall_rate of 8.51%, both meeting the guardrail. Therefore, allocate the full $130 budget to ad_97 in scope_1287 for fulfilled first app orders."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_425",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 612
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_425",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-18, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1287",
+        "detail": "Eligible placement in Colorado (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4718",
+        "detail": "Colorado qualifying outcome report for ad_97: 168 confirmed outcomes on $951.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2272",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 48 of 564 over 7 days (8.51%)."
+      },
+      {
+        "source_id": "outcome-report_4720",
+        "detail": "Colorado qualifying outcome report for ad_98: 120 confirmed outcomes on $951.36 spend."
+      },
+      {
+        "source_id": "secondary-report_2273",
+        "detail": "seven_day_uninstall_rate for ad_98 in Colorado: 48 of 612 over 7 days (7.84%)."
+      },
+      {
+        "source_id": "delivery_2248",
+        "detail": "Reference delivery for past campaign report requested"
+      },
+      {
+        "source_id": "delivery_2245",
+        "detail": "Delivery of ad_97 in eligible scope with confirmed cost_per_outcome $5.66 and uninstall rate 8.51%"
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Creative with Puma logo in upper left corner, retro lifestyle setting, no prices or offers shown"
+      }
+    ],
+    "rationale": "The past campaign report from delivery_2248 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best current eligible candidate is ad_97 in scope_1287 with a confirmed cost_per_outcome of $5.66 and a seven_day_uninstall_rate of 8.51%, both meeting the guardrail. Therefore, allocate the full $130 budget to ad_97 in scope_1287 for fulfilled first app orders."
+  }
+}

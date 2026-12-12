@@ -1,0 +1,350 @@
+{
+  "case_id": "case_156",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "question": "The latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:37.518941+00:00",
+  "duration_s": 5.718,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 45,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_09",
+          "scope": {
+            "scope_id": "scope_725"
+          },
+          "allocation_usd": 62.0
+        },
+        {
+          "ad_variant_id": "ad_11",
+          "scope": {
+            "scope_id": "scope_726"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 28.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 28.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_10",
+      "ad_source": "peer",
+      "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:37.516942+00:00",
+        "case_id": "case_156",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13095,
+        "output_tokens": 426,
+        "total_tokens": 13521,
+        "cached_tokens": 1920,
+        "latency_s": 5.703,
+        "estimated_cost_usd": 0.0053436
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_156",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_725"
+            },
+            "allocation_usd": 62.0
+          },
+          {
+            "ad_variant_id": "ad_11",
+            "scope": {
+              "scope_id": "scope_726"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 28.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_186",
+            "detail": "Placement approval for ad_09 in scope_725 with max spend 62.0 USD"
+          },
+          {
+            "source_id": "ad-limit_187",
+            "detail": "Placement approval for ad_11 in scope_725 with max spend 62.0 USD"
+          },
+          {
+            "source_id": "ad_09",
+            "detail": "Apple Watch Series 12 ad with red 'New' badge and health tracking headline"
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "AirPods Max 2 ad with nested headphones in multiple colors on white background"
+          },
+          {
+            "source_id": "delivery_1417",
+            "detail": "Delivery of ad_09 in scope_725 with 187 net fulfilled featured Apple units and 2.41% late gift fulfillment rate"
+          },
+          {
+            "source_id": "delivery_1419",
+            "detail": "Delivery of ad_11 in scope_726 with 88 net fulfilled featured Apple units and 3.45% late gift fulfillment rate"
+          }
+        ],
+        "rationale": "The recommended funding is $62 to ad_09 in US Twin Cities Instagram (scope_725) and $35 to ad_11 in US Chicago Instagram (scope_726), exactly matching the tool-assisted math allocations with $28 unallocated. Both ads clear the secondary guardrail of late gift fulfillment rate under 6%, with ad_09 achieving 2.41% and ad_11 achieving 3.45%. The ad credited for net fulfilled featured Apple units is ad_09 (Apple Watch Series 12) in scope_725, which should be funded fully there, while ad_11 (AirPods Max 2) is funded in Chicago where delivery-level results support it."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_156",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_726"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "spend_usd": 1090.65,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 187.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 913
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_725"
+        },
+        "spend_usd": 1090.65,
+        "qualifying_outcomes": 121,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 121.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 1404
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_726"
+        },
+        "spend_usd": 1158.85,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 88.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 638
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_156",
+        "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-17, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_725",
+        "detail": "Eligible placement in Twin Cities (Instagram). Spend cap $62."
+      },
+      {
+        "source_id": "scope_726",
+        "detail": "Eligible placement in Chicago (Instagram). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_2984",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 187 confirmed outcomes on $1090.65 spend."
+      },
+      {
+        "source_id": "secondary-report_1486",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 22 of 913 over 3 days (2.41%)."
+      },
+      {
+        "source_id": "outcome-report_2986",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 121 confirmed outcomes on $1090.65 spend."
+      },
+      {
+        "source_id": "secondary-report_1487",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 52 of 1404 over 3 days (3.7%)."
+      },
+      {
+        "source_id": "outcome-report_2988",
+        "detail": "Chicago qualifying outcome report for ad_11: 88 confirmed outcomes on $1158.85 spend."
+      },
+      {
+        "source_id": "secondary-report_1488",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Chicago: 22 of 638 over 3 days (3.45%)."
+      },
+      {
+        "source_id": "ad-limit_186",
+        "detail": "Active limit for ad_09 in scope_725 (max spend $62): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_187",
+        "detail": "Active limit for ad_11 in scope_725 (max spend $62): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch Series 12 ad with red 'New' badge and health tracking headline"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max 2 ad with nested headphones in multiple colors on white background"
+      },
+      {
+        "source_id": "delivery_1417",
+        "detail": "Delivery of ad_09 in scope_725 with 187 net fulfilled featured Apple units and 2.41% late gift fulfillment rate"
+      },
+      {
+        "source_id": "delivery_1419",
+        "detail": "Delivery of ad_11 in scope_726 with 88 net fulfilled featured Apple units and 3.45% late gift fulfillment rate"
+      }
+    ],
+    "rationale": "The recommended funding is $62 to ad_09 in US Twin Cities Instagram (scope_725) and $35 to ad_11 in US Chicago Instagram (scope_726), exactly matching the tool-assisted math allocations with $28 unallocated. Both ads clear the secondary guardrail of late gift fulfillment rate under 6%, with ad_09 achieving 2.41% and ad_11 achieving 3.45%. The ad credited for net fulfilled featured Apple units is ad_09 (Apple Watch Series 12) in scope_725, which should be funded fully there, while ad_11 (AirPods Max 2) is funded in Chicago where delivery-level results support it."
+  }
+}

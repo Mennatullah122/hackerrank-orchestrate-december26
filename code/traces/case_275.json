@@ -1,0 +1,314 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "question": "The Renault dealer group needs a brief for one new still-image ad for Greater London. What should a small-fleet owner see in the image, and what should the ad say? Review Renault’s existing ads and Ford Pro UK’s creative. Explain which detail is worth borrowing and how the idea might help bring buyers to an eligible Kangoo E-Tech test drive. Give your spend recommendation for the current ads separately. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:47.484576+00:00",
+  "duration_s": 6.734,
+  "evidence_summary": {
+    "campaign_id": "campaign_17",
+    "brief_file": "renault.md",
+    "as_of": "2026-04-26",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 5,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 49,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_257",
+          "ad_id": "ad_75",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_257"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 25.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 25.0,
+        "secondary_window_days": 4
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_168",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_169",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_75",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_76",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_79",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_80",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:47.484576+00:00",
+        "case_id": "case_275",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 12901,
+        "output_tokens": 572,
+        "total_tokens": 13473,
+        "cached_tokens": 1920,
+        "latency_s": 6.734,
+        "estimated_cost_usd": 0.0054996
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_275",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_76",
+            "scope": {
+              "scope_id": "scope_257"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 25.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": null,
+            "element": "image visual",
+            "proposed_change": "Feature a white Renault Kangoo E-Tech Electric van parked outside against a blue brick building and green wall under a clear sky, borrowing the outdoor setting and color contrast from Renault's ad_76 to appeal to small-fleet owners.",
+            "reference": "Visual elements from ad_76: '1 white Renault Kangoo E-Tech Electric van', 'Blue brick building on the right', 'Green wall on the left', 'Clear blue sky'",
+            "reason": "This outdoor, workday-relevant setting visually connects with small-fleet owners and highlights the Kangoo E-Tech's suitability for their needs, enhancing test drive interest.",
+            "source_id": "ad_76"
+          },
+          {
+            "ad_variant_id": null,
+            "element": "ad copy",
+            "proposed_change": "Use the copy: 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' from ad_76 to directly address small-fleet owners and encourage test drives.",
+            "reference": "Ad copy from ad_76: 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.'",
+            "reason": "This copy explicitly targets the small-fleet audience and includes a clear call to action, aligning with the campaign objective to drive eligible Kangoo E-Tech test drives.",
+            "source_id": "ad_76"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_76",
+            "detail": "Creative details and visual elements of the white Renault Kangoo E-Tech Electric van outdoor image"
+          },
+          {
+            "source_id": "delivery_720",
+            "detail": "Delivery data for ad_76 showing best cost_per_outcome 6.32 USD and dealer no-show rate 13.64% within guardrail"
+          }
+        ],
+        "rationale": "The recommended spend is $130 on ad_76, which has a confirmed cost per outcome of $6.32 and a dealer no-show rate of 13.64%, meeting the 18% guardrail, while ad_75 is excluded due to failing the guardrail with a 33.33% no-show rate. For the new still-image ad brief targeting small-fleet owners in Greater London, borrow the outdoor setting and white Kangoo E-Tech van visual from ad_76, and use its copy 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' to directly appeal and encourage test drives."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_275",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 25.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 22
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": null,
+        "element": "image visual",
+        "proposed_change": "Feature a white Renault Kangoo E-Tech Electric van parked outside against a blue brick building and green wall under a clear sky, borrowing the outdoor setting and color contrast from Renault's ad_76 to appeal to small-fleet owners.",
+        "reference": "Visual elements from ad_76: '1 white Renault Kangoo E-Tech Electric van', 'Blue brick building on the right', 'Green wall on the left', 'Clear blue sky'",
+        "reason": "This outdoor, workday-relevant setting visually connects with small-fleet owners and highlights the Kangoo E-Tech's suitability for their needs, enhancing test drive interest.",
+        "source_id": "ad_76"
+      },
+      {
+        "ad_variant_id": null,
+        "element": "ad copy",
+        "proposed_change": "Use the copy: 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' from ad_76 to directly address small-fleet owners and encourage test drives.",
+        "reference": "Ad copy from ad_76: 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.'",
+        "reason": "This copy explicitly targets the small-fleet audience and includes a clear call to action, aligning with the campaign objective to drive eligible Kangoo E-Tech test drives.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_275",
+        "detail": "Budget $155, objective cost_per_outcome, cutoff 2026-04-26, limit dealer_no_show_rate <= 18%."
+      },
+      {
+        "source_id": "scope_257",
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1494",
+        "detail": "Greater London qualifying outcome report for ad_75: 12 confirmed outcomes on $120 spend."
+      },
+      {
+        "source_id": "secondary-report_816",
+        "detail": "dealer_no_show_rate for ad_75 in Greater London: 6 of 18 over 4 days (33.33%)."
+      },
+      {
+        "source_id": "outcome-report_1496",
+        "detail": "Greater London qualifying outcome report for ad_76: 19 confirmed outcomes on $120 spend."
+      },
+      {
+        "source_id": "secondary-report_817",
+        "detail": "dealer_no_show_rate for ad_76 in Greater London: 3 of 22 over 4 days (13.64%)."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Creative details and visual elements of the white Renault Kangoo E-Tech Electric van outdoor image"
+      },
+      {
+        "source_id": "delivery_720",
+        "detail": "Delivery data for ad_76 showing best cost_per_outcome 6.32 USD and dealer no-show rate 13.64% within guardrail"
+      }
+    ],
+    "rationale": "The recommended spend is $130 on ad_76, which has a confirmed cost per outcome of $6.32 and a dealer no-show rate of 13.64%, meeting the 18% guardrail, while ad_75 is excluded due to failing the guardrail with a 33.33% no-show rate. For the new still-image ad brief targeting small-fleet owners in Greater London, borrow the outdoor setting and white Kangoo E-Tech van visual from ad_76, and use its copy 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' to directly appeal and encourage test drives."
+  }
+}

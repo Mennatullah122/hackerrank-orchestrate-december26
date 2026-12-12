@@ -1,0 +1,366 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "question": "Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:34:58.964931+00:00",
+  "duration_s": 8.297,
+  "evidence_summary": {
+    "campaign_id": "campaign_16",
+    "brief_file": "amul.md",
+    "as_of": "2026-05-22",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 33,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_191"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_167",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_188",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_71",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_72",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_73",
+      "ad_source": "campaign",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_74",
+      "ad_source": "campaign",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:34:58.962109+00:00",
+        "case_id": "case_52",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13758,
+        "output_tokens": 723,
+        "total_tokens": 14481,
+        "cached_tokens": 1920,
+        "latency_s": 8.266,
+        "estimated_cost_usd": 0.006084
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_52",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_71",
+            "scope": {
+              "scope_id": "scope_191"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_52",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "ad copy wording: arm_01 retains original first sentence 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.', arm_02 adds 'Visit the Panchvati parlour in Nashik for this campaign.' before original sentence"
+            ],
+            "held_fixed": [
+              "offer and CTA",
+              "same media and original body copy",
+              "same market, channel and delivery dates"
+            ],
+            "finding": "Arm 01 (ad_71) had 48 verified purchases at $7.34 cost per outcome with 9.17% invalid code rate; Arm 02 (ad_167 + ad_167 in open prospecting) had 81 verified purchases at $4.35 cost per outcome with 8.41% invalid code rate; both arms meet the secondary guardrail of <=10% invalid code rate; assignment audit confirms receipt counts reconcile within each delivery only; no cross-list receipt or shopper key signed off; treatment arm 02 shows better cost efficiency and lower invalid code rate.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_703",
+            "detail": "Active ad limit for ad_71 with top 76% storefront photo clearance and Nashik caption."
+          },
+          {
+            "source_id": "ad-limit_704",
+            "detail": "Active ad limit for ad_167 with top 76% storefront photo clearance and Nashik caption."
+          },
+          {
+            "source_id": "delivery_621",
+            "detail": "Delivery of ad_71 with 48 verified purchases and 9.17% invalid code rate."
+          },
+          {
+            "source_id": "delivery_622",
+            "detail": "Delivery of ad_167 with 24 verified purchases and 8.33% invalid code rate."
+          },
+          {
+            "source_id": "delivery_623",
+            "detail": "Delivery of ad_167 in open prospecting with 57 verified purchases and 8.51% invalid code rate."
+          },
+          {
+            "source_id": "outcome-report_1298",
+            "detail": "Verified purchase report for delivery_621."
+          },
+          {
+            "source_id": "outcome-report_1300",
+            "detail": "Verified purchase report for delivery_622."
+          },
+          {
+            "source_id": "secondary-report_714",
+            "detail": "Invalid campaign code rate report for delivery_621."
+          },
+          {
+            "source_id": "secondary-report_715",
+            "detail": "Invalid campaign code rate report for delivery_622."
+          }
+        ],
+        "rationale": "The Nashik receipt pilot's treatment arm (ad_167) shows a better cost per outcome of $4.35 versus $7.34 for control (ad_71), with both arms meeting the secondary guardrail of <=10% invalid campaign code rate (9.17% control, 8.41% treatment). Receipt counts reconcile within each delivery only, with no cross-list receipt or shopper key signed off, confirming one paid receipt-verified purchase per eligible campaign code. The active ad limits require displaying the top 76% of the common storefront photo with the supplied Nashik caption and CTA unchanged, excluding artwork showing another store address."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_52",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy wording: arm_01 retains original first sentence 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.', arm_02 adds 'Visit the Panchvati parlour in Nashik for this campaign.' before original sentence"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates"
+        ],
+        "finding": "Arm 01 (ad_71) had 48 verified purchases at $7.34 cost per outcome with 9.17% invalid code rate; Arm 02 (ad_167 + ad_167 in open prospecting) had 81 verified purchases at $4.35 cost per outcome with 8.41% invalid code rate; both arms meet the secondary guardrail of <=10% invalid code rate; assignment audit confirms receipt counts reconcile within each delivery only; no cross-list receipt or shopper key signed off; treatment arm 02 shows better cost efficiency and lower invalid code rate.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_52",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-05-22, limit invalid_campaign_code_rate <= 10%."
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible placement in Nashik (Facebook). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_1300",
+        "detail": "Nashik qualifying outcome report for ad_167: 24 confirmed outcomes on $211.32 spend."
+      },
+      {
+        "source_id": "secondary-report_715",
+        "detail": "invalid_campaign_code_rate for ad_167 in Nashik: 15 of 180 over 3 days (8.33%)."
+      },
+      {
+        "source_id": "outcome-report_1298",
+        "detail": "Nashik qualifying outcome report for ad_71: 48 confirmed outcomes on $352.23 spend."
+      },
+      {
+        "source_id": "secondary-report_714",
+        "detail": "invalid_campaign_code_rate for ad_71 in Nashik: 30 of 327 over 3 days (9.17%)."
+      },
+      {
+        "source_id": "ad-limit_704",
+        "detail": "Active limit for ad_167 in scope_191 (max spend $150): For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Active limit for ad_71 in scope_191 (max spend $150): For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-05-22."
+      },
+      {
+        "source_id": "delivery_621",
+        "detail": "Delivery of ad_71 with 48 verified purchases and 9.17% invalid code rate."
+      },
+      {
+        "source_id": "delivery_622",
+        "detail": "Delivery of ad_167 with 24 verified purchases and 8.33% invalid code rate."
+      },
+      {
+        "source_id": "delivery_623",
+        "detail": "Delivery of ad_167 in open prospecting with 57 verified purchases and 8.51% invalid code rate."
+      }
+    ],
+    "rationale": "The Nashik receipt pilot's treatment arm (ad_167) shows a better cost per outcome of $4.35 versus $7.34 for control (ad_71), with both arms meeting the secondary guardrail of <=10% invalid campaign code rate (9.17% control, 8.41% treatment). Receipt counts reconcile within each delivery only, with no cross-list receipt or shopper key signed off, confirming one paid receipt-verified purchase per eligible campaign code. The active ad limits require displaying the top 76% of the common storefront photo with the supplied Nashik caption and CTA unchanged, excluding artwork showing another store address."
+  }
+}

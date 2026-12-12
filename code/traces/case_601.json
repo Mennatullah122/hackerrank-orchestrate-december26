@@ -1,0 +1,306 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "question": "Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2348 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:44:01.167036+00:00",
+  "duration_s": 5.828,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-06",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 45,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_1361"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:44:01.164553+00:00",
+        "case_id": "case_601",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16403,
+        "output_tokens": 375,
+        "total_tokens": 16778,
+        "cached_tokens": 1920,
+        "latency_s": 5.797,
+        "estimated_cost_usd": 0.0065852
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_601",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_1361"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_17",
+            "element": "visual",
+            "proposed_change": "Incorporate the Dunkin’ $6 Meal Deal visual style featuring a young man holding a breakfast croissant sandwich and iced coffee to inspire a new creative emphasizing value and convenience.",
+            "reference": "UGC/creator style framing showing product in hands, Price point incentive highlighted: $6 Meal Deal, Featured items: Dunkin' croissant breakfast sandwich and Dunkin' iced coffee",
+            "reason": "The Dunkin’ peer creative's strong value proposition and relatable UGC style could enhance engagement for Starbucks' next creative test.",
+            "source_id": "ad_17"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2348",
+            "detail": "Peer Dunkin’ delivery used as reference for engagement and creative inspiration."
+          },
+          {
+            "source_id": "ad_17",
+            "detail": "Dunkin’ ad visual details inspiring creative recommendation."
+          }
+        ],
+        "rationale": "The entire $130 budget is allocated to ad_13 in scope_1361, which has a confirmed cost per first fulfilled order of $4.58 and a seven-day uninstall rate of 6.52%, meeting the secondary guardrail. Dunkin’s delivery_2348 shows a higher cost per outcome of $6.95 and an unavailable uninstall rate but provides a strong engagement signal with 1,554 interactions from 32,242 impressions. Using Dunkin’s $6 Meal Deal visual style from ad_17 is recommended to inspire the next Starbucks creative test, leveraging its relatable UGC framing and value messaging."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_601",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 403
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_17",
+        "element": "visual",
+        "proposed_change": "Incorporate the Dunkin’ $6 Meal Deal visual style featuring a young man holding a breakfast croissant sandwich and iced coffee to inspire a new creative emphasizing value and convenience.",
+        "reference": "UGC/creator style framing showing product in hands, Price point incentive highlighted: $6 Meal Deal, Featured items: Dunkin' croissant breakfast sandwich and Dunkin' iced coffee",
+        "reason": "The Dunkin’ peer creative's strong value proposition and relatable UGC style could enhance engagement for Starbucks' next creative test.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_601",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-06, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1361",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4926",
+        "detail": "Seattle qualifying outcome report for ad_12: 128 confirmed outcomes on $732.72 spend."
+      },
+      {
+        "source_id": "secondary-report_2360",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle: 31 of 403 over 7 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_4924",
+        "detail": "Seattle qualifying outcome report for ad_13: 160 confirmed outcomes on $732.72 spend."
+      },
+      {
+        "source_id": "secondary-report_2359",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 24 of 368 over 7 days (6.52%)."
+      },
+      {
+        "source_id": "delivery_2348",
+        "detail": "Peer Dunkin’ delivery used as reference for engagement and creative inspiration."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Dunkin’ ad visual details inspiring creative recommendation."
+      },
+      {
+        "source_id": "delivery_2345",
+        "detail": "ad_13 ran in scope_1361 on 2026-05-26: $732.72 spend, 57496 impressions, 944 clicks."
+      }
+    ],
+    "rationale": "The entire $130 budget is allocated to ad_13 in scope_1361, which has a confirmed cost per first fulfilled order of $4.58 and a seven-day uninstall rate of 6.52%, meeting the secondary guardrail. Dunkin’s delivery_2348 shows a higher cost per outcome of $6.95 and an unavailable uninstall rate but provides a strong engagement signal with 1,554 interactions from 32,242 impressions. Using Dunkin’s $6 Meal Deal visual style from ad_17 is recommended to inspire the next Starbucks creative test, leveraging its relatable UGC framing and value messaging."
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "question": "Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:28.519230+00:00",
+  "duration_s": 6.093,
+  "evidence_summary": {
+    "campaign_id": "campaign_12",
+    "brief_file": "ramp.md",
+    "as_of": "2026-01-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 26,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_54",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; English copy matches question language; visual and copy consistent with demo booking intent."
+        },
+        {
+          "ad_variant_id": "ad_55",
+          "verdict": "pass",
+          "reason": "No active handoff restrictions; English copy matches question language; visual and copy consistent with demo booking intent."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads use English copy as required; no language or visual exclusions found; question focuses on booking audit and demo attendance metrics, not creative compliance constraints."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_54",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; English copy matches question language; visual and copy consistent with demo booking intent."
+          },
+          {
+            "ad_variant_id": "ad_55",
+            "verdict": "pass",
+            "reason": "No active handoff restrictions; English copy matches question language; visual and copy consistent with demo booking intent."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits or trafficking handoffs restrict ads; both ads use English copy as required; no language or visual exclusions found; question focuses on booking audit and demo attendance metrics, not creative compliance constraints."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_425",
+          "ad_id": "ad_54",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_55",
+          "scope": {
+            "scope_id": "scope_425"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_160",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_161",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_54",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_55",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_56",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_57",
+      "ad_source": "campaign",
+      "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:28.513334+00:00",
+        "case_id": "case_209",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10773,
+        "output_tokens": 173,
+        "total_tokens": 10946,
+        "cached_tokens": 1920,
+        "latency_s": 2.546,
+        "estimated_cost_usd": 0.00401
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_209",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_55",
+            "scope": {
+              "scope_id": "scope_425"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_55 passes all guardrails and secondary metric thresholds with an audited booking rate of 82.5% (above the 80% minimum), while ad_54 fails the secondary guardrail at 77.5%. The budget of $130 is fully allocated to ad_55 in scope_425 as per tool-assisted math, reserving the ad that buys attended demos most efficiently with a cost per outcome of $3.73 and confirmed audited bookings meeting the intended buyer criteria."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_209",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false,
+          "numerator": 93,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 82.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 120
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_209",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-01-15, limit target_company_share_of_booked_demos >= 80%."
+      },
+      {
+        "source_id": "scope_425",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_1966",
+        "detail": "Northeast qualifying outcome report for ad_54: 150 confirmed outcomes on $425.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2506",
+        "detail": "target_company_share_of_booked_demos for ad_54 in Northeast: 93 of 120 over 7 days (77.5%)."
+      },
+      {
+        "source_id": "outcome-report_1968",
+        "detail": "Northeast qualifying outcome report for ad_55: 114 confirmed outcomes on $425.46 spend."
+      },
+      {
+        "source_id": "secondary-report_2508",
+        "detail": "target_company_share_of_booked_demos for ad_55 in Northeast: 99 of 120 over 7 days (82.5%)."
+      },
+      {
+        "source_id": "delivery_962",
+        "detail": "ad_55 ran in scope_425 on 2026-01-03: $425.46 spend, 30080 impressions, 1040 clicks."
+      }
+    ],
+    "rationale": "Only ad_55 passes all guardrails and secondary metric thresholds with an audited booking rate of 82.5% (above the 80% minimum), while ad_54 fails the secondary guardrail at 77.5%. The budget of $130 is fully allocated to ad_55 in scope_425 as per tool-assisted math, reserving the ad that buys attended demos most efficiently with a cost per outcome of $3.73 and confirmed audited bookings meeting the intended buyer criteria."
+  }
+}

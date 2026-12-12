@@ -1,0 +1,297 @@
+{
+  "case_id": "case_70",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:35:13.267986+00:00",
+  "duration_s": 7.453,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-23",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 38,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_92",
+          "verdict": "pass",
+          "reason": "No exclusion or trafficking handoff conflicts; English copy allowed; product clearly shown as Air Monarch IV."
+        },
+        {
+          "ad_variant_id": "ad_93",
+          "verdict": "pass",
+          "reason": "Within approved ceiling per active_ad_limits; no exclusion or trafficking handoff conflicts; English copy allowed; product clearly shown as Air Monarch IV."
+        }
+      ],
+      "min_confirmed_outcomes": 8,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with trafficking handoff and creative requirements; active ad limit restricts spend on ad_93 but does not disqualify it; question requires at least 8 confirmed outcomes before funding unproven options."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_92",
+            "verdict": "pass",
+            "reason": "No exclusion or trafficking handoff conflicts; English copy allowed; product clearly shown as Air Monarch IV."
+          },
+          {
+            "ad_variant_id": "ad_93",
+            "verdict": "pass",
+            "reason": "Within approved ceiling per active_ad_limits; no exclusion or trafficking handoff conflicts; English copy allowed; product clearly shown as Air Monarch IV."
+          }
+        ],
+        "min_confirmed_outcomes": 8,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with trafficking handoff and creative requirements; active ad limit restricts spend on ad_93 but does not disqualify it; question requires at least 8 confirmed outcomes before funding unproven options."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_351"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_95",
+      "ad_source": "peer",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:35:13.265414+00:00",
+        "case_id": "case_70",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 11923,
+        "output_tokens": 166,
+        "total_tokens": 12089,
+        "cached_tokens": 1920,
+        "latency_s": 3.328,
+        "estimated_cost_usd": 0.0044588
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_70",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_92",
+            "scope": {
+              "scope_id": "scope_351"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The full $125 budget is allocated to ad_92 in scope_351, which passes all trafficking and creative rules and has 19 confirmed outcomes exceeding the minimum 8 required. Ad_93, despite passing, is limited by an active spend cap of $62 and thus not allocated additional budget. The secondary guardrail of return rate ≤10% is met by ad_92 at 7.89%, ensuring compliance before funding unproven options."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_70",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 38
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_351"
+        },
+        "spend_usd": 79.45,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 39
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_70",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-09-23, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_351",
+        "detail": "Eligible placement in California (Facebook). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_1703",
+        "detail": "California qualifying outcome report for ad_92: 19 confirmed outcomes on $79.45 spend."
+      },
+      {
+        "source_id": "secondary-report_915",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_92 in California: 3 of 38 over 7 days (7.89%)."
+      },
+      {
+        "source_id": "outcome-report_1701",
+        "detail": "California qualifying outcome report for ad_93: 10 confirmed outcomes on $79.45 spend."
+      },
+      {
+        "source_id": "secondary-report_916",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_93 in California: 3 of 39 over 7 days (7.69%)."
+      },
+      {
+        "source_id": "ad-limit_73",
+        "detail": "Active limit for ad_93 in scope_351 (max spend $62): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_846",
+        "detail": "ad_92 ran in scope_351 on 2026-09-12: $79.45 spend, 5725 impressions, 184 clicks."
+      }
+    ],
+    "rationale": "The full $125 budget is allocated to ad_92 in scope_351, which passes all trafficking and creative rules and has 19 confirmed outcomes exceeding the minimum 8 required. Ad_93, despite passing, is limited by an active spend cap of $62 and thus not allocated additional budget. The secondary guardrail of return rate ≤10% is met by ad_92 at 7.89%, ensuring compliance before funding unproven options."
+  }
+}

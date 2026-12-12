@@ -1,0 +1,283 @@
+{
+  "case_id": "case_488",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "question": "Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:14.102165+00:00",
+  "duration_s": 2.735,
+  "evidence_summary": {
+    "campaign_id": "campaign_17",
+    "brief_file": "renault.md",
+    "as_of": "2026-04-23",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 5,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 1,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 49,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_75",
+          "scope": {
+            "scope_id": "scope_961"
+          },
+          "allocation_usd": 155.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_168",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_169",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_75",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_76",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_77",
+      "ad_source": "peer",
+      "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_78",
+      "ad_source": "peer",
+      "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_79",
+      "ad_source": "campaign",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_80",
+      "ad_source": "campaign",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:14.063231+00:00",
+        "case_id": "case_488",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13739,
+        "output_tokens": 152,
+        "total_tokens": 13891,
+        "cached_tokens": 1920,
+        "latency_s": 2.64,
+        "estimated_cost_usd": 0.0051628
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_488",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_75",
+            "scope": {
+              "scope_id": "scope_961"
+            },
+            "allocation_usd": 155.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "The entire $155 budget is allocated to ad_75 in scope_961, fully utilizing the active ad limit and scope max spend. Scope_962 with ad_76 is capped at $77 and thus excluded from additional spend allocation. Both scopes meet the secondary guardrail with dealer no-show rates below 18%, confirming eligibility and compliance for the Kangoo E-Tech test drive objective."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_488",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_488",
+        "detail": "Budget $155, objective cost_per_outcome, cutoff 2026-04-23, limit dealer_no_show_rate <= 18%."
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "Eligible placement in Greater London (Instagram). Spend cap $155."
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "Eligible placement in West Midlands (Instagram). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_3738",
+        "detail": "Greater London qualifying outcome report for ad_75: 88 confirmed outcomes on $283.92 spend."
+      },
+      {
+        "source_id": "secondary-report_1848",
+        "detail": "dealer_no_show_rate for ad_75 in Greater London: 55 of 352 over 3 days (15.62%)."
+      },
+      {
+        "source_id": "outcome-report_3740",
+        "detail": "West Midlands qualifying outcome report for ad_76: 64 confirmed outcomes on $283.92 spend."
+      },
+      {
+        "source_id": "secondary-report_1849",
+        "detail": "dealer_no_show_rate for ad_76 in West Midlands: 44 of 292 over 3 days (15.07%)."
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Active limit for ad_75 in scope_961 (max spend $155): Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Active limit for ad_76 in scope_962 (max spend $77): Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1779",
+        "detail": "ad_75 ran in scope_961 on 2026-04-07: $283.92 spend, 37628 impressions, 1040 clicks."
+      }
+    ],
+    "rationale": "The entire $155 budget is allocated to ad_75 in scope_961, fully utilizing the active ad limit and scope max spend. Scope_962 with ad_76 is capped at $77 and thus excluded from additional spend allocation. Both scopes meet the secondary guardrail with dealer no-show rates below 18%, confirming eligibility and compliance for the Kangoo E-Tech test drive objective."
+  }
+}

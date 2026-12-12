@@ -1,0 +1,433 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:38:55.842060+00:00",
+  "duration_s": 12.391,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-06",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_469",
+          "ad_id": "ad_135",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_136",
+          "scope": {
+            "scope_id": "scope_469"
+          },
+          "allocation_usd": 62.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 63.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 63.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_135",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_136",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_138",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_185",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_186",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:49.295726+00:00",
+        "case_id": "case_281",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14623,
+        "output_tokens": 381,
+        "total_tokens": 15004,
+        "cached_tokens": 1920,
+        "latency_s": 5.828,
+        "estimated_cost_usd": 0.0058828
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_281",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_469"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_135",
+            "element": "creative test proposal",
+            "proposed_change": "Test a revised creative for ad_135 only if the current cohort has zero settled first submitted reviews, crediting one review per eligible developer after passing tests and submitting the review.",
+            "reference": "Current cohort has zero confirmed first submitted reviews for ad_135 as of 2026-10-06 (outcome-report_2125).",
+            "reason": "The current cohort for ad_135 has zero settled qualifying outcomes, meeting the condition to propose a follow-up creative test.",
+            "source_id": "ad_135"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "outcome-report_2125",
+            "detail": "Zero confirmed first submitted reviews for ad_135 as of 2026-10-06."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Creative and delivery details for ad_135 with zero qualifying outcomes."
+          },
+          {
+            "source_id": "ad-limit_100",
+            "detail": "Active ad limit of 62.0 USD for ad_136 in scope_469."
+          }
+        ],
+        "rationale": "The tool recommends allocating 62.0 USD to ad_136 with 63.0 USD unallocated due to ad_135 failing guardrails and zero confirmed outcomes. Since ad_135's current cohort has zero settled first submitted reviews (outcome-report_2125), a follow-up creative test is recommended only if this condition persists, crediting one review per eligible developer after passing tests. No active A/B tests exist, and no test pricing or deadlines are provided, so no test comparisons are proposed."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:38:55.839374+00:00",
+        "case_id": "case_281",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15136,
+        "output_tokens": 512,
+        "total_tokens": 15648,
+        "cached_tokens": 1920,
+        "latency_s": 6.547,
+        "estimated_cost_usd": 0.0062976
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_281",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_469"
+            },
+            "allocation_usd": 62.0
+          }
+        ],
+        "unallocated_budget_usd": 63.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_135",
+            "element": "creative test proposal",
+            "proposed_change": "Test a revised creative for ad_135 only if the current cohort has zero settled first submitted reviews, crediting one review per eligible developer after passing tests and submitting the review.",
+            "reference": "Current cohort has zero confirmed first submitted reviews for ad_135 as of 2026-10-06 (outcome-report_2125).",
+            "reason": "The current cohort for ad_135 has zero settled qualifying outcomes, meeting the condition to propose a follow-up creative test.",
+            "source_id": "ad_135"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "current ad_135 creative",
+              "revised ad_135 creative"
+            ],
+            "varied": [
+              "creative copy and video content of ad_135"
+            ],
+            "held_fixed": [
+              "scope_469",
+              "budget",
+              "other campaign elements"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome (first_submitted_review_of_passing_agent_change); Secondary guardrail: first_exercise_test_failure_rate <= 12%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "outcome-report_2125",
+            "detail": "Zero confirmed first submitted reviews for ad_135 as of 2026-10-06."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Creative and delivery details for ad_135 with zero qualifying outcomes."
+          },
+          {
+            "source_id": "ad-limit_100",
+            "detail": "Active ad limit of 62.0 USD for ad_136 in scope_469."
+          }
+        ],
+        "rationale": "The tool recommends allocating 62.0 USD to ad_136 with 63.0 USD unallocated because ad_135 fails guardrails and has zero confirmed outcomes. Since ad_135's current cohort has zero settled first submitted reviews (outcome-report_2125), a follow-up creative test is proposed for ad_135's creative copy and video content, crediting one review per eligible developer after passing tests. No test pricing or deadlines are provided, so test feasibility parameters remain null."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_281",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62.0
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 440.28,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 512
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 522.84,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "creative test proposal",
+        "proposed_change": "Test a revised creative for ad_135 only if the current cohort has zero settled first submitted reviews, crediting one review per eligible developer after passing tests and submitting the review.",
+        "reference": "Current cohort has zero confirmed first submitted reviews for ad_135 as of 2026-10-06 (outcome-report_2125).",
+        "reason": "The current cohort for ad_135 has zero settled qualifying outcomes, meeting the condition to propose a follow-up creative test.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current ad_135 creative",
+          "revised ad_135 creative"
+        ],
+        "varied": [
+          "creative copy and video content of ad_135"
+        ],
+        "held_fixed": [
+          "scope_469",
+          "budget",
+          "other campaign elements"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: minimize cost_per_outcome (first_submitted_review_of_passing_agent_change); Secondary guardrail: first_exercise_test_failure_rate <= 12%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_281",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-10-06, limit first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_469",
+        "detail": "Eligible placement in Northeast (YouTube). No scope spend cap."
+      },
+      {
+        "source_id": "outcome-report_2125",
+        "detail": "Northeast qualifying outcome report for ad_135: 0 confirmed outcomes on $440.28 spend."
+      },
+      {
+        "source_id": "secondary-report_1097",
+        "detail": "first_exercise_test_failure_rate for ad_135 in Northeast: 52 of 512 over 3 days (10.16%)."
+      },
+      {
+        "source_id": "outcome-report_2123",
+        "detail": "Northeast qualifying outcome report for ad_136: 44 confirmed outcomes on $522.84 spend."
+      },
+      {
+        "source_id": "secondary-report_1098",
+        "detail": "first_exercise_test_failure_rate for ad_136 in Northeast: 36 of 344 over 3 days (10.47%)."
+      },
+      {
+        "source_id": "ad-limit_100",
+        "detail": "Active limit for ad_136 in scope_469 (max spend $62): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Creative and delivery details for ad_135 with zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_1029",
+        "detail": "ad_136 ran in scope_469 on 2026-09-22: $522.84 spend, 30261 impressions, 1105 clicks."
+      }
+    ],
+    "rationale": "The tool recommends allocating 62.0 USD to ad_136 with 63.0 USD unallocated because ad_135 fails guardrails and has zero confirmed outcomes. Since ad_135's current cohort has zero settled first submitted reviews (outcome-report_2125), a follow-up creative test is proposed for ad_135's creative copy and video content, crediting one review per eligible developer after passing tests. No test pricing or deadlines are provided, so test feasibility parameters remain null."
+  }
+}

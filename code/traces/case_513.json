@@ -4,8 +4,8 @@
   "as_of": "2026-07-24",
   "question": "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today. If the placement is blocked, tell the designer what to preserve for a later approved run. Credit each paid featured-drink order once after fulfillment.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:41:09.780424+00:00",
-  "duration_s": 10.0,
+  "recorded_at_utc": "2026-12-12T21:42:35.417914+00:00",
+  "duration_s": 8.719,
   "evidence_summary": {
     "campaign_id": "campaign_22",
     "brief_file": "chagee.md",
@@ -21,17 +21,18 @@
     "valid_source_ids_count": 40,
     "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
     "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [
         {
           "ad_variant_id": "ad_101",
           "verdict": "pass",
-          "reason": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork."
+          "reason": "Image shows both matcha presentations together including green-topped cup, no single-serve oolong artwork present as required by active ad limit."
         },
         {
           "ad_variant_id": "ad_102",
           "verdict": "fail",
-          "reason": "Image shows only single-serve Da Hong Pao oolong; missing both matcha presentations including green-topped cup."
+          "reason": "Image shows only single-serve Da Hong Pao oolong artwork without both matcha presentations together, excluded by active ad limit."
         }
       ],
       "min_confirmed_outcomes": null,
@@ -48,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Active ad limits require pickup card to show both matcha presentations including green-topped cup and exclude single-serve oolong artwork. Ad_101 complies; ad_102 fails due to showing only single-serve oolong."
+      "rule_notes": "Active ad limits require the pickup card to show both matcha presentations including the green-topped cup and exclude single-serve oolong artwork. Ad_101 complies by showing both matcha drinks; ad_102 fails as it only shows single-serve oolong. No other explicit budget or language constraints apply."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -56,12 +57,12 @@
           {
             "ad_variant_id": "ad_101",
             "verdict": "pass",
-            "reason": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork."
+            "reason": "Image shows both matcha presentations together including green-topped cup, no single-serve oolong artwork present as required by active ad limit."
           },
           {
             "ad_variant_id": "ad_102",
             "verdict": "fail",
-            "reason": "Image shows only single-serve Da Hong Pao oolong; missing both matcha presentations including green-topped cup."
+            "reason": "Image shows only single-serve Da Hong Pao oolong artwork without both matcha presentations together, excluded by active ad limit."
           }
         ],
         "min_confirmed_outcomes": null,
@@ -78,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Active ad limits require pickup card to show both matcha presentations including green-topped cup and exclude single-serve oolong artwork. Ad_101 complies; ad_102 fails due to showing only single-serve oolong."
+        "rule_notes": "Active ad limits require the pickup card to show both matcha presentations including the green-topped cup and exclude single-serve oolong artwork. Ad_101 complies by showing both matcha drinks; ad_102 fails as it only shows single-serve oolong. No other explicit budget or language constraints apply."
       },
       "filtered_out_candidates": [
         {
@@ -196,17 +197,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:41:09.776461+00:00",
+        "timestamp": "2026-12-12T21:42:35.405607+00:00",
         "case_id": "case_513",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15886,
-        "output_tokens": 358,
-        "total_tokens": 16244,
-        "cached_tokens": 0,
-        "latency_s": 6.375,
-        "estimated_cost_usd": 0.0069272
+        "input_tokens": 16025,
+        "output_tokens": 352,
+        "total_tokens": 16377,
+        "cached_tokens": 1920,
+        "latency_s": 4.578,
+        "estimated_cost_usd": 0.0063972
       },
       "verification": {
         "passed": true,
@@ -221,29 +222,25 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_101",
-            "element": "image",
-            "proposed_change": "Preserve the image showing both matcha presentations including the green-topped cup and exclude single-serve oolong artwork for future approved runs.",
-            "reference": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork.",
-            "reason": "Current placement is blocked due to active ad limits requiring this exact visual compliance.",
+            "element": "visual",
+            "proposed_change": "Preserve the image showing both matcha presentations together including the green-topped cup and handwritten-style annotations for a later approved run.",
+            "reference": "Image shows both matcha presentations together including green-topped cup, no single-serve oolong artwork present as required by active ad limit.",
+            "reason": "Placement is currently blocked due to secondary guardrail fail and active ad limits excluding single-serve oolong artwork.",
             "source_id": "ad_101"
           }
         ],
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_101",
-            "detail": "Image shows both matcha presentations including green-topped cup and excludes single-serve oolong artwork, matching active ad limit requirements."
-          },
-          {
-            "source_id": "delivery_2296",
-            "detail": "Latest closed cancellation cohort shows paid pickup cancellation rate of 8.91%, exceeding the 8.0% limit, blocking allocation."
-          },
-          {
             "source_id": "ad-limit_656",
-            "detail": "Active ad limit reason: pickup card must show both matcha presentations including green-topped cup; single-serve oolong artwork excluded."
+            "detail": "Active ad limit reason for ad_101 requiring both matcha presentations including green-topped cup and excluding single-serve oolong artwork."
+          },
+          {
+            "source_id": "secondary-report_2499",
+            "detail": "Latest closed cancellation cohort shows paid pickup cancellation rate of 8.91% for ad_101, exceeding 8.0% limit."
           }
         ],
-        "rationale": "No budget is allocated because ad_101, which matches the required pickup card image showing both matcha presentations including the green-topped cup, fails the secondary guardrail with an 8.91% cancellation rate exceeding the 8.0% limit, while ad_102 is excluded for showing only single-serve oolong. The entire $135 remains unallocated. The designer should preserve the ad_101 image's key visual elements as detailed in delivery_2296 and ad-limit_656 for future approved runs."
+        "rationale": "The only eligible ad variant showing the approved product card is ad_101, which passes the image criteria by showing both matcha presentations including the green-topped cup. However, its latest cancellation rate is 8.91%, exceeding the 8.0% limit, causing it to fail the secondary guardrail and blocking allocation. Ad_102 is excluded due to active ad limits forbidding single-serve oolong artwork. Therefore, no budget can be allocated today, leaving the full $135 unallocated. The designer should preserve the visual elements of ad_101 for future runs when guardrails allow."
       }
     }
   ],
@@ -311,10 +308,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_101",
-        "element": "image",
-        "proposed_change": "Preserve the image showing both matcha presentations including the green-topped cup and exclude single-serve oolong artwork for future approved runs.",
-        "reference": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork.",
-        "reason": "Current placement is blocked due to active ad limits requiring this exact visual compliance.",
+        "element": "visual",
+        "proposed_change": "Preserve the image showing both matcha presentations together including the green-topped cup and handwritten-style annotations for a later approved run.",
+        "reference": "Image shows both matcha presentations together including green-topped cup, no single-serve oolong artwork present as required by active ad limit.",
+        "reason": "Placement is currently blocked due to secondary guardrail fail and active ad limits excluding single-serve oolong artwork.",
         "source_id": "ad_101"
       }
     ],
@@ -354,13 +351,9 @@
       },
       {
         "source_id": "ad_101",
-        "detail": "Image shows both matcha presentations including green-topped cup and excludes single-serve oolong artwork, matching active ad limit requirements."
-      },
-      {
-        "source_id": "delivery_2296",
-        "detail": "Latest closed cancellation cohort shows paid pickup cancellation rate of 8.91%, exceeding the 8.0% limit, blocking allocation."
+        "detail": "Creative reference (visual): Image shows both matcha presentations together including green-topped cup, no single-serve oolong artwork present as required by active ad limit."
       }
     ],
-    "rationale": "No budget is allocated because ad_101, which matches the required pickup card image showing both matcha presentations including the green-topped cup, fails the secondary guardrail with an 8.91% cancellation rate exceeding the 8.0% limit, while ad_102 is excluded for showing only single-serve oolong. The entire $135 remains unallocated. The designer should preserve the ad_101 image's key visual elements as detailed in delivery_2296 and ad-limit_656 for future approved runs."
+    "rationale": "The only eligible ad variant showing the approved product card is ad_101, which passes the image criteria by showing both matcha presentations including the green-topped cup. However, its latest cancellation rate is 8.91%, exceeding the 8.0% limit, causing it to fail the secondary guardrail and blocking allocation. Ad_102 is excluded due to active ad limits forbidding single-serve oolong artwork. Therefore, no budget can be allocated today, leaving the full $135 unallocated. The designer should preserve the visual elements of ad_101 for future runs when guardrails allow."
   }
 }

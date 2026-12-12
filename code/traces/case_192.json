@@ -1,0 +1,609 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "question": "JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we buy, what did the completed trial establish, and how would you test a single creative edit next? Count an eligible Soundgear Clips order once it is paid, fulfilled, and kept through the return window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:37:32.147933+00:00",
+  "duration_s": 23.203,
+  "evidence_summary": {
+    "campaign_id": "campaign_25",
+    "brief_file": "jbl.md",
+    "as_of": "2026-07-16",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 69,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_200",
+          "verdict": "fail",
+          "reason": "Played window 00:00.4–00:04.4 lacks required side-on view showing blue open-ear clip position while wearer moves as per trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_201",
+          "verdict": "pass",
+          "reason": "Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_200"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads are trial variants with trafficking handoff requiring side-on view showing blue open-ear clip position while wearer moves. Ad_200 fails as its played footage is front-facing without visible blue clip position. Ad_201 passes with visible blue clip in side-on running scenes. No other exclusions or budget terms apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_200",
+            "verdict": "fail",
+            "reason": "Played window 00:00.4–00:04.4 lacks required side-on view showing blue open-ear clip position while wearer moves as per trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_201",
+            "verdict": "pass",
+            "reason": "Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_200"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads are trial variants with trafficking handoff requiring side-on view showing blue open-ear clip position while wearer moves. Ad_200 fails as its played footage is front-facing without visible blue clip position. Ad_201 passes with visible blue clip in side-on running scenes. No other exclusions or budget terms apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1161",
+          "ad_id": "ad_200",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_201",
+          "scope": {
+            "scope_id": "scope_1161"
+          },
+          "allocation_usd": 150.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_117",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_118",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_119",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_120",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_121",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_122",
+      "ad_source": "peer",
+      "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_181",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_201",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_200",
+      "delivery_id": "delivery_2072",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4#0.4-4.4",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_201",
+      "delivery_id": "delivery_2073",
+      "ad_source": "campaign",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4#31.7-35.8",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:21.988651+00:00",
+        "case_id": "case_192",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 29211,
+        "output_tokens": 755,
+        "total_tokens": 29966,
+        "cached_tokens": 2944,
+        "latency_s": 8.937,
+        "estimated_cost_usd": 0.0120092
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_192",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_201",
+            "scope": {
+              "scope_id": "scope_1161"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_201",
+            "element": "video segment",
+            "proposed_change": "Test a single creative edit changing the video clip from 00:31.7–00:35.8 to a slightly earlier segment showing the blue open-ear clip more prominently while preserving the side-on running view.",
+            "reference": "Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements.",
+            "reason": "To optimize engagement while maintaining the approved cue of side-on view with visible blue clip as established in the completed trial.",
+            "source_id": "ad_201"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_192",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:31.7–00:35.8 vs arm_02 00:00.4–00:04.4 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_201) with side-on view 00:31.7–00:35.8 had a confirmed cost_per_outcome of $9.94 and return rate 6.35%, passing guardrails. Arm_02 (ad_200) with front-facing view 00:00.4–00:04.4 had higher cost_per_outcome $13.45 and return rate 6.67%, but failed trafficking handoff due to lack of visible blue clip. Both arms had same audience and offer fixed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_561",
+            "detail": "Segment 00:31.7–00:33.0 of ad_201 showing side-on running with blue open-ear clip visible."
+          },
+          {
+            "source_id": "video-segment_562",
+            "detail": "Segment 00:33.0–00:34.6 of ad_201 continuing side-on running with blue clip."
+          },
+          {
+            "source_id": "video-segment_563",
+            "detail": "Segment 00:34.6–00:35.8 of ad_201 concluding side-on running with blue clip."
+          },
+          {
+            "source_id": "delivery_2073",
+            "detail": "Delivery of ad_201 with approved side-on clip view."
+          },
+          {
+            "source_id": "delivery_2072",
+            "detail": "Delivery of ad_200 with front-facing clip view failing handoff."
+          }
+        ],
+        "rationale": "Only ad_201 is eligible and recommended for full $150 allocation as ad_200 fails trafficking handoff due to front-facing clip in 00:00.4–00:04.4 window. The completed A/B test (ab-test_192) confirmed ad_201's superior cost_per_outcome $9.94 vs $13.45 and compliant return rates (6.35% vs 6.67%). Propose testing a single creative edit on ad_201's approved side-on running clip (00:31.7–00:35.8) to optimize engagement while preserving the approved cue, audience, placement, offer, destination, and CTA fixed."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:37:32.147933+00:00",
+        "case_id": "case_192",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 30124,
+        "output_tokens": 900,
+        "total_tokens": 31024,
+        "cached_tokens": 29056,
+        "latency_s": 10.156,
+        "estimated_cost_usd": 0.0047728
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_192",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_201",
+            "scope": {
+              "scope_id": "scope_1161"
+            },
+            "allocation_usd": 150.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_201",
+            "element": "video segment",
+            "proposed_change": "Test a single creative edit changing the video clip from 00:31.7–00:35.8 to a slightly earlier segment showing the blue open-ear clip more prominently while preserving the side-on running view.",
+            "reference": "Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements.",
+            "reason": "To optimize engagement while maintaining the approved cue of side-on view with visible blue clip as established in the completed trial.",
+            "source_id": "ad_201"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_192",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:31.7–00:35.8 vs arm_02 00:00.4–00:04.4 from shared video)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_201) with side-on view 00:31.7–00:35.8 had a confirmed cost_per_outcome of $9.94 and return rate 6.35%, passing guardrails. Arm_02 (ad_200) with front-facing view 00:00.4–00:04.4 had higher cost_per_outcome $13.45 and return rate 6.67%, but failed trafficking handoff due to lack of visible blue clip. Both arms had same audience and offer fixed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current video segment 00:31.7–00:35.8",
+              "New video segment slightly earlier showing blue open-ear clip more prominently"
+            ],
+            "varied": [
+              "video segment timestamp window"
+            ],
+            "held_fixed": [
+              "approved cue of side-on view with visible blue clip",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: eligible_soundgear_clips_return_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_561",
+            "detail": "Segment 00:31.7–00:33.0 of ad_201 showing side-on running with blue open-ear clip visible."
+          },
+          {
+            "source_id": "video-segment_562",
+            "detail": "Segment 00:33.0–00:34.6 of ad_201 continuing side-on running with blue clip."
+          },
+          {
+            "source_id": "video-segment_563",
+            "detail": "Segment 00:34.6–00:35.8 of ad_201 concluding side-on running with blue clip."
+          },
+          {
+            "source_id": "delivery_2073",
+            "detail": "Delivery of ad_201 with approved side-on clip view."
+          },
+          {
+            "source_id": "delivery_2072",
+            "detail": "Delivery of ad_200 with front-facing clip view failing handoff."
+          }
+        ],
+        "rationale": "Ad_201 is the only eligible variant for full $150 allocation as ad_200 fails trafficking handoff due to front-facing clip in 00:00.4–00:04.4 window. The completed A/B test (ab-test_192) confirmed ad_201's superior cost_per_outcome $9.94 vs $13.45 and compliant return rates (6.35% vs 6.67%). Propose a follow-up A/B test on ad_201 changing the video segment timestamp to a slightly earlier clip showing the blue open-ear clip more prominently while preserving the approved side-on running view, keeping audience, placement, offer, destination, and CTA fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_192",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "video segment",
+        "proposed_change": "Test a single creative edit changing the video clip from 00:31.7–00:35.8 to a slightly earlier segment showing the blue open-ear clip more prominently while preserving the side-on running view.",
+        "reference": "Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements.",
+        "reason": "To optimize engagement while maintaining the approved cue of side-on view with visible blue clip as established in the completed trial.",
+        "source_id": "ad_201"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "played video segment window (arm_01 00:31.7–00:35.8 vs arm_02 00:00.4–00:04.4 from shared video)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_201) with side-on view 00:31.7–00:35.8 had a confirmed cost_per_outcome of $9.94 and return rate 6.35%, passing guardrails. Arm_02 (ad_200) with front-facing view 00:00.4–00:04.4 had higher cost_per_outcome $13.45 and return rate 6.67%, but failed trafficking handoff due to lack of visible blue clip. Both arms had same audience and offer fixed.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current video segment 00:31.7–00:35.8",
+          "New video segment slightly earlier showing blue open-ear clip more prominently"
+        ],
+        "varied": [
+          "video segment timestamp window"
+        ],
+        "held_fixed": [
+          "approved cue of side-on view with visible blue clip",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: eligible_soundgear_clips_return_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_192",
+        "detail": "Budget $150, objective cost_per_outcome, cutoff 2026-07-16, limit eligible_soundgear_clips_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1161",
+        "detail": "Eligible placement in California (Instagram). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_5236",
+        "detail": "California qualifying outcome report for ad_200: 51 confirmed outcomes on $685.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2125",
+        "detail": "eligible_soundgear_clips_return_rate for ad_200 in California: 20 of 300 over 7 days (6.67%)."
+      },
+      {
+        "source_id": "outcome-report_5237",
+        "detail": "California qualifying outcome report for ad_201: 69 confirmed outcomes on $685.71 spend."
+      },
+      {
+        "source_id": "secondary-report_2126",
+        "detail": "eligible_soundgear_clips_return_rate for ad_201 in California: 20 of 315 over 7 days (6.35%)."
+      },
+      {
+        "source_id": "ad-limit_825",
+        "detail": "Active limit for ad_200 in scope_1161 (max spend $150): Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_826",
+        "detail": "Active limit for ad_201 in scope_1161 (max spend $150): Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_192",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-15."
+      },
+      {
+        "source_id": "video-segment_561",
+        "detail": "Segment 00:31.7–00:33.0 of ad_201 showing side-on running with blue open-ear clip visible."
+      },
+      {
+        "source_id": "video-segment_562",
+        "detail": "Segment 00:33.0–00:34.6 of ad_201 continuing side-on running with blue clip."
+      },
+      {
+        "source_id": "video-segment_563",
+        "detail": "Segment 00:34.6–00:35.8 of ad_201 concluding side-on running with blue clip."
+      },
+      {
+        "source_id": "delivery_2073",
+        "detail": "Delivery of ad_201 with approved side-on clip view."
+      },
+      {
+        "source_id": "delivery_2072",
+        "detail": "Delivery of ad_200 with front-facing clip view failing handoff."
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "Creative reference (video segment): Played window 00:31.7–00:35.8 shows side-on view with blue open-ear clip visible while wearer moves, meeting trafficking handoff requirements."
+      }
+    ],
+    "rationale": "Ad_201 is the only eligible variant for full $150 allocation as ad_200 fails trafficking handoff due to front-facing clip in 00:00.4–00:04.4 window. The completed A/B test (ab-test_192) confirmed ad_201's superior cost_per_outcome $9.94 vs $13.45 and compliant return rates (6.35% vs 6.67%). Propose a follow-up A/B test on ad_201 changing the video segment timestamp to a slightly earlier clip showing the blue open-ear clip more prominently while preserving the approved side-on running view, keeping audience, placement, offer, destination, and CTA fixed."
+  }
+}

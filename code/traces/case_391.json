@@ -4,8 +4,8 @@
   "as_of": "2026-07-03",
   "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T20:14:42.806403+00:00",
-  "duration_s": 40.0,
+  "recorded_at_utc": "2026-12-12T21:40:48.884520+00:00",
+  "duration_s": 22.937,
   "evidence_summary": {
     "campaign_id": "campaign_18",
     "brief_file": "amazon.md",
@@ -27,12 +27,12 @@
         {
           "ad_variant_id": "ad_220",
           "verdict": "fail",
-          "reason": "Missing required shared meal table visible in played window 00:04.9–00:10.5; scenes show kitchen counter and man drinking juice but no meal table."
+          "reason": "Missing required shared meal table visual in played window 00:04.9–00:10.5; no meal table visible as per trafficking handoff."
         },
         {
           "ad_variant_id": "ad_221",
           "verdict": "pass",
-          "reason": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility."
+          "reason": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement."
         }
       ],
       "min_confirmed_outcomes": null,
@@ -49,7 +49,7 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Both trial variants have signed trafficking handoffs requiring the shared meal table visible in the playback window. Ad_220's played window lacks the meal table, failing compliance. Ad_221 meets the visual requirement and passes. No language or copy issues found. No minimum confirmed outcomes or unit values specified. Test terms indicate a 2-arm test with no one-time fee."
+      "rule_notes": "The signed trafficking handoff requires the shared meal table to be visibly on screen in the playback window. Ad_220's played window lacks the meal table visual and thus fails compliance. Ad_221's played window clearly shows the meal table with food and people, passing compliance. Both ads share the same placement and handoff rules. No language or copy conflicts found. No minimum confirmed outcomes or budget exclusivity stated."
     },
     "tool_assisted_math": {
       "applied_rules": {
@@ -57,12 +57,12 @@
           {
             "ad_variant_id": "ad_220",
             "verdict": "fail",
-            "reason": "Missing required shared meal table visible in played window 00:04.9–00:10.5; scenes show kitchen counter and man drinking juice but no meal table."
+            "reason": "Missing required shared meal table visual in played window 00:04.9–00:10.5; no meal table visible as per trafficking handoff."
           },
           {
             "ad_variant_id": "ad_221",
             "verdict": "pass",
-            "reason": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility."
+            "reason": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement."
           }
         ],
         "min_confirmed_outcomes": null,
@@ -79,7 +79,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Both trial variants have signed trafficking handoffs requiring the shared meal table visible in the playback window. Ad_220's played window lacks the meal table, failing compliance. Ad_221 meets the visual requirement and passes. No language or copy issues found. No minimum confirmed outcomes or unit values specified. Test terms indicate a 2-arm test with no one-time fee."
+        "rule_notes": "The signed trafficking handoff requires the shared meal table to be visibly on screen in the playback window. Ad_220's played window lacks the meal table visual and thus fails compliance. Ad_221's played window clearly shows the meal table with food and people, passing compliance. Both ads share the same placement and handoff rules. No language or copy conflicts found. No minimum confirmed outcomes or budget exclusivity stated."
       },
       "filtered_out_candidates": [
         {
@@ -108,40 +108,62 @@
   },
   "media_inspected": [
     {
+      "ad_id": "ad_170",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_220",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_221",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_81",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_82",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_83",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
-      "cache_hit": false
+      "cache_hit": true
     },
     {
       "ad_id": "ad_84",
       "ad_source": "campaign",
       "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
-      "cache_hit": false
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_220",
+      "delivery_id": "delivery_2230",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4#4.9-10.5",
+      "cache_hit": true,
+      "clipped_window": true
+    },
+    {
+      "ad_id": "ad_221",
+      "delivery_id": "delivery_2229",
+      "ad_source": "campaign",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4#4.9-10.5",
+      "cache_hit": true,
+      "clipped_window": true
     }
   ],
   "attempts": [
@@ -150,21 +172,23 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T20:14:42.805154+00:00",
+        "timestamp": "2026-12-12T21:40:38.697839+00:00",
         "case_id": "case_391",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 16775,
-        "output_tokens": 975,
-        "total_tokens": 17750,
+        "input_tokens": 17836,
+        "output_tokens": 640,
+        "total_tokens": 18476,
         "cached_tokens": 1920,
-        "latency_s": 11.375,
-        "estimated_cost_usd": 0.007694
+        "latency_s": 8.203,
+        "estimated_cost_usd": 0.0075824
       },
       "verification": {
-        "passed": true,
-        "hard_errors": [],
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
         "warnings": []
       },
       "synthesis_snapshot": {
@@ -183,10 +207,10 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_221",
-            "element": "visual detail",
-            "proposed_change": "Preserve the shared meal table visible behind the woman interacting with kids at the dining table in the playback window 00:04.9–00:10.5 to maintain compliance with the approved trafficking handoff.",
-            "reference": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility.",
-            "reason": "This visual element passed the handoff compliance and is critical to keep for rollout approval.",
+            "element": "visual",
+            "proposed_change": "Use the shared meal table with food and people around it as the approved first-basket creative visual.",
+            "reference": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement.",
+            "reason": "Ad_221 passes the trafficking handoff requiring the shared meal table visible in the played window, unlike ad_220 which fails due to missing this visual.",
             "source_id": "ad_221"
           }
         ],
@@ -209,7 +233,94 @@
               "offer",
               "destination"
             ],
-            "finding": "Arm 01 (ad_221) spent $664.08 with 82 fulfilled first grocery orders at a cost_per_outcome of $8.10 and substitution_rate 6.38% (meets 10% guardrail). Arm 02 (ad_220) spent $664.08 with 110 fulfilled orders at $6.04 cost_per_outcome and 7.41% substitution_rate (meets guardrail). Both arms had the same audience, placement, and offer; the only change was the visual creative and product render. Ad_220 failed handoff compliance due to missing shared meal table visibility in playback window 00:04.9–00:10.5, while ad_221 passed.",
+            "finding": "Arm_01 (ad_221) spent $664.08 with 82 fulfilled first grocery orders at a cost_per_outcome of $8.10 and substitution_rate 6.38% (pass). Arm_02 (ad_220) spent $664.08 with 110 fulfilled orders at $6.04 cost_per_outcome and substitution_rate 7.41% (pass). The test changed only the visual creative and product render. Ad_220 failed trafficking handoff compliance due to missing shared meal table visual, so ad_221 is the approved creative for rollout.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_221",
+            "detail": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement."
+          },
+          {
+            "source_id": "ad_220",
+            "detail": "Played window 00:04.9–00:10.5 lacks the shared meal table visual, failing trafficking handoff."
+          }
+        ],
+        "rationale": "Ad_220 failed the trafficking handoff due to missing the shared meal table visual in the 00:04.9–00:10.5 playback window, while ad_221 passed with the required shared meal table visible. The completed A/B test (ab-test_391) compared these two visuals, showing ad_220 had a lower cost_per_outcome ($6.04) but failed compliance, so ad_221 is approved for rollout with full $160 allocation. The test held audience, placement, offer, destination, and CTA fixed, varying only the visual creative as requested."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:40:48.878709+00:00",
+        "case_id": "case_391",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18622,
+        "output_tokens": 809,
+        "total_tokens": 19431,
+        "cached_tokens": 1920,
+        "latency_s": 10.172,
+        "estimated_cost_usd": 0.0081672
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_391",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_221",
+            "scope": {
+              "scope_id": "scope_1275"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_221",
+            "element": "visual",
+            "proposed_change": "Use the shared meal table with food and people around it as the approved first-basket creative visual.",
+            "reference": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement.",
+            "reason": "Ad_221 passes the trafficking handoff requiring the shared meal table visible in the played window, unlike ad_220 which fails due to missing this visual.",
+            "source_id": "ad_221"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_391",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (grocery-feeding-a-household-1075967455322605.mp4 vs grocery-fiber-staples-1651592216504856.mp4)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_221) spent $664.08 with 82 fulfilled first grocery orders at a cost_per_outcome of $8.10 and substitution_rate 6.38% (pass). Arm_02 (ad_220) spent $664.08 with 110 fulfilled orders at $6.04 cost_per_outcome and substitution_rate 7.41% (pass). The test changed only the visual creative and product render. Ad_220 failed trafficking handoff compliance due to missing shared meal table visual, so ad_221 is the approved creative for rollout.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -222,14 +333,14 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Current approved creative with shared meal table visible (ad_221)",
-              "New variant with same cue but alternate visual cut focusing on the woman interacting with kids at dining table"
+              "Current approved creative with shared meal table visual",
+              "New creative with same audience, placement, offer, destination, and CTA"
             ],
             "varied": [
-              "visual detail focusing on woman behind dining table with food and kids in playback window 00:04.9–00:10.5"
+              "visual creative element: shared meal table with food and people around it"
             ],
             "held_fixed": [
-              "approved cue",
+              "approved trafficking handoff cue",
               "audience",
               "placement",
               "offer",
@@ -237,7 +348,7 @@
               "CTA"
             ],
             "finding": null,
-            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: substitution_rate <= 10%.",
+            "decision_rule": "Choose the arm with lower cost_per_outcome and substitution_rate <= 10% to meet primary objective and secondary guardrail.",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -249,26 +360,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad_221",
-            "detail": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility."
+            "detail": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement."
           },
           {
             "source_id": "ad_220",
-            "detail": "Played window 00:04.9–00:10.5 lacks shared meal table, showing kitchen counter and man drinking juice."
-          },
-          {
-            "source_id": "video-segment_615",
-            "detail": "Video segment 00:04.9–00:06.7 for ad_221 with 11128 playbacks at start."
-          },
-          {
-            "source_id": "video-segment_616",
-            "detail": "Video segment 00:06.7–00:08.9 for ad_221 with 8791 playbacks at start."
-          },
-          {
-            "source_id": "video-segment_617",
-            "detail": "Video segment 00:08.9–00:10.5 for ad_221 with 6899 playbacks at start."
+            "detail": "Played window 00:04.9–00:10.5 lacks the shared meal table visual, failing trafficking handoff."
           }
         ],
-        "rationale": "Ad_220 failed the trafficking handoff due to missing the shared meal table in the playback window 00:04.9–00:10.5, while ad_221 passed with the woman behind the dining table visible. The completed A/B test (ab-test_391) showed ad_220 had a lower cost_per_outcome ($6.04) but failed compliance, so only ad_221 is approved for rollout with full $160 allocation. A follow-up A/B test is proposed varying the visual detail focusing on the woman and kids at the dining table in the approved playback window, holding all else fixed to optimize cost_per_outcome and maintain substitution_rate <=10%."
+        "rationale": "Ad_220 failed trafficking handoff compliance due to missing the shared meal table visual in the 00:04.9–00:10.5 playback window, while ad_221 passed with the required visual. The completed A/B test (ab-test_391) compared these two visuals, showing ad_220 had a lower cost_per_outcome ($6.04) but failed compliance, so ad_221 is approved for rollout with full $160 allocation. A follow-up A/B test is proposed to compare the current approved creative's shared meal table visual against a new creative, holding audience, placement, offer, destination, and CTA fixed, to optimize cost_per_outcome while maintaining substitution_rate <=10%."
       }
     }
   ],
@@ -344,10 +443,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_221",
-        "element": "visual detail",
-        "proposed_change": "Preserve the shared meal table visible behind the woman interacting with kids at the dining table in the playback window 00:04.9–00:10.5 to maintain compliance with the approved trafficking handoff.",
-        "reference": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility.",
-        "reason": "This visual element passed the handoff compliance and is critical to keep for rollout approval.",
+        "element": "visual",
+        "proposed_change": "Use the shared meal table with food and people around it as the approved first-basket creative visual.",
+        "reference": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement.",
+        "reason": "Ad_221 passes the trafficking handoff requiring the shared meal table visible in the played window, unlike ad_220 which fails due to missing this visual.",
         "source_id": "ad_221"
       }
     ],
@@ -370,7 +469,7 @@
           "offer",
           "destination"
         ],
-        "finding": "Arm 01 (ad_221) spent $664.08 with 82 fulfilled first grocery orders at a cost_per_outcome of $8.10 and substitution_rate 6.38% (meets 10% guardrail). Arm 02 (ad_220) spent $664.08 with 110 fulfilled orders at $6.04 cost_per_outcome and 7.41% substitution_rate (meets guardrail). Both arms had the same audience, placement, and offer; the only change was the visual creative and product render. Ad_220 failed handoff compliance due to missing shared meal table visibility in playback window 00:04.9–00:10.5, while ad_221 passed.",
+        "finding": "Arm_01 (ad_221) spent $664.08 with 82 fulfilled first grocery orders at a cost_per_outcome of $8.10 and substitution_rate 6.38% (pass). Arm_02 (ad_220) spent $664.08 with 110 fulfilled orders at $6.04 cost_per_outcome and substitution_rate 7.41% (pass). The test changed only the visual creative and product render. Ad_220 failed trafficking handoff compliance due to missing shared meal table visual, so ad_221 is the approved creative for rollout.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -383,14 +482,14 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Current approved creative with shared meal table visible (ad_221)",
-          "New variant with same cue but alternate visual cut focusing on the woman interacting with kids at dining table"
+          "Current approved creative with shared meal table visual",
+          "New creative with same audience, placement, offer, destination, and CTA"
         ],
         "varied": [
-          "visual detail focusing on woman behind dining table with food and kids in playback window 00:04.9–00:10.5"
+          "visual creative element: shared meal table with food and people around it"
         ],
         "held_fixed": [
-          "approved cue",
+          "approved trafficking handoff cue",
           "audience",
           "placement",
           "offer",
@@ -398,7 +497,7 @@
           "CTA"
         ],
         "finding": null,
-        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: substitution_rate <= 10%.",
+        "decision_rule": "Choose the arm with lower cost_per_outcome and substitution_rate <= 10% to meet primary objective and secondary guardrail.",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -446,29 +545,17 @@
       },
       {
         "source_id": "ad_221",
-        "detail": "Played window 00:04.9–00:10.5 shows woman behind dining table with food and kids, satisfying required shared meal table visibility."
+        "detail": "Played window 00:04.9–00:10.5 shows shared meal table with food and people around it, satisfying trafficking handoff visual requirement."
       },
       {
         "source_id": "ad_220",
-        "detail": "Played window 00:04.9–00:10.5 lacks shared meal table, showing kitchen counter and man drinking juice."
-      },
-      {
-        "source_id": "video-segment_615",
-        "detail": "Video segment 00:04.9–00:06.7 for ad_221 with 11128 playbacks at start."
-      },
-      {
-        "source_id": "video-segment_616",
-        "detail": "Video segment 00:06.7–00:08.9 for ad_221 with 8791 playbacks at start."
-      },
-      {
-        "source_id": "video-segment_617",
-        "detail": "Video segment 00:08.9–00:10.5 for ad_221 with 6899 playbacks at start."
+        "detail": "Played window 00:04.9–00:10.5 lacks the shared meal table visual, failing trafficking handoff."
       },
       {
         "source_id": "delivery_2229",
         "detail": "ad_221 ran in scope_1275 on 2026-04-08: $664.08 spend, 48383 impressions, 1415 clicks."
       }
     ],
-    "rationale": "Ad_220 failed the trafficking handoff due to missing the shared meal table in the playback window 00:04.9–00:10.5, while ad_221 passed with the woman behind the dining table visible. The completed A/B test (ab-test_391) showed ad_220 had a lower cost_per_outcome ($6.04) but failed compliance, so only ad_221 is approved for rollout with full $160 allocation. A follow-up A/B test is proposed varying the visual detail focusing on the woman and kids at the dining table in the approved playback window, holding all else fixed to optimize cost_per_outcome and maintain substitution_rate <=10%."
+    "rationale": "Ad_220 failed trafficking handoff compliance due to missing the shared meal table visual in the 00:04.9–00:10.5 playback window, while ad_221 passed with the required visual. The completed A/B test (ab-test_391) compared these two visuals, showing ad_220 had a lower cost_per_outcome ($6.04) but failed compliance, so ad_221 is approved for rollout with full $160 allocation. A follow-up A/B test is proposed to compare the current approved creative's shared meal table visual against a new creative, holding audience, placement, offer, destination, and CTA fixed, to optimize cost_per_outcome while maintaining substitution_rate <=10%."
   }
 }

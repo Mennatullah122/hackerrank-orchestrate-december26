@@ -1,0 +1,350 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "question": "The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:04.822318+00:00",
+  "duration_s": 7.75,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-24",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 38,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_101",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals comply with campaign language and no exclusion in handoff; no conflicting restrictions."
+        },
+        {
+          "ad_variant_id": "ad_102",
+          "verdict": "pass",
+          "reason": "Ad copy and visuals comply with campaign language and no exclusion in handoff; no conflicting restrictions."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_101",
+          "unit_value_usd": 5.85,
+          "effective_on": "2026-07-23",
+          "source_note": "Signed account finance terms for this full $135 booking."
+        },
+        {
+          "ad_id": "ad_102",
+          "unit_value_usd": 7.1,
+          "effective_on": "2026-07-23",
+          "source_note": "Signed account finance terms for this full $135 booking."
+        }
+      ],
+      "full_budget_exclusive_alternative": true,
+      "require_positive_net_value": true,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads comply with all active trafficking handoff terms and campaign language requirements. No exclusions or disqualifications found. Both ads have signed contribution terms effective before as_of date. Reservations are full-budget alternatives with positive net value required."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_101",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals comply with campaign language and no exclusion in handoff; no conflicting restrictions."
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "verdict": "pass",
+            "reason": "Ad copy and visuals comply with campaign language and no exclusion in handoff; no conflicting restrictions."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_101",
+            "unit_value_usd": 5.85,
+            "effective_on": "2026-07-23",
+            "source_note": "Signed account finance terms for this full $135 booking."
+          },
+          {
+            "ad_id": "ad_102",
+            "unit_value_usd": 7.1,
+            "effective_on": "2026-07-23",
+            "source_note": "Signed account finance terms for this full $135 booking."
+          }
+        ],
+        "full_budget_exclusive_alternative": true,
+        "require_positive_net_value": true,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads comply with all active trafficking handoff terms and campaign language requirements. No exclusions or disqualifications found. Both ads have signed contribution terms effective before as_of date. Reservations are full-budget alternatives with positive net value required."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_564",
+          "ad_id": "ad_101",
+          "reasons": [
+            "non_positive_net_value"
+          ]
+        },
+        {
+          "scope_id": "scope_564",
+          "ad_id": "ad_102",
+          "reasons": [
+            "non_positive_net_value"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [],
+      "tool_unallocated_budget_usd": 135.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 135.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:04.818420+00:00",
+        "case_id": "case_470",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16605,
+        "output_tokens": 125,
+        "total_tokens": 16730,
+        "cached_tokens": 1920,
+        "latency_s": 2.406,
+        "estimated_cost_usd": 0.006266
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_470",
+        "allocations": [],
+        "unallocated_budget_usd": 135.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Both approved ads ad_101 and ad_102 fail the positive net value requirement with projected net values of -$35.25 and -$44.00 respectively, despite passing all trafficking and secondary guardrails. Since the request mandates reserving at most one full-budget alternative only if it offers positive net value, no allocation is recommended and the full $135 budget remains unallocated."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_470",
+    "allocations": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": -35.25,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": -44.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_470",
+        "detail": "Budget $135, objective net_value, cutoff 2026-07-24, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_564",
+        "detail": "Eligible placement in Los Angeles (Instagram). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_2451",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 144 confirmed outcomes on $988.47 spend."
+      },
+      {
+        "source_id": "secondary-report_1242",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 54 of 873 over 3 days (6.19%)."
+      },
+      {
+        "source_id": "outcome-report_2452",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 108 confirmed outcomes on $988.47 spend."
+      },
+      {
+        "source_id": "secondary-report_1241",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 35 of 595 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Active limit for ad_101 in scope_564 (max spend $135): Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Active limit for ad_102 in scope_564 (max spend $135): Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      }
+    ],
+    "rationale": "Both approved ads ad_101 and ad_102 fail the positive net value requirement with projected net values of -$35.25 and -$44.00 respectively, despite passing all trafficking and secondary guardrails. Since the request mandates reserving at most one full-budget alternative only if it offers positive net value, no allocation is recommended and the full $135 budget remains unallocated."
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "question": "CHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:09.593283+00:00",
+  "duration_s": 10.594,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-22",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 37,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_101",
+          "verdict": "pass",
+          "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+        },
+        {
+          "ad_variant_id": "ad_102",
+          "verdict": "pass",
+          "reason": "Signed placement clearance for rollout; English copy matches campaign language; no exclusion or mandatory text conflicts."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": 27.0,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "No active ad limits exclude or restrict ads beyond spend caps; all ads use English copy consistent with campaign language; test requires minimum $27 media per arm, which is noted; no other explicit exclusions or mandatory creative elements found."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_101",
+            "verdict": "pass",
+            "reason": "No exclusion or mandatory text/visual conflicts; English copy matches campaign language; no active handoff exclusions."
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "verdict": "pass",
+            "reason": "Signed placement clearance for rollout; English copy matches campaign language; no exclusion or mandatory text conflicts."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": 27.0,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "No active ad limits exclude or restrict ads beyond spend caps; all ads use English copy consistent with campaign language; test requires minimum $27 media per arm, which is noted; no other explicit exclusions or mandatory creative elements found."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_325",
+          "ad_id": "ad_101",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_102",
+          "scope": {
+            "scope_id": "scope_325"
+          },
+          "allocation_usd": 68.0
+        },
+        {
+          "ad_variant_id": "ad_101",
+          "scope": {
+            "scope_id": "scope_326"
+          },
+          "allocation_usd": 71.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 37.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 37.0,
+        "secondary_window_days": 3,
+        "per_arm_cost_usd": 27.0,
+        "num_arms": 2,
+        "one_time_fee_usd": 0.0,
+        "estimated_cost_usd": 54.0,
+        "fits_budget": false,
+        "surplus_or_shortfall_usd": -17.0,
+        "affordable_per_arm_usd": 18.5
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:09.587831+00:00",
+        "case_id": "case_122",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16258,
+        "output_tokens": 504,
+        "total_tokens": 16762,
+        "cached_tokens": 1920,
+        "latency_s": 6.813,
+        "estimated_cost_usd": 0.0067336
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_122",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_325"
+            },
+            "allocation_usd": 68.0
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_326"
+            },
+            "allocation_usd": 71.0
+          }
+        ],
+        "unallocated_budget_usd": 37.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current rollout placements in Los Angeles and Orange County",
+              "Test slot in Los Angeles with larger product crop"
+            ],
+            "varied": [
+              "Product crop size in Los Angeles test slot"
+            ],
+            "held_fixed": [
+              "Rollout placements in Los Angeles and Orange County"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: paid_pickup_cancellation_rate <= 8.0%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 37.0,
+            "fits_budget": false,
+            "fits_deadline": null,
+            "sample_size_note": "Minimum $27 media per arm required; available $37 insufficient for two arms at $27 each.",
+            "timing_note": "No test result deadline specified."
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_101",
+            "detail": "Visual details of two tea'ramisu Matcha Latte variations side-by-side with handwritten annotations."
+          },
+          {
+            "source_id": "ad_102",
+            "detail": "Visual details of tea'ramisu Da Hong Pao Milk tea with Cap with polaroid-style photos and handwritten annotations."
+          },
+          {
+            "source_id": "delivery_807",
+            "detail": "Delivery data for ad_102 in Los Angeles with active ad limit of $68."
+          },
+          {
+            "source_id": "delivery_808",
+            "detail": "Delivery data for ad_101 in Orange County."
+          },
+          {
+            "source_id": "ad-limit_67",
+            "detail": "Active ad limit of $68 for ad_102 in Los Angeles."
+          }
+        ],
+        "rationale": "The rollout allocations fund ad_102 in Los Angeles at $68 and ad_101 in Orange County at $71, totaling $139, leaving $37 unallocated. A two-arm test comparing larger product crop in Los Angeles requires $54 ($27 per arm), but only $37 is available, so the test does not fit the budget. Both ads pass handoff rules with no exclusions; the test comparison varies product crop size in Los Angeles while holding rollout placements fixed, with decision rule on cost_per_outcome and cancellation rate ≤8%."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_122",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68.0
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current rollout placements in Los Angeles and Orange County",
+          "Test slot in Los Angeles with larger product crop"
+        ],
+        "varied": [
+          "Product crop size in Los Angeles test slot"
+        ],
+        "held_fixed": [
+          "Rollout placements in Los Angeles and Orange County"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: paid_pickup_cancellation_rate <= 8.0%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 37.0,
+        "fits_budget": false,
+        "fits_deadline": null,
+        "sample_size_note": "Minimum $27 media per arm required; available $37 insufficient for two arms at $27 each.",
+        "timing_note": "No test result deadline specified."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_122",
+        "detail": "Budget $176, objective cost_per_outcome, cutoff 2026-07-22, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_325",
+        "detail": "Eligible placement in Los Angeles (Facebook). Spend cap $86."
+      },
+      {
+        "source_id": "scope_326",
+        "detail": "Eligible placement in Orange County (Facebook). Spend cap $71."
+      },
+      {
+        "source_id": "outcome-report_1617",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 28 confirmed outcomes on $106 spend."
+      },
+      {
+        "source_id": "secondary-report_878",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 6 of 56 over 3 days (10.71%)."
+      },
+      {
+        "source_id": "outcome-report_1613",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 21 confirmed outcomes on $106 spend."
+      },
+      {
+        "source_id": "secondary-report_876",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 2 of 48 over 3 days (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_1615",
+        "detail": "Orange County qualifying outcome report for ad_101: 15 confirmed outcomes on $106 spend."
+      },
+      {
+        "source_id": "secondary-report_877",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Orange County: 3 of 45 over 3 days (6.67%)."
+      },
+      {
+        "source_id": "ad-limit_67",
+        "detail": "Active limit for ad_102 in scope_325 (max spend $68): Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Visual details of two tea'ramisu Matcha Latte variations side-by-side with handwritten annotations."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Visual details of tea'ramisu Da Hong Pao Milk tea with Cap with polaroid-style photos and handwritten annotations."
+      },
+      {
+        "source_id": "delivery_807",
+        "detail": "Delivery data for ad_102 in Los Angeles with active ad limit of $68."
+      },
+      {
+        "source_id": "delivery_808",
+        "detail": "Delivery data for ad_101 in Orange County."
+      }
+    ],
+    "rationale": "The rollout allocations fund ad_102 in Los Angeles at $68 and ad_101 in Orange County at $71, totaling $139, leaving $37 unallocated. A two-arm test comparing larger product crop in Los Angeles requires $54 ($27 per arm), but only $37 is available, so the test does not fit the budget. Both ads pass handoff rules with no exclusions; the test comparison varies product crop size in Los Angeles while holding rollout placements fixed, with decision rule on cost_per_outcome and cancellation rate ≤8%."
+  }
+}

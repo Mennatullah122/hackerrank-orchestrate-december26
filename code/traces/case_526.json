@@ -1,0 +1,356 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:42:45.694491+00:00",
+  "duration_s": 4.984,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-15",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 25,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_97",
+          "scope": {
+            "scope_id": "scope_990"
+          },
+          "allocation_usd": 65.0
+        },
+        {
+          "ad_variant_id": "ad_98",
+          "scope": {
+            "scope_id": "scope_991"
+          },
+          "allocation_usd": 35.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 30.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 30.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_100",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_174",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_97",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_98",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_99",
+      "ad_source": "campaign",
+      "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:42:45.694491+00:00",
+        "case_id": "case_526",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 9796,
+        "output_tokens": 385,
+        "total_tokens": 10181,
+        "cached_tokens": 1920,
+        "latency_s": 4.968,
+        "estimated_cost_usd": 0.0039584
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_526",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_990"
+            },
+            "allocation_usd": 65.0
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_991"
+            },
+            "allocation_usd": 35.0
+          }
+        ],
+        "unallocated_budget_usd": 30.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_406",
+            "detail": "Placement approval for ad_98 in scope_990"
+          },
+          {
+            "source_id": "ad-limit_407",
+            "detail": "Placement approval for ad_97 in scope_990"
+          },
+          {
+            "source_id": "ad_97",
+            "detail": "Puma branding logo in upper left corner, retro lifestyle setting with boombox and posters"
+          },
+          {
+            "source_id": "ad_98",
+            "detail": "PUMA logo in upper right corner, model in black and white track jacket with smartphone"
+          },
+          {
+            "source_id": "delivery_1822",
+            "detail": "Delivery of ad_97 in US/Colorado with cost_per_outcome $5.87 and uninstall rate 5.88%"
+          },
+          {
+            "source_id": "delivery_1823",
+            "detail": "Delivery of ad_98 in US/Texas with cost_per_outcome $17.46 and uninstall rate 6.25%"
+          }
+        ],
+        "rationale": "Fund ad_97 with $65 in US/Colorado where it has a confirmed cost_per_outcome of $5.87 and uninstall rate 5.88%, and fund ad_98 with $35 in US/Texas where it has a confirmed cost_per_outcome of $17.46 and uninstall rate 6.25%, both meeting the secondary guardrail of uninstall rate ≤10%. The remaining $30 is unallocated due to budget constraints and active caps; no creative edits or tests are proposed as the question focuses on funding allocation only."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_526",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_526",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-10-15, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Eligible placement in Colorado (Facebook). Spend cap $65."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Eligible placement in Texas (Facebook). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3828",
+        "detail": "Colorado qualifying outcome report for ad_97: 154 confirmed outcomes on $903.87 spend."
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "seven_day_uninstall_rate for ad_97 in Colorado: 33 of 561 over 7 days (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_3826",
+        "detail": "Colorado qualifying outcome report for ad_98: 88 confirmed outcomes on $903.87 spend."
+      },
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "seven_day_uninstall_rate for ad_98 in Colorado: 66 of 834 over 7 days (7.91%)."
+      },
+      {
+        "source_id": "outcome-report_3830",
+        "detail": "Texas qualifying outcome report for ad_98: 55 confirmed outcomes on $960.41 spend."
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "seven_day_uninstall_rate for ad_98 in Texas: 22 of 352 over 7 days (6.25%)."
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Active limit for ad_97 in scope_990 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad-limit_406",
+        "detail": "Active limit for ad_98 in scope_990 (max spend $65): Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Puma branding logo in upper left corner, retro lifestyle setting with boombox and posters"
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "PUMA logo in upper right corner, model in black and white track jacket with smartphone"
+      },
+      {
+        "source_id": "delivery_1822",
+        "detail": "Delivery of ad_97 in US/Colorado with cost_per_outcome $5.87 and uninstall rate 5.88%"
+      },
+      {
+        "source_id": "delivery_1823",
+        "detail": "Delivery of ad_98 in US/Texas with cost_per_outcome $17.46 and uninstall rate 6.25%"
+      }
+    ],
+    "rationale": "Fund ad_97 with $65 in US/Colorado where it has a confirmed cost_per_outcome of $5.87 and uninstall rate 5.88%, and fund ad_98 with $35 in US/Texas where it has a confirmed cost_per_outcome of $17.46 and uninstall rate 6.25%, both meeting the secondary guardrail of uninstall rate ≤10%. The remaining $30 is unallocated due to budget constraints and active caps; no creative edits or tests are proposed as the question focuses on funding allocation only."
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "question": "Can we fill Seattle’s pickup placement without commissioning a new asset? Confirm which current version meets the signed placement note, even if the other version has more creative evidence. Suggest one wording change if we test this placement later. Count one first fulfilled paid app order per attributed new install.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:43:28.296987+00:00",
+  "duration_s": 8.594,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 1,
+    "valid_source_ids_count": 52,
+    "media_gating_reason": "ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_12",
+          "verdict": "pass",
+          "reason": "Ad copy includes pickup-time promise and 'Install Now' CTA with no attached image or video, matching caption-only placement requirement."
+        },
+        {
+          "ad_variant_id": "ad_13",
+          "verdict": "fail",
+          "reason": "Video ad includes attached video footage, violating the caption-only placement requirement to send no attached image or video."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_13"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active ad limits require a caption-only placement with pickup-time promise in copy and no attached image/video. Ad_12 complies; Ad_13 fails due to video presence."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_12",
+            "verdict": "pass",
+            "reason": "Ad copy includes pickup-time promise and 'Install Now' CTA with no attached image or video, matching caption-only placement requirement."
+          },
+          {
+            "ad_variant_id": "ad_13",
+            "verdict": "fail",
+            "reason": "Video ad includes attached video footage, violating the caption-only placement requirement to send no attached image or video."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_13"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active ad limits require a caption-only placement with pickup-time promise in copy and no attached image/video. Ad_12 complies; Ad_13 fails due to video presence."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1335",
+          "ad_id": "ad_13",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_1335"
+          },
+          "allocation_usd": 130.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_13",
+      "delivery_id": "delivery_2312",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4#0.0-10.0",
+      "cache_hit": true,
+      "clipped_window": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:43:28.293716+00:00",
+        "case_id": "case_570",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18346,
+        "output_tokens": 349,
+        "total_tokens": 18695,
+        "cached_tokens": 1920,
+        "latency_s": 4.516,
+        "estimated_cost_usd": 0.0073208
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_570",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_1335"
+            },
+            "allocation_usd": 130.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_12",
+            "element": "copy",
+            "proposed_change": "Test changing the CTA from 'Install Now' to 'Order Now' to better emphasize pickup convenience.",
+            "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "reason": "To enhance clarity and urgency for the pickup placement in Seattle without new creative production.",
+            "source_id": "ad_12"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_12",
+            "detail": "Ad copy includes pickup-time promise and 'Install Now' CTA with no attached image or video, matching caption-only placement requirement."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Video ad includes attached video footage, violating the caption-only placement requirement to send no attached image or video."
+          },
+          {
+            "source_id": "ad-limit_632",
+            "detail": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+          }
+        ],
+        "rationale": "Only ad_12 passes the caption-only placement rule with copy including pickup-time promise and no attached media, while ad_13 fails due to video presence. The entire $130 budget is allocated to ad_12 in Seattle's pickup placement with zero unallocated budget. For future testing, a wording change from 'Install Now' to 'Order Now' is suggested to better align with the pickup convenience message without requiring new creative assets."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_570",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 322
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_12",
+        "element": "copy",
+        "proposed_change": "Test changing the CTA from 'Install Now' to 'Order Now' to better emphasize pickup convenience.",
+        "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "reason": "To enhance clarity and urgency for the pickup placement in Seattle without new creative production.",
+        "source_id": "ad_12"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_570",
+        "detail": "Budget $130, objective cost_per_outcome, cutoff 2026-06-04, limit seven_day_uninstall_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1335",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_4859",
+        "detail": "Seattle qualifying outcome report for ad_12: 104 confirmed outcomes on $732.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2330",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle: 21 of 322 over 7 days (6.52%)."
+      },
+      {
+        "source_id": "outcome-report_4857",
+        "detail": "Seattle qualifying outcome report for ad_13: 104 confirmed outcomes on $732.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2329",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 24 of 306 over 7 days (7.84%)."
+      },
+      {
+        "source_id": "ad-limit_632",
+        "detail": "Active limit for ad_12 in scope_1335 (max spend $130): Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+      },
+      {
+        "source_id": "ad-limit_635",
+        "detail": "Active limit for ad_13 in scope_1335 (max spend $130): Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+      },
+      {
+        "source_id": "ad_12",
+        "detail": "Ad copy includes pickup-time promise and 'Install Now' CTA with no attached image or video, matching caption-only placement requirement."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Video ad includes attached video footage, violating the caption-only placement requirement to send no attached image or video."
+      },
+      {
+        "source_id": "delivery_2313",
+        "detail": "ad_12 ran in scope_1335 on 2026-04-19: $732.08 spend, 56746 impressions, 1266 clicks."
+      }
+    ],
+    "rationale": "Only ad_12 passes the caption-only placement rule with copy including pickup-time promise and no attached media, while ad_13 fails due to video presence. The entire $130 budget is allocated to ad_12 in Seattle's pickup placement with zero unallocated budget. For future testing, a wording change from 'Install Now' to 'Order Now' is suggested to better align with the pickup convenience message without requiring new creative assets."
+  }
+}

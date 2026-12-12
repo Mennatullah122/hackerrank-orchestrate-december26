@@ -1,0 +1,286 @@
+{
+  "case_id": "case_413",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2244 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:41:01.119931+00:00",
+  "duration_s": 3.938,
+  "evidence_summary": {
+    "campaign_id": "campaign_27",
+    "brief_file": "hersheys.md",
+    "as_of": "2026-05-09",
+    "num_case_scopes": 3,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 4,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 29,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_1284"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_127",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_128",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_129",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_130",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_183",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_208",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_209",
+      "ad_source": "campaign",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:41:01.112120+00:00",
+        "case_id": "case_413",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13749,
+        "output_tokens": 262,
+        "total_tokens": 14011,
+        "cached_tokens": 1920,
+        "latency_s": 3.906,
+        "estimated_cost_usd": 0.0053428
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_413",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_127",
+            "scope": {
+              "scope_id": "scope_1284"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2244",
+            "detail": "Past campaign report used as reference for review"
+          },
+          {
+            "source_id": "delivery_2241",
+            "detail": "Delivery with confirmed cost_per_outcome 4.66 USD and substitution rate 8.11% meeting guardrail"
+          },
+          {
+            "source_id": "ad_127",
+            "detail": "Creative featuring multiple people in subway enjoying Hershey's Creme Bars with no pricing or promo offers"
+          }
+        ],
+        "rationale": "The past campaign report delivery_2244 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best current benchmark is delivery_2241 with ad_127 in scope_1284, showing a confirmed cost_per_outcome of $4.66 and a substitution rate of 8.11%, which meets the 10% guardrail. The entire $160 budget should be allocated to ad_127 in scope_1284 as recommended, focusing spend on retained orders containing the featured Creme Bar."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_413",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 333
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_413",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-05-09, limit featured_bar_substitution_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1284",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_4709",
+        "detail": "Northeast qualifying outcome report for ad_127: 198 confirmed outcomes on $923.49 spend."
+      },
+      {
+        "source_id": "secondary-report_2269",
+        "detail": "featured_bar_substitution_rate for ad_127 in Northeast: 27 of 333 over 3 days (8.11%)."
+      },
+      {
+        "source_id": "outcome-report_4711",
+        "detail": "Northeast qualifying outcome report for ad_128: 162 confirmed outcomes on $923.49 spend."
+      },
+      {
+        "source_id": "secondary-report_2270",
+        "detail": "featured_bar_substitution_rate for ad_128 in Northeast: 35 of 448 over 3 days (7.81%)."
+      },
+      {
+        "source_id": "delivery_2244",
+        "detail": "Past campaign report used as reference for review"
+      },
+      {
+        "source_id": "delivery_2241",
+        "detail": "Delivery with confirmed cost_per_outcome 4.66 USD and substitution rate 8.11% meeting guardrail"
+      },
+      {
+        "source_id": "ad_127",
+        "detail": "Creative featuring multiple people in subway enjoying Hershey's Creme Bars with no pricing or promo offers"
+      }
+    ],
+    "rationale": "The past campaign report delivery_2244 lacks confirmed primary and secondary metrics, so it is not a usable benchmark. The best current benchmark is delivery_2241 with ad_127 in scope_1284, showing a confirmed cost_per_outcome of $4.66 and a substitution rate of 8.11%, which meets the 10% guardrail. The entire $160 budget should be allocated to ad_127 in scope_1284 as recommended, focusing spend on retained orders containing the featured Creme Bar."
+  }
+}

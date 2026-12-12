@@ -1,0 +1,431 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "question": "The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T21:36:10.253179+00:00",
+  "duration_s": 10.438,
+  "evidence_summary": {
+    "campaign_id": "campaign_24",
+    "brief_file": "lovable.md",
+    "as_of": "2026-02-04",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 28,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_381",
+          "ad_id": "ad_113",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_114",
+          "scope": {
+            "scope_id": "scope_381"
+          },
+          "allocation_usd": 72.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 73.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 73.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_113",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_114",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_116",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_179",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_180",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_198",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_199",
+      "ad_source": "campaign",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:04.734802+00:00",
+        "case_id": "case_124",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 13598,
+        "output_tokens": 342,
+        "total_tokens": 13940,
+        "cached_tokens": 1920,
+        "latency_s": 4.906,
+        "estimated_cost_usd": 0.0054104
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_124",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_381"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_113",
+            "element": "creative strategy",
+            "proposed_change": "Develop a follow-up creative test with revised messaging or visuals to improve engagement and outcomes, as current cohort has zero verified first published projects.",
+            "reference": "Ad copy: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\"",
+            "reason": "Current delivery_893 for ad_113 has zero qualifying outcomes, indicating a need for creative revision before further spend.",
+            "source_id": "ad_113"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_893",
+            "detail": "Delivery with zero qualifying outcomes for ad_113, confirming disappointing launch."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Original ad copy and creative details for ad_113."
+          },
+          {
+            "source_id": "ad-limit_83",
+            "detail": "Active ad limit capping ad_114 at $72 spend."
+          }
+        ],
+        "rationale": "Only ad_114 is eligible for allocation with $72 assigned and $73 unallocated per tool-assisted math; ad_113 is filtered out due to zero qualifying outcomes despite meeting secondary guardrail at 7.41%. Since ad_113's current cohort has zero verified first published projects, a follow-up creative test is recommended to revise messaging or visuals before further spend. No test pricing or deadline is provided, so no test proposal is included."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T21:36:10.250100+00:00",
+        "case_id": "case_124",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14072,
+        "output_tokens": 473,
+        "total_tokens": 14545,
+        "cached_tokens": 0,
+        "latency_s": 5.516,
+        "estimated_cost_usd": 0.0063856
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_124",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_114",
+            "scope": {
+              "scope_id": "scope_381"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 73.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_113",
+            "element": "creative strategy",
+            "proposed_change": "Develop a follow-up creative test with revised messaging or visuals to improve engagement and outcomes, as current cohort has zero verified first published projects.",
+            "reference": "Ad copy: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\"",
+            "reason": "Current delivery_893 for ad_113 has zero qualifying outcomes, indicating a need for creative revision before further spend.",
+            "source_id": "ad_113"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current ad_113 creative",
+              "Revised ad_113 creative with updated messaging or visuals"
+            ],
+            "varied": [
+              "creative messaging and/or visual elements in ad_113"
+            ],
+            "held_fixed": [
+              "scope (scope_381)",
+              "budget",
+              "other campaign elements"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_893",
+            "detail": "Delivery with zero qualifying outcomes for ad_113, confirming disappointing launch."
+          },
+          {
+            "source_id": "ad_113",
+            "detail": "Original ad copy and creative details for ad_113."
+          },
+          {
+            "source_id": "ad-limit_83",
+            "detail": "Active ad limit capping ad_114 at $72 spend."
+          }
+        ],
+        "rationale": "Tool-assisted math allocates $72 to ad_114 with $73 unallocated; ad_113 is filtered out due to zero qualifying outcomes despite passing the secondary guardrail at 7.41%. Given ad_113's zero verified first published projects, a follow-up creative test is recommended to revise messaging or visuals before further spend. No test pricing or deadline is provided, so the proposed test has null cost and timing fields as required."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_124",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 383.05,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 648
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 454.85,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 535
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "creative strategy",
+        "proposed_change": "Develop a follow-up creative test with revised messaging or visuals to improve engagement and outcomes, as current cohort has zero verified first published projects.",
+        "reference": "Ad copy: \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\"",
+        "reason": "Current delivery_893 for ad_113 has zero qualifying outcomes, indicating a need for creative revision before further spend.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_113 creative",
+          "Revised ad_113 creative with updated messaging or visuals"
+        ],
+        "varied": [
+          "creative messaging and/or visual elements in ad_113"
+        ],
+        "held_fixed": [
+          "scope (scope_381)",
+          "budget",
+          "other campaign elements"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: post_publish_verification_failure_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_124",
+        "detail": "Budget $145, objective cost_per_outcome, cutoff 2026-02-04, limit post_publish_verification_failure_rate <= 10%."
+      },
+      {
+        "source_id": "scope_381",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_1813",
+        "detail": "Northeast qualifying outcome report for ad_113: 0 confirmed outcomes on $383.05 spend."
+      },
+      {
+        "source_id": "secondary-report_962",
+        "detail": "post_publish_verification_failure_rate for ad_113 in Northeast: 48 of 648 over 3 days (7.41%)."
+      },
+      {
+        "source_id": "outcome-report_1811",
+        "detail": "Northeast qualifying outcome report for ad_114: 50 confirmed outcomes on $454.85 spend."
+      },
+      {
+        "source_id": "secondary-report_963",
+        "detail": "post_publish_verification_failure_rate for ad_114 in Northeast: 40 of 535 over 3 days (7.48%)."
+      },
+      {
+        "source_id": "ad-limit_83",
+        "detail": "Active limit for ad_114 in scope_381 (max spend $72): Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_893",
+        "detail": "Delivery with zero qualifying outcomes for ad_113, confirming disappointing launch."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Original ad copy and creative details for ad_113."
+      },
+      {
+        "source_id": "delivery_894",
+        "detail": "ad_114 ran in scope_381 on 2026-01-20: $454.85 spend, 28955 impressions, 914 clicks."
+      }
+    ],
+    "rationale": "Tool-assisted math allocates $72 to ad_114 with $73 unallocated; ad_113 is filtered out due to zero qualifying outcomes despite passing the secondary guardrail at 7.41%. Given ad_113's zero verified first published projects, a follow-up creative test is recommended to revise messaging or visuals before further spend. No test pricing or deadline is provided, so the proposed test has null cost and timing fields as required."
+  }
+}
