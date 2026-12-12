@@ -4,8 +4,8 @@
   "as_of": "2026-04-15",
   "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:05:06.251332+00:00",
-  "duration_s": 6.797,
+  "recorded_at_utc": "2026-12-12T18:27:06.964195+00:00",
+  "duration_s": 3.907,
   "evidence_summary": {
     "campaign_id": "campaign_17",
     "brief_file": "renault.md",
@@ -19,33 +19,89 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 0,
     "valid_source_ids_count": 28,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_126",
+          "ad_id": "ad_75",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_126"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 20.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 20.0,
+        "secondary_window_days": 4
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:05:06.251332+00:00",
+        "timestamp": "2026-12-12T18:27:06.964195+00:00",
         "case_id": "case_35",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 9114,
-        "output_tokens": 2758,
-        "total_tokens": 11872,
-        "cached_tokens": 0,
-        "latency_s": 6.781,
-        "estimated_cost_usd": 0.0020146
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 8420,
+        "output_tokens": 279,
+        "total_tokens": 8699,
+        "cached_tokens": 1920,
+        "latency_s": 3.891,
+        "estimated_cost_usd": 0.0032384
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_35",
         "allocations": [
           {
@@ -57,101 +113,28 @@
           }
         ],
         "unallocated_budget_usd": 20.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_75",
-            "scope": {
-              "scope_id": "scope_126"
-            },
-            "spend_usd": 45.0,
-            "qualifying_outcomes": 15,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 10.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 2,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_76",
-            "scope": {
-              "scope_id": "scope_126"
-            },
-            "spend_usd": 60.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 10.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 2,
-              "denominator": 20
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_35",
-            "detail": "Client marketing request with $70 budget and objective cost_per_outcome."
-          },
-          {
-            "source_id": "scope_126",
-            "detail": "Target scope in GB / West Midlands / Facebook."
-          },
-          {
-            "source_id": "ad_75",
-            "detail": "Renault campaign ad with $3.00 historical cost per outcome."
-          },
-          {
-            "source_id": "ad_76",
-            "detail": "Renault campaign ad with $5.00 historical cost per outcome."
-          },
-          {
-            "source_id": "delivery_521",
-            "detail": "Past delivery metrics for ad_75 showing 15 qualifying outcomes."
-          },
-          {
-            "source_id": "delivery_522",
-            "detail": "Past delivery metrics for ad_76 showing 12 qualifying outcomes."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "ad-limit_07",
-            "detail": "Active ad limit for ad_75 capping spend at $0.0 due to no remaining appointments."
+            "detail": "Zero max spend due to dealer no remaining eligible appointments for ad_75"
           },
           {
             "source_id": "ad-limit_08",
-            "detail": "Active ad limit for ad_76 capping spend at $50.0."
+            "detail": "Max spend $50 allowed for ad_76"
+          },
+          {
+            "source_id": "delivery_521",
+            "detail": "Historical cost per attended drive $3.00 for ad_75"
+          },
+          {
+            "source_id": "delivery_522",
+            "detail": "Historical cost per attended drive $5.00 for ad_76"
           }
         ],
-        "rationale": "We allocate $50.0 to ad_76 in scope_126 up to its active ad limit cap, leaving $20.0 unallocated out of the $70.0 total budget due to the $0.0 cap on ad_75 resulting from stopped appointments. We recommend asking the dealer to reopen the route associated with ad_75 to absorb the $20.0 unused budget, supported by its superior historical cost per attended drive of $3.00 compared to $5.00 for ad_76."
+        "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining appointments, so no allocation is possible there. The entire $50 allocation is placed on ad_76, which has a $50 max spend cap and a historical cost per attended drive of $5.00; $20 remains unallocated due to these limits. We recommend requesting the reopening of the route served by ad_75, which historically achieved a lower cost per attended drive of $3.00, to absorb the unused budget and improve cost efficiency."
       }
     }
   ],
@@ -184,10 +167,7 @@
           "name": "cost_per_outcome",
           "value": 3.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -212,10 +192,7 @@
           "name": "cost_per_outcome",
           "value": 5.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -235,37 +212,45 @@
     "evidence_refs": [
       {
         "source_id": "case_35",
-        "detail": "Client marketing request with $70 budget and objective cost_per_outcome."
+        "detail": "Budget $70, objective cost_per_outcome, cutoff 2026-04-15, limit dealer_no_show_rate <= 18%."
       },
       {
         "source_id": "scope_126",
-        "detail": "Target scope in GB / West Midlands / Facebook."
+        "detail": "Eligible placement in West Midlands (Facebook). Spend cap $70."
       },
       {
-        "source_id": "ad_75",
-        "detail": "Renault campaign ad with $3.00 historical cost per outcome."
+        "source_id": "outcome-report_1042",
+        "detail": "West Midlands qualifying outcome report for ad_75: 15 confirmed outcomes on $45 spend."
       },
       {
-        "source_id": "ad_76",
-        "detail": "Renault campaign ad with $5.00 historical cost per outcome."
+        "source_id": "secondary-report_582",
+        "detail": "dealer_no_show_rate for ad_75 in West Midlands: 2 of 20 over 4 days (10.0%)."
       },
       {
-        "source_id": "delivery_521",
-        "detail": "Past delivery metrics for ad_75 showing 15 qualifying outcomes."
+        "source_id": "outcome-report_1044",
+        "detail": "West Midlands qualifying outcome report for ad_76: 12 confirmed outcomes on $60 spend."
       },
       {
-        "source_id": "delivery_522",
-        "detail": "Past delivery metrics for ad_76 showing 12 qualifying outcomes."
+        "source_id": "secondary-report_583",
+        "detail": "dealer_no_show_rate for ad_76 in West Midlands: 2 of 20 over 4 days (10.0%)."
       },
       {
         "source_id": "ad-limit_07",
-        "detail": "Active ad limit for ad_75 capping spend at $0.0 due to no remaining appointments."
+        "detail": "Active limit for ad_75 in scope_126 (max spend $0): The dealer on this route has no remaining eligible appointments."
       },
       {
         "source_id": "ad-limit_08",
-        "detail": "Active ad limit for ad_76 capping spend at $50.0."
+        "detail": "Active limit for ad_76 in scope_126 (max spend $50): The dealer can support $50 of additional spend in this window."
+      },
+      {
+        "source_id": "delivery_521",
+        "detail": "Historical cost per attended drive $3.00 for ad_75"
+      },
+      {
+        "source_id": "delivery_522",
+        "detail": "Historical cost per attended drive $5.00 for ad_76"
       }
     ],
-    "rationale": "We allocate $50.0 to ad_76 in scope_126 up to its active ad limit cap, leaving $20.0 unallocated out of the $70.0 total budget due to the $0.0 cap on ad_75 resulting from stopped appointments. We recommend asking the dealer to reopen the route associated with ad_75 to absorb the $20.0 unused budget, supported by its superior historical cost per attended drive of $3.00 compared to $5.00 for ad_76."
+    "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining appointments, so no allocation is possible there. The entire $50 allocation is placed on ad_76, which has a $50 max spend cap and a historical cost per attended drive of $5.00; $20 remains unallocated due to these limits. We recommend requesting the reopening of the route served by ad_75, which historically achieved a lower cost per attended drive of $3.00, to absorb the unused budget and improve cost efficiency."
   }
 }

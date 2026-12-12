@@ -4,8 +4,8 @@
   "as_of": "2026-09-20",
   "question": "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B. A historic area B delivery looks stronger, and area A still shows eligible audiences. Check which area B audience is actually bookable. Explain the separate exclusion for the archive and for the area A inventory. Count one eligible first app open following a new install attributed to the ad.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:02:13.665982+00:00",
-  "duration_s": 14.235,
+  "recorded_at_utc": "2026-12-12T18:26:51.464118+00:00",
+  "duration_s": 3.938,
   "evidence_summary": {
     "campaign_id": "campaign_14",
     "brief_file": "draftkings.md",
@@ -19,33 +19,124 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 0,
     "valid_source_ids_count": 77,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_73",
+          "ad_id": "ad_64",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_99",
+          "ad_id": "ad_66",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_99",
+          "ad_id": "ad_65",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_73",
+          "ad_id": "ad_66",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_73",
+          "ad_id": "ad_63",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_99",
+          "ad_id": "ad_64",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_63",
+          "scope": {
+            "scope_id": "scope_99"
+          },
+          "allocation_usd": 70.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 101.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 101.0,
+        "secondary_window_days": 3
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:02:13.664017+00:00",
+        "timestamp": "2026-12-12T18:26:51.461755+00:00",
         "case_id": "case_15",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 18231,
-        "output_tokens": 6817,
-        "total_tokens": 25048,
-        "cached_tokens": 0,
-        "latency_s": 14.219,
-        "estimated_cost_usd": 0.0045499
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15604,
+        "output_tokens": 275,
+        "total_tokens": 15879,
+        "cached_tokens": 1920,
+        "latency_s": 3.922,
+        "estimated_cost_usd": 0.0061056
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_15",
         "allocations": [
           {
@@ -57,493 +148,24 @@
           }
         ],
         "unallocated_budget_usd": 101.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_63",
-            "scope": {
-              "scope_id": "scope_39"
-            },
-            "spend_usd": 78.0,
-            "qualifying_outcomes": 24,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.25,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 4.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_64",
-            "scope": {
-              "scope_id": "scope_39"
-            },
-            "spend_usd": 51.0,
-            "qualifying_outcomes": 29,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 1.76,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 3.33,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 30
-            }
-          },
-          {
-            "ad_variant_id": "ad_65",
-            "scope": {
-              "scope_id": "scope_39"
-            },
-            "spend_usd": 82.0,
-            "qualifying_outcomes": 23,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.57,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 4.17,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 24
-            }
-          },
-          {
-            "ad_variant_id": "ad_66",
-            "scope": {
-              "scope_id": "scope_39"
-            },
-            "spend_usd": 77.0,
-            "qualifying_outcomes": 32,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.41,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 20.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 8,
-              "denominator": 40
-            }
-          },
-          {
-            "ad_variant_id": "ad_63",
-            "scope": {
-              "scope_id": "scope_58"
-            },
-            "spend_usd": 57.0,
-            "qualifying_outcomes": 28,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.04,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 3.45,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 29
-            }
-          },
-          {
-            "ad_variant_id": "ad_64",
-            "scope": {
-              "scope_id": "scope_58"
-            },
-            "spend_usd": 61.0,
-            "qualifying_outcomes": 30,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.03,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 18.92,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 7,
-              "denominator": 37
-            }
-          },
-          {
-            "ad_variant_id": "ad_65",
-            "scope": {
-              "scope_id": "scope_58"
-            },
-            "spend_usd": 67.0,
-            "qualifying_outcomes": 22,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.05,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 4.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 23
-            }
-          },
-          {
-            "ad_variant_id": "ad_66",
-            "scope": {
-              "scope_id": "scope_58"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 25,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.08,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 3.85,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 26
-            }
-          },
-          {
-            "ad_variant_id": "ad_63",
-            "scope": {
-              "scope_id": "scope_73"
-            },
-            "spend_usd": 74.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.17,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 7.69,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 13
-            }
-          },
-          {
-            "ad_variant_id": "ad_64",
-            "scope": {
-              "scope_id": "scope_73"
-            },
-            "spend_usd": 54.0,
-            "qualifying_outcomes": 21,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.57,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 19.23,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 5,
-              "denominator": 26
-            }
-          },
-          {
-            "ad_variant_id": "ad_65",
-            "scope": {
-              "scope_id": "scope_73"
-            },
-            "spend_usd": 68.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.58,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 5.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_66",
-            "scope": {
-              "scope_id": "scope_73"
-            },
-            "spend_usd": 80.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_63",
-            "scope": {
-              "scope_id": "scope_99"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 18,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.44,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 4.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_64",
-            "scope": {
-              "scope_id": "scope_99"
-            },
-            "spend_usd": 82.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.83,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 7.69,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 13
-            }
-          },
-          {
-            "ad_variant_id": "ad_65",
-            "scope": {
-              "scope_id": "scope_99"
-            },
-            "spend_usd": 64.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_66",
-            "scope": {
-              "scope_id": "scope_99"
-            },
-            "spend_usd": 79.0,
-            "qualifying_outcomes": 22,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.59,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "first_session_eligibility_rejection_rate",
-              "value": 18.52,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 5.0,
-              "meets_limit": false,
-              "numerator": 5,
-              "denominator": 27
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_15",
-            "detail": "Client marketing request and constraints for case 15."
-          },
-          {
-            "source_id": "campaign_14",
-            "detail": "Campaign ID 14 metadata."
-          },
-          {
-            "source_id": "draftkings.md",
-            "detail": "Campaign brief detailing success criteria and budget guidelines."
-          },
-          {
-            "source_id": "scope_39",
-            "detail": "Ineligible Spanish-language iOS scope in designated area A."
-          },
-          {
-            "source_id": "scope_58",
-            "detail": "Ineligible Spanish-language Android scope in designated area B."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "scope_73",
-            "detail": "Eligible English-language iOS scope in designated area A with zero forward-looking max spend."
+            "detail": "Area A scope is eligible but has zero max spend USD, thus no budget allocation."
           },
           {
             "source_id": "scope_99",
-            "detail": "Eligible English-language Android scope in designated area B with USD 70.0 max forward spend."
+            "detail": "Area B scope is eligible with max spend USD 70, allowing allocation only here."
           },
           {
-            "source_id": "delivery_246",
-            "detail": "Historic delivery for ad_63 in scope_99 confirming strong performance and compliance."
+            "source_id": "delivery_237",
+            "detail": "Area A delivery with ad_64 fails secondary guardrail with 19.23% rejection rate, excluded from allocation."
           }
         ],
-        "rationale": "We allocate USD 70.0 to ad_63 in scope_99 (designated area B, Android, en-US), which is the bookable audience meeting the secondary rejection rate guardrail of <=5.0% with a confirmed CPO of $3.44. Designated area B Spanish-language audiences (scope_58) and area A Spanish-language audiences (scope_39) are excluded as archive/ineligible, while area A English-language inventory (scope_73) is ineligible for new funding today due to a zero forward-looking max spend cap. Success is measured as one eligible first app open following a new install attributed to the ad, leaving USD 101.0 unallocated."
+        "rationale": "Only scope_99 (Area B, en-US, Android) is bookable with a max spend of $70, so the entire allocation of $70 is assigned to ad_63 there, leaving $101 unallocated due to zero max spend in Area A (scope_73). Area A scopes are excluded because their max spend USD is zero despite eligibility, and the archive (scope_73) is excluded for the same reason. The eligible first app open is counted as the qualifying outcome event per ad and scope, consistent with the primary metric definition."
       }
     }
   ],
@@ -568,230 +190,6 @@
       {
         "ad_variant_id": "ad_63",
         "scope": {
-          "scope_id": "scope_39"
-        },
-        "spend_usd": 78.0,
-        "qualifying_outcomes": 24,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.25,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 4.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 25
-        }
-      },
-      {
-        "ad_variant_id": "ad_64",
-        "scope": {
-          "scope_id": "scope_39"
-        },
-        "spend_usd": 51.0,
-        "qualifying_outcomes": 29,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 1.76,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 3.33,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 30
-        }
-      },
-      {
-        "ad_variant_id": "ad_65",
-        "scope": {
-          "scope_id": "scope_39"
-        },
-        "spend_usd": 82.0,
-        "qualifying_outcomes": 23,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.57,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 4.17,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 24
-        }
-      },
-      {
-        "ad_variant_id": "ad_66",
-        "scope": {
-          "scope_id": "scope_39"
-        },
-        "spend_usd": 77.0,
-        "qualifying_outcomes": 32,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.41,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 20.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": false,
-          "numerator": 8,
-          "denominator": 40
-        }
-      },
-      {
-        "ad_variant_id": "ad_63",
-        "scope": {
-          "scope_id": "scope_58"
-        },
-        "spend_usd": 57.0,
-        "qualifying_outcomes": 28,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.04,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 3.45,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 29
-        }
-      },
-      {
-        "ad_variant_id": "ad_64",
-        "scope": {
-          "scope_id": "scope_58"
-        },
-        "spend_usd": 61.0,
-        "qualifying_outcomes": 30,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.03,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 18.92,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": false,
-          "numerator": 7,
-          "denominator": 37
-        }
-      },
-      {
-        "ad_variant_id": "ad_65",
-        "scope": {
-          "scope_id": "scope_58"
-        },
-        "spend_usd": 67.0,
-        "qualifying_outcomes": 22,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.05,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 4.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 23
-        }
-      },
-      {
-        "ad_variant_id": "ad_66",
-        "scope": {
-          "scope_id": "scope_58"
-        },
-        "spend_usd": 52.0,
-        "qualifying_outcomes": 25,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.08,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "first_session_eligibility_rejection_rate",
-          "value": 3.85,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 5.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 26
-        }
-      },
-      {
-        "ad_variant_id": "ad_63",
-        "scope": {
           "scope_id": "scope_73"
         },
         "spend_usd": 74.0,
@@ -800,10 +198,7 @@
           "name": "cost_per_outcome",
           "value": 6.17,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -828,10 +223,7 @@
           "name": "cost_per_outcome",
           "value": 2.57,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -856,10 +248,7 @@
           "name": "cost_per_outcome",
           "value": 3.58,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -884,10 +273,7 @@
           "name": "cost_per_outcome",
           "value": 5.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -912,10 +298,7 @@
           "name": "cost_per_outcome",
           "value": 3.44,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -940,10 +323,7 @@
           "name": "cost_per_outcome",
           "value": 6.83,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -968,10 +348,7 @@
           "name": "cost_per_outcome",
           "value": 4.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -996,10 +373,7 @@
           "name": "cost_per_outcome",
           "value": 3.59,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "first_session_eligibility_rejection_rate",
@@ -1019,37 +393,97 @@
     "evidence_refs": [
       {
         "source_id": "case_15",
-        "detail": "Client marketing request and constraints for case 15."
-      },
-      {
-        "source_id": "campaign_14",
-        "detail": "Campaign ID 14 metadata."
-      },
-      {
-        "source_id": "draftkings.md",
-        "detail": "Campaign brief detailing success criteria and budget guidelines."
-      },
-      {
-        "source_id": "scope_39",
-        "detail": "Ineligible Spanish-language iOS scope in designated area A."
-      },
-      {
-        "source_id": "scope_58",
-        "detail": "Ineligible Spanish-language Android scope in designated area B."
+        "detail": "Budget $171, objective cost_per_outcome, cutoff 2026-09-20, limit first_session_eligibility_rejection_rate <= 5%."
       },
       {
         "source_id": "scope_73",
-        "detail": "Eligible English-language iOS scope in designated area A with zero forward-looking max spend."
+        "detail": "Eligible placement in designated area A (Facebook). Spend cap $0."
       },
       {
         "source_id": "scope_99",
-        "detail": "Eligible English-language Android scope in designated area B with USD 70.0 max forward spend."
+        "detail": "Eligible placement in designated area B (Facebook). Spend cap $70."
+      },
+      {
+        "source_id": "outcome-report_480",
+        "detail": "designated area A qualifying outcome report for ad_63: 12 confirmed outcomes on $74 spend."
+      },
+      {
+        "source_id": "secondary-report_268",
+        "detail": "first_session_eligibility_rejection_rate for ad_63 in designated area A: 1 of 13 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_474",
+        "detail": "designated area A qualifying outcome report for ad_64: 21 confirmed outcomes on $54 spend."
+      },
+      {
+        "source_id": "secondary-report_264",
+        "detail": "first_session_eligibility_rejection_rate for ad_64 in designated area A: 5 of 26 over 3 days (19.23%)."
+      },
+      {
+        "source_id": "outcome-report_476",
+        "detail": "designated area A qualifying outcome report for ad_65: 19 confirmed outcomes on $68 spend."
+      },
+      {
+        "source_id": "secondary-report_265",
+        "detail": "first_session_eligibility_rejection_rate for ad_65 in designated area A: 1 of 20 over 3 days (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_478",
+        "detail": "designated area A qualifying outcome report for ad_66: 16 confirmed outcomes on $80 spend."
+      },
+      {
+        "source_id": "secondary-report_266",
+        "detail": "first_session_eligibility_rejection_rate for ad_66 in designated area A pending until 2026-09-21."
+      },
+      {
+        "source_id": "outcome-report_492",
+        "detail": "designated area B qualifying outcome report for ad_63: 18 confirmed outcomes on $62 spend."
+      },
+      {
+        "source_id": "secondary-report_274",
+        "detail": "first_session_eligibility_rejection_rate for ad_63 in designated area B: 1 of 25 over 3 days (4.0%)."
+      },
+      {
+        "source_id": "outcome-report_496",
+        "detail": "designated area B qualifying outcome report for ad_64: 12 confirmed outcomes on $82 spend."
+      },
+      {
+        "source_id": "secondary-report_277",
+        "detail": "first_session_eligibility_rejection_rate for ad_64 in designated area B: 1 of 13 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_494",
+        "detail": "designated area B qualifying outcome report for ad_65: 16 confirmed outcomes on $64 spend."
+      },
+      {
+        "source_id": "secondary-report_275",
+        "detail": "first_session_eligibility_rejection_rate for ad_65 in designated area B pending until 2026-09-21."
+      },
+      {
+        "source_id": "outcome-report_490",
+        "detail": "designated area B qualifying outcome report for ad_66: 22 confirmed outcomes on $79 spend."
+      },
+      {
+        "source_id": "secondary-report_273",
+        "detail": "first_session_eligibility_rejection_rate for ad_66 in designated area B: 5 of 27 over 3 days (18.52%)."
+      },
+      {
+        "source_id": "delivery_237",
+        "detail": "Area A delivery with ad_64 fails secondary guardrail with 19.23% rejection rate, excluded from allocation."
+      },
+      {
+        "source_id": "delivery_239",
+        "detail": "ad_66 ran in scope_73 on 2026-09-09: $80 spend, 8831 impressions, 143 clicks."
       },
       {
         "source_id": "delivery_246",
-        "detail": "Historic delivery for ad_63 in scope_99 confirming strong performance and compliance."
+        "detail": "ad_63 ran in scope_99 on 2026-09-09: $62 spend, 2946 impressions, 109 clicks."
+      },
+      {
+        "source_id": "delivery_247",
+        "detail": "ad_65 ran in scope_99 on 2026-09-07: $64 spend, 3551 impressions, 96 clicks."
       }
     ],
-    "rationale": "We allocate USD 70.0 to ad_63 in scope_99 (designated area B, Android, en-US), which is the bookable audience meeting the secondary rejection rate guardrail of <=5.0% with a confirmed CPO of $3.44. Designated area B Spanish-language audiences (scope_58) and area A Spanish-language audiences (scope_39) are excluded as archive/ineligible, while area A English-language inventory (scope_73) is ineligible for new funding today due to a zero forward-looking max spend cap. Success is measured as one eligible first app open following a new install attributed to the ad, leaving USD 101.0 unallocated."
+    "rationale": "Only scope_99 (Area B, en-US, Android) is bookable with a max spend of $70, so the entire allocation of $70 is assigned to ad_63 there, leaving $101 unallocated due to zero max spend in Area A (scope_73). Area A scopes are excluded because their max spend USD is zero despite eligibility, and the archive (scope_73) is excluded for the same reason. The eligible first app open is counted as the qualifying outcome event per ad and scope, consistent with the primary metric definition."
   }
 }

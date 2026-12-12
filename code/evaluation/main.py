@@ -95,6 +95,8 @@ def render_evaluation_markdown(
 
     if gt_comparison is not None:
         tc = gt_comparison["total_compared"]
+        cr_n = max(gt_comparison["cr_truth_nonempty"], 1)
+        tf_n = max(gt_comparison["test_fields_total"], 1)
         lines.extend(
             [
                 "## Ground-Truth Benchmark vs. `dataset/sample_output.csv`",
@@ -103,9 +105,12 @@ def render_evaluation_markdown(
                 "| --- | ---: | ---: |",
                 f"| Exact Allocations (`ad_id`, `scope_id`, `allocation_usd`) | {gt_comparison['alloc_exact']}/{tc} | {100.0 * gt_comparison['alloc_exact'] / max(tc, 1):.1f}% |",
                 f"| Exact Unallocated Budget (`unallocated_budget_usd`) | {gt_comparison['unalloc_exact']}/{tc} | {100.0 * gt_comparison['unalloc_exact'] / max(tc, 1):.1f}% |",
-                f"| Decision Metrics Pair Coverage | {gt_comparison['dm_pair_coverage']}/{tc} | {100.0 * gt_comparison['dm_pair_coverage'] / max(tc, 1):.1f}% |",
+                f"| Exact Decision-Metric Pairs (`pred == truth`) | {gt_comparison['dm_pair_exact']}/{tc} | {100.0 * gt_comparison['dm_pair_exact'] / max(tc, 1):.1f}% |",
+                f"| Citation Recall (micro: `{gt_comparison['total_recalled_refs']}/{gt_comparison['total_truth_refs']}`) | {gt_comparison['total_recalled_refs']}/{gt_comparison['total_truth_refs']} | {gt_comparison['citation_recall_micro_pct']:.1f}% (mean {gt_comparison['citation_recall_mean_pct']:.1f}%) |",
                 f"| Creative Recommendations Presence Match | {gt_comparison['cr_presence_match']}/{tc} | {100.0 * gt_comparison['cr_presence_match'] / max(tc, 1):.1f}% |",
+                f"| Creative Recommendation `ad_variant_id` Match | {gt_comparison['cr_ad_id_match']}/{gt_comparison['cr_truth_nonempty']} | {100.0 * gt_comparison['cr_ad_id_match'] / cr_n:.1f}% |",
                 f"| Comparisons Status Alignment (`analyzed`/`proposed`) | {gt_comparison['comp_status_match']}/{tc} | {100.0 * gt_comparison['comp_status_match'] / max(tc, 1):.1f}% |",
+                f"| Proposed Test Feasibility Fields (`cost`/`avail`/`fits_budget`) | {gt_comparison['test_fields_match']}/{gt_comparison['test_fields_total']} | {100.0 * gt_comparison['test_fields_match'] / tf_n:.1f}% |",
                 "",
             ]
         )
@@ -283,9 +288,13 @@ def main(argv: list[str] | None = None) -> int:
             f"Ground-truth match (n={tc}): "
             f"alloc_exact={gt_comparison['alloc_exact']}/{tc}, "
             f"unalloc_exact={gt_comparison['unalloc_exact']}/{tc}, "
-            f"dm_coverage={gt_comparison['dm_pair_coverage']}/{tc}, "
+            f"dm_exact={gt_comparison['dm_pair_exact']}/{tc}, "
+            f"citation_recall={gt_comparison['citation_recall_micro_pct']:.1f}% "
+            f"(mean {gt_comparison['citation_recall_mean_pct']:.1f}%), "
             f"cr_presence={gt_comparison['cr_presence_match']}/{tc}, "
-            f"comp_status={gt_comparison['comp_status_match']}/{tc}"
+            f"cr_ad_id={gt_comparison['cr_ad_id_match']}/{gt_comparison['cr_truth_nonempty']}, "
+            f"comp_status={gt_comparison['comp_status_match']}/{tc}, "
+            f"test_fields={gt_comparison['test_fields_match']}/{gt_comparison['test_fields_total']}"
         )
     return 0 if n_fail == 0 else 2
 

@@ -11,9 +11,9 @@ from typing import Any, Optional
 
 from config import (
     MODEL_PRICING_PER_1M,
-    PROVIDER_NAME,
     USAGE_REPORT_PATH,
     estimate_cost_usd,
+    provider_for_model,
 )
 
 
@@ -45,14 +45,17 @@ class UsageTracker:
         output_tokens: int,
         cached_tokens: int = 0,
         latency_s: float = 0.0,
-        provider: str = PROVIDER_NAME,
+        provider: Optional[str] = None,
     ) -> dict[str, Any]:
-        cost = estimate_cost_usd(model, input_tokens, output_tokens)
+        resolved_provider = provider or provider_for_model(model)
+        cost = estimate_cost_usd(
+            model, input_tokens, output_tokens, cached_tokens=cached_tokens
+        )
         rec = {
             "timestamp": datetime.now(timezone.utc).isoformat(),
             "case_id": case_id,
             "stage": stage,
-            "provider": provider,
+            "provider": resolved_provider,
             "model": model,
             "input_tokens": int(input_tokens),
             "output_tokens": int(output_tokens),
@@ -198,12 +201,17 @@ class UsageTracker:
                 "",
                 "## Pricing Assumptions (USD per 1M Tokens)",
                 "",
-                "| Model | Input ($ / 1M) | Output ($ / 1M) |",
-                "| --- | ---: | ---: |",
+                "| Model | Input ($ / 1M) | Cached Input ($ / 1M) | Output ($ / 1M) |",
+                "| --- | ---: | ---: | ---: |",
             ]
         )
+        used_models = {model for (_, model) in stats["by_model"]}
         for model, rates in sorted(MODEL_PRICING_PER_1M.items()):
-            lines.append(f"| `{model}` | ${rates['input']:.2f} | ${rates['output']:.2f} |")
+            if not used_models or model in used_models:
+                c_rate = rates.get("cached_input", rates["input"])
+                lines.append(
+                    f"| `{model}` | ${rates['input']:.2f} | ${c_rate:.3f} | ${rates['output']:.2f} |"
+                )
         lines.append("")
 
         with open(output_path, "w", encoding="utf-8", newline="\n") as f:

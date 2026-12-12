@@ -816,5 +816,63 @@
     "inspected_at_utc": "2026-12-12T14:27:10.496981+00:00",
     "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
     "model": "gemini-3.5-flash"
+  },
+  "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Clean, minimalist Apple brand aesthetic with centered product placement",
+        "Nested nesting visual demonstrates multiple color variants of the product in a single frame"
+      ],
+      "on_screen_text": [
+        "AirPods Max 2"
+      ],
+      "summary": "An Apple AirPods Max 2 advertisement featuring multiple pairs of headphones nested inside one another in different colors against a solid white background, with the Apple logo and text 'AirPods Max 2' above them.",
+      "video_scenes": [],
+      "visual_elements": [
+        "Apple AirPods Max 2 headphones",
+        "5 pairs of nested headphones in different colorways (beige/gold, orange/coral, white/silver, blue/grey, purple/lavender)",
+        "Solid white background",
+        "Apple logo above the product"
+      ]
+    },
+    "file_size_bytes": 11723,
+    "inspected_at_utc": "2026-12-12T18:07:28.692859+00:00",
+    "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/target/apple-watch-series-12-1413050974101019.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Features a red 'New' badge at the top center",
+        "Highlights health tracking benefit prominently as the main headline",
+        "Includes small-print legal disclaimer at the bottom regarding study methodology and device requirements"
+      ],
+      "on_screen_text": [
+        "New",
+        "The most accurate heart rate sensing in a wearable.",
+        "WATCH SERIES 12",
+        "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+      ],
+      "summary": "An Apple Watch Series 12 advertisement highlighting its heart rate sensing capabilities, featuring two bronze Apple Watches with metallic mesh bands against a light background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "2 bronze Apple Watches Series 12 with metallic mesh bands",
+        "1 watch showing the front screen with a heart rate app displaying 62 bpm and a heart icon",
+        "1 watch angled to show the back case with glowing green sensor lights",
+        "Apple logo followed by 'WATCH SERIES 12' text",
+        "'New' red badge at the top",
+        "Light grey/white gradient background"
+      ]
+    },
+    "file_size_bytes": 21990,
+    "inspected_at_utc": "2026-12-12T18:07:27.448777+00:00",
+    "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "model": "gemini-3.5-flash-lite"
   }
 }

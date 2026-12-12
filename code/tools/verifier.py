@@ -9,10 +9,22 @@ from __future__ import annotations
 
 from collections import defaultdict
 from dataclasses import dataclass, field
+import re
 from typing import Any
 
 from agent.schemas import CampaignPlan
 from tools.data_store import MarketingRequest
+
+_TEST_PROPOSE_RX = re.compile(
+    r"(\b(propose|draft|sketch|design|specify|recommend)\b[^.]{0,65}\b(test|experiment|follow-up|a/b|opening[- ]shot|opening edit)\b|"
+    r"\bwrite a testable sentence\b)",
+    re.I,
+)
+_CREATIVE_TEST_CUE_RX = re.compile(
+    r"\b(copy|sentence|wording|message|opening|opener|scene|shot|video|image|still|"
+    r"framing|cup|creative|headline|cta|visual|hook|cut|text|brief)\b",
+    re.I,
+)
 
 
 @dataclass
@@ -310,6 +322,25 @@ def verify_plan(
             f"Case has visible completed ab_tests {sorted(visible_comp_ids)} "
             "but comparisons_json has no 'analyzed' entry."
         )
+
+    proposed_comps = [c for c in plan.comparisons if c.status == "proposed"]
+    if _TEST_PROPOSE_RX.search(request.question) and not proposed_comps:
+        errors.append(
+            "Question explicitly asks to propose/design/specify a follow-up test, so "
+            "comparisons_json MUST include a status='proposed' entry (even when a "
+            "status='analyzed' entry is also present)."
+        )
+
+    if proposed_comps and not plan.creative_recommendations:
+        test_text = " ".join(
+            [request.question]
+            + [v for c in proposed_comps for v in (c.varied + c.arms)]
+        )
+        if _CREATIVE_TEST_CUE_RX.search(test_text):
+            errors.append(
+                "Proposed comparison tests a copy/creative change, so "
+                "creative_recommendations_json MUST include the corresponding concrete edit entry."
+            )
 
     # 10. Creative recommendation source_id validation
     for cr in plan.creative_recommendations:

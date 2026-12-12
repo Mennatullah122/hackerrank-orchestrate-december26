@@ -4,8 +4,8 @@
   "as_of": "2026-03-10",
   "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:00:50.627689+00:00",
-  "duration_s": 13.469,
+  "recorded_at_utc": "2026-12-12T18:26:49.169808+00:00",
+  "duration_s": 8.0,
   "evidence_summary": {
     "campaign_id": "campaign_06",
     "brief_file": "att.md",
@@ -19,7 +19,104 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 8,
     "valid_source_ids_count": 95,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [
+        "scope_31",
+        "scope_52"
+      ],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Excluded scopes scope_31 and scope_52 as they are marked ineligible (eligible=0). No minimum confirmed outcomes or ad exclusions explicitly stated. Budget is $200 for Dallas–Fort Worth and Houston bookings combined. Secondary metric limit of port completion failure rate <=14% applies but does not exclude ads or scopes explicitly."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [
+          "scope_31",
+          "scope_52"
+        ],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Excluded scopes scope_31 and scope_52 as they are marked ineligible (eligible=0). No minimum confirmed outcomes or ad exclusions explicitly stated. Budget is $200 for Dallas–Fort Worth and Houston bookings combined. Secondary metric limit of port completion failure rate <=14% applies but does not exclude ads or scopes explicitly."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_92",
+          "ad_id": "ad_28",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_48",
+          "ad_id": "ad_29",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_48",
+          "ad_id": "ad_31",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_92",
+          "ad_id": "ad_29",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_48",
+          "ad_id": "ad_30",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_31",
+          "scope": {
+            "scope_id": "scope_92"
+          },
+          "allocation_usd": 65.0
+        },
+        {
+          "ad_variant_id": "ad_28",
+          "scope": {
+            "scope_id": "scope_48"
+          },
+          "allocation_usd": 78.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 57.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 57.0,
+        "secondary_window_days": 3
+      }
+    }
   },
   "media_inspected": [
     {
@@ -51,26 +148,26 @@
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:00:50.625285+00:00",
+        "timestamp": "2026-12-12T18:26:49.168169+00:00",
         "case_id": "case_07",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 23567,
-        "output_tokens": 5975,
-        "total_tokens": 29542,
-        "cached_tokens": 0,
-        "latency_s": 13.469,
-        "estimated_cost_usd": 0.0047467
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19720,
+        "output_tokens": 274,
+        "total_tokens": 19994,
+        "cached_tokens": 1920,
+        "latency_s": 4.938,
+        "estimated_cost_usd": 0.0077504
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_07",
         "allocations": [
           {
@@ -89,489 +186,20 @@
           }
         ],
         "unallocated_budget_usd": 57.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_28",
-            "scope": {
-              "scope_id": "scope_31"
-            },
-            "spend_usd": 56.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.29,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 5.56,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_29",
-            "scope": {
-              "scope_id": "scope_31"
-            },
-            "spend_usd": 68.0,
-            "qualifying_outcomes": 21,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.24,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 4.55,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 22
-            }
-          },
-          {
-            "ad_variant_id": "ad_30",
-            "scope": {
-              "scope_id": "scope_31"
-            },
-            "spend_usd": 56.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.95,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 5.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_31",
-            "scope": {
-              "scope_id": "scope_31"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 25,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.08,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 19.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 31
-            }
-          },
-          {
-            "ad_variant_id": "ad_28",
-            "scope": {
-              "scope_id": "scope_48"
-            },
-            "spend_usd": 73.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.62,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 7.14,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 14
-            }
-          },
-          {
-            "ad_variant_id": "ad_29",
-            "scope": {
-              "scope_id": "scope_48"
-            },
-            "spend_usd": 73.0,
-            "qualifying_outcomes": 14,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.21,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 17.65,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": false,
-              "numerator": 3,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_30",
-            "scope": {
-              "scope_id": "scope_48"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 5,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 12.4,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 16.67,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 6
-            }
-          },
-          {
-            "ad_variant_id": "ad_31",
-            "scope": {
-              "scope_id": "scope_48"
-            },
-            "spend_usd": 70.0,
-            "qualifying_outcomes": 10,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 7.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 11
-            }
-          },
-          {
-            "ad_variant_id": "ad_28",
-            "scope": {
-              "scope_id": "scope_52"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 25,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.48,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 19.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 31
-            }
-          },
-          {
-            "ad_variant_id": "ad_29",
-            "scope": {
-              "scope_id": "scope_52"
-            },
-            "spend_usd": 59.0,
-            "qualifying_outcomes": 21,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.81,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 4.55,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 22
-            }
-          },
-          {
-            "ad_variant_id": "ad_30",
-            "scope": {
-              "scope_id": "scope_52"
-            },
-            "spend_usd": 59.0,
-            "qualifying_outcomes": 18,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.28,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 5.26,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 19
-            }
-          },
-          {
-            "ad_variant_id": "ad_31",
-            "scope": {
-              "scope_id": "scope_52"
-            },
-            "spend_usd": 50.0,
-            "qualifying_outcomes": 15,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.33,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 6.25,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 16
-            }
-          },
-          {
-            "ad_variant_id": "ad_28",
-            "scope": {
-              "scope_id": "scope_92"
-            },
-            "spend_usd": 66.0,
-            "qualifying_outcomes": 14,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.71,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 17.65,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": false,
-              "numerator": 3,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_29",
-            "scope": {
-              "scope_id": "scope_92"
-            },
-            "spend_usd": 73.0,
-            "qualifying_outcomes": 8,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 9.12,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 9
-            }
-          },
-          {
-            "ad_variant_id": "ad_30",
-            "scope": {
-              "scope_id": "scope_92"
-            },
-            "spend_usd": 69.0,
-            "qualifying_outcomes": 7,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 9.86,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 12.5,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 8
-            }
-          },
-          {
-            "ad_variant_id": "ad_31",
-            "scope": {
-              "scope_id": "scope_92"
-            },
-            "spend_usd": 66.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.08,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "port_completion_failure_rate",
-              "value": 7.14,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 14.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 14
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_07",
-            "detail": "Client marketing request and constraints for campaign 06."
-          },
-          {
-            "source_id": "campaign_06",
-            "detail": "AT&T campaign parameters and success definitions."
-          },
-          {
-            "source_id": "att.md",
-            "detail": "Campaign brief detailing qualifying household switch requirements."
-          },
-          {
-            "source_id": "scope_92",
-            "detail": "Dallas-Fort Worth eligible scope with max forward-looking spend of $65."
-          },
-          {
-            "source_id": "scope_48",
-            "detail": "Houston eligible scope with max forward-looking spend of $78."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "delivery_102",
-            "detail": "Dallas-Fort Worth delivery for ad_31 clearing guardrails with 13 qualifying outcomes."
+            "detail": "Dallas–Fort Worth ad_31 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
           },
           {
             "source_id": "delivery_110",
-            "detail": "Houston delivery for ad_28 clearing guardrails with 13 qualifying outcomes."
+            "detail": "Houston ad_28 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
           }
         ],
-        "rationale": "Approved bookings for Dallas-Fort Worth (scope_92) using ad_31 at $65.00 and Houston (scope_48) using ad_28 at $78.00, fully utilizing the eligible scope caps within the $200 available budget while leaving $57.00 unallocated. Combined historical household count across these two booked ad deliveries totals 26 qualifying households (13 from delivery_102 and 13 from delivery_110). The transfer failure rate across their reviewed cohorts is exactly 7.14% (2 numerator failures out of 28 total denominator units), well within the 14% guardrail limit."
+        "rationale": "Approved bookings allocate $65 to Dallas–Fort Worth (scope_92, ad_31) and $78 to Houston (scope_48, ad_28), totaling $143 with $57 unallocated from the $200 budget. Historical household counts are 13 for each booked ad with port completion failure rates at 7.14%, both well below the 14% limit. The crediting rule is confirmed: one eligible household is credited when four distinct lines activate and required ports complete within seven days of ad click."
       }
     }
   ],
@@ -603,118 +231,6 @@
       {
         "ad_variant_id": "ad_28",
         "scope": {
-          "scope_id": "scope_31"
-        },
-        "spend_usd": 56.0,
-        "qualifying_outcomes": 17,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.29,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 5.56,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 18
-        }
-      },
-      {
-        "ad_variant_id": "ad_29",
-        "scope": {
-          "scope_id": "scope_31"
-        },
-        "spend_usd": 68.0,
-        "qualifying_outcomes": 21,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.24,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 4.55,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 22
-        }
-      },
-      {
-        "ad_variant_id": "ad_30",
-        "scope": {
-          "scope_id": "scope_31"
-        },
-        "spend_usd": 56.0,
-        "qualifying_outcomes": 19,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.95,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 5.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 20
-        }
-      },
-      {
-        "ad_variant_id": "ad_31",
-        "scope": {
-          "scope_id": "scope_31"
-        },
-        "spend_usd": 52.0,
-        "qualifying_outcomes": 25,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.08,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 19.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 31
-        }
-      },
-      {
-        "ad_variant_id": "ad_28",
-        "scope": {
           "scope_id": "scope_48"
         },
         "spend_usd": 73.0,
@@ -723,10 +239,7 @@
           "name": "cost_per_outcome",
           "value": 5.62,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -751,10 +264,7 @@
           "name": "cost_per_outcome",
           "value": 5.21,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -779,10 +289,7 @@
           "name": "cost_per_outcome",
           "value": 12.4,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -807,10 +314,7 @@
           "name": "cost_per_outcome",
           "value": 7.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -827,118 +331,6 @@
       {
         "ad_variant_id": "ad_28",
         "scope": {
-          "scope_id": "scope_52"
-        },
-        "spend_usd": 62.0,
-        "qualifying_outcomes": 25,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.48,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 19.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 31
-        }
-      },
-      {
-        "ad_variant_id": "ad_29",
-        "scope": {
-          "scope_id": "scope_52"
-        },
-        "spend_usd": 59.0,
-        "qualifying_outcomes": 21,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.81,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 4.55,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 22
-        }
-      },
-      {
-        "ad_variant_id": "ad_30",
-        "scope": {
-          "scope_id": "scope_52"
-        },
-        "spend_usd": 59.0,
-        "qualifying_outcomes": 18,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.28,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 5.26,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 19
-        }
-      },
-      {
-        "ad_variant_id": "ad_31",
-        "scope": {
-          "scope_id": "scope_52"
-        },
-        "spend_usd": 50.0,
-        "qualifying_outcomes": 15,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.33,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "port_completion_failure_rate",
-          "value": 6.25,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 14.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 16
-        }
-      },
-      {
-        "ad_variant_id": "ad_28",
-        "scope": {
           "scope_id": "scope_92"
         },
         "spend_usd": 66.0,
@@ -947,10 +339,7 @@
           "name": "cost_per_outcome",
           "value": 4.71,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -975,10 +364,7 @@
           "name": "cost_per_outcome",
           "value": 9.12,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -1003,10 +389,7 @@
           "name": "cost_per_outcome",
           "value": 9.86,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -1031,10 +414,7 @@
           "name": "cost_per_outcome",
           "value": 5.08,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "port_completion_failure_rate",
@@ -1054,33 +434,97 @@
     "evidence_refs": [
       {
         "source_id": "case_07",
-        "detail": "Client marketing request and constraints for campaign 06."
-      },
-      {
-        "source_id": "campaign_06",
-        "detail": "AT&T campaign parameters and success definitions."
-      },
-      {
-        "source_id": "att.md",
-        "detail": "Campaign brief detailing qualifying household switch requirements."
-      },
-      {
-        "source_id": "scope_92",
-        "detail": "Dallas-Fort Worth eligible scope with max forward-looking spend of $65."
+        "detail": "Budget $200, objective cost_per_outcome, cutoff 2026-03-10, limit port_completion_failure_rate <= 14%."
       },
       {
         "source_id": "scope_48",
-        "detail": "Houston eligible scope with max forward-looking spend of $78."
+        "detail": "Eligible placement in Houston (Facebook). Spend cap $78."
+      },
+      {
+        "source_id": "scope_92",
+        "detail": "Eligible placement in Dallas–Fort Worth (Facebook). Spend cap $65."
+      },
+      {
+        "source_id": "outcome-report_220",
+        "detail": "Houston qualifying outcome report for ad_28: 13 confirmed outcomes on $73 spend."
+      },
+      {
+        "source_id": "secondary-report_122",
+        "detail": "port_completion_failure_rate for ad_28 in Houston: 1 of 14 over 3 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_218",
+        "detail": "Houston qualifying outcome report for ad_29: 14 confirmed outcomes on $73 spend."
+      },
+      {
+        "source_id": "secondary-report_121",
+        "detail": "port_completion_failure_rate for ad_29 in Houston: 3 of 17 over 3 days (17.65%)."
+      },
+      {
+        "source_id": "outcome-report_224",
+        "detail": "Houston qualifying outcome report for ad_30: 5 confirmed outcomes on $62 spend."
+      },
+      {
+        "source_id": "secondary-report_125",
+        "detail": "port_completion_failure_rate for ad_30 in Houston: 1 of 6 over 3 days (16.67%)."
+      },
+      {
+        "source_id": "outcome-report_222",
+        "detail": "Houston qualifying outcome report for ad_31: 10 confirmed outcomes on $70 spend."
+      },
+      {
+        "source_id": "secondary-report_123",
+        "detail": "port_completion_failure_rate for ad_31 in Houston pending until 2026-03-11."
+      },
+      {
+        "source_id": "outcome-report_202",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_28: 14 confirmed outcomes on $66 spend."
+      },
+      {
+        "source_id": "secondary-report_112",
+        "detail": "port_completion_failure_rate for ad_28 in Dallas–Fort Worth: 3 of 17 over 3 days (17.65%)."
+      },
+      {
+        "source_id": "outcome-report_206",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_29: 8 confirmed outcomes on $73 spend."
+      },
+      {
+        "source_id": "secondary-report_114",
+        "detail": "port_completion_failure_rate for ad_29 in Dallas–Fort Worth pending until 2026-03-11."
+      },
+      {
+        "source_id": "outcome-report_208",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_30: 7 confirmed outcomes on $69 spend."
+      },
+      {
+        "source_id": "secondary-report_116",
+        "detail": "port_completion_failure_rate for ad_30 in Dallas–Fort Worth: 1 of 8 over 3 days (12.5%)."
+      },
+      {
+        "source_id": "outcome-report_204",
+        "detail": "Dallas–Fort Worth qualifying outcome report for ad_31: 13 confirmed outcomes on $66 spend."
+      },
+      {
+        "source_id": "secondary-report_113",
+        "detail": "port_completion_failure_rate for ad_31 in Dallas–Fort Worth: 1 of 14 over 3 days (7.14%)."
       },
       {
         "source_id": "delivery_102",
-        "detail": "Dallas-Fort Worth delivery for ad_31 clearing guardrails with 13 qualifying outcomes."
+        "detail": "Dallas–Fort Worth ad_31 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
       },
       {
         "source_id": "delivery_110",
-        "detail": "Houston delivery for ad_28 clearing guardrails with 13 qualifying outcomes."
+        "detail": "Houston ad_28 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
+      },
+      {
+        "source_id": "delivery_111",
+        "detail": "ad_31 ran in scope_48 on 2026-02-26: $70 spend, 3911 impressions, 62 clicks."
+      },
+      {
+        "source_id": "delivery_103",
+        "detail": "ad_29 ran in scope_92 on 2026-02-26: $73 spend, 7707 impressions, 142 clicks."
       }
     ],
-    "rationale": "Approved bookings for Dallas-Fort Worth (scope_92) using ad_31 at $65.00 and Houston (scope_48) using ad_28 at $78.00, fully utilizing the eligible scope caps within the $200 available budget while leaving $57.00 unallocated. Combined historical household count across these two booked ad deliveries totals 26 qualifying households (13 from delivery_102 and 13 from delivery_110). The transfer failure rate across their reviewed cohorts is exactly 7.14% (2 numerator failures out of 28 total denominator units), well within the 14% guardrail limit."
+    "rationale": "Approved bookings allocate $65 to Dallas–Fort Worth (scope_92, ad_31) and $78 to Houston (scope_48, ad_28), totaling $143 with $57 unallocated from the $200 budget. Historical household counts are 13 for each booked ad with port completion failure rates at 7.14%, both well below the 14% limit. The crediting rule is confirmed: one eligible household is credited when four distinct lines activate and required ports complete within seven days of ad click."
   }
 }

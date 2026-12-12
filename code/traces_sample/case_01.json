@@ -4,8 +4,8 @@
   "as_of": "2026-06-05",
   "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T15:35:19.537046+00:00",
-  "duration_s": 14.219,
+  "recorded_at_utc": "2026-12-12T18:34:49.503439+00:00",
+  "duration_s": 20.735,
   "evidence_summary": {
     "campaign_id": "campaign_03",
     "brief_file": "starbucks.md",
@@ -19,7 +19,77 @@
     "num_ab_tests": 1,
     "num_video_segment_deliveries": 1,
     "valid_source_ids_count": 56,
-    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change"
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_110",
+          "ad_id": "ad_13",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_29",
+          "ad_id": "ad_12",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_29"
+          },
+          "allocation_usd": 110.0
+        },
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_110"
+          },
+          "allocation_usd": 55.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 15.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 15.0,
+        "secondary_window_days": 7
+      }
+    }
   },
   "media_inspected": [
     {
@@ -75,26 +145,28 @@
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T15:35:19.537046+00:00",
+        "timestamp": "2026-12-12T18:34:39.055407+00:00",
         "case_id": "case_01",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 21517,
-        "output_tokens": 5431,
-        "total_tokens": 26948,
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 18677,
+        "output_tokens": 667,
+        "total_tokens": 19344,
         "cached_tokens": 0,
-        "latency_s": 14.141,
-        "estimated_cost_usd": 0.0043241
+        "latency_s": 10.25,
+        "estimated_cost_usd": 0.008538
       },
       "verification": {
-        "passed": true,
-        "hard_errors": [],
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
+        ],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_01",
         "allocations": [
           {
@@ -113,128 +185,15 @@
           }
         ],
         "unallocated_budget_usd": 15.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_13",
-            "scope": {
-              "scope_id": "scope_29"
-            },
-            "spend_usd": 90.0,
-            "qualifying_outcomes": 15,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "seven_day_uninstall_rate",
-              "value": 3.33,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 10.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 30
-            }
-          },
-          {
-            "ad_variant_id": "ad_12",
-            "scope": {
-              "scope_id": "scope_29"
-            },
-            "spend_usd": 90.0,
-            "qualifying_outcomes": 9,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 10.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "seven_day_uninstall_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 10.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 28
-            }
-          },
-          {
-            "ad_variant_id": "ad_12",
-            "scope": {
-              "scope_id": "scope_110"
-            },
-            "spend_usd": 72.0,
-            "qualifying_outcomes": 8,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 9.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "seven_day_uninstall_rate",
-              "value": 4.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 10.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_13",
-            "scope": {
-              "scope_id": "scope_110"
-            },
-            "spend_usd": 72.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "seven_day_uninstall_rate",
-              "value": 12.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 10.0,
-              "meets_limit": false,
-              "numerator": 3,
-              "denominator": 25
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_13",
-            "element": "video opening shot / pacing",
-            "proposed_change": "Test moving the high-engagement espresso swirling and pickup time selection segment (00:03–00:04) to the opening seconds (00:00–00:01.5) to capture attention faster.",
-            "reference": "00:03–00:04",
-            "reason": "Segment 00:03–00:04 achieved an 84.06% retention rate and 5.22 CTA clicks per 100 playbacks, significantly outperforming the initial opening frame.",
-            "source_id": "video-segment_02"
+            "element": "video opening shot",
+            "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
+            "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
+            "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
+            "source_id": "ad_13"
           }
         ],
         "comparisons": [
@@ -246,13 +205,130 @@
               "arm_02"
             ],
             "varied": [
-              "ad attachment format (video ad_13 vs text ad_12)"
+              "media type (video vs text)"
             ],
             "held_fixed": [
-              "copy, CTA label, offer, audience, placement, delivery dates, and total spend ($72.0)"
+              "copy",
+              "CTA label",
+              "offer",
+              "audience",
+              "placement",
+              "delivery dates",
+              "total arm spend"
             ],
-            "finding": "In Boston (scope_110), video ad_13 achieved a lower CPO ($6.0 vs $9.0) and 12 qualifying outcomes vs 8, but failed the secondary guardrail with a 12.0% 7-day uninstall rate (exceeding the 10.0% limit). Text ad_12 passed the guardrail with a 4.0% uninstall rate, confirming text format compliance despite higher CPO.",
-            "decision_rule": null,
+            "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
+            "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ab-test_01",
+            "detail": "Completed Boston video vs text ad A/B test with cost_per_outcome and uninstall rate metrics."
+          },
+          {
+            "source_id": "delivery_03",
+            "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
+          },
+          {
+            "source_id": "delivery_04",
+            "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
+          },
+          {
+            "source_id": "delivery_01",
+            "detail": "Boston video ad delivery with secondary metric failing guardrail."
+          },
+          {
+            "source_id": "delivery_02",
+            "detail": "Boston text ad delivery with secondary metric passing guardrail."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
+          }
+        ],
+        "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T18:34:49.501422+00:00",
+        "case_id": "case_01",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19515,
+        "output_tokens": 824,
+        "total_tokens": 20339,
+        "cached_tokens": 18432,
+        "latency_s": 10.438,
+        "estimated_cost_usd": 0.0035948
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_01",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_29"
+            },
+            "allocation_usd": 110.0
+          },
+          {
+            "ad_variant_id": "ad_12",
+            "scope": {
+              "scope_id": "scope_110"
+            },
+            "allocation_usd": 55.0
+          }
+        ],
+        "unallocated_budget_usd": 15.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video opening shot",
+            "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
+            "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
+            "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
+            "source_id": "ad_13"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_01",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "media type (video vs text)"
+            ],
+            "held_fixed": [
+              "copy",
+              "CTA label",
+              "offer",
+              "audience",
+              "placement",
+              "delivery dates",
+              "total arm spend"
+            ],
+            "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
+            "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -264,80 +340,58 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Control: Standard ad_13 opening",
-              "Treatment: Ad_13 opening with 00:03-00:04 espresso/UI cut"
+              "shorter opening shot of Boston video ad",
+              "original Boston video ad opening shot"
             ],
             "varied": [
-              "video opening shot / start sequence"
+              "video opening shot length and focus"
             ],
             "held_fixed": [
-              "overall video body, audio track, copy, CTA, and placement"
+              "copy",
+              "CTA label",
+              "offer",
+              "audience",
+              "placement",
+              "delivery dates",
+              "total arm spend"
             ],
             "finding": null,
-            "decision_rule": "Select the arm achieving lower cost per first fulfilled app order while keeping 7-day uninstall rate at or below 10.0%.",
-            "estimated_cost_usd": 15.0,
+            "decision_rule": "Select the variant with lower cost_per_outcome and acceptable seven_day_uninstall_rate (<=10%).",
+            "estimated_cost_usd": 0.0,
             "available_for_test_usd": 15.0,
             "fits_budget": true,
-            "fits_deadline": true,
-            "sample_size_note": "Requires sufficient delivery volume to achieve statistical power within the 7-day window.",
-            "timing_note": "Test results must settle by the decision deadline of 2026-06-07 or align with subsequent reporting cycles."
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": "Test fits within the $15 unallocated budget and can start immediately."
           }
         ],
-        "evidence_refs": [
+        "additional_evidence_refs": [
           {
-            "source_id": "case_01",
-            "detail": "Client request parameters, objective, budget, and secondary limit."
-          },
-          {
-            "source_id": "scope_29",
-            "detail": "Seattle Facebook mobile scope with $110 max spend."
-          },
-          {
-            "source_id": "scope_110",
-            "detail": "Boston Facebook mobile scope with $70 max spend."
-          },
-          {
-            "source_id": "ad_13",
-            "detail": "Campaign video ad variant."
-          },
-          {
-            "source_id": "ad_12",
-            "detail": "Campaign text ad variant."
+            "source_id": "ab-test_01",
+            "detail": "Completed Boston video vs text ad A/B test with cost_per_outcome and uninstall rate metrics."
           },
           {
             "source_id": "delivery_03",
-            "detail": "Seattle video ad delivery demonstrating $6.0 CPO and 3.33% uninstall rate."
-          },
-          {
-            "source_id": "delivery_02",
-            "detail": "Boston text ad delivery demonstrating $9.0 CPO and 4.0% uninstall rate."
-          },
-          {
-            "source_id": "delivery_01",
-            "detail": "Boston video ad delivery failing secondary guardrail at 12.0% uninstall rate."
+            "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
           },
           {
             "source_id": "delivery_04",
-            "detail": "Seattle text ad delivery with pending secondary metric."
+            "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
           },
           {
-            "source_id": "ad-limit_01",
-            "detail": "Active ad limit for Boston ad_12 allowing up to $55.0 spend."
+            "source_id": "delivery_01",
+            "detail": "Boston video ad delivery with secondary metric failing guardrail."
           },
           {
-            "source_id": "ab-test_01",
-            "detail": "Completed A/B test comparing Boston video and text ads."
+            "source_id": "delivery_02",
+            "detail": "Boston text ad delivery with secondary metric passing guardrail."
           },
           {
-            "source_id": "video-segment_02",
-            "detail": "Video segment metrics showing high engagement at timestamp 00:03–00:04."
-          },
-          {
-            "source_id": "starbucks.md",
-            "detail": "Campaign brief outlining attribution windows and success criteria."
+            "source_id": "ad_13",
+            "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
           }
         ],
-        "rationale": "We allocate $110.0 to Seattle video ad_13 in scope_29 because it achieves an efficient $6.0 CPO and clears the 7-day uninstall guardrail at 3.33%. In Boston (scope_110), although video ad_13 is cheaper ($6.0 CPO vs text ad_12's $9.0 CPO), it is excluded due to failing the secondary guardrail with a 12.0% uninstall rate; therefore, we allocate $55.0 to text ad_12 up to its active ad limit. The pending Seattle text ad delivery_04 cannot be booked because its 7-day uninstall rate is pending and settles on 2026-06-08 (after cutoff). We propose an opening-shot test moving the high-engagement espresso/UI segment from 00:03–00:04 (5.22 CTA clicks per 100 playbacks) to the opening frame. Total allocations equal $165.0, leaving $15.0 unallocated."
+        "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed A/B test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR, fitting within the $15 unallocated budget."
       }
     }
   ],
@@ -367,62 +421,6 @@
     "unallocated_budget_usd": 15.0,
     "decision_metrics": [
       {
-        "ad_variant_id": "ad_13",
-        "scope": {
-          "scope_id": "scope_29"
-        },
-        "spend_usd": 90.0,
-        "qualifying_outcomes": 15,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 6.0,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "seven_day_uninstall_rate",
-          "value": 3.33,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 10.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 30
-        }
-      },
-      {
-        "ad_variant_id": "ad_12",
-        "scope": {
-          "scope_id": "scope_29"
-        },
-        "spend_usd": 90.0,
-        "qualifying_outcomes": 9,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 10.0,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "seven_day_uninstall_rate",
-          "value": null,
-          "unit": "percent",
-          "status": "pending",
-          "operator": "<=",
-          "limit": 10.0,
-          "meets_limit": null,
-          "numerator": null,
-          "denominator": 28
-        }
-      },
-      {
         "ad_variant_id": "ad_12",
         "scope": {
           "scope_id": "scope_110"
@@ -433,10 +431,7 @@
           "name": "cost_per_outcome",
           "value": 9.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "seven_day_uninstall_rate",
@@ -461,10 +456,7 @@
           "name": "cost_per_outcome",
           "value": 6.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "seven_day_uninstall_rate",
@@ -477,16 +469,66 @@
           "numerator": 3,
           "denominator": 25
         }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_29"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 30
+        }
       }
     ],
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_13",
-        "element": "video opening shot / pacing",
-        "proposed_change": "Test moving the high-engagement espresso swirling and pickup time selection segment (00:03–00:04) to the opening seconds (00:00–00:01.5) to capture attention faster.",
-        "reference": "00:03–00:04",
-        "reason": "Segment 00:03–00:04 achieved an 84.06% retention rate and 5.22 CTA clicks per 100 playbacks, significantly outperforming the initial opening frame.",
-        "source_id": "video-segment_02"
+        "element": "video opening shot",
+        "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
+        "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
+        "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
+        "source_id": "ad_13"
       }
     ],
     "comparisons": [
@@ -498,13 +540,19 @@
           "arm_02"
         ],
         "varied": [
-          "ad attachment format (video ad_13 vs text ad_12)"
+          "media type (video vs text)"
         ],
         "held_fixed": [
-          "copy, CTA label, offer, audience, placement, delivery dates, and total spend ($72.0)"
+          "copy",
+          "CTA label",
+          "offer",
+          "audience",
+          "placement",
+          "delivery dates",
+          "total arm spend"
         ],
-        "finding": "In Boston (scope_110), video ad_13 achieved a lower CPO ($6.0 vs $9.0) and 12 qualifying outcomes vs 8, but failed the secondary guardrail with a 12.0% 7-day uninstall rate (exceeding the 10.0% limit). Text ad_12 passed the guardrail with a 4.0% uninstall rate, confirming text format compliance despite higher CPO.",
-        "decision_rule": null,
+        "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
+        "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -516,79 +564,105 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Control: Standard ad_13 opening",
-          "Treatment: Ad_13 opening with 00:03-00:04 espresso/UI cut"
+          "shorter opening shot of Boston video ad",
+          "original Boston video ad opening shot"
         ],
         "varied": [
-          "video opening shot / start sequence"
+          "video opening shot length and focus"
         ],
         "held_fixed": [
-          "overall video body, audio track, copy, CTA, and placement"
+          "copy",
+          "CTA label",
+          "offer",
+          "audience",
+          "placement",
+          "delivery dates",
+          "total arm spend"
         ],
         "finding": null,
-        "decision_rule": "Select the arm achieving lower cost per first fulfilled app order while keeping 7-day uninstall rate at or below 10.0%.",
-        "estimated_cost_usd": 15.0,
+        "decision_rule": "Select the variant with lower cost_per_outcome and acceptable seven_day_uninstall_rate (<=10%).",
+        "estimated_cost_usd": 0.0,
         "available_for_test_usd": 15.0,
         "fits_budget": true,
-        "fits_deadline": true,
-        "sample_size_note": "Requires sufficient delivery volume to achieve statistical power within the 7-day window.",
-        "timing_note": "Test results must settle by the decision deadline of 2026-06-07 or align with subsequent reporting cycles."
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": "Test fits within the $15 unallocated budget and can start immediately."
       }
     ],
     "evidence_refs": [
       {
         "source_id": "case_01",
-        "detail": "Client request parameters, objective, budget, and secondary limit."
-      },
-      {
-        "source_id": "scope_29",
-        "detail": "Seattle Facebook mobile scope with $110 max spend."
+        "detail": "Budget $180, objective cost_per_outcome, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10%."
       },
       {
         "source_id": "scope_110",
-        "detail": "Boston Facebook mobile scope with $70 max spend."
+        "detail": "Eligible placement in Boston (Facebook). Spend cap $70."
       },
       {
-        "source_id": "ad_13",
-        "detail": "Campaign video ad variant."
+        "source_id": "scope_29",
+        "detail": "Eligible placement in Seattle (Facebook). Spend cap $110."
       },
       {
-        "source_id": "ad_12",
-        "detail": "Campaign text ad variant."
+        "source_id": "outcome-report_04",
+        "detail": "Boston qualifying outcome report for ad_12: 8 confirmed outcomes on $72 spend."
       },
       {
-        "source_id": "delivery_03",
-        "detail": "Seattle video ad delivery demonstrating $6.0 CPO and 3.33% uninstall rate."
+        "source_id": "secondary-report_02",
+        "detail": "seven_day_uninstall_rate for ad_12 in Boston: 1 of 25 over 7 days (4.0%)."
       },
       {
-        "source_id": "delivery_02",
-        "detail": "Boston text ad delivery demonstrating $9.0 CPO and 4.0% uninstall rate."
+        "source_id": "outcome-report_02",
+        "detail": "Boston qualifying outcome report for ad_13: 12 confirmed outcomes on $72 spend."
       },
       {
-        "source_id": "delivery_01",
-        "detail": "Boston video ad delivery failing secondary guardrail at 12.0% uninstall rate."
+        "source_id": "secondary-report_01",
+        "detail": "seven_day_uninstall_rate for ad_13 in Boston: 3 of 25 over 7 days (12.0%)."
       },
       {
-        "source_id": "delivery_04",
-        "detail": "Seattle text ad delivery with pending secondary metric."
+        "source_id": "outcome-report_08",
+        "detail": "Seattle qualifying outcome report for ad_12: 9 confirmed outcomes on $90 spend."
+      },
+      {
+        "source_id": "secondary-report_04",
+        "detail": "seven_day_uninstall_rate for ad_12 in Seattle pending until 2026-06-08."
+      },
+      {
+        "source_id": "outcome-report_06",
+        "detail": "Seattle qualifying outcome report for ad_13: 15 confirmed outcomes on $90 spend."
+      },
+      {
+        "source_id": "secondary-report_03",
+        "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 1 of 30 over 7 days (3.33%)."
       },
       {
         "source_id": "ad-limit_01",
-        "detail": "Active ad limit for Boston ad_12 allowing up to $55.0 spend."
+        "detail": "Active limit for ad_12 in scope_110 (max spend $55, remaining capacity 12 units): Boston operations cleared up to $55 of additional spend for this placement and variant."
       },
       {
         "source_id": "ab-test_01",
-        "detail": "Completed A/B test comparing Boston video and text ads."
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-03."
       },
       {
-        "source_id": "video-segment_02",
-        "detail": "Video segment metrics showing high engagement at timestamp 00:03–00:04."
+        "source_id": "delivery_03",
+        "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
       },
       {
-        "source_id": "starbucks.md",
-        "detail": "Campaign brief outlining attribution windows and success criteria."
+        "source_id": "delivery_04",
+        "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
+      },
+      {
+        "source_id": "delivery_01",
+        "detail": "Boston video ad delivery with secondary metric failing guardrail."
+      },
+      {
+        "source_id": "delivery_02",
+        "detail": "Boston text ad delivery with secondary metric passing guardrail."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
       }
     ],
-    "rationale": "We allocate $110.0 to Seattle video ad_13 in scope_29 because it achieves an efficient $6.0 CPO and clears the 7-day uninstall guardrail at 3.33%. In Boston (scope_110), although video ad_13 is cheaper ($6.0 CPO vs text ad_12's $9.0 CPO), it is excluded due to failing the secondary guardrail with a 12.0% uninstall rate; therefore, we allocate $55.0 to text ad_12 up to its active ad limit. The pending Seattle text ad delivery_04 cannot be booked because its 7-day uninstall rate is pending and settles on 2026-06-08 (after cutoff). We propose an opening-shot test moving the high-engagement espresso/UI segment from 00:03–00:04 (5.22 CTA clicks per 100 playbacks) to the opening frame. Total allocations equal $165.0, leaving $15.0 unallocated."
+    "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed A/B test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR, fitting within the $15 unallocated budget."
   }
 }

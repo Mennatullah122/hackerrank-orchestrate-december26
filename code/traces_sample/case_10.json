@@ -4,8 +4,8 @@
   "as_of": "2026-03-21",
   "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:01:31.651786+00:00",
-  "duration_s": 32.234,
+  "recorded_at_utc": "2026-12-12T18:26:47.521078+00:00",
+  "duration_s": 4.921,
   "evidence_summary": {
     "campaign_id": "campaign_09",
     "brief_file": "samsung.md",
@@ -19,33 +19,131 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 16,
     "valid_source_ids_count": 125,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_42",
+          "ad_id": "ad_42",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_36",
+          "ad_id": "ad_43",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_42",
+          "ad_id": "ad_43",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_36",
+          "ad_id": "ad_42",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_36",
+          "ad_id": "ad_45",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_42",
+          "ad_id": "ad_45",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_42"
+          },
+          "allocation_usd": 103.0
+        },
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_36"
+          },
+          "allocation_usd": 74.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:01:31.651225+00:00",
+        "timestamp": "2026-12-12T18:26:47.521078+00:00",
         "case_id": "case_10",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 28573,
-        "output_tokens": 7489,
-        "total_tokens": 36062,
-        "cached_tokens": 0,
-        "latency_s": 16.625,
-        "estimated_cost_usd": 0.0058529
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 23353,
+        "output_tokens": 358,
+        "total_tokens": 23711,
+        "cached_tokens": 2432,
+        "latency_s": 4.89,
+        "estimated_cost_usd": 0.0091844
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_10",
         "allocations": [
           {
@@ -64,489 +162,32 @@
           }
         ],
         "unallocated_budget_usd": 0.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_41",
-            "scope": {
-              "scope_id": "scope_01"
-            },
-            "spend_usd": 61.0,
-            "qualifying_outcomes": 20,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.05,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 4.76,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 21
-            }
-          },
-          {
-            "ad_variant_id": "ad_42",
-            "scope": {
-              "scope_id": "scope_01"
-            },
-            "spend_usd": 54.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.18,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 5.56,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_43",
-            "scope": {
-              "scope_id": "scope_01"
-            },
-            "spend_usd": 68.0,
-            "qualifying_outcomes": 22,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.09,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 4.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 23
-            }
-          },
-          {
-            "ad_variant_id": "ad_45",
-            "scope": {
-              "scope_id": "scope_01"
-            },
-            "spend_usd": 59.0,
-            "qualifying_outcomes": 26,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.27,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 18.75,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 32
-            }
-          },
-          {
-            "ad_variant_id": "ad_41",
-            "scope": {
-              "scope_id": "scope_36"
-            },
-            "spend_usd": 64.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.92,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 7.14,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 14
-            }
-          },
-          {
-            "ad_variant_id": "ad_42",
-            "scope": {
-              "scope_id": "scope_36"
-            },
-            "spend_usd": 59.0,
-            "qualifying_outcomes": 7,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 8.43,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 12.5,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 8
-            }
-          },
-          {
-            "ad_variant_id": "ad_43",
-            "scope": {
-              "scope_id": "scope_36"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.65,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 19.05,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 4,
-              "denominator": 21
-            }
-          },
-          {
-            "ad_variant_id": "ad_45",
-            "scope": {
-              "scope_id": "scope_36"
-            },
-            "spend_usd": 77.0,
-            "qualifying_outcomes": 9,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 8.56,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 10
-            }
-          },
-          {
-            "ad_variant_id": "ad_41",
-            "scope": {
-              "scope_id": "scope_42"
-            },
-            "spend_usd": 64.0,
-            "qualifying_outcomes": 14,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.57,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 6.67,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 15
-            }
-          },
-          {
-            "ad_variant_id": "ad_42",
-            "scope": {
-              "scope_id": "scope_42"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.06,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 19.05,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 4,
-              "denominator": 21
-            }
-          },
-          {
-            "ad_variant_id": "ad_43",
-            "scope": {
-              "scope_id": "scope_42"
-            },
-            "spend_usd": 66.0,
-            "qualifying_outcomes": 9,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 7.33,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 10
-            }
-          },
-          {
-            "ad_variant_id": "ad_45",
-            "scope": {
-              "scope_id": "scope_42"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 6,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 10.33,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 14.29,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 7
-            }
-          },
-          {
-            "ad_variant_id": "ad_41",
-            "scope": {
-              "scope_id": "scope_45"
-            },
-            "spend_usd": 56.0,
-            "qualifying_outcomes": 27,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.07,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 18.18,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 33
-            }
-          },
-          {
-            "ad_variant_id": "ad_42",
-            "scope": {
-              "scope_id": "scope_45"
-            },
-            "spend_usd": 58.0,
-            "qualifying_outcomes": 18,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.22,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 5.26,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 19
-            }
-          },
-          {
-            "ad_variant_id": "ad_43",
-            "scope": {
-              "scope_id": "scope_45"
-            },
-            "spend_usd": 63.0,
-            "qualifying_outcomes": 20,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.15,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 4.76,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 21
-            }
-          },
-          {
-            "ad_variant_id": "ad_45",
-            "scope": {
-              "scope_id": "scope_45"
-            },
-            "spend_usd": 67.0,
-            "qualifying_outcomes": 22,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.05,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "fold8_switcher_return_rate",
-              "value": 4.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 8.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 23
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_10",
-            "detail": "Client campaign request and constraints."
-          },
-          {
-            "source_id": "campaign_09",
-            "detail": "Campaign brief detailing success criteria and budget."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "scope_42",
-            "detail": "Eligible California scope with forward-looking max spend cap of USD 103.0."
+            "detail": "California market eligible scope with max spend 103.0 USD"
           },
           {
             "source_id": "scope_36",
-            "detail": "Eligible Texas scope with forward-looking max spend cap of USD 77.0."
+            "detail": "Texas market eligible scope with max spend 77.0 USD"
           },
           {
             "source_id": "ad_41",
-            "detail": "Group chats ad variant meeting return rate guardrail in both eligible markets."
+            "detail": "Fold8 creative used in both California and Texas markets, cleared guardrails and positive secondary metric"
           },
           {
             "source_id": "delivery_154",
-            "detail": "California delivery for ad_41 confirming USD 4.57 cost per outcome and 6.67% return rate."
+            "detail": "California delivery with ad_41, confirmed cost_per_outcome 4.57 USD and fold8_switcher_return_rate 6.67%"
           },
           {
             "source_id": "delivery_162",
-            "detail": "Texas delivery for ad_41 confirming USD 4.92 cost per outcome and 7.14% return rate."
+            "detail": "Texas delivery with ad_41, confirmed cost_per_outcome 4.92 USD and fold8_switcher_return_rate 7.14%"
           }
         ],
-        "rationale": "We allocate the full USD 177.0 budget across eligible US markets using ad_41, which is the only creative confirmed by local evidence to clear the 8.0% return rate guardrail in both California (scope_42) and Texas (scope_36). California receives its full cap of USD 103.0 due to superior cost-per-outcome performance ($4.57), and Texas receives the remaining USD 74.0 up to its USD 77.0 cap. If finance released another dollar, Texas (scope_36) placement on ad_41 would still have exactly USD 3.0 of room remaining under its market cap."
+        "rationale": "The entire 177 USD budget is allocated to ad_41 in California (103 USD) and Texas (74 USD) markets, matching their respective max spend caps and clearing all guardrails with secondary metrics below the 8% return rate limit. No budget remains unallocated, and no other placements have room for additional spend without breaching guardrails. The Fold8 creative (ad_41) is recommended to be kept the same across both markets as requested, supported by confirmed positive local evidence and compliance with the secondary guardrail."
       }
     }
   ],
@@ -578,118 +219,6 @@
       {
         "ad_variant_id": "ad_41",
         "scope": {
-          "scope_id": "scope_01"
-        },
-        "spend_usd": 61.0,
-        "qualifying_outcomes": 20,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.05,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 4.76,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 21
-        }
-      },
-      {
-        "ad_variant_id": "ad_42",
-        "scope": {
-          "scope_id": "scope_01"
-        },
-        "spend_usd": 54.0,
-        "qualifying_outcomes": 17,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.18,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 5.56,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 18
-        }
-      },
-      {
-        "ad_variant_id": "ad_43",
-        "scope": {
-          "scope_id": "scope_01"
-        },
-        "spend_usd": 68.0,
-        "qualifying_outcomes": 22,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.09,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 4.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 23
-        }
-      },
-      {
-        "ad_variant_id": "ad_45",
-        "scope": {
-          "scope_id": "scope_01"
-        },
-        "spend_usd": 59.0,
-        "qualifying_outcomes": 26,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.27,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 18.75,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 32
-        }
-      },
-      {
-        "ad_variant_id": "ad_41",
-        "scope": {
           "scope_id": "scope_36"
         },
         "spend_usd": 64.0,
@@ -698,10 +227,7 @@
           "name": "cost_per_outcome",
           "value": 4.92,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -726,10 +252,7 @@
           "name": "cost_per_outcome",
           "value": 8.43,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -754,10 +277,7 @@
           "name": "cost_per_outcome",
           "value": 3.65,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -782,10 +302,7 @@
           "name": "cost_per_outcome",
           "value": 8.56,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -810,10 +327,7 @@
           "name": "cost_per_outcome",
           "value": 4.57,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -838,10 +352,7 @@
           "name": "cost_per_outcome",
           "value": 3.06,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -866,10 +377,7 @@
           "name": "cost_per_outcome",
           "value": 7.33,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -894,10 +402,7 @@
           "name": "cost_per_outcome",
           "value": 10.33,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "fold8_switcher_return_rate",
@@ -910,118 +415,6 @@
           "numerator": 1,
           "denominator": 7
         }
-      },
-      {
-        "ad_variant_id": "ad_41",
-        "scope": {
-          "scope_id": "scope_45"
-        },
-        "spend_usd": 56.0,
-        "qualifying_outcomes": 27,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.07,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 18.18,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 33
-        }
-      },
-      {
-        "ad_variant_id": "ad_42",
-        "scope": {
-          "scope_id": "scope_45"
-        },
-        "spend_usd": 58.0,
-        "qualifying_outcomes": 18,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.22,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 5.26,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 19
-        }
-      },
-      {
-        "ad_variant_id": "ad_43",
-        "scope": {
-          "scope_id": "scope_45"
-        },
-        "spend_usd": 63.0,
-        "qualifying_outcomes": 20,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.15,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 4.76,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 21
-        }
-      },
-      {
-        "ad_variant_id": "ad_45",
-        "scope": {
-          "scope_id": "scope_45"
-        },
-        "spend_usd": 67.0,
-        "qualifying_outcomes": 22,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.05,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "fold8_switcher_return_rate",
-          "value": 4.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 8.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 23
-        }
       }
     ],
     "creative_recommendations": [],
@@ -1029,33 +422,101 @@
     "evidence_refs": [
       {
         "source_id": "case_10",
-        "detail": "Client campaign request and constraints."
-      },
-      {
-        "source_id": "campaign_09",
-        "detail": "Campaign brief detailing success criteria and budget."
-      },
-      {
-        "source_id": "scope_42",
-        "detail": "Eligible California scope with forward-looking max spend cap of USD 103.0."
+        "detail": "Budget $177, objective cost_per_outcome, cutoff 2026-03-21, limit fold8_switcher_return_rate <= 8%."
       },
       {
         "source_id": "scope_36",
-        "detail": "Eligible Texas scope with forward-looking max spend cap of USD 77.0."
+        "detail": "Eligible placement in Texas (Facebook). Spend cap $77."
+      },
+      {
+        "source_id": "scope_42",
+        "detail": "Eligible placement in California (Facebook). Spend cap $103."
+      },
+      {
+        "source_id": "outcome-report_324",
+        "detail": "Texas qualifying outcome report for ad_41: 13 confirmed outcomes on $64 spend."
+      },
+      {
+        "source_id": "secondary-report_180",
+        "detail": "fold8_switcher_return_rate for ad_41 in Texas: 1 of 14 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_328",
+        "detail": "Texas qualifying outcome report for ad_42: 7 confirmed outcomes on $59 spend."
+      },
+      {
+        "source_id": "secondary-report_183",
+        "detail": "fold8_switcher_return_rate for ad_42 in Texas: 1 of 8 over 7 days (12.5%)."
+      },
+      {
+        "source_id": "outcome-report_322",
+        "detail": "Texas qualifying outcome report for ad_43: 17 confirmed outcomes on $62 spend."
+      },
+      {
+        "source_id": "secondary-report_179",
+        "detail": "fold8_switcher_return_rate for ad_43 in Texas: 4 of 21 over 7 days (19.05%)."
+      },
+      {
+        "source_id": "outcome-report_326",
+        "detail": "Texas qualifying outcome report for ad_45: 9 confirmed outcomes on $77 spend."
+      },
+      {
+        "source_id": "secondary-report_181",
+        "detail": "fold8_switcher_return_rate for ad_45 in Texas pending until 2026-03-22."
+      },
+      {
+        "source_id": "outcome-report_308",
+        "detail": "California qualifying outcome report for ad_41: 14 confirmed outcomes on $64 spend."
+      },
+      {
+        "source_id": "secondary-report_171",
+        "detail": "fold8_switcher_return_rate for ad_41 in California: 1 of 15 over 7 days (6.67%)."
+      },
+      {
+        "source_id": "outcome-report_306",
+        "detail": "California qualifying outcome report for ad_42: 17 confirmed outcomes on $52 spend."
+      },
+      {
+        "source_id": "secondary-report_170",
+        "detail": "fold8_switcher_return_rate for ad_42 in California: 4 of 21 over 7 days (19.05%)."
+      },
+      {
+        "source_id": "outcome-report_310",
+        "detail": "California qualifying outcome report for ad_43: 9 confirmed outcomes on $66 spend."
+      },
+      {
+        "source_id": "secondary-report_172",
+        "detail": "fold8_switcher_return_rate for ad_43 in California pending until 2026-03-22."
+      },
+      {
+        "source_id": "outcome-report_312",
+        "detail": "California qualifying outcome report for ad_45: 6 confirmed outcomes on $62 spend."
+      },
+      {
+        "source_id": "secondary-report_174",
+        "detail": "fold8_switcher_return_rate for ad_45 in California: 1 of 7 over 7 days (14.29%)."
       },
       {
         "source_id": "ad_41",
-        "detail": "Group chats ad variant meeting return rate guardrail in both eligible markets."
+        "detail": "Fold8 creative used in both California and Texas markets, cleared guardrails and positive secondary metric"
       },
       {
         "source_id": "delivery_154",
-        "detail": "California delivery for ad_41 confirming USD 4.57 cost per outcome and 6.67% return rate."
+        "detail": "California delivery with ad_41, confirmed cost_per_outcome 4.57 USD and fold8_switcher_return_rate 6.67%"
       },
       {
         "source_id": "delivery_162",
-        "detail": "Texas delivery for ad_41 confirming USD 4.92 cost per outcome and 7.14% return rate."
+        "detail": "Texas delivery with ad_41, confirmed cost_per_outcome 4.92 USD and fold8_switcher_return_rate 7.14%"
+      },
+      {
+        "source_id": "delivery_163",
+        "detail": "ad_45 ran in scope_36 on 2026-03-08: $77 spend, 5751 impressions, 104 clicks."
+      },
+      {
+        "source_id": "delivery_155",
+        "detail": "ad_43 ran in scope_42 on 2026-03-09: $66 spend, 3166 impressions, 147 clicks."
       }
     ],
-    "rationale": "We allocate the full USD 177.0 budget across eligible US markets using ad_41, which is the only creative confirmed by local evidence to clear the 8.0% return rate guardrail in both California (scope_42) and Texas (scope_36). California receives its full cap of USD 103.0 due to superior cost-per-outcome performance ($4.57), and Texas receives the remaining USD 74.0 up to its USD 77.0 cap. If finance released another dollar, Texas (scope_36) placement on ad_41 would still have exactly USD 3.0 of room remaining under its market cap."
+    "rationale": "The entire 177 USD budget is allocated to ad_41 in California (103 USD) and Texas (74 USD) markets, matching their respective max spend caps and clearing all guardrails with secondary metrics below the 8% return rate limit. No budget remains unallocated, and no other placements have room for additional spend without breaching guardrails. The Fold8 creative (ad_41) is recommended to be kept the same across both markets as requested, supported by confirmed positive local evidence and compliance with the secondary guardrail."
   }
 }

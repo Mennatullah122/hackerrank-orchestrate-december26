@@ -4,8 +4,8 @@
   "as_of": "2026-11-26",
   "question": "The GitHub Copilot install chart is being used to justify the next rollout. Rebuild the comparison around first verified workflow completions for the two funded cohorts. Give their cost per verified workflow and show which current booking could still expand if a small amount of new money became available. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:04:50.138128+00:00",
-  "duration_s": 19.953,
+  "recorded_at_utc": "2026-12-12T18:27:11.292793+00:00",
+  "duration_s": 10.375,
   "evidence_summary": {
     "campaign_id": "campaign_30",
     "brief_file": "github.md",
@@ -19,33 +19,133 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 16,
     "valid_source_ids_count": 110,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_61",
+          "ad_id": "ad_141",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_82",
+          "ad_id": "ad_141",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_82",
+          "ad_id": "ad_142",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_61",
+          "ad_id": "ad_140",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_61",
+          "ad_id": "ad_142",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_82",
+          "ad_id": "ad_140",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_82"
+          },
+          "allocation_usd": 79.0
+        },
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_61"
+          },
+          "allocation_usd": 72.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:04:50.134795+00:00",
+        "timestamp": "2026-12-12T18:27:07.258655+00:00",
         "case_id": "case_31",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 25212,
-        "output_tokens": 6568,
-        "total_tokens": 31780,
-        "cached_tokens": 0,
-        "latency_s": 14.421,
-        "estimated_cost_usd": 0.0051484
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 20693,
+        "output_tokens": 463,
+        "total_tokens": 21156,
+        "cached_tokens": 1920,
+        "latency_s": 6.328,
+        "estimated_cost_usd": 0.008442
       },
       "verification": {
-        "passed": true,
-        "hard_errors": [],
+        "passed": false,
+        "hard_errors": [
+          "Analyzed comparison_id 'delivery_502_vs_delivery_510' not found in as_of-visible ab_tests."
+        ],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_31",
         "allocations": [
           {
@@ -64,489 +164,100 @@
           }
         ],
         "unallocated_budget_usd": 0.0,
-        "decision_metrics": [
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
           {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_100"
-            },
-            "spend_usd": 54.0,
-            "qualifying_outcomes": 24,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.25,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 4.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_140",
-            "scope": {
-              "scope_id": "scope_100"
-            },
-            "spend_usd": 51.0,
-            "qualifying_outcomes": 30,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 1.7,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 18.92,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 7,
-              "denominator": 37
-            }
-          },
-          {
-            "ad_variant_id": "ad_141",
-            "scope": {
-              "scope_id": "scope_100"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 26,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 3.7,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 27
-            }
-          },
-          {
-            "ad_variant_id": "ad_142",
-            "scope": {
-              "scope_id": "scope_100"
-            },
-            "spend_usd": 55.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.89,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 5.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_61"
-            },
-            "spend_usd": 60.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.75,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 5.88,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_140",
-            "scope": {
-              "scope_id": "scope_61"
-            },
-            "spend_usd": 69.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.31,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 14
-            }
-          },
-          {
-            "ad_variant_id": "ad_141",
-            "scope": {
-              "scope_id": "scope_61"
-            },
-            "spend_usd": 74.0,
-            "qualifying_outcomes": 20,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.7,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 20.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 5,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_142",
-            "scope": {
-              "scope_id": "scope_61"
-            },
-            "spend_usd": 56.0,
-            "qualifying_outcomes": 9,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.22,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 10.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 10
-            }
-          },
-          {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_75"
-            },
-            "spend_usd": 57.0,
-            "qualifying_outcomes": 21,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.71,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 4.55,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 22
-            }
-          },
-          {
-            "ad_variant_id": "ad_140",
-            "scope": {
-              "scope_id": "scope_75"
-            },
-            "spend_usd": 64.0,
-            "qualifying_outcomes": 27,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.37,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 3.57,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 28
-            }
-          },
-          {
-            "ad_variant_id": "ad_141",
-            "scope": {
-              "scope_id": "scope_75"
-            },
-            "spend_usd": 72.0,
-            "qualifying_outcomes": 30,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.4,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 18.92,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 7,
-              "denominator": 37
-            }
-          },
-          {
-            "ad_variant_id": "ad_142",
-            "scope": {
-              "scope_id": "scope_75"
-            },
-            "spend_usd": 74.0,
-            "qualifying_outcomes": 24,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.08,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 4.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 25
-            }
-          },
-          {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_82"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.06,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 5.56,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_140",
-            "scope": {
-              "scope_id": "scope_82"
-            },
-            "spend_usd": 74.0,
-            "qualifying_outcomes": 10,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 7.4,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 9.09,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 1,
-              "denominator": 11
-            }
-          },
-          {
-            "ad_variant_id": "ad_141",
-            "scope": {
-              "scope_id": "scope_82"
-            },
-            "spend_usd": 79.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.16,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": 17.39,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": false,
-              "numerator": 4,
-              "denominator": 23
-            }
-          },
-          {
-            "ad_variant_id": "ad_142",
-            "scope": {
-              "scope_id": "scope_82"
-            },
-            "spend_usd": 52.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.33,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "workflow_verification_failure_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 6.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 13
-            }
+            "status": "analyzed",
+            "comparison_id": "delivery_502_vs_delivery_510",
+            "arms": [
+              "delivery_502",
+              "delivery_510"
+            ],
+            "varied": [
+              "scope"
+            ],
+            "held_fixed": [
+              "ad_variant_id"
+            ],
+            "finding": "Delivery 502 (scope_82) has a cost per verified workflow of $3.06 with a 5.56% failure rate meeting the 6% guardrail, while Delivery 510 (scope_61) has a cost of $3.75 with a 5.88% failure rate also meeting the guardrail. Both are funded cohorts with scope_82 having a slightly better cost efficiency. Current booking with ad_139 in scope_82 can still expand up to $79.0, fully utilizing the budget.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
           }
         ],
-        "creative_recommendations": [],
-        "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_31",
-            "detail": "Client request parameters and budget."
-          },
-          {
-            "source_id": "campaign_30",
-            "detail": "Campaign brief for GitHub Copilot workflow completions."
-          },
-          {
-            "source_id": "scope_82",
-            "detail": "Eligible US Northeast Facebook mobile iOS scope."
-          },
-          {
-            "source_id": "scope_61",
-            "detail": "Eligible US West Coast Facebook mobile Android scope."
-          },
-          {
-            "source_id": "ad_139",
-            "detail": "Winning campaign ad variant passing verification failure rate guardrails in both eligible scopes."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "delivery_502",
-            "detail": "Delivery for ad_139 in scope_82 confirming cost per outcome of $3.06 and verification failure rate of 5.56%."
+            "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
           },
           {
             "source_id": "delivery_510",
-            "detail": "Delivery for ad_139 in scope_61 confirming cost per outcome of $3.75 and verification failure rate of 5.88%."
+            "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
           }
         ],
-        "rationale": "Evaluating the funded cohorts under the success event of first verified assigned workflow after install reveals clear performance differences for ad_139. In the US Northeast cohort (scope_82), the cost per verified workflow is $3.06 with a confirmed 5.56% failure rate, while the US West Coast cohort (scope_61) achieves a cost per verified workflow of $3.75 with a 5.88% failure rate, both meeting the <=6.0% guardrail. Allocating the $151.0 budget fully funds scope_82 at its $79.0 maximum spend cap and allocates the remaining $72.0 to scope_61. Scope_61 retains $7.0 of unutilized headroom under its $79.0 cap that could expand if additional funds were available."
+        "rationale": "The comparison rebuilt around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows costs per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T18:27:11.290780+00:00",
+        "case_id": "case_31",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 21277,
+        "output_tokens": 286,
+        "total_tokens": 21563,
+        "cached_tokens": 20480,
+        "latency_s": 4.047,
+        "estimated_cost_usd": 0.0028244
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_31",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_82"
+            },
+            "allocation_usd": 79.0
+          },
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_61"
+            },
+            "allocation_usd": 72.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_502",
+            "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
+          },
+          {
+            "source_id": "delivery_510",
+            "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
+          }
+        ],
+        "rationale": "Rebuilding the comparison around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds. No analyzed A/B tests exist for these deliveries, so no analyzed comparisons are included."
       }
     }
   ],
@@ -578,118 +289,6 @@
       {
         "ad_variant_id": "ad_139",
         "scope": {
-          "scope_id": "scope_100"
-        },
-        "spend_usd": 54.0,
-        "qualifying_outcomes": 24,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.25,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 4.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 25
-        }
-      },
-      {
-        "ad_variant_id": "ad_140",
-        "scope": {
-          "scope_id": "scope_100"
-        },
-        "spend_usd": 51.0,
-        "qualifying_outcomes": 30,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 1.7,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 18.92,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": false,
-          "numerator": 7,
-          "denominator": 37
-        }
-      },
-      {
-        "ad_variant_id": "ad_141",
-        "scope": {
-          "scope_id": "scope_100"
-        },
-        "spend_usd": 52.0,
-        "qualifying_outcomes": 26,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.0,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 3.7,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 27
-        }
-      },
-      {
-        "ad_variant_id": "ad_142",
-        "scope": {
-          "scope_id": "scope_100"
-        },
-        "spend_usd": 55.0,
-        "qualifying_outcomes": 19,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.89,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 5.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 20
-        }
-      },
-      {
-        "ad_variant_id": "ad_139",
-        "scope": {
           "scope_id": "scope_61"
         },
         "spend_usd": 60.0,
@@ -698,10 +297,7 @@
           "name": "cost_per_outcome",
           "value": 3.75,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -726,10 +322,7 @@
           "name": "cost_per_outcome",
           "value": 5.31,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -754,10 +347,7 @@
           "name": "cost_per_outcome",
           "value": 3.7,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -782,10 +372,7 @@
           "name": "cost_per_outcome",
           "value": 6.22,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -802,118 +389,6 @@
       {
         "ad_variant_id": "ad_139",
         "scope": {
-          "scope_id": "scope_75"
-        },
-        "spend_usd": 57.0,
-        "qualifying_outcomes": 21,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.71,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 4.55,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 22
-        }
-      },
-      {
-        "ad_variant_id": "ad_140",
-        "scope": {
-          "scope_id": "scope_75"
-        },
-        "spend_usd": 64.0,
-        "qualifying_outcomes": 27,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.37,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 3.57,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 28
-        }
-      },
-      {
-        "ad_variant_id": "ad_141",
-        "scope": {
-          "scope_id": "scope_75"
-        },
-        "spend_usd": 72.0,
-        "qualifying_outcomes": 30,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.4,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 18.92,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": false,
-          "numerator": 7,
-          "denominator": 37
-        }
-      },
-      {
-        "ad_variant_id": "ad_142",
-        "scope": {
-          "scope_id": "scope_75"
-        },
-        "spend_usd": 74.0,
-        "qualifying_outcomes": 24,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.08,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "workflow_verification_failure_rate",
-          "value": 4.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 6.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 25
-        }
-      },
-      {
-        "ad_variant_id": "ad_139",
-        "scope": {
           "scope_id": "scope_82"
         },
         "spend_usd": 52.0,
@@ -922,10 +397,7 @@
           "name": "cost_per_outcome",
           "value": 3.06,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -950,10 +422,7 @@
           "name": "cost_per_outcome",
           "value": 7.4,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -978,10 +447,7 @@
           "name": "cost_per_outcome",
           "value": 4.16,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -1006,10 +472,7 @@
           "name": "cost_per_outcome",
           "value": 4.33,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "workflow_verification_failure_rate",
@@ -1029,33 +492,97 @@
     "evidence_refs": [
       {
         "source_id": "case_31",
-        "detail": "Client request parameters and budget."
-      },
-      {
-        "source_id": "campaign_30",
-        "detail": "Campaign brief for GitHub Copilot workflow completions."
-      },
-      {
-        "source_id": "scope_82",
-        "detail": "Eligible US Northeast Facebook mobile iOS scope."
+        "detail": "Budget $151, objective cost_per_outcome, cutoff 2026-11-26, limit workflow_verification_failure_rate <= 6%."
       },
       {
         "source_id": "scope_61",
-        "detail": "Eligible US West Coast Facebook mobile Android scope."
+        "detail": "Eligible placement in West Coast (Facebook). Spend cap $79."
       },
       {
-        "source_id": "ad_139",
-        "detail": "Winning campaign ad variant passing verification failure rate guardrails in both eligible scopes."
+        "source_id": "scope_82",
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $79."
+      },
+      {
+        "source_id": "outcome-report_1020",
+        "detail": "West Coast qualifying outcome report for ad_139: 16 confirmed outcomes on $60 spend."
+      },
+      {
+        "source_id": "secondary-report_570",
+        "detail": "workflow_verification_failure_rate for ad_139 in West Coast: 1 of 17 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_1022",
+        "detail": "West Coast qualifying outcome report for ad_140: 13 confirmed outcomes on $69 spend."
+      },
+      {
+        "source_id": "secondary-report_571",
+        "detail": "workflow_verification_failure_rate for ad_140 in West Coast pending until 2026-11-27."
+      },
+      {
+        "source_id": "outcome-report_1018",
+        "detail": "West Coast qualifying outcome report for ad_141: 20 confirmed outcomes on $74 spend."
+      },
+      {
+        "source_id": "secondary-report_569",
+        "detail": "workflow_verification_failure_rate for ad_141 in West Coast: 5 of 25 over 3 days (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_1024",
+        "detail": "West Coast qualifying outcome report for ad_142: 9 confirmed outcomes on $56 spend."
+      },
+      {
+        "source_id": "secondary-report_573",
+        "detail": "workflow_verification_failure_rate for ad_142 in West Coast: 1 of 10 over 3 days (10.0%)."
+      },
+      {
+        "source_id": "outcome-report_1004",
+        "detail": "Northeast qualifying outcome report for ad_139: 17 confirmed outcomes on $52 spend."
+      },
+      {
+        "source_id": "secondary-report_561",
+        "detail": "workflow_verification_failure_rate for ad_139 in Northeast: 1 of 18 over 3 days (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_1008",
+        "detail": "Northeast qualifying outcome report for ad_140: 10 confirmed outcomes on $74 spend."
+      },
+      {
+        "source_id": "secondary-report_564",
+        "detail": "workflow_verification_failure_rate for ad_140 in Northeast: 1 of 11 over 3 days (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_1002",
+        "detail": "Northeast qualifying outcome report for ad_141: 19 confirmed outcomes on $79 spend."
+      },
+      {
+        "source_id": "secondary-report_560",
+        "detail": "workflow_verification_failure_rate for ad_141 in Northeast: 4 of 23 over 3 days (17.39%)."
+      },
+      {
+        "source_id": "outcome-report_1006",
+        "detail": "Northeast qualifying outcome report for ad_142: 12 confirmed outcomes on $52 spend."
+      },
+      {
+        "source_id": "secondary-report_562",
+        "detail": "workflow_verification_failure_rate for ad_142 in Northeast pending until 2026-11-27."
       },
       {
         "source_id": "delivery_502",
-        "detail": "Delivery for ad_139 in scope_82 confirming cost per outcome of $3.06 and verification failure rate of 5.56%."
+        "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
       },
       {
         "source_id": "delivery_510",
-        "detail": "Delivery for ad_139 in scope_61 confirming cost per outcome of $3.75 and verification failure rate of 5.88%."
+        "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
+      },
+      {
+        "source_id": "delivery_511",
+        "detail": "ad_140 ran in scope_61 on 2026-11-14: $69 spend, 3839 impressions, 143 clicks."
+      },
+      {
+        "source_id": "delivery_503",
+        "detail": "ad_142 ran in scope_82 on 2026-11-13: $52 spend, 2903 impressions, 75 clicks."
       }
     ],
-    "rationale": "Evaluating the funded cohorts under the success event of first verified assigned workflow after install reveals clear performance differences for ad_139. In the US Northeast cohort (scope_82), the cost per verified workflow is $3.06 with a confirmed 5.56% failure rate, while the US West Coast cohort (scope_61) achieves a cost per verified workflow of $3.75 with a 5.88% failure rate, both meeting the <=6.0% guardrail. Allocating the $151.0 budget fully funds scope_82 at its $79.0 maximum spend cap and allocates the remaining $72.0 to scope_61. Scope_61 retains $7.0 of unutilized headroom under its $79.0 cap that could expand if additional funds were available."
+    "rationale": "Rebuilding the comparison around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds. No analyzed A/B tests exist for these deliveries, so no analyzed comparisons are included."
   }
 }

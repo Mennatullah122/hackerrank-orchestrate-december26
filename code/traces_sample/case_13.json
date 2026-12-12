@@ -4,8 +4,8 @@
   "as_of": "2026-01-19",
   "question": "Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:01:59.432037+00:00",
-  "duration_s": 18.281,
+  "recorded_at_utc": "2026-12-12T18:26:50.698607+00:00",
+  "duration_s": 3.641,
   "evidence_summary": {
     "campaign_id": "campaign_12",
     "brief_file": "ramp.md",
@@ -19,523 +19,151 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 0,
     "valid_source_ids_count": 78,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_105",
+          "ad_id": "ad_57",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_25",
+          "ad_id": "ad_54",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_105",
+          "ad_id": "ad_55",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_25",
+          "ad_id": "ad_55",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_25",
+          "ad_id": "ad_57",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_25",
+          "ad_id": "ad_56",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_105",
+          "ad_id": "ad_56",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_105",
+          "ad_id": "ad_54",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [],
+      "tool_unallocated_budget_usd": 200.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 200.0,
+        "secondary_window_days": 3
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:01:59.431526+00:00",
+        "timestamp": "2026-12-12T18:26:50.696419+00:00",
         "case_id": "case_13",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 18100,
-        "output_tokens": 5712,
-        "total_tokens": 23812,
-        "cached_tokens": 0,
-        "latency_s": 13.031,
-        "estimated_cost_usd": 0.0040948
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15534,
+        "output_tokens": 251,
+        "total_tokens": 15785,
+        "cached_tokens": 1920,
+        "latency_s": 3.609,
+        "estimated_cost_usd": 0.0060392
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_13",
         "allocations": [],
         "unallocated_budget_usd": 200.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_57",
-            "scope": {
-              "scope_id": "scope_105"
-            },
-            "spend_usd": 75.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.69,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 25.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": false,
-              "numerator": 5,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_55",
-            "scope": {
-              "scope_id": "scope_105"
-            },
-            "spend_usd": 77.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.92,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 28.57,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": false,
-              "numerator": 4,
-              "denominator": 14
-            }
-          },
-          {
-            "ad_variant_id": "ad_56",
-            "scope": {
-              "scope_id": "scope_105"
-            },
-            "spend_usd": 65.0,
-            "qualifying_outcomes": 8,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 8.12,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 9
-            }
-          },
-          {
-            "ad_variant_id": "ad_54",
-            "scope": {
-              "scope_id": "scope_105"
-            },
-            "spend_usd": 60.0,
-            "qualifying_outcomes": 7,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 8.57,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 25.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": false,
-              "numerator": 2,
-              "denominator": 8
-            }
-          },
-          {
-            "ad_variant_id": "ad_54",
-            "scope": {
-              "scope_id": "scope_112"
-            },
-            "spend_usd": 59.0,
-            "qualifying_outcomes": 25,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.36,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 19.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 31
-            }
-          },
-          {
-            "ad_variant_id": "ad_55",
-            "scope": {
-              "scope_id": "scope_112"
-            },
-            "spend_usd": 82.0,
-            "qualifying_outcomes": 20,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.1,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 4.76,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 21
-            }
-          },
-          {
-            "ad_variant_id": "ad_56",
-            "scope": {
-              "scope_id": "scope_112"
-            },
-            "spend_usd": 65.0,
-            "qualifying_outcomes": 23,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.83,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 4.17,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 24
-            }
-          },
-          {
-            "ad_variant_id": "ad_57",
-            "scope": {
-              "scope_id": "scope_112"
-            },
-            "spend_usd": 82.0,
-            "qualifying_outcomes": 15,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.47,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 6.25,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 16
-            }
-          },
-          {
-            "ad_variant_id": "ad_54",
-            "scope": {
-              "scope_id": "scope_25"
-            },
-            "spend_usd": 79.0,
-            "qualifying_outcomes": 14,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.64,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_55",
-            "scope": {
-              "scope_id": "scope_25"
-            },
-            "spend_usd": 79.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.58,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 13
-            }
-          },
-          {
-            "ad_variant_id": "ad_56",
-            "scope": {
-              "scope_id": "scope_25"
-            },
-            "spend_usd": 72.0,
-            "qualifying_outcomes": 9,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 8.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 10
-            }
-          },
-          {
-            "ad_variant_id": "ad_57",
-            "scope": {
-              "scope_id": "scope_25"
-            },
-            "spend_usd": 55.0,
-            "qualifying_outcomes": 7,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 7.86,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 8
-            }
-          },
-          {
-            "ad_variant_id": "ad_54",
-            "scope": {
-              "scope_id": "scope_60"
-            },
-            "spend_usd": 77.0,
-            "qualifying_outcomes": 23,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.35,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 4.17,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 24
-            }
-          },
-          {
-            "ad_variant_id": "ad_55",
-            "scope": {
-              "scope_id": "scope_60"
-            },
-            "spend_usd": 60.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.53,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 5.56,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_56",
-            "scope": {
-              "scope_id": "scope_60"
-            },
-            "spend_usd": 60.0,
-            "qualifying_outcomes": 26,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.31,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 18.75,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 32
-            }
-          },
-          {
-            "ad_variant_id": "ad_57",
-            "scope": {
-              "scope_id": "scope_60"
-            },
-            "spend_usd": 76.0,
-            "qualifying_outcomes": 20,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.8,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "qualified_demo_no_show_rate",
-              "value": 4.76,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 15.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 21
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_13",
-            "detail": "Client marketing request and constraints."
-          },
-          {
-            "source_id": "campaign_12",
-            "detail": "Campaign brief for Ramp Token Spend Management."
-          },
-          {
-            "source_id": "ramp.md",
-            "detail": "Campaign background and success criteria."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "scope_105",
-            "detail": "Eligible US Northeast Facebook scope."
+            "detail": "Northeast scope is blocked due to all candidates failing guardrails with secondary no-show rates exceeding 15% limit."
           },
           {
             "source_id": "scope_25",
-            "detail": "Eligible US West Coast Facebook scope."
+            "detail": "West Coast scope is blocked because all candidates fail guardrails or have pending secondary metrics beyond the 15% no-show rate limit."
           },
           {
-            "source_id": "scope_112",
-            "detail": "Ineligible US West Coast Instagram scope."
-          },
-          {
-            "source_id": "scope_60",
-            "detail": "Ineligible US Northeast Instagram scope."
-          },
-          {
-            "source_id": "delivery_203",
-            "detail": "Delivery for ad_56 in scope_105 with pending secondary report."
+            "source_id": "ad_56",
+            "detail": "Pending Northeast candidate ad_56 (scope_105) could be revisited; it needs secondary metric settlement by 2026-01-20 to clear guardrail."
           }
         ],
-        "rationale": "As of January 19, 2026, $0.00 can be committed because no eligible candidate clears the secondary guardrail limit of a <=15.0% qualified demo no-show rate, leaving the full $200.00 unallocated. The Northeast market is blocked because all confirmed candidate ads (ad_54, ad_55, ad_57) violated the no-show rate limit with confirmed rates between 25.0% and 28.57%. The West Coast market is blocked because all candidate ads have pending secondary reports that settle on January 23, 2026, which is after the January 22 decision deadline. The buyer can revisit ad_56 in the Northeast (delivery_203) before the deadline; its report settles on January 20, 2026, and it would need its no-show rate to clear at or below 15.0%."
+        "rationale": "No eligible candidates clear the secondary guardrail of <=15% no-show rate in Northeast (scope_105) or West Coast (scope_25), blocking allocations there. One pending Northeast candidate (ad_56 in scope_105) could be revisited if its secondary metric settles by 2026-01-20 to clear guardrail. Given no cleared candidates, the full $200 budget remains unallocated and available for commitment today."
       }
     }
   ],
@@ -550,20 +178,17 @@
     "unallocated_budget_usd": 200.0,
     "decision_metrics": [
       {
-        "ad_variant_id": "ad_57",
+        "ad_variant_id": "ad_54",
         "scope": {
           "scope_id": "scope_105"
         },
-        "spend_usd": 75.0,
-        "qualifying_outcomes": 16,
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 7,
         "primary": {
           "name": "cost_per_outcome",
-          "value": 4.69,
+          "value": 8.57,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -573,8 +198,8 @@
           "operator": "<=",
           "limit": 15.0,
           "meets_limit": false,
-          "numerator": 5,
-          "denominator": 20
+          "numerator": 2,
+          "denominator": 8
         }
       },
       {
@@ -588,10 +213,7 @@
           "name": "cost_per_outcome",
           "value": 5.92,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -616,10 +238,7 @@
           "name": "cost_per_outcome",
           "value": 8.12,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -634,20 +253,17 @@
         }
       },
       {
-        "ad_variant_id": "ad_54",
+        "ad_variant_id": "ad_57",
         "scope": {
           "scope_id": "scope_105"
         },
-        "spend_usd": 60.0,
-        "qualifying_outcomes": 7,
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 16,
         "primary": {
           "name": "cost_per_outcome",
-          "value": 8.57,
+          "value": 4.69,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -657,120 +273,8 @@
           "operator": "<=",
           "limit": 15.0,
           "meets_limit": false,
-          "numerator": 2,
-          "denominator": 8
-        }
-      },
-      {
-        "ad_variant_id": "ad_54",
-        "scope": {
-          "scope_id": "scope_112"
-        },
-        "spend_usd": 59.0,
-        "qualifying_outcomes": 25,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.36,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 19.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 31
-        }
-      },
-      {
-        "ad_variant_id": "ad_55",
-        "scope": {
-          "scope_id": "scope_112"
-        },
-        "spend_usd": 82.0,
-        "qualifying_outcomes": 20,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 4.1,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 4.76,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 21
-        }
-      },
-      {
-        "ad_variant_id": "ad_56",
-        "scope": {
-          "scope_id": "scope_112"
-        },
-        "spend_usd": 65.0,
-        "qualifying_outcomes": 23,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.83,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 4.17,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 24
-        }
-      },
-      {
-        "ad_variant_id": "ad_57",
-        "scope": {
-          "scope_id": "scope_112"
-        },
-        "spend_usd": 82.0,
-        "qualifying_outcomes": 15,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 5.47,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 6.25,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 16
+          "numerator": 5,
+          "denominator": 20
         }
       },
       {
@@ -784,10 +288,7 @@
           "name": "cost_per_outcome",
           "value": 5.64,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -812,10 +313,7 @@
           "name": "cost_per_outcome",
           "value": 6.58,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -840,10 +338,7 @@
           "name": "cost_per_outcome",
           "value": 8.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -868,10 +363,7 @@
           "name": "cost_per_outcome",
           "value": 7.86,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "qualified_demo_no_show_rate",
@@ -884,118 +376,6 @@
           "numerator": null,
           "denominator": 8
         }
-      },
-      {
-        "ad_variant_id": "ad_54",
-        "scope": {
-          "scope_id": "scope_60"
-        },
-        "spend_usd": 77.0,
-        "qualifying_outcomes": 23,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.35,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 4.17,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 24
-        }
-      },
-      {
-        "ad_variant_id": "ad_55",
-        "scope": {
-          "scope_id": "scope_60"
-        },
-        "spend_usd": 60.0,
-        "qualifying_outcomes": 17,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.53,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 5.56,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 18
-        }
-      },
-      {
-        "ad_variant_id": "ad_56",
-        "scope": {
-          "scope_id": "scope_60"
-        },
-        "spend_usd": 60.0,
-        "qualifying_outcomes": 26,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.31,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 18.75,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 32
-        }
-      },
-      {
-        "ad_variant_id": "ad_57",
-        "scope": {
-          "scope_id": "scope_60"
-        },
-        "spend_usd": 76.0,
-        "qualifying_outcomes": 20,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.8,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "qualified_demo_no_show_rate",
-          "value": 4.76,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 15.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 21
-        }
       }
     ],
     "creative_recommendations": [],
@@ -1003,37 +383,105 @@
     "evidence_refs": [
       {
         "source_id": "case_13",
-        "detail": "Client marketing request and constraints."
-      },
-      {
-        "source_id": "campaign_12",
-        "detail": "Campaign brief for Ramp Token Spend Management."
-      },
-      {
-        "source_id": "ramp.md",
-        "detail": "Campaign background and success criteria."
+        "detail": "Budget $200, objective cost_per_outcome, cutoff 2026-01-19, limit qualified_demo_no_show_rate <= 15%."
       },
       {
         "source_id": "scope_105",
-        "detail": "Eligible US Northeast Facebook scope."
+        "detail": "Eligible placement in Northeast (Facebook). Spend cap $69."
       },
       {
         "source_id": "scope_25",
-        "detail": "Eligible US West Coast Facebook scope."
+        "detail": "Eligible placement in West Coast (Facebook). Spend cap $85."
       },
       {
-        "source_id": "scope_112",
-        "detail": "Ineligible US West Coast Instagram scope."
+        "source_id": "outcome-report_408",
+        "detail": "Northeast qualifying outcome report for ad_54: 7 confirmed outcomes on $60 spend."
       },
       {
-        "source_id": "scope_60",
-        "detail": "Ineligible US Northeast Instagram scope."
+        "source_id": "secondary-report_228",
+        "detail": "qualified_demo_no_show_rate for ad_54 in Northeast: 2 of 8 over 3 days (25.0%)."
+      },
+      {
+        "source_id": "outcome-report_404",
+        "detail": "Northeast qualifying outcome report for ad_55: 13 confirmed outcomes on $77 spend."
+      },
+      {
+        "source_id": "secondary-report_225",
+        "detail": "qualified_demo_no_show_rate for ad_55 in Northeast: 4 of 14 over 3 days (28.57%)."
+      },
+      {
+        "source_id": "outcome-report_406",
+        "detail": "Northeast qualifying outcome report for ad_56: 8 confirmed outcomes on $65 spend."
+      },
+      {
+        "source_id": "secondary-report_226",
+        "detail": "qualified_demo_no_show_rate for ad_56 in Northeast pending until 2026-01-20."
+      },
+      {
+        "source_id": "outcome-report_402",
+        "detail": "Northeast qualifying outcome report for ad_57: 16 confirmed outcomes on $75 spend."
+      },
+      {
+        "source_id": "secondary-report_224",
+        "detail": "qualified_demo_no_show_rate for ad_57 in Northeast: 5 of 20 over 3 days (25.0%)."
+      },
+      {
+        "source_id": "outcome-report_418",
+        "detail": "West Coast qualifying outcome report for ad_54: 14 confirmed outcomes on $79 spend."
+      },
+      {
+        "source_id": "secondary-report_233",
+        "detail": "qualified_demo_no_show_rate for ad_54 in West Coast pending until 2026-01-23."
+      },
+      {
+        "source_id": "outcome-report_420",
+        "detail": "West Coast qualifying outcome report for ad_55: 12 confirmed outcomes on $79 spend."
+      },
+      {
+        "source_id": "secondary-report_234",
+        "detail": "qualified_demo_no_show_rate for ad_55 in West Coast pending until 2026-01-23."
+      },
+      {
+        "source_id": "outcome-report_422",
+        "detail": "West Coast qualifying outcome report for ad_56: 9 confirmed outcomes on $72 spend."
+      },
+      {
+        "source_id": "secondary-report_235",
+        "detail": "qualified_demo_no_show_rate for ad_56 in West Coast pending until 2026-01-23."
+      },
+      {
+        "source_id": "outcome-report_424",
+        "detail": "West Coast qualifying outcome report for ad_57: 7 confirmed outcomes on $55 spend."
+      },
+      {
+        "source_id": "secondary-report_237",
+        "detail": "qualified_demo_no_show_rate for ad_57 in West Coast pending until 2026-01-23."
+      },
+      {
+        "source_id": "ad_56",
+        "detail": "Pending Northeast candidate ad_56 (scope_105) could be revisited; it needs secondary metric settlement by 2026-01-20 to clear guardrail."
       },
       {
         "source_id": "delivery_203",
-        "detail": "Delivery for ad_56 in scope_105 with pending secondary report."
+        "detail": "ad_56 ran in scope_105 on 2026-01-07: $65 spend, 8654 impressions, 110 clicks."
+      },
+      {
+        "source_id": "delivery_209",
+        "detail": "ad_54 ran in scope_25 on 2026-01-07: $79 spend, 4696 impressions, 135 clicks."
+      },
+      {
+        "source_id": "delivery_210",
+        "detail": "ad_55 ran in scope_25 on 2026-01-08: $79 spend, 8704 impressions, 129 clicks."
+      },
+      {
+        "source_id": "delivery_211",
+        "detail": "ad_56 ran in scope_25 on 2026-01-07: $72 spend, 3583 impressions, 66 clicks."
+      },
+      {
+        "source_id": "delivery_212",
+        "detail": "ad_57 ran in scope_25 on 2026-01-07: $55 spend, 6624 impressions, 108 clicks."
       }
     ],
-    "rationale": "As of January 19, 2026, $0.00 can be committed because no eligible candidate clears the secondary guardrail limit of a <=15.0% qualified demo no-show rate, leaving the full $200.00 unallocated. The Northeast market is blocked because all confirmed candidate ads (ad_54, ad_55, ad_57) violated the no-show rate limit with confirmed rates between 25.0% and 28.57%. The West Coast market is blocked because all candidate ads have pending secondary reports that settle on January 23, 2026, which is after the January 22 decision deadline. The buyer can revisit ad_56 in the Northeast (delivery_203) before the deadline; its report settles on January 20, 2026, and it would need its no-show rate to clear at or below 15.0%."
+    "rationale": "No eligible candidates clear the secondary guardrail of <=15% no-show rate in Northeast (scope_105) or West Coast (scope_25), blocking allocations there. One pending Northeast candidate (ad_56 in scope_105) could be revisited if its secondary metric settles by 2026-01-20 to clear guardrail. Given no cleared candidates, the full $200 budget remains unallocated and available for commitment today."
   }
 }

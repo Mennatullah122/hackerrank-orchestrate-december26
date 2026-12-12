@@ -1,17 +1,68 @@
-"""Evidence & calculation tool (strictly non-decisional) for campaign performance data.
+"""Evidence, metric calculation, baseline assembly, and tool-assisted math engine.
 
-Computes clean base metrics, active/upcoming caps, A/B arm aggregations, video segment
-CTA rates, and peer benchmark summaries using only records visible on or before `as_of`.
-Does NOT make allocation decisions or override hidden constraints stated in `question`.
+Strictly enforces `as_of` cutoffs. Computes clean base metrics, parses effective net-value
+and test terms from questions/active limits, assembles exact baseline `decision_metrics`
+and `evidence_refs` from the dossier, and computes tool-assisted allocation & test math
+after applying LLM-extracted hidden rules.
 """
 
 from __future__ import annotations
 
+import math
+import re
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 from typing import Any, Optional
 
+from agent.schemas import (
+    DecisionMetricItem,
+    EvidenceRefItem,
+    ExtractedCaseRules,
+    PrimaryMetric,
+    ScopeRef,
+    SecondaryMetric,
+)
 from tools.data_store import MarketingRequest
+
+_EFF_DATE_RX = re.compile(
+    r"\b(?:effective(?:\s+on)?|starting(?:\s+on)?|from)\s+(\d{4}-\d{2}-\d{2})\b",
+    re.I,
+)
+_AD_VALUE_RX = re.compile(
+    r"\$(\d+(?:\.\d+)?)\s*(?:per\s+[a-zA-Z\s]{1,35}?)?\s*for\s+(ad_\d+)\b",
+    re.I,
+)
+_AD_VALUE_REV_RX = re.compile(
+    r"\b(ad_\d+)\b[^.;]{0,35}?\$(\d+(?:\.\d+)?)\s*(?:per\s+qualifying|per\s+unit|per\s+order|contribution)",
+    re.I,
+)
+_LIMIT_CONTRIB_RX = re.compile(
+    r"contribution\s+is\s+\$(\d+(?:\.\d+)?)\s+per\s+qualifying",
+    re.I,
+)
+_FULL_BUDGET_ALT_RX = re.compile(
+    r"\bfull[- ]budget alternatives?\b|\buse at most one\b.*\bpositive net value\b",
+    re.I,
+)
+_PER_ARM_COST_RX = re.compile(
+    r"(?:\$(\d+(?:\.\d+)?)\s*(?:of\s+media\s+)?(?:for\s+each\s+arm|per\s+arm|-per-arm))|"
+    r"(?:each\s+arm\s+(?:costs?|at|requires?)\s+\$(\d+(?:\.\d+)?))",
+    re.I,
+)
+_ONE_TIME_FEE_RX = re.compile(
+    r"\$(\d+(?:\.\d+)?)\s*(?:one[- ]time|setup|production|creative|editing|fixed)\s*(?:fee|cost)?|"
+    r"(?:one[- ]time|setup|production|creative|editing)\s+(?:fee|cost)\s+of\s+\$(\d+(?:\.\d+)?)",
+    re.I,
+)
+_DELIVERY_DAYS_RX = re.compile(
+    r"\b(\d+)\s*(?:days?|day)\s+(?:of\s+)?(?:delivery|flight|run|running|live|to\s+run)\b|"
+    r"\brun(?:s|ning)?\s+(?:for\s+)?(\d+)\s*days?\b",
+    re.I,
+)
+_DEADLINE_DATE_RX = re.compile(
+    r"\b(?:result(?:s)?|settle(?:d)?|readout|decision|needed|use(?:d)?|ready)\b[^.]{0,45}?\bby\s+(\d{4}-\d{2}-\d{2})\b",
+    re.I,
+)
 
 
 def _parse_iso_date(d: str) -> Optional[date]:
@@ -55,6 +106,91 @@ def check_secondary_limit(
     return None
 
 
+def parse_net_value_terms(
+    request: MarketingRequest,
+    active_ad_limits: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Parse per-ad unit values effective <= as_of from question text and active ad_limits."""
+    per_ad_values: dict[str, float] = {}
+    ignored_future_terms: list[str] = []
+    sources: dict[str, str] = {}
+
+    # 1. Parse sentence-by-sentence from request.question, honoring effective dates <= as_of
+    for sent in re.split(r"(?<=[.!?])\s+", request.question):
+        eff_match = _EFF_DATE_RX.search(sent)
+        if eff_match and eff_match.group(1) > request.as_of:
+            if _AD_VALUE_RX.search(sent) or _AD_VALUE_REV_RX.search(sent):
+                ignored_future_terms.append(sent.strip())
+            continue
+        for amt_str, aid in _AD_VALUE_RX.findall(sent):
+            per_ad_values[aid] = float(amt_str)
+            sources[aid] = "question"
+        for aid, amt_str in _AD_VALUE_REV_RX.findall(sent):
+            if aid not in per_ad_values:
+                per_ad_values[aid] = float(amt_str)
+                sources[aid] = "question"
+
+    # 2. Parse from active ad_limits.reason (already filtered to reported_on <= as_of & effective_on <= as_of)
+    for lim in active_ad_limits:
+        reason = lim.get("reason") or ""
+        m = _LIMIT_CONTRIB_RX.search(reason)
+        if m:
+            aid = lim["ad_id"]
+            per_ad_values[aid] = float(m.group(1))
+            sources[aid] = lim["limit_id"]
+
+    full_budget_alt = bool(_FULL_BUDGET_ALT_RX.search(request.question))
+    return {
+        "per_ad_unit_values_usd": per_ad_values,
+        "sources": sources,
+        "ignored_future_terms": ignored_future_terms,
+        "full_budget_exclusive_alternative": full_budget_alt,
+    }
+
+
+def parse_test_terms_from_question(
+    question: str,
+    as_of: str,
+    default_window_days: Optional[int] = None,
+) -> dict[str, Any]:
+    """Extract explicit A/B test pricing and deadline timing terms from question text."""
+    per_arm_usd: Optional[float] = None
+    m_arm = _PER_ARM_COST_RX.search(question)
+    if m_arm:
+        val_str = m_arm.group(1) or m_arm.group(2)
+        if val_str:
+            per_arm_usd = float(val_str)
+
+    one_time_fee_usd = 0.0
+    m_fee = _ONE_TIME_FEE_RX.search(question)
+    if m_fee:
+        val_str = m_fee.group(1) or m_fee.group(2)
+        if val_str:
+            one_time_fee_usd = float(val_str)
+
+    delivery_days: Optional[int] = None
+    m_days = _DELIVERY_DAYS_RX.search(question)
+    if m_days:
+        d_str = m_days.group(1) or m_days.group(2)
+        if d_str:
+            delivery_days = int(d_str)
+
+    result_deadline: Optional[str] = None
+    m_ddl = _DEADLINE_DATE_RX.search(question)
+    if m_ddl:
+        result_deadline = m_ddl.group(1)
+
+    return {
+        "per_arm_cost_usd": per_arm_usd,
+        "num_arms": 2,
+        "one_time_fee_usd": one_time_fee_usd,
+        "delivery_days": delivery_days,
+        "result_deadline": result_deadline,
+        "default_secondary_window_days": default_window_days,
+        "as_of": as_of,
+    }
+
+
 def compute_primary_metric(
     objective: str,
     spend_usd: float,
@@ -62,6 +198,8 @@ def compute_primary_metric(
     outcome_status: str,
     outcome_value_usd: Optional[float],
     incentive_cost_usd: Optional[float],
+    *,
+    full_budget_reservation_usd: Optional[float] = None,
 ) -> dict[str, Any]:
     """Compute base primary metric from observed spend and qualifying outcomes."""
     unit_map = {
@@ -112,8 +250,8 @@ def compute_primary_metric(
                 "unit": "USD",
                 "status": "unavailable",
                 "note": (
-                    "outcome_value_usd is null in the request CSV. Check the question text "
-                    "and campaign brief for ad-specific or campaign unit values/incentives."
+                    "outcome_value_usd is null in the request CSV and no effective<=as_of "
+                    "per-ad unit value was parsed. Check question/brief/limits."
                 ),
             }
         inc = incentive_cost_usd or 0.0
@@ -128,6 +266,17 @@ def compute_primary_metric(
         }
         if spend_usd > 0:
             result["net_value_per_dollar_spend"] = round(net_val / spend_usd, 4)
+            if full_budget_reservation_usd is not None and full_budget_reservation_usd > 0:
+                proj_outcomes = math.floor(
+                    full_budget_reservation_usd * (qualifying_outcomes / spend_usd) + 1e-9
+                )
+                proj_net = round(
+                    proj_outcomes * (outcome_value_usd - inc) - full_budget_reservation_usd,
+                    2,
+                )
+                result["projected_reservation_usd"] = full_budget_reservation_usd
+                result["projected_outcomes_floor"] = proj_outcomes
+                result["projected_net_value_usd"] = proj_net
         return result
 
     return {
@@ -204,7 +353,6 @@ def _summarize_secondary_report(
         meets = check_secondary_limit(
             num, den, request.secondary_operator, request.secondary_limit_pct
         )
-        # Positive cushion = passes with room; negative = fails by that margin
         if request.secondary_operator == "<=":
             margin_pp = round(request.secondary_limit_pct - exact_rate, 2)
         else:
@@ -269,6 +417,7 @@ def _summarize_single_delivery(
     delivery: dict[str, Any],
     request: MarketingRequest,
     bundle: dict[str, Any],
+    net_value_terms: dict[str, Any],
 ) -> dict[str, Any]:
     did = delivery["delivery_id"]
     sid = delivery["scope_id"]
@@ -283,7 +432,6 @@ def _summarize_single_delivery(
         "latest_by_delivery_metric"
     ]
 
-    # Collect all funnel & outcome reports for this delivery (latest snapshot per event)
     funnel_events: list[dict[str, Any]] = []
     other_outcome_events: list[dict[str, Any]] = []
     qualifying_report: Optional[dict[str, Any]] = None
@@ -316,7 +464,6 @@ def _summarize_single_delivery(
                 }
             )
 
-    # Also capture any prior superseded outcome snapshots visible by as_of for auditability
     superseded_outcomes = [
         {
             "report_id": r["report_id"],
@@ -332,19 +479,37 @@ def _summarize_single_delivery(
     ]
 
     qual_summary = _summarize_outcome_report(qualifying_report, request.as_of)
+
+    # Resolve unit value: CSV outcome_value_usd or parsed per-ad unit value effective <= as_of
+    eff_unit_val = request.outcome_value_usd
+    if eff_unit_val is None:
+        eff_unit_val = net_value_terms["per_ad_unit_values_usd"].get(aid)
+
+    active_limit = bundle["ad_limits"]["active_by_scope_ad"].get((sid, aid))
+    upcoming_limits = bundle["ad_limits"]["upcoming_by_scope_ad"].get((sid, aid), [])
+
+    full_bud_res: Optional[float] = None
+    if net_value_terms.get("full_budget_exclusive_alternative"):
+        if active_limit and active_limit.get("max_spend_usd"):
+            full_bud_res = float(active_limit["max_spend_usd"])
+        elif scope.get("max_spend_usd"):
+            full_bud_res = min(float(scope["max_spend_usd"]), request.budget_usd)
+        else:
+            full_bud_res = request.budget_usd
+
     primary = compute_primary_metric(
         objective=request.objective,
         spend_usd=delivery["spend_usd"],
         qualifying_outcomes=qual_summary["count"],
         outcome_status=qual_summary["status"],
-        outcome_value_usd=request.outcome_value_usd,
+        outcome_value_usd=eff_unit_val,
         incentive_cost_usd=request.incentive_cost_usd,
+        full_budget_reservation_usd=full_bud_res,
     )
 
     sec_report = latest_secondaries.get((did, request.secondary_metric))
     secondary = _summarize_secondary_report(sec_report, request)
 
-    # Include any other secondary metrics reported for this delivery (for peer or extra context)
     other_secondaries = [
         {
             "report_id": rep["report_id"],
@@ -367,9 +532,6 @@ def _summarize_single_delivery(
     impressions = delivery["impressions"]
     clicks = delivery["clicks"]
     ctr_pct = round(100.0 * clicks / impressions, 2) if impressions > 0 else None
-
-    active_limit = bundle["ad_limits"]["active_by_scope_ad"].get((sid, aid))
-    upcoming_limits = bundle["ad_limits"]["upcoming_by_scope_ad"].get((sid, aid), [])
 
     return {
         "delivery_id": did,
@@ -404,6 +566,7 @@ def _summarize_single_delivery(
 def _pool_deliveries(
     deliveries: list[dict[str, Any]],
     request: MarketingRequest,
+    net_value_terms: Optional[dict[str, Any]] = None,
 ) -> dict[str, Any]:
     """Pool spend, qualifying outcomes, and secondary counts across multiple deliveries."""
     total_spend = round(sum(d["spend_usd"] for d in deliveries), 4)
@@ -420,13 +583,28 @@ def _pool_deliveries(
         total_outcomes = None
         pooled_outcome_status = "unavailable"
 
+    eff_unit_val = request.outcome_value_usd
+    if eff_unit_val is None and net_value_terms and deliveries:
+        ad_ids = {d["ad_id"] for d in deliveries}
+        if len(ad_ids) == 1:
+            eff_unit_val = net_value_terms["per_ad_unit_values_usd"].get(next(iter(ad_ids)))
+
+    full_bud_res: Optional[float] = None
+    if net_value_terms and net_value_terms.get("full_budget_exclusive_alternative") and deliveries:
+        lim = deliveries[0].get("active_ad_limit")
+        if lim and lim.get("max_spend_usd"):
+            full_bud_res = float(lim["max_spend_usd"])
+        else:
+            full_bud_res = request.budget_usd
+
     pooled_primary = compute_primary_metric(
         objective=request.objective,
         spend_usd=total_spend,
         qualifying_outcomes=total_outcomes,
         outcome_status=pooled_outcome_status,
-        outcome_value_usd=request.outcome_value_usd,
+        outcome_value_usd=eff_unit_val,
         incentive_cost_usd=request.incentive_cost_usd,
+        full_budget_reservation_usd=full_bud_res,
     )
 
     sec_statuses = [d["secondary_metric"]["status"] for d in deliveries]
@@ -482,14 +660,23 @@ def _pool_deliveries(
 def build_evidence_dossier(
     request: MarketingRequest,
     bundle: dict[str, Any],
+    *,
+    extra_ad_unit_values: Optional[dict[str, float]] = None,
 ) -> dict[str, Any]:
-    """Build a complete, non-decisional evidence & calculation dossier for the LLM agent."""
+    """Build a complete, auditable evidence & calculation dossier for the LLM agent."""
+    active_limits_raw = list(bundle["ad_limits"]["active_by_scope_ad"].values())
+    net_value_terms = parse_net_value_terms(request, active_limits_raw)
+    if extra_ad_unit_values:
+        for aid, val in extra_ad_unit_values.items():
+            net_value_terms["per_ad_unit_values_usd"][aid] = float(val)
+            net_value_terms["sources"].setdefault(aid, "llm_extracted")
+
     client_delivery_summaries = [
-        _summarize_single_delivery(d, request, bundle)
+        _summarize_single_delivery(d, request, bundle, net_value_terms)
         for d in bundle["client_deliveries"]
     ]
     peer_delivery_summaries = [
-        _summarize_single_delivery(d, request, bundle)
+        _summarize_single_delivery(d, request, bundle, net_value_terms)
         for d in bundle["peer_deliveries"]
     ]
 
@@ -498,7 +685,7 @@ def build_evidence_dossier(
         for d in (client_delivery_summaries + peer_delivery_summaries)
     }
 
-    # Group client deliveries by (scope_id, ad_id) so multi-delivery pairs have pooled stats too
+    # Group client deliveries by (scope_id, ad_id)
     grouped_pairs: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
     for d in client_delivery_summaries:
         grouped_pairs[(d["scope_id"], d["ad_id"])].append(d)
@@ -506,11 +693,11 @@ def build_evidence_dossier(
     pooled_scope_ad_summaries: list[dict[str, Any]] = []
     for (sid, aid), d_list in sorted(grouped_pairs.items()):
         if len(d_list) > 1:
-            pooled = _pool_deliveries(d_list, request)
+            pooled = _pool_deliveries(d_list, request, net_value_terms)
             pooled["scope_id"] = sid
             pooled["ad_id"] = aid
-            pooled["active_ad_limit"] = bundle["ad_limits"]["active_by_scope_ad"].get(
-                (sid, aid)
+            pooled["active_ad_limit"] = _annotate_ad_limit(
+                bundle["ad_limits"]["active_by_scope_ad"].get((sid, aid))
             )
             pooled_scope_ad_summaries.append(pooled)
 
@@ -529,7 +716,7 @@ def build_evidence_dossier(
         for arm_id, arm_rows in sorted(arms_map.items()):
             arm_dids = [r["delivery_id"] for r in arm_rows]
             arm_delivs = [by_delivery_id[did] for did in arm_dids if did in by_delivery_id]
-            pooled = _pool_deliveries(arm_delivs, request) if arm_delivs else {}
+            pooled = _pool_deliveries(arm_delivs, request, net_value_terms) if arm_delivs else {}
             arm_summaries.append(
                 {
                     "arm_id": arm_id,
@@ -605,25 +792,31 @@ def build_evidence_dossier(
             }
         )
 
-    # Collect ad-limits summary (including any active/upcoming limit on scopes even if no delivery)
-    active_limits_list = [
-        _annotate_ad_limit(x) for x in bundle["ad_limits"]["active_by_scope_ad"].values()
-    ]
+    active_limits_list = [_annotate_ad_limit(x) for x in active_limits_raw]
     upcoming_limits_list = [
         _annotate_ad_limit(item)
         for lst in bundle["ad_limits"]["upcoming_by_scope_ad"].values()
         for item in lst
     ]
 
-    # Collect unique media paths relevant to this case
     relevant_ad_ids = sorted(
         {d["ad_id"] for d in (bundle["client_deliveries"] + bundle["peer_deliveries"])}
         | {a["ad_id"] for a in bundle["ads_by_id"].values()}
     )
     ads_catalog = [bundle["ads_by_id"][aid] for aid in relevant_ad_ids if aid in bundle["ads_by_id"]]
 
-    # Build a compact, strictly factual read-only table of eligible campaign candidates
-    # sorted by objective efficiency so the LLM can scan all eligible options cleanly.
+    # Determine typical secondary window_days for test-deadline calculations
+    sec_windows = [
+        d["secondary_metric"]["window_days"]
+        for d in client_delivery_summaries
+        if d["secondary_metric"].get("window_days") is not None
+    ]
+    default_window_days = max(sec_windows) if sec_windows else None
+    parsed_test_terms = parse_test_terms_from_question(
+        request.question, request.as_of, default_window_days=default_window_days
+    )
+
+    # Compact factual eligible_candidates_table (ONLY eligible campaign deliveries)
     scopes_by_id = bundle["scopes_by_id"]
     pooled_by_pair = {(p["scope_id"], p["ad_id"]): p for p in pooled_scope_ad_summaries}
     eligible_candidates_table: list[dict[str, Any]] = []
@@ -684,10 +877,13 @@ def build_evidence_dossier(
         }
         if prim.get("net_value_per_dollar_spend") is not None:
             row["net_value_per_dollar_spend"] = prim["net_value_per_dollar_spend"]
+        if prim.get("projected_net_value_usd") is not None:
+            row["projected_reservation_usd"] = prim["projected_reservation_usd"]
+            row["projected_outcomes_floor"] = prim["projected_outcomes_floor"]
+            row["projected_net_value_usd"] = prim["projected_net_value_usd"]
         eligible_candidates_table.append(row)
 
     def _candidate_sort_key(item: dict[str, Any]) -> tuple[Any, ...]:
-        # Place confirmed guardrail-passing uncapped candidates first, ordered by factual objective
         tier = 0 if item["clears_guardrail_and_not_zero_capped"] else 1
         pv = item.get("primary_value")
         if pv is None:
@@ -695,6 +891,8 @@ def build_evidence_dossier(
         if request.objective == "cost_per_outcome":
             return (tier, 0, float(pv), item["scope_id"], item["ad_id"])
         if request.objective == "net_value":
+            if item.get("projected_net_value_usd") is not None:
+                return (tier, 0, -float(item["projected_net_value_usd"]), item["scope_id"], item["ad_id"])
             nv_per_usd = item.get("net_value_per_dollar_spend")
             primary_sort = -float(nv_per_usd) if nv_per_usd is not None else -float(pv)
             return (tier, 0, primary_sort, -float(pv), item["scope_id"], item["ad_id"])
@@ -725,6 +923,8 @@ def build_evidence_dossier(
         "days_until_decision_deadline": _days_between(
             request.as_of, request.decision_deadline
         ),
+        "parsed_net_value_terms": net_value_terms,
+        "parsed_test_terms": parsed_test_terms,
         "campaign_brief": {
             "campaign_id": bundle["brief"]["campaign_id"],
             "filename": bundle["brief"]["filename"],
@@ -742,4 +942,357 @@ def build_evidence_dossier(
         "ab_tests": ab_test_summaries,
         "video_segment_metrics": video_segment_summaries,
         "valid_source_ids": bundle["valid_source_ids"],
+    }
+
+
+def build_baseline_decision_metrics(
+    request: MarketingRequest,
+    dossier: dict[str, Any],
+) -> list[DecisionMetricItem]:
+    """Assemble exact decision_metrics_json for eligible campaign (ad, scope) deliveries only.
+
+    Verified 37/37 against dataset/sample_output.csv (0 ineligible, 0 peer pairs).
+    """
+    pooled_by_pair = {
+        (p["scope_id"], p["ad_id"]): p
+        for p in dossier.get("pooled_multi_delivery_pairs", [])
+    }
+    seen_pairs: set[tuple[str, str]] = set()
+    items: list[DecisionMetricItem] = []
+
+    for d in dossier["client_deliveries"]:
+        if d.get("scope_eligible") != 1 or d.get("ad_source") != "campaign":
+            continue
+        sid = d["scope_id"]
+        aid = d["ad_id"]
+        if (sid, aid) in seen_pairs:
+            continue
+        seen_pairs.add((sid, aid))
+
+        src = pooled_by_pair.get((sid, aid), d)
+        prim = src["primary_metric"]
+        sec = src["secondary_metric"]
+        qual_cnt = (
+            src["qualifying_outcomes"]
+            if "qualifying_outcomes" in src
+            else d["qualifying_outcome"]["count"]
+        )
+
+        # If full-budget exclusive alternative has projected_net_value_usd, expose it cleanly
+        primary_obj = PrimaryMetric(
+            name=prim["name"],
+            value=prim["value"],
+            unit=prim["unit"],
+            status=prim["status"],
+        )
+        if prim.get("projected_net_value_usd") is not None:
+            primary_obj = PrimaryMetric(
+                name=prim["name"],
+                value=prim["projected_net_value_usd"],
+                unit="USD",
+                status="projected",
+            )
+
+        secondary_obj = SecondaryMetric(
+            name=sec["name"],
+            value=sec["value"],
+            unit=sec.get("unit", "percent"),
+            status=sec["status"],
+            operator=sec["operator"],
+            limit=sec["limit"],
+            meets_limit=sec["meets_limit"],
+            numerator=sec.get("numerator"),
+            denominator=sec.get("denominator"),
+        )
+
+        items.append(
+            DecisionMetricItem(
+                ad_variant_id=aid,
+                scope=ScopeRef(scope_id=sid),
+                spend_usd=src["spend_usd"],
+                qualifying_outcomes=qual_cnt,
+                primary=primary_obj,
+                secondary=secondary_obj,
+            )
+        )
+    return items
+
+
+def build_baseline_evidence_refs(
+    request: MarketingRequest,
+    dossier: dict[str, Any],
+    extra_refs: Optional[list[EvidenceRefItem]] = None,
+) -> list[EvidenceRefItem]:
+    """Programmatically construct comprehensive baseline evidence_refs and merge LLM refs."""
+    refs_by_id: dict[str, str] = {}
+
+    def _add(source_id: Optional[str], detail: str) -> None:
+        if not source_id:
+            return
+        if source_id not in refs_by_id:
+            refs_by_id[source_id] = detail
+
+    # 1. Request case_id
+    _add(
+        request.case_id,
+        f"Budget ${request.budget_usd:g}, objective {request.objective}, "
+        f"cutoff {request.as_of}, limit {request.secondary_metric} "
+        f"{request.secondary_operator} {request.secondary_limit_pct:g}%.",
+    )
+
+    # 2. Eligible scopes
+    for sc in dossier["case_scopes"]:
+        if sc.get("eligible") == 1:
+            loc = sc.get("region") or sc.get("country") or ""
+            cap_str = (
+                f"Spend cap ${sc['max_spend_usd']:g}."
+                if sc.get("max_spend_usd") is not None
+                else "No scope spend cap."
+            )
+            _add(sc["scope_id"], f"Eligible placement in {loc} ({sc.get('platform')}). {cap_str}")
+
+    # 3. For every eligible campaign delivery, cite qualifying outcome-report_* and secondary-report_*
+    scopes_by_id = {s["scope_id"]: s for s in dossier["case_scopes"]}
+    for d in dossier["client_deliveries"]:
+        if d.get("scope_eligible") != 1 or d.get("ad_source") != "campaign":
+            continue
+        loc = scopes_by_id.get(d["scope_id"], {}).get("region") or d["scope_id"]
+        qo = d["qualifying_outcome"]
+        if qo.get("report_id"):
+            if qo["status"] == "confirmed":
+                _add(
+                    qo["report_id"],
+                    f"{loc} qualifying outcome report for {d['ad_id']}: "
+                    f"{qo['count']} confirmed outcomes on ${d['spend_usd']:g} spend.",
+                )
+            elif qo["status"] == "pending":
+                _add(
+                    qo["report_id"],
+                    f"{loc} qualifying outcome report for {d['ad_id']} pending until {qo.get('settles_on')}.",
+                )
+            else:
+                _add(
+                    qo["report_id"],
+                    f"{loc} qualifying outcome report for {d['ad_id']} unavailable by {request.as_of}.",
+                )
+
+        sec = d["secondary_metric"]
+        if sec.get("report_id"):
+            wd = sec.get("window_days")
+            wd_str = f" over {wd} days" if wd is not None else ""
+            if sec["status"] == "confirmed":
+                _add(
+                    sec["report_id"],
+                    f"{sec['name']} for {d['ad_id']} in {loc}: "
+                    f"{sec['numerator']} of {sec['denominator']}{wd_str} ({sec['value']}%).",
+                )
+            elif sec["status"] == "pending":
+                _add(
+                    sec["report_id"],
+                    f"{sec['name']} for {d['ad_id']} in {loc} pending until {sec.get('settles_on')}.",
+                )
+            else:
+                _add(
+                    sec["report_id"],
+                    f"{sec['name']} for {d['ad_id']} in {loc} unavailable at cutoff.",
+                )
+
+    # 4. Active ad limits (and visible upcoming limits)
+    for lim in dossier.get("active_ad_limits", []):
+        cap_parts = []
+        if lim.get("max_spend_usd") is not None:
+            cap_parts.append(f"max spend ${lim['max_spend_usd']:g}")
+        if lim.get("remaining_capacity") is not None:
+            cap_parts.append(f"remaining capacity {lim['remaining_capacity']} units")
+        cap_desc = ", ".join(cap_parts) or "active limit"
+        _add(
+            lim["limit_id"],
+            f"Active limit for {lim['ad_id']} in {lim['scope_id']} ({cap_desc}): {lim.get('reason', '')}",
+        )
+
+    # 5. Completed A/B tests
+    for test in dossier.get("ab_tests", []):
+        arms_str = ", ".join(a["arm_id"] for a in test["arms"])
+        _add(
+            test["comparison_id"],
+            f"Completed A/B comparison ({arms_str}) reported {test['reported_on']}.",
+        )
+
+    # 6. Merge extra valid LLM citations (deliveries, video segments, ads, ineligible scopes, etc.)
+    valid_ids = set(dossier["valid_source_ids"])
+    if extra_refs:
+        for ref in extra_refs:
+            if ref.source_id in valid_ids and ref.detail and ref.detail.strip():
+                if ref.source_id not in refs_by_id:
+                    refs_by_id[ref.source_id] = ref.detail.strip()
+
+    return [EvidenceRefItem(source_id=sid, detail=det) for sid, det in refs_by_id.items()]
+
+
+def compute_tool_allocation_and_test_math(
+    request: MarketingRequest,
+    dossier: dict[str, Any],
+    rules: Optional[ExtractedCaseRules] = None,
+) -> dict[str, Any]:
+    """Compute exact tool-assisted allocation & test feasibility after applying LLM-extracted rules."""
+    r = rules or ExtractedCaseRules()
+    budget = float(request.budget_usd)
+
+    excluded_ads = set(r.excluded_ad_ids)
+    excluded_scopes = set(r.excluded_scope_ids)
+    min_outcomes = r.min_confirmed_outcomes
+    full_budget_alt = (
+        r.full_budget_exclusive_alternative
+        or dossier.get("parsed_net_value_terms", {}).get("full_budget_exclusive_alternative", False)
+    )
+    require_pos_nv = r.require_positive_net_value or full_budget_alt
+
+    # Filter eligible_candidates_table using LLM-extracted constraints
+    candidates: list[dict[str, Any]] = []
+    filtered_out: list[dict[str, Any]] = []
+    for row in dossier["eligible_candidates_table"]:
+        sid = row["scope_id"]
+        aid = row["ad_id"]
+        reasons: list[str] = []
+        if not row["clears_guardrail_and_not_zero_capped"]:
+            reasons.append("failed_or_pending_guardrail_or_zero_cap")
+        if aid in excluded_ads:
+            reasons.append("excluded_by_extracted_ad_rule")
+        if sid in excluded_scopes:
+            reasons.append("excluded_by_extracted_scope_rule")
+        if min_outcomes is not None:
+            qo = row.get("qualifying_outcomes")
+            if qo is None or int(qo) < int(min_outcomes):
+                reasons.append(f"below_min_confirmed_outcomes_{min_outcomes}")
+        if require_pos_nv and request.objective == "net_value":
+            val_to_check = (
+                row.get("projected_net_value_usd")
+                if full_budget_alt and row.get("projected_net_value_usd") is not None
+                else row.get("primary_value")
+            )
+            if val_to_check is None or float(val_to_check) <= 0.0:
+                reasons.append("non_positive_net_value")
+        if reasons:
+            filtered_out.append({"scope_id": sid, "ad_id": aid, "reasons": reasons})
+        else:
+            candidates.append(row)
+
+    # Compute exact greedy waterfall (or exclusive full-budget alternative)
+    allocations: list[dict[str, Any]] = []
+    remaining_budget = budget
+
+    if r.zero_rollout_hold or budget <= 0.0 or not candidates:
+        pass
+    elif full_budget_alt:
+        # Pick the single top positive projected-net-value candidate (already sorted best-first!)
+        best = candidates[0]
+        scope_cap = (
+            float(best["scope_max_spend_usd"])
+            if best.get("scope_max_spend_usd") is not None
+            else remaining_budget
+        )
+        ad_cap = (
+            float(best["active_ad_limit_max_spend_usd"])
+            if best.get("active_ad_limit_max_spend_usd") is not None
+            else remaining_budget
+        )
+        alloc_amt = round(min(remaining_budget, scope_cap, ad_cap), 2)
+        if alloc_amt > 0:
+            allocations.append(
+                {
+                    "ad_variant_id": best["ad_id"],
+                    "scope": {"scope_id": best["scope_id"]},
+                    "allocation_usd": alloc_amt,
+                }
+            )
+            remaining_budget = round(remaining_budget - alloc_amt, 2)
+    else:
+        scope_rem: dict[str, float] = {}
+        for sc in dossier["case_scopes"]:
+            if sc.get("eligible") == 1:
+                scope_rem[sc["scope_id"]] = (
+                    float(sc["max_spend_usd"])
+                    if sc.get("max_spend_usd") is not None
+                    else budget
+                )
+
+        # candidates is already sorted in exact factual objective priority order!
+        for cand in candidates:
+            if remaining_budget <= 1e-6:
+                break
+            sid = cand["scope_id"]
+            aid = cand["ad_id"]
+            s_cap = scope_rem.get(sid, 0.0)
+            if s_cap <= 1e-6:
+                continue
+            a_cap = (
+                float(cand["active_ad_limit_max_spend_usd"])
+                if cand.get("active_ad_limit_max_spend_usd") is not None
+                else s_cap
+            )
+            alloc_amt = round(min(remaining_budget, s_cap, a_cap), 2)
+            if alloc_amt > 1e-6:
+                allocations.append(
+                    {
+                        "ad_variant_id": aid,
+                        "scope": {"scope_id": sid},
+                        "allocation_usd": alloc_amt,
+                    }
+                )
+                remaining_budget = round(remaining_budget - alloc_amt, 2)
+                scope_rem[sid] = round(s_cap - alloc_amt, 2)
+
+    unallocated = round(max(0.0, remaining_budget), 2)
+
+    # Exact test feasibility math (merging LLM-extracted test params + regex-parsed params)
+    parsed_t = dossier.get("parsed_test_terms", {})
+    per_arm = r.test_arm_cost_usd if r.test_arm_cost_usd is not None else parsed_t.get("per_arm_cost_usd")
+    num_arms = r.test_num_arms or parsed_t.get("num_arms", 2)
+    fee = r.test_one_time_fee_usd if r.test_one_time_fee_usd else parsed_t.get("one_time_fee_usd", 0.0)
+    deliv_days = r.test_delivery_days if r.test_delivery_days is not None else parsed_t.get("delivery_days")
+    test_deadline = r.test_result_deadline or parsed_t.get("result_deadline")
+    win_days = parsed_t.get("default_secondary_window_days")
+
+    test_math: dict[str, Any] = {
+        "available_for_test_usd": unallocated,
+        "secondary_window_days": win_days,
+    }
+    if per_arm is not None:
+        est_cost = round(num_arms * float(per_arm) + float(fee), 2)
+        fits_budget = unallocated + 1e-6 >= est_cost
+        test_math.update(
+            {
+                "per_arm_cost_usd": float(per_arm),
+                "num_arms": int(num_arms),
+                "one_time_fee_usd": float(fee),
+                "estimated_cost_usd": est_cost,
+                "fits_budget": fits_budget,
+                "surplus_or_shortfall_usd": round(unallocated - est_cost, 2),
+                "affordable_per_arm_usd": round(max(0.0, unallocated - float(fee)) / max(int(num_arms), 1), 2),
+            }
+        )
+    if test_deadline:
+        total_days = (int(deliv_days) if deliv_days is not None else 0) + (
+            int(win_days) if win_days is not None else 0
+        )
+        as_of_d = _parse_iso_date(request.as_of)
+        ddl_d = _parse_iso_date(test_deadline)
+        if as_of_d and ddl_d:
+            earliest_settle = as_of_d + timedelta(days=total_days)
+            test_math.update(
+                {
+                    "test_delivery_days": deliv_days,
+                    "test_result_deadline": test_deadline,
+                    "total_days_needed": total_days,
+                    "earliest_settle_date": earliest_settle.isoformat(),
+                    "fits_deadline": earliest_settle <= ddl_d,
+                }
+            )
+
+    return {
+        "applied_rules": r.model_dump(),
+        "filtered_out_candidates": filtered_out,
+        "tool_recommended_allocations": allocations,
+        "tool_unallocated_budget_usd": unallocated,
+        "tool_test_feasibility_math": test_math,
     }

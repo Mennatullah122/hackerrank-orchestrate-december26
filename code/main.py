@@ -86,7 +86,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--model",
         type=str,
         default=REASONING_MODEL,
-        help=f"Gemini reasoning model name (default: {REASONING_MODEL}).",
+        help=f"Reasoning model name (OpenAI or Gemini; default: {REASONING_MODEL}).",
     )
     parser.add_argument(
         "--force",

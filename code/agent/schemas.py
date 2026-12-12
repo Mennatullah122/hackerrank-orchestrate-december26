@@ -314,6 +314,103 @@ class GeminiEvidenceRefItem(BaseModel):
     detail: str
 
 
+class ExtractedAdUnitValue(BaseModel):
+    ad_id: str
+    unit_value_usd: float
+    effective_on: Optional[str] = None
+    source_note: Optional[str] = None
+
+
+class ExtractedCaseRules(BaseModel):
+    """Structured hidden constraints extracted by the LLM from question, brief, limits, and media."""
+
+    min_confirmed_outcomes: Optional[int] = Field(
+        default=None,
+        description="Minimum confirmed qualifying outcomes required to fund an ad (e.g., 10 if 'Require at least 10 confirmed outcomes').",
+    )
+    excluded_ad_ids: list[str] = Field(
+        default_factory=list,
+        description="Campaign ad_ids disqualified by a specific question/brief/creative rule (e.g., fails mandatory product/visual creative or language requirement).",
+    )
+    excluded_scope_ids: list[str] = Field(
+        default_factory=list,
+        description="Eligible scope_ids explicitly excluded or placed on hold by question text.",
+    )
+    ad_unit_values: list[ExtractedAdUnitValue] = Field(
+        default_factory=list,
+        description="Per-ad contribution/unit values effective on or before as_of, extracted from question or active_ad_limits.",
+    )
+    full_budget_exclusive_alternative: bool = Field(
+        default=False,
+        description="True when question states reservations are full-budget alternatives (pick at most one, leave unallocated if none has positive net value).",
+    )
+    require_positive_net_value: bool = Field(
+        default=False,
+        description="True when question requires positive net value (> 0) to fund.",
+    )
+    zero_rollout_hold: bool = Field(
+        default=False,
+        description="True when question explicitly states no new rollout spend should be booked today.",
+    )
+    test_arm_cost_usd: Optional[float] = Field(
+        default=None,
+        description="Media cost per A/B test arm in USD when stated in question.",
+    )
+    test_num_arms: int = Field(
+        default=2,
+        description="Number of arms in the proposed A/B test (usually 2).",
+    )
+    test_one_time_fee_usd: float = Field(
+        default=0.0,
+        description="One-time setup/production/creative fee in USD for the proposed test, if stated.",
+    )
+    test_delivery_days: Optional[int] = Field(
+        default=None,
+        description="Number of delivery days needed for a proposed test, if stated in question.",
+    )
+    test_result_deadline: Optional[str] = Field(
+        default=None,
+        description="ISO date (YYYY-MM-DD) by which proposed test results must settle, if stated in question.",
+    )
+    rule_notes: str = Field(
+        default="",
+        description="Brief 1-2 sentence summary of any extracted hidden constraints and why.",
+    )
+
+
+class GeminiDecisionMetricOverride(BaseModel):
+    """Optional per-pair projection/forecast override only when question explicitly requests forecasts."""
+
+    ad_variant_id: str
+    scope_id: str
+    primary_value: Optional[float] = None
+    primary_status: Optional[MetricStatus] = None
+    forecast_value: Optional[float] = None
+    lower_bound: Optional[float] = None
+    upper_bound: Optional[float] = None
+
+
+class GeminiSynthesisPlan(BaseModel):
+    """Compact Stage-2 LLM output assembled with exact baseline decision_metrics and evidence_refs."""
+
+    case_id: str
+    allocations: list[GeminiAllocationItem] = Field(default_factory=list)
+    unallocated_budget_usd: float
+    decision_metric_overrides: list[GeminiDecisionMetricOverride] = Field(
+        default_factory=list,
+        description="Usually empty; only populate if question asks for projected/forecast values on specific pairs.",
+    )
+    creative_recommendations: list[GeminiCreativeRecommendationItem] = Field(default_factory=list)
+    comparisons: list[GeminiComparisonItem] = Field(default_factory=list)
+    additional_evidence_refs: list[GeminiEvidenceRefItem] = Field(
+        default_factory=list,
+        description="Additional source_id citations (e.g., delivery_*, video-segment_*, ad_*, or extra claim details) to merge with baseline evidence_refs.",
+    )
+    rationale: str = Field(
+        description="Crisp 2-3 sentence rationale directly answering every question with exact numbers."
+    )
+
+
 class GeminiCampaignPlan(BaseModel):
     """Strict Gemini response_schema model convertible to CampaignPlan."""
 

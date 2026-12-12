@@ -26,14 +26,15 @@ from config import (
     VISION_MODEL,
 )
 
-# Visual / video / creative / peer cues indicating multimodal media inspection can change the decision
+# Visual / video / creative / peer / product-creative cues indicating multimodal inspection can change the decision
 _VISUAL_CUE_RX = re.compile(
     r"\b("
     r"video|timestamp|opening|opener|scene|shot|clip|cut|playback|segment|"
     r"image|product still|which still|the still|stills|visual|framing|cup|cups|photo|picture|background|on[- ]screen|"
     r"carousel|thumbnail|product demo|video demo|audio|voiceover|caption|creative edit|"
     r"new creative|creative brief|designer|borrow|peer|competitor|benchmark|lift the local creative|"
-    r"viewer|viewers|saw|heard|shown first"
+    r"viewer|viewers|saw|heard|shown first|keep visible|shipped creative|placement review|"
+    r"what exactly should we keep|creative to use|must show|must feature|showcasing|depicts|packaging|logo|banner"
     r")\b",
     re.I,
 )

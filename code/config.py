@@ -27,11 +27,16 @@ EVALUATION_REPORT_PATH = EVAL_DIR / "evaluation.md"
 load_dotenv(REPO_ROOT / ".env", override=False)
 load_dotenv(CODE_DIR / ".env", override=False)
 
-# Model configuration
-PROVIDER_NAME = "Google Gemini (google-genai)"
-REASONING_MODEL = os.getenv("GEMINI_REASONING_MODEL", "gemini-3.5-flash-lite")
+# Provider & model configuration
+OPENAI_PROVIDER_NAME = "OpenAI (openai)"
+GEMINI_PROVIDER_NAME = "Google Gemini (google-genai)"
+PROVIDER_NAME = OPENAI_PROVIDER_NAME
+
+REASONING_MODEL = os.getenv("OPENAI_REASONING_MODEL", "gpt-4.1-mini")
 VISION_MODEL = os.getenv("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite")
-EVAL_MODEL = os.getenv("GEMINI_EVAL_MODEL", "gemini-3.5-flash-lite")
+EVAL_MODEL = os.getenv("OPENAI_EVAL_MODEL", "gpt-4.1-mini")
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 
 # Execution, retry, and concurrency defaults
@@ -43,14 +48,16 @@ MAX_BACKOFF_SECONDS = float(os.getenv("MAX_BACKOFF_SECONDS", "60.0"))
 MAX_VERIFIER_RETRIES = int(os.getenv("MAX_VERIFIER_RETRIES", "2"))
 MAX_WORKERS = int(os.getenv("MAX_WORKERS", "6"))
 
-# Estimated pricing (USD per 1M tokens) — Gemini API paid tier rates
-# Reference: https://ai.google.dev/gemini-api/docs/pricing
+# Estimated pricing (USD per 1M tokens)
 MODEL_PRICING_PER_1M: dict[str, dict[str, float]] = {
-    "gemini-3.5-flash": {"input": 0.30, "output": 2.50},
-    "gemini-3.5-flash-lite": {"input": 0.10, "output": 0.40},
-    "gemini-2.5-flash": {"input": 0.30, "output": 2.50},
-    "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40},
-    "gemini-2.5-pro": {"input": 1.25, "output": 10.00},
+    "gpt-4.1-mini": {"input": 0.40, "cached_input": 0.10, "output": 1.60},
+    "gpt-4.1": {"input": 2.00, "cached_input": 0.50, "output": 8.00},
+    "gpt-4o-mini": {"input": 0.15, "cached_input": 0.075, "output": 0.60},
+    "gpt-5.4-mini": {"input": 0.75, "cached_input": 0.075, "output": 4.50},
+    "gpt-5.4-nano": {"input": 0.20, "cached_input": 0.02, "output": 1.25},
+    "gemini-3.5-flash-lite": {"input": 0.10, "cached_input": 0.025, "output": 0.40},
+    "gemini-3.5-flash": {"input": 0.30, "cached_input": 0.075, "output": 2.50},
+    "gemini-2.5-flash": {"input": 0.30, "cached_input": 0.075, "output": 2.50},
 }
 
 OUTPUT_CSV_COLUMNS = [
@@ -76,7 +83,27 @@ SQLITE_FILES = {
 }
 
 
-def estimate_cost_usd(model: str, input_tokens: int, output_tokens: int) -> float:
-    """Compute estimated USD cost for a Gemini API call."""
-    rates = MODEL_PRICING_PER_1M.get(model, MODEL_PRICING_PER_1M["gemini-2.5-flash"])
-    return (input_tokens * rates["input"] + output_tokens * rates["output"]) / 1_000_000.0
+def provider_for_model(model: str) -> str:
+    """Return canonical provider label for a model identifier."""
+    m = model.lower().strip()
+    if m.startswith("gemini"):
+        return GEMINI_PROVIDER_NAME
+    return OPENAI_PROVIDER_NAME
+
+
+def estimate_cost_usd(
+    model: str,
+    input_tokens: int,
+    output_tokens: int,
+    cached_tokens: int = 0,
+) -> float:
+    """Compute estimated USD cost accounting for uncached input, cached input, and output tokens."""
+    rates = MODEL_PRICING_PER_1M.get(model, MODEL_PRICING_PER_1M["gpt-4.1-mini"])
+    cached = min(max(int(cached_tokens), 0), max(int(input_tokens), 0))
+    uncached_in = max(int(input_tokens) - cached, 0)
+    cached_rate = rates.get("cached_input", rates["input"])
+    return (
+        uncached_in * rates["input"]
+        + cached * cached_rate
+        + max(int(output_tokens), 0) * rates["output"]
+    ) / 1_000_000.0

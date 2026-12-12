@@ -4,8 +4,8 @@
   "as_of": "2026-04-13",
   "question": "Renault's dealer review wants to turn the next media reservation into attended Kangoo E-Tech drives. Use the approved Greater London and West Midlands reports. Translate the two funded dealers' reviewed no-show counts into attendance rates so the sales team can see the difference from raw booking volume. Credit the dealer for one eligible business per attended appointment in the featured Kangoo E-Tech trim.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T16:02:50.413013+00:00",
-  "duration_s": 18.594,
+  "recorded_at_utc": "2026-12-12T18:26:53.761410+00:00",
+  "duration_s": 3.796,
   "evidence_summary": {
     "campaign_id": "campaign_17",
     "brief_file": "renault.md",
@@ -19,33 +19,110 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 0,
     "valid_source_ids_count": 81,
-    "media_gating_reason": "tabular_allocation_only"
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": false,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": ""
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": ""
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_122",
+          "ad_id": "ad_80",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_122",
+          "ad_id": "ad_76",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        },
+        {
+          "scope_id": "scope_12",
+          "ad_id": "ad_75",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_12"
+          },
+          "allocation_usd": 78.0
+        },
+        {
+          "ad_variant_id": "ad_75",
+          "scope": {
+            "scope_id": "scope_122"
+          },
+          "allocation_usd": 68.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 54.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 54.0,
+        "secondary_window_days": 3
+      }
+    }
   },
   "media_inspected": [],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T16:02:50.413013+00:00",
+        "timestamp": "2026-12-12T18:26:53.761410+00:00",
         "case_id": "case_18",
         "stage": "case_reasoning",
-        "provider": "Google Gemini (google-genai)",
-        "model": "gemini-3.5-flash-lite",
-        "input_tokens": 19182,
-        "output_tokens": 5933,
-        "total_tokens": 25115,
-        "cached_tokens": 0,
-        "latency_s": 12.719,
-        "estimated_cost_usd": 0.0042914
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16295,
+        "output_tokens": 266,
+        "total_tokens": 16561,
+        "cached_tokens": 1920,
+        "latency_s": 3.796,
+        "estimated_cost_usd": 0.0063676
       },
       "verification": {
         "passed": true,
         "hard_errors": [],
         "warnings": []
       },
-      "plan_snapshot": {
+      "synthesis_snapshot": {
         "case_id": "case_18",
         "allocations": [
           {
@@ -64,485 +141,20 @@
           }
         ],
         "unallocated_budget_usd": 54.0,
-        "decision_metrics": [
-          {
-            "ad_variant_id": "ad_75",
-            "scope": {
-              "scope_id": "scope_12"
-            },
-            "spend_usd": 78.0,
-            "qualifying_outcomes": 10,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 7.8,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 11
-            }
-          },
-          {
-            "ad_variant_id": "ad_76",
-            "scope": {
-              "scope_id": "scope_12"
-            },
-            "spend_usd": 50.0,
-            "qualifying_outcomes": 13,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.85,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 7.14,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 14
-            }
-          },
-          {
-            "ad_variant_id": "ad_79",
-            "scope": {
-              "scope_id": "scope_12"
-            },
-            "spend_usd": 79.0,
-            "qualifying_outcomes": 15,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.27,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 16.67,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 3,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_80",
-            "scope": {
-              "scope_id": "scope_12"
-            },
-            "spend_usd": 71.0,
-            "qualifying_outcomes": 6,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 11.83,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 14.29,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 7
-            }
-          },
-          {
-            "ad_variant_id": "ad_75",
-            "scope": {
-              "scope_id": "scope_122"
-            },
-            "spend_usd": 71.0,
-            "qualifying_outcomes": 12,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 5.92,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 7.69,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 13
-            }
-          },
-          {
-            "ad_variant_id": "ad_76",
-            "scope": {
-              "scope_id": "scope_122"
-            },
-            "spend_usd": 67.0,
-            "qualifying_outcomes": 10,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 6.7,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": null,
-              "unit": "percent",
-              "status": "pending",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": null,
-              "numerator": null,
-              "denominator": 11
-            }
-          },
-          {
-            "ad_variant_id": "ad_79",
-            "scope": {
-              "scope_id": "scope_122"
-            },
-            "spend_usd": 77.0,
-            "qualifying_outcomes": 7,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 11.0,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 12.5,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 8
-            }
-          },
-          {
-            "ad_variant_id": "ad_80",
-            "scope": {
-              "scope_id": "scope_122"
-            },
-            "spend_usd": 72.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.5,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 20.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": false,
-              "numerator": 4,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_75",
-            "scope": {
-              "scope_id": "scope_16"
-            },
-            "spend_usd": 50.0,
-            "qualifying_outcomes": 22,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.27,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 4.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 23
-            }
-          },
-          {
-            "ad_variant_id": "ad_76",
-            "scope": {
-              "scope_id": "scope_16"
-            },
-            "spend_usd": 66.0,
-            "qualifying_outcomes": 16,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 4.12,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 5.88,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 17
-            }
-          },
-          {
-            "ad_variant_id": "ad_79",
-            "scope": {
-              "scope_id": "scope_16"
-            },
-            "spend_usd": 51.0,
-            "qualifying_outcomes": 25,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.04,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 19.35,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 31
-            }
-          },
-          {
-            "ad_variant_id": "ad_80",
-            "scope": {
-              "scope_id": "scope_16"
-            },
-            "spend_usd": 58.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.05,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 5.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_75",
-            "scope": {
-              "scope_id": "scope_20"
-            },
-            "spend_usd": 65.0,
-            "qualifying_outcomes": 19,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.42,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 5.0,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 20
-            }
-          },
-          {
-            "ad_variant_id": "ad_76",
-            "scope": {
-              "scope_id": "scope_20"
-            },
-            "spend_usd": 55.0,
-            "qualifying_outcomes": 17,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 3.24,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 5.56,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 18
-            }
-          },
-          {
-            "ad_variant_id": "ad_79",
-            "scope": {
-              "scope_id": "scope_20"
-            },
-            "spend_usd": 67.0,
-            "qualifying_outcomes": 23,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.91,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 4.17,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": true,
-              "numerator": 1,
-              "denominator": 24
-            }
-          },
-          {
-            "ad_variant_id": "ad_80",
-            "scope": {
-              "scope_id": "scope_20"
-            },
-            "spend_usd": 62.0,
-            "qualifying_outcomes": 26,
-            "primary": {
-              "name": "cost_per_outcome",
-              "value": 2.38,
-              "unit": "USD",
-              "status": "confirmed",
-              "forecast_value": null,
-              "lower_bound": null,
-              "upper_bound": null
-            },
-            "secondary": {
-              "name": "dealer_no_show_rate",
-              "value": 18.75,
-              "unit": "percent",
-              "status": "confirmed",
-              "operator": "<=",
-              "limit": 18.0,
-              "meets_limit": false,
-              "numerator": 6,
-              "denominator": 32
-            }
-          }
-        ],
+        "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "evidence_refs": [
-          {
-            "source_id": "case_18",
-            "detail": "Marketing request specifications and client constraints."
-          },
-          {
-            "source_id": "scope_12",
-            "detail": "West Midlands scope forward-looking maximum spend cap."
-          },
-          {
-            "source_id": "scope_122",
-            "detail": "Greater London scope forward-looking maximum spend cap."
-          },
+        "additional_evidence_refs": [
           {
             "source_id": "delivery_294",
-            "detail": "West Midlands ad_76 performance and confirmed attendance rate."
+            "detail": "West Midlands delivery with 1 no-show out of 14 bookings, 7.14% no-show rate"
           },
           {
             "source_id": "delivery_286",
-            "detail": "Greater London ad_75 performance and confirmed attendance rate."
-          },
-          {
-            "source_id": "renault.md",
-            "detail": "Campaign brief guidelines and objectives."
+            "detail": "Greater London delivery with 1 no-show out of 13 bookings, 7.69% no-show rate"
           }
         ],
-        "rationale": "In accordance with Renault dealer review objectives, we allocate the budget across approved eligible regions in Greater London (scope_122) and West Midlands (scope_12). For West Midlands (scope_12), ad_76 achieved the lowest confirmed cost per outcome ($3.85) with a 7.14% no-show rate (equivalent to a 92.86% attendance rate from 1 no-show out of 14 bookings), fully respecting the 18% limit and utilizing the full scope cap of $78.0. For Greater London (scope_122), ad_75 achieved the top eligible cost per outcome ($5.92) with a confirmed 7.69% no-show rate (92.31% attendance rate from 1 no-show out of 13 bookings), utilizing the full scope cap of $68.0. Other candidates were excluded due to pending status, guardrail breaches (such as ad_80 in scope_122 with a 20% no-show rate), or ineligible scope regions (scope_16 and scope_20). Total allocated spend is $146.0, leaving $54.0 unallocated."
+        "rationale": "Allocated $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London per tool recommendations, leaving $54 unallocated within the $200 budget. West Midlands dealer shows a 7.14% no-show rate (1 no-show/14 bookings) and Greater London dealer a 7.69% no-show rate (1 no-show/13 bookings), both well below the 18% limit, translating raw bookings into attended test drives credited as one eligible business each."
       }
     }
   ],
@@ -582,10 +194,7 @@
           "name": "cost_per_outcome",
           "value": 7.8,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -610,10 +219,7 @@
           "name": "cost_per_outcome",
           "value": 3.85,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -638,10 +244,7 @@
           "name": "cost_per_outcome",
           "value": 5.27,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -666,10 +269,7 @@
           "name": "cost_per_outcome",
           "value": 11.83,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -694,10 +294,7 @@
           "name": "cost_per_outcome",
           "value": 5.92,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -722,10 +319,7 @@
           "name": "cost_per_outcome",
           "value": 6.7,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -750,10 +344,7 @@
           "name": "cost_per_outcome",
           "value": 11.0,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -778,10 +369,7 @@
           "name": "cost_per_outcome",
           "value": 4.5,
           "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
+          "status": "confirmed"
         },
         "secondary": {
           "name": "dealer_no_show_rate",
@@ -794,230 +382,6 @@
           "numerator": 4,
           "denominator": 20
         }
-      },
-      {
-        "ad_variant_id": "ad_75",
-        "scope": {
-          "scope_id": "scope_16"
-        },
-        "spend_usd": 50.0,
-        "qualifying_outcomes": 22,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.27,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 4.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 23
-        }
-      },
-      {
-        "ad_variant_id": "ad_76",
-        "scope": {
-          "scope_id": "scope_16"
-        },
-        "spend_usd": 66.0,
-        "qualifying_outcomes": 16,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 4.12,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 5.88,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 17
-        }
-      },
-      {
-        "ad_variant_id": "ad_79",
-        "scope": {
-          "scope_id": "scope_16"
-        },
-        "spend_usd": 51.0,
-        "qualifying_outcomes": 25,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.04,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 19.35,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 31
-        }
-      },
-      {
-        "ad_variant_id": "ad_80",
-        "scope": {
-          "scope_id": "scope_16"
-        },
-        "spend_usd": 58.0,
-        "qualifying_outcomes": 19,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.05,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 5.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 20
-        }
-      },
-      {
-        "ad_variant_id": "ad_75",
-        "scope": {
-          "scope_id": "scope_20"
-        },
-        "spend_usd": 65.0,
-        "qualifying_outcomes": 19,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.42,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 5.0,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 20
-        }
-      },
-      {
-        "ad_variant_id": "ad_76",
-        "scope": {
-          "scope_id": "scope_20"
-        },
-        "spend_usd": 55.0,
-        "qualifying_outcomes": 17,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 3.24,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 5.56,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 18
-        }
-      },
-      {
-        "ad_variant_id": "ad_79",
-        "scope": {
-          "scope_id": "scope_20"
-        },
-        "spend_usd": 67.0,
-        "qualifying_outcomes": 23,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.91,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 4.17,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": true,
-          "numerator": 1,
-          "denominator": 24
-        }
-      },
-      {
-        "ad_variant_id": "ad_80",
-        "scope": {
-          "scope_id": "scope_20"
-        },
-        "spend_usd": 62.0,
-        "qualifying_outcomes": 26,
-        "primary": {
-          "name": "cost_per_outcome",
-          "value": 2.38,
-          "unit": "USD",
-          "status": "confirmed",
-          "forecast_value": null,
-          "lower_bound": null,
-          "upper_bound": null
-        },
-        "secondary": {
-          "name": "dealer_no_show_rate",
-          "value": 18.75,
-          "unit": "percent",
-          "status": "confirmed",
-          "operator": "<=",
-          "limit": 18.0,
-          "meets_limit": false,
-          "numerator": 6,
-          "denominator": 32
-        }
       }
     ],
     "creative_recommendations": [],
@@ -1025,29 +389,97 @@
     "evidence_refs": [
       {
         "source_id": "case_18",
-        "detail": "Marketing request specifications and client constraints."
+        "detail": "Budget $200, objective cost_per_outcome, cutoff 2026-04-13, limit dealer_no_show_rate <= 18%."
       },
       {
         "source_id": "scope_12",
-        "detail": "West Midlands scope forward-looking maximum spend cap."
+        "detail": "Eligible placement in West Midlands (Facebook). Spend cap $78."
       },
       {
         "source_id": "scope_122",
-        "detail": "Greater London scope forward-looking maximum spend cap."
+        "detail": "Eligible placement in Greater London (Facebook). Spend cap $68."
+      },
+      {
+        "source_id": "outcome-report_590",
+        "detail": "West Midlands qualifying outcome report for ad_75: 10 confirmed outcomes on $78 spend."
+      },
+      {
+        "source_id": "secondary-report_329",
+        "detail": "dealer_no_show_rate for ad_75 in West Midlands pending until 2026-04-14."
+      },
+      {
+        "source_id": "outcome-report_588",
+        "detail": "West Midlands qualifying outcome report for ad_76: 13 confirmed outcomes on $50 spend."
+      },
+      {
+        "source_id": "secondary-report_328",
+        "detail": "dealer_no_show_rate for ad_76 in West Midlands: 1 of 14 over 3 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_586",
+        "detail": "West Midlands qualifying outcome report for ad_79: 15 confirmed outcomes on $79 spend."
+      },
+      {
+        "source_id": "secondary-report_327",
+        "detail": "dealer_no_show_rate for ad_79 in West Midlands: 3 of 18 over 3 days (16.67%)."
+      },
+      {
+        "source_id": "outcome-report_592",
+        "detail": "West Midlands qualifying outcome report for ad_80: 6 confirmed outcomes on $71 spend."
+      },
+      {
+        "source_id": "secondary-report_331",
+        "detail": "dealer_no_show_rate for ad_80 in West Midlands: 1 of 7 over 3 days (14.29%)."
+      },
+      {
+        "source_id": "outcome-report_572",
+        "detail": "Greater London qualifying outcome report for ad_75: 12 confirmed outcomes on $71 spend."
+      },
+      {
+        "source_id": "secondary-report_319",
+        "detail": "dealer_no_show_rate for ad_75 in Greater London: 1 of 13 over 3 days (7.69%)."
+      },
+      {
+        "source_id": "outcome-report_574",
+        "detail": "Greater London qualifying outcome report for ad_76: 10 confirmed outcomes on $67 spend."
+      },
+      {
+        "source_id": "secondary-report_320",
+        "detail": "dealer_no_show_rate for ad_76 in Greater London pending until 2026-04-14."
+      },
+      {
+        "source_id": "outcome-report_576",
+        "detail": "Greater London qualifying outcome report for ad_79: 7 confirmed outcomes on $77 spend."
+      },
+      {
+        "source_id": "secondary-report_322",
+        "detail": "dealer_no_show_rate for ad_79 in Greater London: 1 of 8 over 3 days (12.5%)."
+      },
+      {
+        "source_id": "outcome-report_570",
+        "detail": "Greater London qualifying outcome report for ad_80: 16 confirmed outcomes on $72 spend."
+      },
+      {
+        "source_id": "secondary-report_318",
+        "detail": "dealer_no_show_rate for ad_80 in Greater London: 4 of 20 over 3 days (20.0%)."
       },
       {
         "source_id": "delivery_294",
-        "detail": "West Midlands ad_76 performance and confirmed attendance rate."
+        "detail": "West Midlands delivery with 1 no-show out of 14 bookings, 7.14% no-show rate"
       },
       {
         "source_id": "delivery_286",
-        "detail": "Greater London ad_75 performance and confirmed attendance rate."
+        "detail": "Greater London delivery with 1 no-show out of 13 bookings, 7.69% no-show rate"
       },
       {
-        "source_id": "renault.md",
-        "detail": "Campaign brief guidelines and objectives."
+        "source_id": "delivery_295",
+        "detail": "ad_75 ran in scope_12 on 2026-04-02: $78 spend, 3757 impressions, 122 clicks."
+      },
+      {
+        "source_id": "delivery_287",
+        "detail": "ad_76 ran in scope_122 on 2026-04-02: $67 spend, 6381 impressions, 128 clicks."
       }
     ],
-    "rationale": "In accordance with Renault dealer review objectives, we allocate the budget across approved eligible regions in Greater London (scope_122) and West Midlands (scope_12). For West Midlands (scope_12), ad_76 achieved the lowest confirmed cost per outcome ($3.85) with a 7.14% no-show rate (equivalent to a 92.86% attendance rate from 1 no-show out of 14 bookings), fully respecting the 18% limit and utilizing the full scope cap of $78.0. For Greater London (scope_122), ad_75 achieved the top eligible cost per outcome ($5.92) with a confirmed 7.69% no-show rate (92.31% attendance rate from 1 no-show out of 13 bookings), utilizing the full scope cap of $68.0. Other candidates were excluded due to pending status, guardrail breaches (such as ad_80 in scope_122 with a 20% no-show rate), or ineligible scope regions (scope_16 and scope_20). Total allocated spend is $146.0, leaving $54.0 unallocated."
+    "rationale": "Allocated $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London per tool recommendations, leaving $54 unallocated within the $200 budget. West Midlands dealer shows a 7.14% no-show rate (1 no-show/14 bookings) and Greater London dealer a 7.69% no-show rate (1 no-show/13 bookings), both well below the 18% limit, translating raw bookings into attended test drives credited as one eligible business each."
   }
 }

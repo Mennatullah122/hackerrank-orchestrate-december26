@@ -1,0 +1,297 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T18:28:21.040120+00:00",
+  "duration_s": 10.125,
+  "evidence_summary": {
+    "campaign_id": "campaign_02",
+    "brief_file": "target.md",
+    "as_of": "2026-12-16",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 37,
+    "media_gating_reason": "tabular_allocation_only",
+    "rule_extraction_triggered": true,
+    "extracted_rules": {
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [
+        {
+          "ad_id": "ad_09",
+          "unit_value_usd": 22.0,
+          "effective_on": "2026-12-15",
+          "source_note": "Signed contribution per qualifying unit from question"
+        },
+        {
+          "ad_id": "ad_11",
+          "unit_value_usd": 25.0,
+          "effective_on": "2026-12-15",
+          "source_note": "Signed contribution per qualifying unit from question"
+        }
+      ],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Extracted per-unit contribution values for ad_09 ($22) and ad_11 ($25) effective 2026-12-15 from question. No exclusions or minimum confirmed outcomes specified. No full budget exclusivity or zero rollout hold."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [
+          {
+            "ad_id": "ad_09",
+            "unit_value_usd": 22.0,
+            "effective_on": "2026-12-15",
+            "source_note": "Signed contribution per qualifying unit from question"
+          },
+          {
+            "ad_id": "ad_11",
+            "unit_value_usd": 25.0,
+            "effective_on": "2026-12-15",
+            "source_note": "Signed contribution per qualifying unit from question"
+          }
+        ],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Extracted per-unit contribution values for ad_09 ($22) and ad_11 ($25) effective 2026-12-15 from question. No exclusions or minimum confirmed outcomes specified. No full budget exclusivity or zero rollout hold."
+      },
+      "filtered_out_candidates": [],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_09",
+          "scope": {
+            "scope_id": "scope_1379"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_09",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_11",
+      "ad_source": "campaign",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_145",
+      "ad_source": "campaign",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T18:28:21.033067+00:00",
+        "case_id": "case_36",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 10451,
+        "output_tokens": 299,
+        "total_tokens": 10750,
+        "cached_tokens": 1920,
+        "latency_s": 5.453,
+        "estimated_cost_usd": 0.0040828
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_36",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_09",
+            "scope": {
+              "scope_id": "scope_1379"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_09",
+            "detail": "Selected product for allocation with $22 signed contribution per qualifying unit"
+          },
+          {
+            "source_id": "ad_11",
+            "detail": "Alternative product with $25 signed contribution per qualifying unit but lower net value per dollar spend"
+          },
+          {
+            "source_id": "scope_1379",
+            "detail": "Eligible scope US / Twin Cities / Instagram with max spend $125"
+          },
+          {
+            "source_id": "delivery_2372",
+            "detail": "Delivery data for ad_09 showing net value $4819.36 and net value per dollar spend 3.5948"
+          },
+          {
+            "source_id": "delivery_2373",
+            "detail": "Delivery data for ad_11 showing net value $4259.36 and net value per dollar spend 3.1771"
+          }
+        ],
+        "rationale": "The $125 budget is fully allocated to ad_09 in scope_1379 as it yields a higher net value per dollar spend (3.5948) compared to ad_11 (3.1771), maximizing contribution from retained eligible units while respecting the service limit. Both ads meet the secondary guardrail of late gift fulfillment rate under 6%. No unallocated budget remains."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_36",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 280,
+        "primary": {
+          "name": "net_value",
+          "value": 4819.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 1162
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 4259.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 728
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_36",
+        "detail": "Budget $125, objective net_value, cutoff 2026-12-16, limit late_gift_fulfillment_rate <= 6%."
+      },
+      {
+        "source_id": "scope_1379",
+        "detail": "Eligible placement in Twin Cities (Instagram). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_4980",
+        "detail": "Twin Cities qualifying outcome report for ad_09: 280 confirmed outcomes on $1340.64 spend."
+      },
+      {
+        "source_id": "secondary-report_2383",
+        "detail": "late_gift_fulfillment_rate for ad_09 in Twin Cities: 42 of 1162 over 3 days (3.61%)."
+      },
+      {
+        "source_id": "outcome-report_4982",
+        "detail": "Twin Cities qualifying outcome report for ad_11: 224 confirmed outcomes on $1340.64 spend."
+      },
+      {
+        "source_id": "secondary-report_2384",
+        "detail": "late_gift_fulfillment_rate for ad_11 in Twin Cities: 28 of 728 over 3 days (3.85%)."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Selected product for allocation with $22 signed contribution per qualifying unit"
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Alternative product with $25 signed contribution per qualifying unit but lower net value per dollar spend"
+      },
+      {
+        "source_id": "delivery_2372",
+        "detail": "Delivery data for ad_09 showing net value $4819.36 and net value per dollar spend 3.5948"
+      },
+      {
+        "source_id": "delivery_2373",
+        "detail": "Delivery data for ad_11 showing net value $4259.36 and net value per dollar spend 3.1771"
+      }
+    ],
+    "rationale": "The $125 budget is fully allocated to ad_09 in scope_1379 as it yields a higher net value per dollar spend (3.5948) compared to ad_11 (3.1771), maximizing contribution from retained eligible units while respecting the service limit. Both ads meet the secondary guardrail of late gift fulfillment rate under 6%. No unallocated budget remains."
+  }
+}

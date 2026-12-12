@@ -1,4 +1,4 @@
-"""LLM campaign planning orchestrator with verification retry loop, backoff, and checkpointing."""
+"""Two-stage hybrid LLM+VLM campaign orchestrator with tool math, verification retries, and checkpointing."""
 
 from __future__ import annotations
 
@@ -11,27 +11,64 @@ from typing import Any, Optional
 
 from google import genai
 from google.genai import types
+from openai import OpenAI
 
-from agent.prompts import SYSTEM_INSTRUCTION, build_case_prompt, build_retry_prompt
-from agent.schemas import CampaignPlan, GeminiCampaignPlan
+from agent.prompts import (
+    RULE_EXTRACTION_SYSTEM,
+    SYSTEM_INSTRUCTION,
+    build_retry_prompt,
+    build_rule_extraction_prompt,
+    build_synthesis_prompt,
+)
+from agent.schemas import (
+    AllocationItem,
+    CampaignPlan,
+    ComparisonItem,
+    CreativeRecommendationItem,
+    DecisionMetricItem,
+    EvidenceRefItem,
+    ExtractedCaseRules,
+    GeminiSynthesisPlan,
+)
 from agent.trace_logger import TraceLogger
 from agent.usage_tracker import UsageTracker
 from config import (
     BASE_BACKOFF_SECONDS,
     GEMINI_API_KEY,
+    GEMINI_PROVIDER_NAME,
     MAX_API_RETRIES,
     MAX_BACKOFF_SECONDS,
     MAX_VERIFIER_RETRIES,
     MAX_WORKERS,
+    OPENAI_API_KEY,
+    OPENAI_PROVIDER_NAME,
     REASONING_MODEL,
     REASONING_THINKING_BUDGET,
+    VISION_MODEL,
 )
 from tools.data_store import DataStore, MarketingRequest
 from tools.media_inspector import MediaInspector, _extract_tokens, _is_retryable_error
-from tools.metrics_engine import build_evidence_dossier
+from tools.metrics_engine import (
+    build_baseline_decision_metrics,
+    build_baseline_evidence_refs,
+    build_evidence_dossier,
+    compute_tool_allocation_and_test_math,
+)
 from tools.verifier import VerificationResult, verify_plan
 
 _RETRY_IN_RX = re.compile(r"retry in (\d+(?:\.\d+)?)s", re.I)
+
+# Signals that a request may contain hidden constraints requiring Stage 1 LLM rule extraction
+_HIDDEN_RULE_RX = re.compile(
+    r"\b("
+    r"at least \d+|minimum|unproven|require(?:s|d)?|must use|must show|must feature|"
+    r"placement approval|shipped creative|placement review|full[- ]budget|"
+    r"at most one|positive net value|signed contribution|effective on|language|spanish|hindi|french|"
+    r"per[- ]arm|each arm|one-time fee|setup fee|production fee|shortfall|"
+    r"in time|settle|before booking|only fund|do not fund|exclude|hold back|already assigned"
+    r")\b",
+    re.I,
+)
 
 
 def _compute_retry_delay(exc: Exception, attempt: int) -> float:
@@ -44,8 +81,116 @@ def _compute_retry_delay(exc: Exception, attempt: int) -> float:
     )
 
 
+def _needs_rule_extraction(request: MarketingRequest, dossier: dict[str, Any]) -> bool:
+    """Decide whether to invoke lightweight Stage-1 LLM rule extraction before tool math."""
+    if request.objective == "net_value" and request.outcome_value_usd is None:
+        return True
+    if _HIDDEN_RULE_RX.search(request.question):
+        return True
+    if dossier.get("parsed_net_value_terms", {}).get("full_budget_exclusive_alternative"):
+        return True
+    if dossier.get("parsed_test_terms", {}).get("per_arm_cost_usd") is not None:
+        return True
+    if dossier.get("parsed_test_terms", {}).get("result_deadline"):
+        return True
+    return False
+
+
+def _assemble_campaign_plan(
+    synthesis: GeminiSynthesisPlan,
+    request: MarketingRequest,
+    dossier: dict[str, Any],
+) -> CampaignPlan:
+    """Combine verified baseline decision_metrics & evidence_refs with Stage-2 LLM synthesis."""
+    base_dms = build_baseline_decision_metrics(request, dossier)
+
+    # Apply any explicit forecast/projection overrides emitted by the LLM
+    if synthesis.decision_metric_overrides:
+        override_map = {
+            (o.ad_variant_id, o.scope_id): o for o in synthesis.decision_metric_overrides
+        }
+        updated_dms: list[DecisionMetricItem] = []
+        for dm in base_dms:
+            ov = override_map.get((dm.ad_variant_id, dm.scope.scope_id))
+            if ov is not None:
+                p_dict = dm.primary.model_dump()
+                if ov.primary_value is not None:
+                    p_dict["value"] = ov.primary_value
+                if ov.primary_status is not None:
+                    p_dict["status"] = ov.primary_status
+                if ov.forecast_value is not None:
+                    p_dict["forecast_value"] = ov.forecast_value
+                if ov.lower_bound is not None:
+                    p_dict["lower_bound"] = ov.lower_bound
+                if ov.upper_bound is not None:
+                    p_dict["upper_bound"] = ov.upper_bound
+                dm = DecisionMetricItem(
+                    ad_variant_id=dm.ad_variant_id,
+                    scope=dm.scope,
+                    spend_usd=dm.spend_usd,
+                    qualifying_outcomes=dm.qualifying_outcomes,
+                    primary=dm.primary.__class__.model_validate(p_dict),
+                    secondary=dm.secondary,
+                )
+            updated_dms.append(dm)
+        base_dms = updated_dms
+
+    extra_refs = [
+        EvidenceRefItem(source_id=r.source_id, detail=r.detail)
+        for r in synthesis.additional_evidence_refs
+    ]
+    # Cite delivery_ids for all funded placements and pending eligible deliveries
+    funded_pairs = {(a.ad_variant_id, a.scope.scope_id) for a in synthesis.allocations}
+    for d in dossier["client_deliveries"]:
+        if d.get("scope_eligible") != 1 or d.get("ad_source") != "campaign":
+            continue
+        is_funded = (d["ad_id"], d["scope_id"]) in funded_pairs
+        is_pending = (
+            d["qualifying_outcome"]["status"] == "pending"
+            or d["secondary_metric"]["status"] == "pending"
+        )
+        if is_funded or is_pending:
+            extra_refs.append(
+                EvidenceRefItem(
+                    source_id=d["delivery_id"],
+                    detail=(
+                        f"{d['ad_id']} ran in {d['scope_id']} on {d['delivery_date']}: "
+                        f"${d['spend_usd']:g} spend, {d['impressions']} impressions, {d['clicks']} clicks."
+                    ),
+                )
+            )
+    # Also ensure every creative_recommendation.source_id is cited in evidence_refs
+    for cr in synthesis.creative_recommendations:
+        if cr.source_id:
+            extra_refs.append(
+                EvidenceRefItem(
+                    source_id=cr.source_id,
+                    detail=f"Creative reference ({cr.element}): {cr.reference or cr.proposed_change}",
+                )
+            )
+    merged_refs = build_baseline_evidence_refs(request, dossier, extra_refs=extra_refs)
+
+    allocs = [AllocationItem.model_validate(a.model_dump()) for a in synthesis.allocations]
+    creatives = [
+        CreativeRecommendationItem.model_validate(c.model_dump())
+        for c in synthesis.creative_recommendations
+    ]
+    comps = [ComparisonItem.model_validate(c.model_dump()) for c in synthesis.comparisons]
+
+    return CampaignPlan(
+        case_id=synthesis.case_id or request.case_id,
+        allocations=allocs,
+        unallocated_budget_usd=synthesis.unallocated_budget_usd,
+        decision_metrics=base_dms,
+        creative_recommendations=creatives,
+        comparisons=comps,
+        evidence_refs=merged_refs,
+        rationale=synthesis.rationale,
+    )
+
+
 class CampaignOrchestrator:
-    """End-to-end LLM + VLM campaign planning agent."""
+    """End-to-end two-stage hybrid LLM (OpenAI/Gemini) + VLM (Gemini) campaign planning agent."""
 
     def __init__(
         self,
@@ -54,47 +199,132 @@ class CampaignOrchestrator:
         usage_tracker: UsageTracker,
         trace_logger: TraceLogger,
         model: str = REASONING_MODEL,
-        api_key: Optional[str] = None,
+        vision_model: str = VISION_MODEL,
+        openai_api_key: Optional[str] = None,
+        gemini_api_key: Optional[str] = None,
     ) -> None:
-        key = api_key or GEMINI_API_KEY
-        if not key:
-            raise RuntimeError(
-                "GEMINI_API_KEY is not set. Add it to .env at the repo root or environment variables."
-            )
-        self.client = genai.Client(api_key=key)
         self.data_store = data_store
         self.usage_tracker = usage_tracker
         self.trace_logger = trace_logger
         self.model = model
+        self.vision_model = vision_model
+        self.use_openai = not model.lower().strip().startswith("gemini")
+
+        oa_key = openai_api_key or OPENAI_API_KEY
+        gm_key = gemini_api_key or GEMINI_API_KEY
+
+        if self.use_openai:
+            if not oa_key:
+                raise RuntimeError(
+                    "OPENAI_API_KEY is not set. Add it to .env at the repo root or environment variables."
+                )
+            self.openai_client: Optional[OpenAI] = OpenAI(api_key=oa_key)
+        else:
+            self.openai_client = None
+
+        if not gm_key:
+            raise RuntimeError(
+                "GEMINI_API_KEY is not set (required for native multimodal image/video inspection)."
+            )
+        self.gemini_client = genai.Client(api_key=gm_key)
         self.media_inspector = MediaInspector(
-            client=self.client,
+            client=self.gemini_client,
             usage_tracker=self.usage_tracker,
-            model=model,
+            model=self.vision_model,
         )
 
-    def _call_reasoning_model(
+    def _call_structured_openai(
         self,
-        contents: list[Any],
         *,
+        system_instruction: str,
+        contents: list[Any],
+        schema_cls: Any,
         case_id: str,
         stage: str,
-    ) -> tuple[CampaignPlan, dict[str, Any]]:
-        """Invoke Gemini with structured Pydantic output and exponential backoff."""
+    ) -> tuple[Any, dict[str, Any]]:
+        """Invoke OpenAI Chat Completions with strict Pydantic Structured Outputs and backoff."""
+        assert self.openai_client is not None
+        messages: list[dict[str, str]] = [{"role": "system", "content": system_instruction}]
+        for item in contents:
+            messages.append({"role": "user", "content": str(item)})
+
+        m_low = self.model.lower().strip()
+        supports_temp = not (
+            m_low.startswith("o1")
+            or m_low.startswith("o3")
+            or m_low.startswith("o4")
+            or m_low.startswith("gpt-5")
+        )
+
+        last_err: Optional[Exception] = None
+        for attempt in range(1, MAX_API_RETRIES + 1):
+            t0 = time.monotonic()
+            try:
+                kwargs: dict[str, Any] = {
+                    "model": self.model,
+                    "messages": messages,
+                    "response_format": schema_cls,
+                }
+                if supports_temp:
+                    kwargs["temperature"] = 0.1
+                response = self.openai_client.chat.completions.parse(**kwargs)
+                latency = time.monotonic() - t0
+
+                usage = response.usage
+                in_tok = int(getattr(usage, "prompt_tokens", 0) or 0)
+                out_tok = int(getattr(usage, "completion_tokens", 0) or 0)
+                p_details = getattr(usage, "prompt_tokens_details", None)
+                cached_tok = int(getattr(p_details, "cached_tokens", 0) or 0) if p_details else 0
+
+                usage_rec = self.usage_tracker.record_call(
+                    case_id=case_id,
+                    stage=stage,
+                    model=self.model,
+                    input_tokens=in_tok,
+                    output_tokens=out_tok,
+                    cached_tokens=cached_tok,
+                    latency_s=latency,
+                    provider=OPENAI_PROVIDER_NAME,
+                )
+                msg = response.choices[0].message
+                parsed = getattr(msg, "parsed", None)
+                if parsed is None:
+                    parsed = schema_cls.model_validate_json(msg.content)
+                return parsed, usage_rec
+            except Exception as exc:
+                last_err = exc
+                if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
+                    time.sleep(_compute_retry_delay(exc, attempt))
+                    continue
+                raise
+        raise RuntimeError(f"Exhausted OpenAI retries for {case_id} ({stage}): {last_err}")
+
+    def _call_structured_gemini(
+        self,
+        *,
+        system_instruction: str,
+        contents: list[Any],
+        schema_cls: Any,
+        case_id: str,
+        stage: str,
+        thinking_budget: int,
+    ) -> tuple[Any, dict[str, Any]]:
+        """Invoke Gemini with a strict Pydantic response_schema and exponential backoff."""
         last_err: Optional[Exception] = None
         for attempt in range(1, MAX_API_RETRIES + 1):
             t0 = time.monotonic()
             try:
                 cfg_kwargs: dict[str, Any] = {
-                    "system_instruction": SYSTEM_INSTRUCTION,
+                    "system_instruction": system_instruction,
                     "temperature": 0.1,
                     "response_mime_type": "application/json",
-                    "response_schema": GeminiCampaignPlan,
+                    "response_schema": schema_cls,
                 }
-                if REASONING_THINKING_BUDGET > 0:
+                if thinking_budget > 0:
                     cfg_kwargs["thinking_config"] = types.ThinkingConfig(
-                        thinking_budget=REASONING_THINKING_BUDGET
+                        thinking_budget=thinking_budget
                     )
-                response = self.client.models.generate_content(
+                response = self.gemini_client.models.generate_content(
                     model=self.model,
                     contents=contents,
                     config=types.GenerateContentConfig(**cfg_kwargs),
@@ -109,18 +339,46 @@ class CampaignOrchestrator:
                     output_tokens=out_tok,
                     cached_tokens=cached_tok,
                     latency_s=latency,
+                    provider=GEMINI_PROVIDER_NAME,
                 )
                 parsed = response.parsed
                 if parsed is None:
-                    parsed = GeminiCampaignPlan.model_validate_json(response.text)
-                return parsed.to_campaign_plan(), usage_rec
+                    parsed = schema_cls.model_validate_json(response.text)
+                return parsed, usage_rec
             except Exception as exc:
                 last_err = exc
                 if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
                     time.sleep(_compute_retry_delay(exc, attempt))
                     continue
                 raise
-        raise RuntimeError(f"Exhausted retries for {case_id}: {last_err}")
+        raise RuntimeError(f"Exhausted Gemini retries for {case_id} ({stage}): {last_err}")
+
+    def _call_structured_model(
+        self,
+        *,
+        system_instruction: str,
+        contents: list[Any],
+        schema_cls: Any,
+        case_id: str,
+        stage: str,
+        thinking_budget: int = REASONING_THINKING_BUDGET,
+    ) -> tuple[Any, dict[str, Any]]:
+        if self.use_openai:
+            return self._call_structured_openai(
+                system_instruction=system_instruction,
+                contents=contents,
+                schema_cls=schema_cls,
+                case_id=case_id,
+                stage=stage,
+            )
+        return self._call_structured_gemini(
+            system_instruction=system_instruction,
+            contents=contents,
+            schema_cls=schema_cls,
+            case_id=case_id,
+            stage=stage,
+            thinking_budget=thinking_budget,
+        )
 
     def solve_case(
         self,
@@ -128,7 +386,7 @@ class CampaignOrchestrator:
         *,
         force_rerun: bool = False,
     ) -> tuple[CampaignPlan, VerificationResult, bool]:
-        """Run the full pipeline for one case. Returns (plan, verification, resumed_from_cache)."""
+        """Run the full hybrid pipeline for one case. Returns (plan, verification, resumed)."""
         t_start = time.monotonic()
 
         # Check resumable checkpoint first
@@ -152,8 +410,37 @@ class CampaignOrchestrator:
             )
         )
 
-        # 3. Structured LLM reasoning + bounded verifier self-correction loop
-        base_prompt = build_case_prompt(dossier, media_by_ad_id)
+        # 3. Stage 1: Lightweight LLM rule extraction (triggered when hidden constraints may exist)
+        extracted_rules = ExtractedCaseRules()
+        rule_extraction_usage: Optional[dict[str, Any]] = None
+        if _needs_rule_extraction(request, dossier):
+            rule_prompt = build_rule_extraction_prompt(dossier, media_by_ad_id)
+            extracted_rules, rule_extraction_usage = self._call_structured_model(
+                system_instruction=RULE_EXTRACTION_SYSTEM,
+                contents=[rule_prompt],
+                schema_cls=ExtractedCaseRules,
+                case_id=request.case_id,
+                stage="rule_extraction",
+                thinking_budget=min(512, REASONING_THINKING_BUDGET),
+            )
+            # Enforce strict as_of cutoff on any LLM-extracted ad_unit_values
+            extra_vals: dict[str, float] = {}
+            for item in extracted_rules.ad_unit_values:
+                if item.effective_on and item.effective_on > request.as_of:
+                    continue
+                extra_vals[item.ad_id] = float(item.unit_value_usd)
+            if extra_vals:
+                dossier = build_evidence_dossier(
+                    request, raw_bundle, extra_ad_unit_values=extra_vals
+                )
+
+        # 4. Tool-assisted allocation & test feasibility math (applying extracted rules)
+        tool_math = compute_tool_allocation_and_test_math(request, dossier, extracted_rules)
+
+        # 5. Stage 2: Compact LLM synthesis + deterministic assembly + verifier retry loop
+        base_prompt = build_synthesis_prompt(
+            dossier, media_by_ad_id, extracted_rules.model_dump(), tool_math
+        )
         conversation: list[Any] = [base_prompt]
         attempts_log: list[dict[str, Any]] = []
 
@@ -162,11 +449,15 @@ class CampaignOrchestrator:
 
         for attempt_idx in range(1, MAX_VERIFIER_RETRIES + 2):
             stage = "case_reasoning" if attempt_idx == 1 else "verifier_retry"
-            plan, usage_rec = self._call_reasoning_model(
-                conversation,
+            synthesis, usage_rec = self._call_structured_model(
+                system_instruction=SYSTEM_INSTRUCTION,
+                contents=conversation,
+                schema_cls=GeminiSynthesisPlan,
                 case_id=request.case_id,
                 stage=stage,
+                thinking_budget=REASONING_THINKING_BUDGET,
             )
+            plan = _assemble_campaign_plan(synthesis, request, dossier)
             ver = verify_plan(plan, request, dossier)
             attempts_log.append(
                 {
@@ -175,7 +466,7 @@ class CampaignOrchestrator:
                     "model": self.model,
                     "usage": usage_rec,
                     "verification": ver.to_dict(),
-                    "plan_snapshot": plan.model_dump(),
+                    "synthesis_snapshot": synthesis.model_dump(),
                 }
             )
             best_plan = plan
@@ -185,9 +476,8 @@ class CampaignOrchestrator:
                 break
 
             if attempt_idx <= MAX_VERIFIER_RETRIES:
-                prev_json = json.dumps(plan.model_dump(), ensure_ascii=False)
+                prev_json = json.dumps(synthesis.model_dump(), ensure_ascii=False)
                 retry_msg = build_retry_prompt(prev_json, ver.hard_errors, ver.warnings)
-                # Keep original dossier + append model response and verifier feedback
                 conversation = [base_prompt, retry_msg]
 
         assert best_plan is not None and best_ver is not None
@@ -208,6 +498,9 @@ class CampaignOrchestrator:
             "num_video_segment_deliveries": len(dossier["video_segment_metrics"]),
             "valid_source_ids_count": len(dossier["valid_source_ids"]),
             "media_gating_reason": media_gating_reason,
+            "rule_extraction_triggered": rule_extraction_usage is not None,
+            "extracted_rules": extracted_rules.model_dump(),
+            "tool_assisted_math": tool_math,
         }
 
         self.trace_logger.save_trace(
