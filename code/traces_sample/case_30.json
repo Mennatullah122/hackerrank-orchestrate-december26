@@ -1,0 +1,1137 @@
+{
+  "case_id": "case_30",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-21",
+  "question": "Cursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that tells developers when to run the starter tests and specify the qualifying review result that would justify switching the copy. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:04:40.140441+00:00",
+  "duration_s": 15.39,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-21",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 16,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 16,
+    "valid_source_ids_count": 111,
+    "media_gating_reason": "tabular_allocation_only"
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:04:40.137922+00:00",
+        "case_id": "case_30",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 25418,
+        "output_tokens": 7367,
+        "total_tokens": 32785,
+        "cached_tokens": 0,
+        "latency_s": 15.375,
+        "estimated_cost_usd": 0.0054886
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_30",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_137",
+            "scope": {
+              "scope_id": "scope_27"
+            },
+            "allocation_usd": 81.0
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_71"
+            },
+            "allocation_usd": 71.0
+          }
+        ],
+        "unallocated_budget_usd": 36.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_03"
+            },
+            "spend_usd": 55.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.12,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 3.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_03"
+            },
+            "spend_usd": 75.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.57,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 4.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 22
+            }
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "scope": {
+              "scope_id": "scope_03"
+            },
+            "spend_usd": 53.0,
+            "qualifying_outcomes": 29,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 1.83,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 19.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 36
+            }
+          },
+          {
+            "ad_variant_id": "ad_138",
+            "scope": {
+              "scope_id": "scope_03"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 19,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.74,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 5.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 20
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_116"
+            },
+            "spend_usd": 55.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 1.96,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 35
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_116"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.7,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "scope": {
+              "scope_id": "scope_116"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.57,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_138",
+            "scope": {
+              "scope_id": "scope_116"
+            },
+            "spend_usd": 61.0,
+            "qualifying_outcomes": 24,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.54,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_27"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_27"
+            },
+            "spend_usd": 79.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.18,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 12
+            }
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "scope": {
+              "scope_id": "scope_27"
+            },
+            "spend_usd": 55.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.93,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_138",
+            "scope": {
+              "scope_id": "scope_27"
+            },
+            "spend_usd": 53.0,
+            "qualifying_outcomes": 8,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.62,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 11.11,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 9
+            }
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "scope": {
+              "scope_id": "scope_71"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.62,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_136",
+            "scope": {
+              "scope_id": "scope_71"
+            },
+            "spend_usd": 53.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.12,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": false,
+              "numerator": 4,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "scope": {
+              "scope_id": "scope_71"
+            },
+            "spend_usd": 56.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.6,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": 9.09,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 11
+            }
+          },
+          {
+            "ad_variant_id": "ad_138",
+            "scope": {
+              "scope_id": "scope_71"
+            },
+            "spend_usd": 77.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 7.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "starter_review_test_failure_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 16.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 12
+            }
+          }
+        ],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_135",
+            "element": "ad_copy",
+            "proposed_change": "Run the starter tests before submitting your first agent-change review.",
+            "reference": "ad_135 copy",
+            "reason": "Explicitly instructing developers when to run tests prior to submission improves compliance and conversion quality.",
+            "source_id": "ad_135"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Arm 1: Standard copy",
+              "Arm 2: Explicit starter test instruction copy"
+            ],
+            "varied": [
+              "ad_copy"
+            ],
+            "held_fixed": [
+              "media_path",
+              "cta",
+              "scope"
+            ],
+            "finding": null,
+            "decision_rule": "Select the copy arm achieving the lower cost per first verified agent-change review while maintaining a starter review test failure rate <= 16.0%.",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 36.0,
+            "fits_budget": false,
+            "fits_deadline": true,
+            "sample_size_note": "Requires at least 20 conversions per arm for directional significance.",
+            "timing_note": "Test can be executed within the 3-day decision window."
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "case_30",
+            "detail": "Client marketing request and constraints."
+          },
+          {
+            "source_id": "campaign_29",
+            "detail": "Campaign brief and objectives."
+          },
+          {
+            "source_id": "scope_27",
+            "detail": "US Northeast scope eligibility and cap."
+          },
+          {
+            "source_id": "scope_71",
+            "detail": "US West Coast scope eligibility and cap."
+          },
+          {
+            "source_id": "ad_137",
+            "detail": "Selected passing ad for Northeast market."
+          },
+          {
+            "source_id": "ad_135",
+            "detail": "Selected passing ad for West Coast market."
+          },
+          {
+            "source_id": "delivery_486",
+            "detail": "Confirmed delivery metrics for ad_137 in scope_27."
+          },
+          {
+            "source_id": "delivery_494",
+            "detail": "Confirmed delivery metrics for ad_135 in scope_71."
+          }
+        ],
+        "rationale": "We allocate $81.0 to ad_137 in the US Northeast scope (scope_27) achieving a cost per outcome of $3.93 and a test failure rate of 6.67%, and $71.0 to ad_135 in the US West Coast scope (scope_71) achieving a cost per outcome of $3.62 and a test failure rate of 5.88%. Both placements fully clear the guardrail requirement of <= 16.0% test failure rate and satisfy forward-looking scope caps. Total allocated spend is $152.0 out of the $188.0 budget, leaving $36.0 unallocated. A proposed creative copy test directs developers to run starter tests before review submission to optimize qualifying review conversions."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_30",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_27"
+        },
+        "allocation_usd": 81.0
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_71"
+        },
+        "allocation_usd": 71.0
+      }
+    ],
+    "unallocated_budget_usd": 36.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_03"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_03"
+        },
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_03"
+        },
+        "spend_usd": 53.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.83,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 19.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 36
+        }
+      },
+      {
+        "ad_variant_id": "ad_138",
+        "scope": {
+          "scope_id": "scope_03"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.74,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_116"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.96,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 35
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_116"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_116"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 24
+        }
+      },
+      {
+        "ad_variant_id": "ad_138",
+        "scope": {
+          "scope_id": "scope_116"
+        },
+        "spend_usd": 61.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.54,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_27"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_27"
+        },
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 12
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_27"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_138",
+        "scope": {
+          "scope_id": "scope_27"
+        },
+        "spend_usd": 53.0,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 9
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_71"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_71"
+        },
+        "spend_usd": 53.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_71"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 11
+        }
+      },
+      {
+        "ad_variant_id": "ad_138",
+        "scope": {
+          "scope_id": "scope_71"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "starter_review_test_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 16.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 12
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "ad_copy",
+        "proposed_change": "Run the starter tests before submitting your first agent-change review.",
+        "reference": "ad_135 copy",
+        "reason": "Explicitly instructing developers when to run tests prior to submission improves compliance and conversion quality.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard copy",
+          "Arm 2: Explicit starter test instruction copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope"
+        ],
+        "finding": null,
+        "decision_rule": "Select the copy arm achieving the lower cost per first verified agent-change review while maintaining a starter review test failure rate <= 16.0%.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 36.0,
+        "fits_budget": false,
+        "fits_deadline": true,
+        "sample_size_note": "Requires at least 20 conversions per arm for directional significance.",
+        "timing_note": "Test can be executed within the 3-day decision window."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_30",
+        "detail": "Client marketing request and constraints."
+      },
+      {
+        "source_id": "campaign_29",
+        "detail": "Campaign brief and objectives."
+      },
+      {
+        "source_id": "scope_27",
+        "detail": "US Northeast scope eligibility and cap."
+      },
+      {
+        "source_id": "scope_71",
+        "detail": "US West Coast scope eligibility and cap."
+      },
+      {
+        "source_id": "ad_137",
+        "detail": "Selected passing ad for Northeast market."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Selected passing ad for West Coast market."
+      },
+      {
+        "source_id": "delivery_486",
+        "detail": "Confirmed delivery metrics for ad_137 in scope_27."
+      },
+      {
+        "source_id": "delivery_494",
+        "detail": "Confirmed delivery metrics for ad_135 in scope_71."
+      }
+    ],
+    "rationale": "We allocate $81.0 to ad_137 in the US Northeast scope (scope_27) achieving a cost per outcome of $3.93 and a test failure rate of 6.67%, and $71.0 to ad_135 in the US West Coast scope (scope_71) achieving a cost per outcome of $3.62 and a test failure rate of 5.88%. Both placements fully clear the guardrail requirement of <= 16.0% test failure rate and satisfy forward-looking scope caps. Total allocated spend is $152.0 out of the $188.0 budget, leaving $36.0 unallocated. A proposed creative copy test directs developers to run starter tests before review submission to optimize qualifying review conversions."
+  }
+}

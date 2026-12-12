@@ -1,0 +1,1075 @@
+{
+  "case_id": "case_16",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "question": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking. Reconcile what remains after all three. Count each paid order for the featured multipack once it is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:02:31.810971+00:00",
+  "duration_s": 18.14,
+  "evidence_summary": {
+    "campaign_id": "campaign_15",
+    "brief_file": "red-bull.md",
+    "as_of": "2026-12-17",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 16,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 1,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 16,
+    "valid_source_ids_count": 109,
+    "media_gating_reason": "tabular_allocation_only"
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:02:31.807917+00:00",
+        "case_id": "case_16",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 25286,
+        "output_tokens": 8755,
+        "total_tokens": 34041,
+        "cached_tokens": 0,
+        "latency_s": 18.14,
+        "estimated_cost_usd": 0.0060306
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_16",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_69",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "allocation_usd": 30.0
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_121"
+            },
+            "allocation_usd": 89.0
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "allocation_usd": 45.0
+          }
+        ],
+        "unallocated_budget_usd": 36.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_121"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.95,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_121"
+            },
+            "spend_usd": 76.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.33,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 7.69,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 13
+            }
+          },
+          {
+            "ad_variant_id": "ad_69",
+            "scope": {
+              "scope_id": "scope_121"
+            },
+            "spend_usd": 61.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.36,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_121"
+            },
+            "spend_usd": 82.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.56,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 5.26,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 19
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_30"
+            },
+            "spend_usd": 70.0,
+            "qualifying_outcomes": 29,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.41,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 19.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 36
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_30"
+            },
+            "spend_usd": 57.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.71,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 4.55,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 22
+            }
+          },
+          {
+            "ad_variant_id": "ad_69",
+            "scope": {
+              "scope_id": "scope_30"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.86,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 3.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 29
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_30"
+            },
+            "spend_usd": 77.0,
+            "qualifying_outcomes": 25,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.08,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 3.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 26
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_77"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.68,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 4.35,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 23
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_77"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.26,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 4.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 24
+            }
+          },
+          {
+            "ad_variant_id": "ad_69",
+            "scope": {
+              "scope_id": "scope_77"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 29,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 1.79,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 19.44,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 7,
+              "denominator": 36
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_77"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 27,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.67,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 3.57,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 28
+            }
+          },
+          {
+            "ad_variant_id": "ad_67",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 13,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 14
+            }
+          },
+          {
+            "ad_variant_id": "ad_68",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "spend_usd": 67.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.35,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 20.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_69",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.62,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 5.88,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_70",
+            "scope": {
+              "scope_id": "scope_93"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 11,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.64,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "multipack_stock_cancellation_rate",
+              "value": 8.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 12
+            }
+          }
+        ],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "evidence_refs": [
+          {
+            "source_id": "case_16",
+            "detail": "Client marketing request and budget parameters."
+          },
+          {
+            "source_id": "campaign_15",
+            "detail": "Campaign brief for Red Bull festive multipacks."
+          },
+          {
+            "source_id": "scope_93",
+            "detail": "Eligible Greater London mobile scope with $75 max spend."
+          },
+          {
+            "source_id": "scope_121",
+            "detail": "Eligible West Midlands mobile scope with $89 max spend."
+          },
+          {
+            "source_id": "ad-limit_05",
+            "detail": "Active ad limit restricting ad_69 in scope_93 to $30."
+          },
+          {
+            "source_id": "delivery_254",
+            "detail": "Historical delivery of ad_69 in scope_93."
+          },
+          {
+            "source_id": "delivery_262",
+            "detail": "Historical delivery of ad_70 in scope_121."
+          }
+        ],
+        "rationale": "In accordance with case constraints and the objective to minimize cost per fulfilled multipack order while respecting the 10% secondary cancellation rate guardrail, allocation proceeds in three ordered steps. First, we place the ad-specific London top-up of $30.0 for the cheapest qualifying ad ad_69 in Greater London (scope_93), constrained by ad-limit_05. Second, we fund the West Midlands buy with $89.0 allocated to the best passing ad ad_70 in scope_121. Third, we allocate the remaining capacity in London ($45.0) to the next-best passing ad ad_70 in scope_93 to fully exhaust the $75 scope cap. Summing these three placements totals $164.0 across the eligible scopes, leaving an unallocated budget of $36.0 from the $200.0 total. Each fulfilled order is counted once upon verification."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_16",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_69",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "allocation_usd": 30.0
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_121"
+        },
+        "allocation_usd": 89.0
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "allocation_usd": 45.0
+      }
+    ],
+    "unallocated_budget_usd": 36.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_121"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_121"
+        },
+        "spend_usd": 76.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 13
+        }
+      },
+      {
+        "ad_variant_id": "ad_69",
+        "scope": {
+          "scope_id": "scope_121"
+        },
+        "spend_usd": 61.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_121"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.56,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 19
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_30"
+        },
+        "spend_usd": 70.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.41,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 19.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 36
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_30"
+        },
+        "spend_usd": 57.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.71,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_69",
+        "scope": {
+          "scope_id": "scope_30"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.86,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 29
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_30"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.08,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 26
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_77"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.68,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_77"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.26,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 24
+        }
+      },
+      {
+        "ad_variant_id": "ad_69",
+        "scope": {
+          "scope_id": "scope_77"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.79,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 19.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 36
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_77"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.67,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.35,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_69",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_93"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.64,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "multipack_stock_cancellation_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 12
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_16",
+        "detail": "Client marketing request and budget parameters."
+      },
+      {
+        "source_id": "campaign_15",
+        "detail": "Campaign brief for Red Bull festive multipacks."
+      },
+      {
+        "source_id": "scope_93",
+        "detail": "Eligible Greater London mobile scope with $75 max spend."
+      },
+      {
+        "source_id": "scope_121",
+        "detail": "Eligible West Midlands mobile scope with $89 max spend."
+      },
+      {
+        "source_id": "ad-limit_05",
+        "detail": "Active ad limit restricting ad_69 in scope_93 to $30."
+      },
+      {
+        "source_id": "delivery_254",
+        "detail": "Historical delivery of ad_69 in scope_93."
+      },
+      {
+        "source_id": "delivery_262",
+        "detail": "Historical delivery of ad_70 in scope_121."
+      }
+    ],
+    "rationale": "In accordance with case constraints and the objective to minimize cost per fulfilled multipack order while respecting the 10% secondary cancellation rate guardrail, allocation proceeds in three ordered steps. First, we place the ad-specific London top-up of $30.0 for the cheapest qualifying ad ad_69 in Greater London (scope_93), constrained by ad-limit_05. Second, we fund the West Midlands buy with $89.0 allocated to the best passing ad ad_70 in scope_121. Third, we allocate the remaining capacity in London ($45.0) to the next-best passing ad ad_70 in scope_93 to fully exhaust the $75 scope cap. Summing these three placements totals $164.0 across the eligible scopes, leaving an unallocated budget of $36.0 from the $200.0 total. Each fulfilled order is counted once upon verification."
+  }
+}

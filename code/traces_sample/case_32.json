@@ -1,0 +1,454 @@
+{
+  "case_id": "case_32",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-12",
+  "question": "CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:04:59.453849+00:00",
+  "duration_s": 19.313,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-12",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 2,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 23,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change"
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:04:59.451820+00:00",
+        "case_id": "case_32",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 14353,
+        "output_tokens": 3700,
+        "total_tokens": 18053,
+        "cached_tokens": 0,
+        "latency_s": 8.656,
+        "estimated_cost_usd": 0.0029153
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_32",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "allocation_usd": 40.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_102",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 18,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 2.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 100
+            }
+          },
+          {
+            "ad_variant_id": "ad_101",
+            "scope": {
+              "scope_id": "scope_123"
+            },
+            "spend_usd": 36.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "paid_pickup_cancellation_rate",
+              "value": 3.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 100
+            }
+          }
+        ],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_102",
+            "element": "product image framing and flavor",
+            "proposed_change": "Test single-cup versus two-cup product presentation while holding the featured flavor constant (e.g., comparing single-cup Da Hong Pao vs. two-cup Da Hong Pao) to isolate the framing effect.",
+            "reference": "ad_102 and ad_101",
+            "reason": "The finished A/B test (ab-test_32) confounded cup composition and featured flavor simultaneously.",
+            "source_id": "ab-test_32"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_32",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "product image / cup composition and featured flavor"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "caption",
+              "total arm spend"
+            ],
+            "finding": "Arm 01 (ad_102, single-cup Da Hong Pao) generated 18 fulfilled pickups at $36 spend ($2.00 cost per outcome, 2.0% cancellation rate), while Arm 02 (ad_101, two-cup Matcha) generated 12 fulfilled pickups at $36 spend ($3.00 cost per outcome, 3.0% cancellation rate). The observed difference is 6 more fulfilled pickups for Arm 01 at equal spend.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "arm_single_cup_framing",
+              "arm_two_cup_framing"
+            ],
+            "varied": [
+              "cup composition framing (single-cup vs. two-cup)"
+            ],
+            "held_fixed": [
+              "featured flavor (Da Hong Pao oolong)",
+              "audience",
+              "placement",
+              "caption",
+              "budget"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the framing with the lowest cost per fulfilled tiramisu drink order while maintaining paid pickup cancellation rate <= 8.0%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 0.0,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "case_32",
+            "detail": "Client request details, objective, and budget for case_32."
+          },
+          {
+            "source_id": "scope_123",
+            "detail": "US / Los Angeles / Facebook scope with eligible max spend of $40.0."
+          },
+          {
+            "source_id": "ab-test_32",
+            "detail": "Finished A/B test comparing ad_102 (arm_01) and ad_101 (arm_02)."
+          },
+          {
+            "source_id": "delivery_517",
+            "detail": "Delivery metrics for ad_102 showing 18 qualifying outcomes and $2.00 cost per outcome."
+          },
+          {
+            "source_id": "delivery_518",
+            "detail": "Delivery metrics for ad_101 showing 12 qualifying outcomes and $3.00 cost per outcome."
+          }
+        ],
+        "rationale": "Based on finished A/B test ab-test_32 in Los Angeles (scope_123), Arm 01 (ad_102, single-cup Da Hong Pao) achieved 18 fulfilled pickups at $36 spend ($2.00 cost per outcome, 2.0% cancellation rate), whereas Arm 02 (ad_101, two-cup Matcha) yielded 12 fulfilled pickups at $36 spend ($3.00 cost per outcome, 3.0% cancellation rate), representing an observed difference of 6 more fulfilled pickups at equal spend. We allocate the full existing $40 budget to ad_102 to maximize cost efficiency while satisfying the <=8.0% cancellation guardrail. However, because ab-test_32 confounded both cup composition and featured flavor simultaneously, the designer's single-cup framing claim remains unisolated. We propose a follow-up test comparing single-cup versus two-cup framing while holding the featured flavor constant (using Da Hong Pao oolong for both arms)."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_32",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "allocation_usd": 40.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "spend_usd": 36.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_123"
+        },
+        "spend_usd": 36.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 3.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "product image framing and flavor",
+        "proposed_change": "Test single-cup versus two-cup product presentation while holding the featured flavor constant (e.g., comparing single-cup Da Hong Pao vs. two-cup Da Hong Pao) to isolate the framing effect.",
+        "reference": "ad_102 and ad_101",
+        "reason": "The finished A/B test (ab-test_32) confounded cup composition and featured flavor simultaneously.",
+        "source_id": "ab-test_32"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_32",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "product image / cup composition and featured flavor"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "caption",
+          "total arm spend"
+        ],
+        "finding": "Arm 01 (ad_102, single-cup Da Hong Pao) generated 18 fulfilled pickups at $36 spend ($2.00 cost per outcome, 2.0% cancellation rate), while Arm 02 (ad_101, two-cup Matcha) generated 12 fulfilled pickups at $36 spend ($3.00 cost per outcome, 3.0% cancellation rate). The observed difference is 6 more fulfilled pickups for Arm 01 at equal spend.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "arm_single_cup_framing",
+          "arm_two_cup_framing"
+        ],
+        "varied": [
+          "cup composition framing (single-cup vs. two-cup)"
+        ],
+        "held_fixed": [
+          "featured flavor (Da Hong Pao oolong)",
+          "audience",
+          "placement",
+          "caption",
+          "budget"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the framing with the lowest cost per fulfilled tiramisu drink order while maintaining paid pickup cancellation rate <= 8.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_32",
+        "detail": "Client request details, objective, and budget for case_32."
+      },
+      {
+        "source_id": "scope_123",
+        "detail": "US / Los Angeles / Facebook scope with eligible max spend of $40.0."
+      },
+      {
+        "source_id": "ab-test_32",
+        "detail": "Finished A/B test comparing ad_102 (arm_01) and ad_101 (arm_02)."
+      },
+      {
+        "source_id": "delivery_517",
+        "detail": "Delivery metrics for ad_102 showing 18 qualifying outcomes and $2.00 cost per outcome."
+      },
+      {
+        "source_id": "delivery_518",
+        "detail": "Delivery metrics for ad_101 showing 12 qualifying outcomes and $3.00 cost per outcome."
+      }
+    ],
+    "rationale": "Based on finished A/B test ab-test_32 in Los Angeles (scope_123), Arm 01 (ad_102, single-cup Da Hong Pao) achieved 18 fulfilled pickups at $36 spend ($2.00 cost per outcome, 2.0% cancellation rate), whereas Arm 02 (ad_101, two-cup Matcha) yielded 12 fulfilled pickups at $36 spend ($3.00 cost per outcome, 3.0% cancellation rate), representing an observed difference of 6 more fulfilled pickups at equal spend. We allocate the full existing $40 budget to ad_102 to maximize cost efficiency while satisfying the <=8.0% cancellation guardrail. However, because ab-test_32 confounded both cup composition and featured flavor simultaneously, the designer's single-cup framing claim remains unisolated. We propose a follow-up test comparing single-cup versus two-cup framing while holding the featured flavor constant (using Da Hong Pao oolong for both arms)."
+  }
+}

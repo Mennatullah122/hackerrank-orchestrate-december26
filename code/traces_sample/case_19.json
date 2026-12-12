@@ -1,0 +1,1039 @@
+{
+  "case_id": "case_19",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-07",
+  "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:02:53.852044+00:00",
+  "duration_s": 14.5,
+  "evidence_summary": {
+    "campaign_id": "campaign_18",
+    "brief_file": "amazon.md",
+    "as_of": "2026-07-07",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 16,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 16,
+    "valid_source_ids_count": 110,
+    "media_gating_reason": "tabular_allocation_only"
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:02:53.848452+00:00",
+        "case_id": "case_19",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 24986,
+        "output_tokens": 6819,
+        "total_tokens": 31805,
+        "cached_tokens": 0,
+        "latency_s": 14.5,
+        "estimated_cost_usd": 0.0052262
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_19",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_74"
+            },
+            "allocation_usd": 81.0
+          }
+        ],
+        "unallocated_budget_usd": 101.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_28"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.64,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 18.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_28"
+            },
+            "spend_usd": 63.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.15,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_83",
+            "scope": {
+              "scope_id": "scope_28"
+            },
+            "spend_usd": 78.0,
+            "qualifying_outcomes": 14,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.57,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.67,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 15
+            }
+          },
+          {
+            "ad_variant_id": "ad_84",
+            "scope": {
+              "scope_id": "scope_28"
+            },
+            "spend_usd": 56.0,
+            "qualifying_outcomes": 16,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.5,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 17
+            }
+          },
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_43"
+            },
+            "spend_usd": 60.0,
+            "qualifying_outcomes": 30,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 3.23,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 31
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_43"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 25,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.16,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 3.85,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 26
+            }
+          },
+          {
+            "ad_variant_id": "ad_83",
+            "scope": {
+              "scope_id": "scope_43"
+            },
+            "spend_usd": 72.0,
+            "qualifying_outcomes": 34,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.12,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 42
+            }
+          },
+          {
+            "ad_variant_id": "ad_84",
+            "scope": {
+              "scope_id": "scope_43"
+            },
+            "spend_usd": 62.0,
+            "qualifying_outcomes": 26,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.38,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 3.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_72"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.64,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 3.45,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 29
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_72"
+            },
+            "spend_usd": 78.0,
+            "qualifying_outcomes": 24,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.25,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 25
+            }
+          },
+          {
+            "ad_variant_id": "ad_83",
+            "scope": {
+              "scope_id": "scope_72"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 34,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.35,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 42
+            }
+          },
+          {
+            "ad_variant_id": "ad_84",
+            "scope": {
+              "scope_id": "scope_72"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 29,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.55,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 3.33,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 30
+            }
+          },
+          {
+            "ad_variant_id": "ad_81",
+            "scope": {
+              "scope_id": "scope_74"
+            },
+            "spend_usd": 80.0,
+            "qualifying_outcomes": 22,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.64,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 18.52,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": false,
+              "numerator": 5,
+              "denominator": 27
+            }
+          },
+          {
+            "ad_variant_id": "ad_82",
+            "scope": {
+              "scope_id": "scope_74"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.45,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 4.76,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 21
+            }
+          },
+          {
+            "ad_variant_id": "ad_83",
+            "scope": {
+              "scope_id": "scope_74"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.87,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": 6.25,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 16
+            }
+          },
+          {
+            "ad_variant_id": "ad_84",
+            "scope": {
+              "scope_id": "scope_74"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.18,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "substitution_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 7.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 18
+            }
+          }
+        ],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "evidence_refs": [
+          {
+            "source_id": "case_19",
+            "detail": "Marketing request and budget constraints for case 19."
+          },
+          {
+            "source_id": "campaign_18",
+            "detail": "Campaign brief for Amazon grocery acquisition."
+          },
+          {
+            "source_id": "scope_28",
+            "detail": "Chicago eligible scope with max spend capped at zero due to slot unavailability."
+          },
+          {
+            "source_id": "scope_74",
+            "detail": "Atlanta eligible scope with forward-looking max spend of $81.0."
+          },
+          {
+            "source_id": "delivery_302",
+            "detail": "Atlanta ad_82 delivery with confirmed cost per outcome of $3.45 and compliant substitution rate of 4.76%."
+          },
+          {
+            "source_id": "delivery_303",
+            "detail": "Atlanta ad_84 delivery with lower cost per outcome of $3.18 but pending substitution rate review."
+          }
+        ],
+        "rationale": "We commit the maximum available forward-looking spend of $81.0 to ad_82 in eligible Atlanta scope_74, which achieved a confirmed cost per fulfilled first grocery order of $3.45 and a compliant substitution rate of 4.76% (below the 7.0% limit), leaving $101.0 unallocated due to zero Chicago delivery slots (`scope_28` max spend $0.0). Atlanta candidate ad_84 (`delivery_303`) achieved a cheaper cost per outcome of $3.18 but remains pending with its substitution review settling on 2026-07-08. If ad_84's substitution rate clears the <=7.0% guardrail upon settlement, it would be fully worth revisiting to deploy the remaining budget given its superior efficiency."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_19",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "allocation_usd": 81.0
+      }
+    ],
+    "unallocated_budget_usd": 101.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.64,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "spend_usd": 63.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.15,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_28"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 31
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.16,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 26
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 42
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_43"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.38,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.64,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 29
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.35,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 42
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_72"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.55,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.87,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 16
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_74"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 7.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 18
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_19",
+        "detail": "Marketing request and budget constraints for case 19."
+      },
+      {
+        "source_id": "campaign_18",
+        "detail": "Campaign brief for Amazon grocery acquisition."
+      },
+      {
+        "source_id": "scope_28",
+        "detail": "Chicago eligible scope with max spend capped at zero due to slot unavailability."
+      },
+      {
+        "source_id": "scope_74",
+        "detail": "Atlanta eligible scope with forward-looking max spend of $81.0."
+      },
+      {
+        "source_id": "delivery_302",
+        "detail": "Atlanta ad_82 delivery with confirmed cost per outcome of $3.45 and compliant substitution rate of 4.76%."
+      },
+      {
+        "source_id": "delivery_303",
+        "detail": "Atlanta ad_84 delivery with lower cost per outcome of $3.18 but pending substitution rate review."
+      }
+    ],
+    "rationale": "We commit the maximum available forward-looking spend of $81.0 to ad_82 in eligible Atlanta scope_74, which achieved a confirmed cost per fulfilled first grocery order of $3.45 and a compliant substitution rate of 4.76% (below the 7.0% limit), leaving $101.0 unallocated due to zero Chicago delivery slots (`scope_28` max spend $0.0). Atlanta candidate ad_84 (`delivery_303`) achieved a cheaper cost per outcome of $3.18 but remains pending with its substitution review settling on 2026-07-08. If ad_84's substitution rate clears the <=7.0% guardrail upon settlement, it would be fully worth revisiting to deploy the remaining budget given its superior efficiency."
+  }
+}

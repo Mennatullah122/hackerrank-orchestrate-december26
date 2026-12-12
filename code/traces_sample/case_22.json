@@ -1,0 +1,1061 @@
+{
+  "case_id": "case_22",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "question": "PUMA's early-access report ranks ads by installs. Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy. Then allocate the remaining money using the settled Texas and Colorado results. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:03:22.377686+00:00",
+  "duration_s": 15.485,
+  "evidence_summary": {
+    "campaign_id": "campaign_21",
+    "brief_file": "puma.md",
+    "as_of": "2026-10-16",
+    "num_case_scopes": 4,
+    "num_eligible_scopes": 2,
+    "num_client_deliveries": 16,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 76,
+    "media_gating_reason": "tabular_allocation_only"
+  },
+  "media_inspected": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:03:22.376161+00:00",
+        "case_id": "case_22",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 18150,
+        "output_tokens": 7551,
+        "total_tokens": 25701,
+        "cached_tokens": 0,
+        "latency_s": 15.469,
+        "estimated_cost_usd": 0.0048354
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_22",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "allocation_usd": 78.0
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "allocation_usd": 78.0
+          }
+        ],
+        "unallocated_budget_usd": 44.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_106"
+            },
+            "spend_usd": 67.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.91,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.7,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 37
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_106"
+            },
+            "spend_usd": 58.0,
+            "qualifying_outcomes": 30,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 1.93,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.75,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_106"
+            },
+            "spend_usd": 71.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.54,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 34
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_106"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 21,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.1,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 1.92,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 52
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 52.0,
+            "qualifying_outcomes": 12,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.56,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 39
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 68.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.53,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 48
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 59.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.95,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.18,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 44
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_109"
+            },
+            "spend_usd": 74.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.35,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.22,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 45
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 69.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.45,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 18.37,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 9,
+              "denominator": 49
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 65.0,
+            "qualifying_outcomes": 15,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.33,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": null,
+              "unit": "percent",
+              "status": "pending",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": null,
+              "numerator": null,
+              "denominator": 47
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 5.4,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 1.96,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 51
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_23"
+            },
+            "spend_usd": 66.0,
+            "qualifying_outcomes": 17,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 3.88,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 3.12,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 32
+            }
+          },
+          {
+            "ad_variant_id": "ad_100",
+            "scope": {
+              "scope_id": "scope_87"
+            },
+            "spend_usd": 73.0,
+            "qualifying_outcomes": 29,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.52,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 19.05,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": false,
+              "numerator": 8,
+              "denominator": 42
+            }
+          },
+          {
+            "ad_variant_id": "ad_97",
+            "scope": {
+              "scope_id": "scope_87"
+            },
+            "spend_usd": 71.0,
+            "qualifying_outcomes": 28,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.54,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.17,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 46
+            }
+          },
+          {
+            "ad_variant_id": "ad_98",
+            "scope": {
+              "scope_id": "scope_87"
+            },
+            "spend_usd": 53.0,
+            "qualifying_outcomes": 20,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.65,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.94,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 34
+            }
+          },
+          {
+            "ad_variant_id": "ad_99",
+            "scope": {
+              "scope_id": "scope_87"
+            },
+            "spend_usd": 57.0,
+            "qualifying_outcomes": 23,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 2.48,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 2.5,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 8.0,
+              "meets_limit": true,
+              "numerator": 1,
+              "denominator": 40
+            }
+          }
+        ],
+        "creative_recommendations": [],
+        "comparisons": [],
+        "evidence_refs": [
+          {
+            "source_id": "case_22",
+            "detail": "Case parameters, budget, and success criteria for PUMA campaign."
+          },
+          {
+            "source_id": "scope_109",
+            "detail": "Approved Colorado market scope."
+          },
+          {
+            "source_id": "scope_23",
+            "detail": "Approved Texas market scope."
+          },
+          {
+            "source_id": "delivery_355",
+            "detail": "Colorado delivery for ad_97 with pending secondary metric status at as_of."
+          },
+          {
+            "source_id": "delivery_364",
+            "detail": "Texas delivery for ad_98 showing install leader and confirmed guardrail."
+          },
+          {
+            "source_id": "delivery_362",
+            "detail": "Texas delivery for ad_99 showing best cost per outcome passing guardrail."
+          },
+          {
+            "source_id": "delivery_356",
+            "detail": "Colorado delivery for ad_100 showing best cost per outcome passing guardrail."
+          }
+        ],
+        "rationale": "In Colorado (scope_109), the install leader is ad_97 with 48 installs, but its secondary 7-day uninstall rate is pending as of 2026-10-16, meaning it does not yet qualify. In Texas (scope_23), the install leader is ad_98 with 51 installs, which fully qualifies with a 1.96% uninstall rate (below the 8.0% limit) and a cost per fulfilled first app order of $5.40. Evaluating settled results for the objective of cost per outcome among guardrail-clearing variants, we allocate the maximum allowed scope cap of $78.0 to ad_99 in Texas ($3.88 CPO) and $78.0 to ad_100 in Colorado ($4.33 CPO). The remaining $44.0 of the $200.0 budget is left unallocated due to forward-looking scope spending caps."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_22",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "allocation_usd": 78.0
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "allocation_usd": 78.0
+      }
+    ],
+    "unallocated_budget_usd": 44.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_106"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.91,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 37
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_106"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.93,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_106"
+        },
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.54,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 34
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_106"
+        },
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 44
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_109"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 49
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 65.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 51
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_23"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 32
+        }
+      },
+      {
+        "ad_variant_id": "ad_100",
+        "scope": {
+          "scope_id": "scope_87"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 29,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.52,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 19.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 42
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_87"
+        },
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.54,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 46
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_87"
+        },
+        "spend_usd": 53.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.65,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 34
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_87"
+        },
+        "spend_usd": 57.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.48,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 40
+        }
+      }
+    ],
+    "creative_recommendations": [],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_22",
+        "detail": "Case parameters, budget, and success criteria for PUMA campaign."
+      },
+      {
+        "source_id": "scope_109",
+        "detail": "Approved Colorado market scope."
+      },
+      {
+        "source_id": "scope_23",
+        "detail": "Approved Texas market scope."
+      },
+      {
+        "source_id": "delivery_355",
+        "detail": "Colorado delivery for ad_97 with pending secondary metric status at as_of."
+      },
+      {
+        "source_id": "delivery_364",
+        "detail": "Texas delivery for ad_98 showing install leader and confirmed guardrail."
+      },
+      {
+        "source_id": "delivery_362",
+        "detail": "Texas delivery for ad_99 showing best cost per outcome passing guardrail."
+      },
+      {
+        "source_id": "delivery_356",
+        "detail": "Colorado delivery for ad_100 showing best cost per outcome passing guardrail."
+      }
+    ],
+    "rationale": "In Colorado (scope_109), the install leader is ad_97 with 48 installs, but its secondary 7-day uninstall rate is pending as of 2026-10-16, meaning it does not yet qualify. In Texas (scope_23), the install leader is ad_98 with 51 installs, which fully qualifies with a 1.96% uninstall rate (below the 8.0% limit) and a cost per fulfilled first app order of $5.40. Evaluating settled results for the objective of cost per outcome among guardrail-clearing variants, we allocate the maximum allowed scope cap of $78.0 to ad_99 in Texas ($3.88 CPO) and $78.0 to ad_100 in Colorado ($4.33 CPO). The remaining $44.0 of the $200.0 budget is left unallocated due to forward-looking scope spending caps."
+  }
+}

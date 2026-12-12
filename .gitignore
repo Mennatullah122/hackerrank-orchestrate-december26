@@ -1,0 +1,14 @@
+# Secrets & Virtual Env
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Submission & Logs (keep out of version control)
+log.txt
+output.csv
+code.zip
+agent-trace.zip
+chat_transcript.zip
+agent-trace/
+submission-stage/

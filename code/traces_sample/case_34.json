@@ -1,0 +1,310 @@
+{
+  "case_id": "case_34",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-15",
+  "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:05:08.589039+00:00",
+  "duration_s": 9.797,
+  "evidence_summary": {
+    "campaign_id": "campaign_03",
+    "brief_file": "starbucks.md",
+    "as_of": "2026-06-15",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 1,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 1,
+    "valid_source_ids_count": 39,
+    "media_gating_reason": "question_visual_or_creative_cue"
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_13",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_14",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_146",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_15",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_16",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_17",
+      "ad_source": "peer",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_192",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_193",
+      "ad_source": "campaign",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:05:08.589039+00:00",
+        "case_id": "case_34",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 16317,
+        "output_tokens": 4325,
+        "total_tokens": 20642,
+        "cached_tokens": 0,
+        "latency_s": 9.782,
+        "estimated_cost_usd": 0.0033617
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_34",
+        "allocations": [],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_13",
+            "scope": {
+              "scope_id": "scope_125"
+            },
+            "spend_usd": 54.0,
+            "qualifying_outcomes": 9,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 6.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "seven_day_uninstall_rate",
+              "value": 7.14,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 3,
+              "denominator": 42
+            }
+          }
+        ],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "opening video scene",
+            "proposed_change": "Move the pickup-time selector UI feature up to the opening (00:00–00:03) to replace the current opening scene.",
+            "reference": "00:00–00:03 vs 00:04–00:07.8",
+            "reason": "The pickup-time selector segment drives 5.28 CTA clicks per 100 playbacks, significantly outperforming the current opening's 0.71 clicks per 100 playbacks.",
+            "source_id": "video-segment_473"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Arm 1: Original opening",
+              "Arm 2: Edited opening with pickup-time selector at start"
+            ],
+            "varied": [
+              "opening video scene timestamp and visual"
+            ],
+            "held_fixed": [
+              "ad copy",
+              "audio",
+              "CTA",
+              "target audience"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm that achieves a lower cost per first fulfilled attributed app order while maintaining a 7-day uninstall rate <= 10.0%.",
+            "estimated_cost_usd": 200.0,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true,
+            "sample_size_note": "Requires sufficient playback volume to detect CTR and conversion differences.",
+            "timing_note": "Evaluation requires waiting for 48-hour order fulfillment and 7-day uninstall windows to settle."
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "case_34",
+            "detail": "Client marketing request and constraints."
+          },
+          {
+            "source_id": "scope_125",
+            "detail": "Seattle target scope for ad delivery."
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Base video ad evaluated in Seattle."
+          },
+          {
+            "source_id": "delivery_520",
+            "detail": "Historical delivery performance for ad_13 in scope_125."
+          },
+          {
+            "source_id": "video-segment_443",
+            "detail": "Video segment metrics at 00:00–00:03 showing 0.71 CTA clicks per 100 playbacks."
+          },
+          {
+            "source_id": "video-segment_473",
+            "detail": "Video segment metrics at 00:04–00:07.8 showing 5.28 CTA clicks per 100 playbacks."
+          },
+          {
+            "source_id": "secondary-report_581",
+            "detail": "Confirmed seven-day uninstall rate of 7.14%."
+          }
+        ],
+        "rationale": "Seattle has already assigned the Starbucks spend resulting in a $0.0 budget allocation for case_34. Comparing CTA clicks per 100 playbacks, the current opening scene (00:00–00:03) achieves 0.71 clicks per 100 playbacks, whereas the later pickup-time selector segment (00:04–00:07.8) achieves a much higher 5.28 clicks per 100 playbacks. We recommend a future test moving the pickup-time selector UI to the opening (00:00–00:03). This edit should be evaluated on the primary metric of cost per first fulfilled attributed app order and the secondary guardrail that the 7-day uninstall rate remains at or below 10.0% once fulfillment and uninstall windows settle."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_34",
+    "allocations": [],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_125"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "opening video scene",
+        "proposed_change": "Move the pickup-time selector UI feature up to the opening (00:00–00:03) to replace the current opening scene.",
+        "reference": "00:00–00:03 vs 00:04–00:07.8",
+        "reason": "The pickup-time selector segment drives 5.28 CTA clicks per 100 playbacks, significantly outperforming the current opening's 0.71 clicks per 100 playbacks.",
+        "source_id": "video-segment_473"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Original opening",
+          "Arm 2: Edited opening with pickup-time selector at start"
+        ],
+        "varied": [
+          "opening video scene timestamp and visual"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "audio",
+          "CTA",
+          "target audience"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the arm that achieves a lower cost per first fulfilled attributed app order while maintaining a 7-day uninstall rate <= 10.0%.",
+        "estimated_cost_usd": 200.0,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true,
+        "sample_size_note": "Requires sufficient playback volume to detect CTR and conversion differences.",
+        "timing_note": "Evaluation requires waiting for 48-hour order fulfillment and 7-day uninstall windows to settle."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_34",
+        "detail": "Client marketing request and constraints."
+      },
+      {
+        "source_id": "scope_125",
+        "detail": "Seattle target scope for ad delivery."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Base video ad evaluated in Seattle."
+      },
+      {
+        "source_id": "delivery_520",
+        "detail": "Historical delivery performance for ad_13 in scope_125."
+      },
+      {
+        "source_id": "video-segment_443",
+        "detail": "Video segment metrics at 00:00–00:03 showing 0.71 CTA clicks per 100 playbacks."
+      },
+      {
+        "source_id": "video-segment_473",
+        "detail": "Video segment metrics at 00:04–00:07.8 showing 5.28 CTA clicks per 100 playbacks."
+      },
+      {
+        "source_id": "secondary-report_581",
+        "detail": "Confirmed seven-day uninstall rate of 7.14%."
+      }
+    ],
+    "rationale": "Seattle has already assigned the Starbucks spend resulting in a $0.0 budget allocation for case_34. Comparing CTA clicks per 100 playbacks, the current opening scene (00:00–00:03) achieves 0.71 clicks per 100 playbacks, whereas the later pickup-time selector segment (00:04–00:07.8) achieves a much higher 5.28 clicks per 100 playbacks. We recommend a future test moving the pickup-time selector UI to the opening (00:00–00:03). This edit should be evaluated on the primary metric of cost per first fulfilled attributed app order and the secondary guardrail that the 7-day uninstall rate remains at or below 10.0% once fulfillment and uninstall windows settle."
+  }
+}

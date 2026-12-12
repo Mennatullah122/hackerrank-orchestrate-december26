@@ -1,0 +1,374 @@
+"""Native Gemini multimodal creative inspector with persistent disk cache."""
+
+from __future__ import annotations
+
+import json
+import mimetypes
+import random
+import re
+import threading
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Optional
+
+from google import genai
+from google.genai import types
+
+from agent.schemas import MediaInspectionResult
+from agent.usage_tracker import UsageTracker
+from config import (
+    BASE_BACKOFF_SECONDS,
+    DATASET_DIR,
+    MAX_API_RETRIES,
+    MAX_BACKOFF_SECONDS,
+    MEDIA_CACHE_PATH,
+    VISION_MODEL,
+)
+
+# Visual / video / creative / peer cues indicating multimodal media inspection can change the decision
+_VISUAL_CUE_RX = re.compile(
+    r"\b("
+    r"video|timestamp|opening|opener|scene|shot|clip|cut|playback|segment|"
+    r"image|product still|which still|the still|stills|visual|framing|cup|cups|photo|picture|background|on[- ]screen|"
+    r"carousel|thumbnail|product demo|video demo|audio|voiceover|caption|creative edit|"
+    r"new creative|creative brief|designer|borrow|peer|competitor|benchmark|lift the local creative|"
+    r"viewer|viewers|saw|heard|shown first"
+    r")\b",
+    re.I,
+)
+_PEER_CUE_RX = re.compile(r"\b(peer|competitor|benchmark|borrow|similar company)\b", re.I)
+_AB_VISUAL_RX = re.compile(
+    r"\b(video|image|still|visual|framing|composition|opening|media|thumbnail|scene|cut|attachment|cup|photo)\b",
+    re.I,
+)
+
+
+def decide_media_inspection(
+    question: str,
+    dossier: dict[str, Any],
+) -> tuple[bool, set[str], str]:
+    """Determine whether fresh VLM inspection is relevant for this case and which ad_ids to inspect.
+
+    Returns:
+        (should_inspect_new, target_ad_ids, reason)
+    """
+    reasons: list[str] = []
+    q_visual = bool(_VISUAL_CUE_RX.search(question))
+    q_peer = bool(_PEER_CUE_RX.search(question))
+    if q_visual:
+        reasons.append("question_visual_or_creative_cue")
+    if q_peer:
+        reasons.append("question_peer_creative_cue")
+
+    ab_visual = False
+    for test in dossier.get("ab_tests", []):
+        for arm in test.get("arms", []):
+            if _AB_VISUAL_RX.search(arm.get("changed_element", "") or ""):
+                ab_visual = True
+                break
+    if ab_visual:
+        reasons.append("ab_test_visual_change")
+
+    should_inspect = bool(reasons)
+    if not should_inspect:
+        return False, set(), "tabular_allocation_only"
+
+    # Target only ads actually involved in this case's deliveries (and peer deliveries if peer-relevant)
+    target_ads: set[str] = {d["ad_id"] for d in dossier.get("client_deliveries", [])}
+    for test in dossier.get("ab_tests", []):
+        for arm in test.get("arms", []):
+            target_ads.update(arm.get("ad_ids", []))
+    if q_peer:
+        target_ads.update(d["ad_id"] for d in dossier.get("peer_deliveries", []))
+        target_ads.update(
+            a["ad_id"] for a in dossier.get("ads_catalog", []) if a.get("ad_source") == "peer"
+        )
+    if not target_ads:
+        target_ads = {a["ad_id"] for a in dossier.get("ads_catalog", [])}
+
+    return True, target_ads, ",".join(reasons)
+
+
+MEDIA_INSPECTION_PROMPT = """You are inspecting a marketing ad creative asset (image or video) for an agency budget and creative review.
+Be strictly factual, literal, and thorough—do not speculate beyond what is visibly or audibly present.
+
+Focus on details that affect marketing decisions, A/B comparisons, and creative edits:
+1. Visual elements: people, products, exact counts of featured items (e.g., 1 cup vs. 2 cups, single vs. multi-pack), framing, background, and device/app UI screens.
+2. On-screen text: transcribe exact headlines, offers, discounts, free-delivery callouts, incentives, prices, promo codes, badges, and disclaimers verbatim.
+3. Call to action (CTA): any visible button, prompt, or interactive UI element (e.g., pickup-time selector, "Order ahead in the app").
+4. For videos ONLY: provide a chronological `video_scenes` breakdown from 0.0s to the end of the video with accurate timestamps (`MM:SS–MM:SS` or `MM:SS–MM:SS.t`), describing each scene, demo moment, UI reveal, and on-screen text/audio.
+5. Notable creative details: flag bundled incentives, specific product flavors/models shown, city/store names mentioned visually, or delayed product demos.
+
+Return ONLY valid JSON matching the requested schema."""
+
+
+def _is_retryable_error(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    # Daily quota exhaustion cannot be resolved by short backoff retries — fail fast
+    if "perday" in msg or "requests per day" in msg:
+        return False
+    retry_signals = (
+        "429",
+        "resource_exhausted",
+        "rate limit",
+        "quota",
+        "500",
+        "502",
+        "503",
+        "504",
+        "unavailable",
+        "deadline",
+        "timeout",
+        "connection",
+        "disconnected",
+        "getaddrinfo",
+        "reset by peer",
+    )
+    return any(s in msg for s in retry_signals)
+
+
+def _extract_tokens(response: Any) -> tuple[int, int, int]:
+    """Return (input_tokens, billable_output_tokens, cached_tokens) from Gemini response."""
+    um = getattr(response, "usage_metadata", None)
+    if um is None:
+        return 0, 0, 0
+    in_tok = int(getattr(um, "prompt_token_count", 0) or 0)
+    cand_tok = int(getattr(um, "candidates_token_count", 0) or 0)
+    thought_tok = int(getattr(um, "thoughts_token_count", 0) or 0)
+    cached_tok = int(getattr(um, "cached_content_token_count", 0) or 0)
+    # Thinking tokens are billed at the output token rate in Gemini 2.5
+    return in_tok, cand_tok + thought_tok, cached_tok
+
+
+class MediaInspector:
+    """Inspects .jpg/.mp4 ad assets with Gemini 2.5 Flash and caches results on disk."""
+
+    def __init__(
+        self,
+        client: genai.Client,
+        usage_tracker: UsageTracker,
+        cache_path: Path = MEDIA_CACHE_PATH,
+        dataset_dir: Path = DATASET_DIR,
+        model: str = VISION_MODEL,
+    ) -> None:
+        self.client = client
+        self.usage_tracker = usage_tracker
+        self.cache_path = cache_path
+        self.dataset_dir = dataset_dir
+        self.model = model
+        self._cache_lock = threading.Lock()
+        self._path_locks: dict[str, threading.Lock] = {}
+        self._cache: dict[str, dict[str, Any]] = self._load_cache()
+
+    def _load_cache(self) -> dict[str, dict[str, Any]]:
+        if not self.cache_path.exists():
+            return {}
+        try:
+            return json.loads(self.cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+
+    def _save_cache_locked(self) -> None:
+        self.cache_path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.cache_path.with_suffix(".json.tmp")
+        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(self._cache, f, ensure_ascii=False, indent=2, sort_keys=True)
+            f.write("\n")
+        tmp.replace(self.cache_path)
+
+    def _get_path_lock(self, norm_path: str) -> threading.Lock:
+        with self._cache_lock:
+            lock = self._path_locks.get(norm_path)
+            if lock is None:
+                lock = threading.Lock()
+                self._path_locks[norm_path] = lock
+            return lock
+
+    def inspect_asset(
+        self,
+        media_path: str,
+        case_id: str,
+        ad_context: Optional[dict[str, Any]] = None,
+    ) -> tuple[dict[str, Any], bool]:
+        """Inspect one media asset (cached by media_path). Returns (analysis_dict, cache_hit)."""
+        norm_path = media_path.replace("\\", "/").strip()
+        if not norm_path:
+            return {}, True
+
+        with self._cache_lock:
+            if norm_path in self._cache:
+                return self._cache[norm_path]["analysis"], True
+
+        path_lock = self._get_path_lock(norm_path)
+        with path_lock:
+            # Double-check after acquiring per-asset lock
+            with self._cache_lock:
+                if norm_path in self._cache:
+                    return self._cache[norm_path]["analysis"], True
+
+            abs_path = (self.dataset_dir / norm_path).resolve()
+            if not abs_path.exists():
+                return {"error": f"Media file not found: {norm_path}"}, False
+
+            suffix = abs_path.suffix.lower()
+            if suffix in (".jpg", ".jpeg"):
+                mime_type = "image/jpeg"
+                media_kind = "image"
+            elif suffix == ".png":
+                mime_type = "image/png"
+                media_kind = "image"
+            elif suffix == ".mp4":
+                mime_type = "video/mp4"
+                media_kind = "video"
+            else:
+                mime_type = mimetypes.guess_type(str(abs_path))[0] or "application/octet-stream"
+                media_kind = "video" if mime_type.startswith("video/") else "image"
+
+            raw_bytes = abs_path.read_bytes()
+            context_note = ""
+            if ad_context:
+                context_note = (
+                    f"\nAsset path: {norm_path}\n"
+                    f"Brand: {ad_context.get('brand', '')} | Source: {ad_context.get('ad_source', '')}\n"
+                    f"Media type: {media_kind}\n"
+                )
+
+            prompt_text = MEDIA_INSPECTION_PROMPT + context_note
+            part_media = types.Part.from_bytes(data=raw_bytes, mime_type=mime_type)
+
+            analysis_dict: Optional[dict[str, Any]] = None
+            last_err: Optional[Exception] = None
+            for attempt in range(1, MAX_API_RETRIES + 1):
+                t0 = time.monotonic()
+                try:
+                    cfg_kwargs: dict[str, Any] = {
+                        "temperature": 0.0,
+                        "response_mime_type": "application/json",
+                        "response_schema": MediaInspectionResult,
+                    }
+                    if "lite" not in self.model.lower():
+                        cfg_kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=512)
+                    response = self.client.models.generate_content(
+                        model=self.model,
+                        contents=[part_media, prompt_text],
+                        config=types.GenerateContentConfig(**cfg_kwargs),
+                    )
+                    latency = time.monotonic() - t0
+                    in_tok, out_tok, cached_tok = _extract_tokens(response)
+                    self.usage_tracker.record_call(
+                        case_id=case_id,
+                        stage="media_inspection",
+                        model=self.model,
+                        input_tokens=in_tok,
+                        output_tokens=out_tok,
+                        cached_tokens=cached_tok,
+                        latency_s=latency,
+                    )
+                    parsed = response.parsed
+                    if parsed is None:
+                        parsed = MediaInspectionResult.model_validate_json(response.text)
+                    analysis_dict = parsed.model_dump()
+                    break
+                except Exception as exc:
+                    last_err = exc
+                    if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
+                        delay = min(
+                            MAX_BACKOFF_SECONDS,
+                            BASE_BACKOFF_SECONDS * (2 ** (attempt - 1)) + random.uniform(0, 1.0),
+                        )
+                        time.sleep(delay)
+                        continue
+                    raise
+
+            assert analysis_dict is not None, f"Failed media inspection for {norm_path}: {last_err}"
+            entry = {
+                "media_path": norm_path,
+                "model": self.model,
+                "file_size_bytes": len(raw_bytes),
+                "inspected_at_utc": datetime.now(timezone.utc).isoformat(),
+                "analysis": analysis_dict,
+            }
+            with self._cache_lock:
+                self._cache[norm_path] = entry
+                self._save_cache_locked()
+            return analysis_dict, False
+
+    def get_cached_asset(self, media_path: str) -> Optional[dict[str, Any]]:
+        """Return cached media analysis if already present in media_index.json (0 API calls)."""
+        norm_path = media_path.replace("\\", "/").strip()
+        with self._cache_lock:
+            entry = self._cache.get(norm_path)
+            return entry["analysis"] if entry else None
+
+    def inspect_case_media(
+        self,
+        case_id: str,
+        dossier: dict[str, Any],
+        *,
+        question: str = "",
+    ) -> tuple[dict[str, dict[str, Any]], list[dict[str, Any]], str]:
+        """Relevance-gated multimodal inspection with free disk-cache reuse.
+
+        - Only triggers fresh VLM API calls when visual/video/creative/peer details can affect
+          the decision (per decide_media_inspection).
+        - Reuses already-cached entries from code/cache/media_index.json at 0 API cost whenever
+          available for case ads.
+
+        Returns:
+            (media_by_ad_id, trace_log_entries, gating_reason)
+        """
+        should_inspect, target_ad_ids, gating_reason = decide_media_inspection(
+            question or dossier.get("request", {}).get("question", ""), dossier
+        )
+        media_by_ad_id: dict[str, dict[str, Any]] = {}
+        trace_entries: list[dict[str, Any]] = []
+        seen_paths: dict[str, tuple[dict[str, Any], bool]] = {}
+
+        for ad in dossier.get("ads_catalog", []):
+            raw_mpath = (ad.get("media_path") or "").strip()
+            if not raw_mpath:
+                continue
+            individual_paths = [
+                p.strip().replace("\\", "/")
+                for p in raw_mpath.splitlines()
+                if p.strip()
+            ]
+            if not individual_paths:
+                continue
+
+            allow_api_call = should_inspect and (ad["ad_id"] in target_ad_ids)
+            ad_assets: list[dict[str, Any]] = []
+            for mpath in individual_paths:
+                if mpath in seen_paths:
+                    analysis, cache_hit = seen_paths[mpath]
+                elif allow_api_call:
+                    analysis, cache_hit = self.inspect_asset(
+                        mpath, case_id=case_id, ad_context=ad
+                    )
+                    seen_paths[mpath] = (analysis, cache_hit)
+                else:
+                    cached = self.get_cached_asset(mpath)
+                    if cached is None:
+                        continue
+                    analysis, cache_hit = cached, True
+                    seen_paths[mpath] = (analysis, cache_hit)
+
+                ad_assets.append({"media_path": mpath, **analysis})
+                trace_entries.append(
+                    {
+                        "ad_id": ad["ad_id"],
+                        "ad_source": ad.get("ad_source"),
+                        "media_path": mpath,
+                        "cache_hit": cache_hit,
+                    }
+                )
+
+            if len(ad_assets) == 1:
+                media_by_ad_id[ad["ad_id"]] = ad_assets[0]
+            elif len(ad_assets) > 1:
+                media_by_ad_id[ad["ad_id"]] = {
+                    "carousel_asset_count": len(ad_assets),
+                    "assets": ad_assets,
+                }
+        return media_by_ad_id, trace_entries, gating_reason

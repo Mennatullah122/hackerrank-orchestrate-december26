@@ -1,0 +1,820 @@
+{
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Mentions specific address: PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+        "Features the Amul branding and 'The Taste of India' slogan",
+        "Store interior shows scoops and packaged ice cream displays"
+      ],
+      "on_screen_text": [
+        "Amul Real Milk. Real Ice Cream.",
+        "अमूल",
+        "Ice-cream Parlour",
+        "The Taste of India",
+        "Real Milk Real Ice-cream",
+        "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+        "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+      ],
+      "summary": "An advertisement for an Amul ice-cream parlour featuring an image of the store storefront with orange chairs and tables, accompanied by promotional text about finding favourite flavours closer to you and a specific address in Maharashtra.",
+      "video_scenes": [],
+      "visual_elements": [
+        "Amul store storefront with glass windows",
+        "4 orange chairs",
+        "2 small tables",
+        "Blue storefront signage with Amul in English and Hindi",
+        "Red badge saying Ice-cream Parlour",
+        "Small pink circle with ice cream cup icon",
+        "Small purple circle with ice cream lolly icon",
+        "Small orange circle with ice cream bowl icon",
+        "Sky blue background with white clouds",
+        "Dark blue bottom banner with white text and address"
+      ]
+    },
+    "file_size_bytes": 43232,
+    "inspected_at_utc": "2026-12-12T15:08:10.185865+00:00",
+    "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/amul/parbhani-parlour-1705825387657865.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Highlights a physical store opening location: Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra -431401",
+        "Features the classic Amul girl mascot",
+        "Includes branding across the storefront canopy, refrigerator units, and signage"
+      ],
+      "on_screen_text": [
+        "ALL OF AMUL. ALL IN ONE PLACE.",
+        "Amul",
+        "Amul Milk",
+        "AMUL PARLOUR NOW OPEN AT",
+        "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+      ],
+      "summary": "An advertisement announcing the opening of a new Amul Parlour in Parbhani, Maharashtra, featuring an illustration of an Amul store storefront with two staff members inside, alongside brand typography and location details.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 Amul store storefront illustration in red and white",
+        "2 staff members wearing red shirts and caps inside the store",
+        "1 Amul girl mascot character on top of the storefront roof",
+        "2 Amul Milk banner signs on the storefront awnings",
+        "1 red location pin icon in the lower section",
+        "Blue background with stylized white clouds",
+        "White curved foreground overlay with red polka dots at the bottom edge"
+      ]
+    },
+    "file_size_bytes": 60292,
+    "inspected_at_utc": "2026-12-12T15:08:16.324742+00:00",
+    "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/att/bring-your-phone-still-1448495016928983.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Features 4 distinct hands holding 4 different colorful phones to visually represent the '4 lines' offer",
+        "Price callout of '$25 mo per line' is prominently highlighted in dark blue text on bright blue background",
+        "Disclaimer about data speed slowing and extra taxes/fees listed below main offer text"
+      ],
+      "on_screen_text": [
+        "AT&T",
+        "Learn how to get",
+        "AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy.",
+        "Taxes & fees extra. Terms & rest's apply."
+      ],
+      "summary": "An AT&T promotional image advertising unlimited data starting at $25/mo per line for 4 lines, featuring four hands holding four colorful smartphones against a bright blue background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "AT&T logo at top center",
+        "4 smartphones held by 4 different hands at the bottom",
+        "1 yellow smartphone",
+        "1 white smartphone",
+        "1 teal/green smartphone",
+        "1 orange smartphone",
+        "Bright blue background with subtle curved line accents"
+      ]
+    },
+    "file_size_bytes": 31201,
+    "inspected_at_utc": "2026-12-12T14:46:03.838174+00:00",
+    "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+    "analysis": {
+      "audio_or_captions": "Calico Critters! Come and see, it's holiday time. Everyone is full of joy, waiting for the party to begin. Families and friends are arriving, singing and dancing, happy moments and love. It's a magical night, sharing laughter, warmth, and heartfelt moments together. Best wishes from Red Roof Country Home Secret Attic Playroom.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Holiday seasonal focus with festive snow overlay, Christmas tree, and presents.",
+        "Demonstrates light-up feature inside the dollhouse.",
+        "Bilingual product name overlay on final screen (English and French).",
+        "Disclaimers included for 'Each set sold separately', 'Batteries not included', and 'Dramatization used for advertising purpose'."
+      ],
+      "on_screen_text": [
+        "Calico Critters®",
+        "Each set sold separately.",
+        "Batteries not included.",
+        "Dramatization used for advertising purpose.",
+        "Red Roof Country Home Gift Set-Secret Attic Playroom-",
+        "Ensemble cadeau Maison de campagne au toit rouge - Salle de jeux secrète du grenier -"
+      ],
+      "summary": "A holiday-themed ad for Calico Critters featuring the Red Roof Country Home Gift Set - Secret Attic Playroom. The video shows young children playing with animal figures in a lit, furnished dollhouse during a Christmas party scenario with music, presents, and dancing.",
+      "video_scenes": [
+        {
+          "description": "Opening shot of the Red Roof Country Home dollhouse coming into focus.",
+          "end_sec": 3.0,
+          "on_screen_text": "Calico Critters®",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:03"
+        },
+        {
+          "description": "Dollhouse opens up revealing fully furnished rooms with animal critters, while a child plays beside it.",
+          "end_sec": 8.0,
+          "on_screen_text": "Each set sold separately.",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:08"
+        },
+        {
+          "description": "Close-up of a child pushing tiny animal figures and turning on a light inside the house.",
+          "end_sec": 11.0,
+          "on_screen_text": "Batteries not included.",
+          "start_sec": 8.0,
+          "timestamp_range": "00:08–00:11"
+        },
+        {
+          "description": "Animal critters carrying holiday gift boxes inside the decorated house with a Christmas tree and grand piano.",
+          "end_sec": 17.0,
+          "on_screen_text": null,
+          "start_sec": 11.0,
+          "timestamp_range": "00:11–00:17"
+        },
+        {
+          "description": "Critter figures dancing around the Christmas tree inside the lit house.",
+          "end_sec": 23.0,
+          "on_screen_text": null,
+          "start_sec": 17.0,
+          "timestamp_range": "00:17–00:23"
+        },
+        {
+          "description": "Two rabbit critters looking out a window at a shooting star, transition to a young girl holding a rabbit critter.",
+          "end_sec": 26.0,
+          "on_screen_text": "Dramatization used for advertising purpose.",
+          "start_sec": 23.0,
+          "timestamp_range": "00:23–00:26"
+        },
+        {
+          "description": "Final product packaging box display for the Red Roof Country Home Gift Set.",
+          "end_sec": 29.0,
+          "on_screen_text": "Red Roof Country Home Gift Set-Secret Attic Playroom-\nEnsemble cadeau Maison de campagne au toit rouge - Salle de jeux secrète du grenier -",
+          "start_sec": 26.0,
+          "timestamp_range": "00:26–00:29"
+        }
+      ],
+      "visual_elements": [
+        "Calico Critters Red Roof Country Home dollhouse",
+        "Various Calico Critters animal figurines (rabbits, cats, koalas, giraffes, elephants)",
+        "Miniature Christmas tree with decorations",
+        "Miniature grand piano",
+        "Gift boxes",
+        "Light-up wall lamp inside dollhouse",
+        "Young girl playing with the toy figures",
+        "Red snowflake-patterned border frame",
+        "Calico Critters logo banner at top",
+        "Product packaging box for Red Roof Country Home Gift Set - Secret Attic Playroom"
+      ]
+    },
+    "file_size_bytes": 953376,
+    "inspected_at_utc": "2026-12-12T14:27:15.439400+00:00",
+    "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "model": "gemini-3.5-flash"
+  },
+  "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+    "analysis": {
+      "audio_or_captions": "Calico Critters! Hi, I'm Freya! Red Roof Cozy Cottage is a lovely two-story dollhouse. So many fun things to do at the house! Enjoy playing with Freya and with your friends! Calico Critters Red Roof Cozy Cottage Starter House.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Displays actual product vs animated environment transitions.",
+        "Features dual language product title on screen (English and French).",
+        "Includes bottom disclaimer: '※Actual product may differ in design and specifications'."
+      ],
+      "on_screen_text": [
+        "Calico Critters®",
+        "※Actual product may differ in design and specifications",
+        "Red Roof Cozy Cottage Starter House",
+        "Premier chalet douillet au toit rouge"
+      ],
+      "summary": "A 15-second commercial showcasing the Calico Critters Red Roof Cozy Cottage Starter House set, featuring children playing with the dollhouse and Freya the Hopscotch Rabbit figure.",
+      "video_scenes": [
+        {
+          "description": "Intro card showing various Calico Critters figures gathered in front of the cottage with the Calico Critters logo.",
+          "end_sec": 1.5,
+          "on_screen_text": "Calico Critters®",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01.5"
+        },
+        {
+          "description": "A boy opens the front door of the cottage to reveal Freya standing inside, then a girl smiles watching Freya on the balcony.",
+          "end_sec": 4.0,
+          "on_screen_text": "※Actual product may differ in design and specifications",
+          "start_sec": 1.5,
+          "timestamp_range": "00:01.5–00:04"
+        },
+        {
+          "description": "Exterior view of the Red Roof Cozy Cottage in an animated green valley landscape with Freya standing outside.",
+          "end_sec": 6.5,
+          "on_screen_text": null,
+          "start_sec": 4.0,
+          "timestamp_range": "00:04–00:06.5"
+        },
+        {
+          "description": "Split screens showing Freya opening the door, sitting on a sofa, sleeping in bed, and standing next to a bathtub.",
+          "end_sec": 9.0,
+          "on_screen_text": null,
+          "start_sec": 6.5,
+          "timestamp_range": "00:06.5–00:09"
+        },
+        {
+          "description": "Close-up of a young girl happily holding the Freya figure next to the cottage.",
+          "end_sec": 11.5,
+          "on_screen_text": "※Actual product may differ in design and specifications",
+          "start_sec": 9.0,
+          "timestamp_range": "00:09–00:11.5"
+        },
+        {
+          "description": "Final product reveal showing the boxed set alongside the open dollhouse view with furniture and figure included.",
+          "end_sec": 15.0,
+          "on_screen_text": "Calico Critters®\nRed Roof Cozy Cottage Starter House\nPremier chalet douillet au toit rouge",
+          "start_sec": 11.5,
+          "timestamp_range": "00:11.5–00:15"
+        }
+      ],
+      "visual_elements": [
+        "Calico Critters logo banner",
+        "Red Roof Cozy Cottage dollhouse",
+        "Freya the Hopscotch Rabbit figure",
+        "Multiple Calico Critters figures (rabbits, cats, squirrel, bear)",
+        "Dollhouse furniture including sofa, table, bed with blanket, bathtub, ladder",
+        "Boy in green shirt playing with dollhouse",
+        "Girl with curly hair playing with Freya figure",
+        "Product packaging box for Calico Critters Red Roof Cozy Cottage Starter House"
+      ]
+    },
+    "file_size_bytes": 523062,
+    "inspected_at_utc": "2026-12-12T14:27:08.404708+00:00",
+    "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "model": "gemini-3.5-flash"
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "analysis": {
+      "audio_or_captions": "Send a free gift secretly to someone special.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Features a human presenter inside a branded 'Postal Service' window frame",
+        "Mentions free gift incentive: 'Send a free gift secretly'",
+        "Includes legal disclaimer regarding scan limit (Max 1 bar per mobile number)"
+      ],
+      "on_screen_text": [
+        "Cadbury Secret Santa Postal Service",
+        "Send a free gift secretly",
+        "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk for terms and conditions for full T&Cs + privacy notice."
+      ],
+      "summary": "A short Cadbury Secret Santa Postal Service advertisement featuring a postal worker opening a window shutter to present a sign encouraging viewers to send a free gift secretly.",
+      "video_scenes": [
+        {
+          "description": "The shutter of the Cadbury Secret Santa Postal Service booth rolls up, revealing a postal worker inside.",
+          "end_sec": 1.0,
+          "on_screen_text": "Cadbury Secret Santa Postal Service",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01"
+        },
+        {
+          "description": "The postal worker holds up a purple sign that says 'Send a free gift secretly' while speaking to the camera.",
+          "end_sec": 4.0,
+          "on_screen_text": "Send a free gift secretly",
+          "start_sec": 1.0,
+          "timestamp_range": "00:01–00:04"
+        },
+        {
+          "description": "The shutter lowers down, closing the Cadbury Secret Santa booth window.",
+          "end_sec": 5.0,
+          "on_screen_text": "Cadbury Secret Santa",
+          "start_sec": 4.0,
+          "timestamp_range": "00:04–00:05"
+        }
+      ],
+      "visual_elements": [
+        "1 Cadbury Secret Santa Postal Service purple booth with festive lights",
+        "1 postal worker dressed in a vest and tie",
+        "1 purple sign reading 'Send a free gift secretly'",
+        "Cadbury Secret Santa logo on top of the booth",
+        "Legal disclaimer text at the bottom of the screen"
+      ]
+    },
+    "file_size_bytes": 189048,
+    "inspected_at_utc": "2026-12-12T14:46:04.410379+00:00",
+    "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Polaroid photo aesthetic with handwritten annotation callouts highlighting flavor layers and components",
+        "Product featured: tea'ramisu Da Hong Pao Milk tea with Cap"
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tea'ramisu Da Hong Pao Milk tea with Cap"
+      ],
+      "summary": "An promotional image for CHAGEE featuring the 'tea'ramisu Da Hong Pao Milk tea with Cap'. It includes polaroid-style photos detailing ingredients like tiramisu base, silky cap with cocoa dusting, and Da Hong Pao tea.",
+      "video_scenes": [],
+      "visual_elements": [
+        "CHAGEE logo at top center",
+        "1 main polaroid photo showing 1 cup of CHAGEE tea'ramisu Da Hong Pao Milk tea with Cap against a dark brown fabric background",
+        "1 smaller polaroid photo showing a close-up texture of tea liquid labeled 'Da Hong Pao tea'",
+        "Handwritten style annotation text pointing to different parts of the drink and components",
+        "Light textured gray background"
+      ]
+    },
+    "file_size_bytes": 34507,
+    "inspected_at_utc": "2026-12-12T14:27:08.546118+00:00",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Compares two product variations side-by-side (Option 1 vs Option 2 with cap)",
+        "Uses handwritten-style annotations to detail beverage layers and flavor descriptors",
+        "Framed within a polaroid picture design against a neutral background"
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "① tea'ramisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "silky cap",
+        "② tea'ramisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)"
+      ],
+      "summary": "A promotional image for CHAGEE featuring two variations of tea'ramisu Matcha Latte beverages displayed side-by-side in a polaroid-style frame.",
+      "video_scenes": [],
+      "visual_elements": [
+        "CHAGEE brand logo with character illustration at the top center",
+        "2 plastic cups of CHAGEE beverage inside a white polaroid-style photo frame",
+        "Left drink (numbered 1): tea'ramisu Matcha Latte with green matcha on top and creamy tiramisu base at the bottom",
+        "Right drink (numbered 2): tea'ramisu Matcha Latte with Cap featuring green matcha at the bottom, cream base, and a cocoa powder silky cap on top",
+        "Light gray textured paper background",
+        "Handwritten-style callouts pointing out 'tiramisu base', 'Matcha tea base', and 'silky cap'"
+      ]
+    },
+    "file_size_bytes": 35060,
+    "inspected_at_utc": "2026-12-12T14:27:05.500941+00:00",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Product variant featured: tea'ramisu Da Hong Pao Milk tea",
+        "Annotated ingredient breakdown: Tiramisu Base and Da Hong Pao tea",
+        "Descriptive flavor adjectives featured: velvety, full-bodied, smooth",
+        "Scrapbook/Polaroid visual theme with handwritten font style"
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "velvety, full-bodied, smooth",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tea'ramisu Da Hong Pao Milk tea"
+      ],
+      "summary": "A promotional creative image for CHAGEE featuring 1 paper tea cup displayed inside a polaroid frame over a white textured background, with handwritten annotations highlighting flavor notes and ingredients.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 CHAGEE paper tea cup with a black lid and patterned orange/yellow design",
+        "Polaroid-style photo frame stacked on top of other photo prints",
+        "White textured tablecloth background",
+        "CHAGEE brand logo with red character illustration at top center"
+      ]
+    },
+    "file_size_bytes": 37917,
+    "inspected_at_utc": "2026-12-12T14:29:23.628294+00:00",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Polaroid photo aesthetic with handwritten note annotations highlighting product layers and flavor profile",
+        "Featured product flavor: tea'ramisu Da Hong Pao Milk Tea with Cap",
+        "Visual callouts for ingredient breakdown: tiramisu Base, Silky cap & cocoa dusting, and Da Hong Pao tea"
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "layered, creamy, indulgent",
+        "Silky cap & cocoa dusting",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tea'ramisu Da Hong Pao Milk Tea with Cap"
+      ],
+      "summary": "A promotional advertisement for CHAGEE featuring the 'tea'ramisu Da Hong Pao Milk Tea with Cap' presented on Polaroid-style photo prints with handwritten notes explaining ingredients.",
+      "video_scenes": [],
+      "visual_elements": [
+        "CHAGEE logo with opera mask icon at the top center",
+        "1 cup of CHAGEE Tiramisu Da Hong Pao Milk Tea in a tall cup with a dark cocoa top cap, displayed inside a primary Polaroid frame",
+        "1 secondary Polaroid frame showing a close-up texture/swirl of Da Hong Pao tea",
+        "Light grey textured paper background",
+        "Handwritten annotations with arrows pointing to different parts of the drink and texture photo"
+      ]
+    },
+    "file_size_bytes": 34507,
+    "inspected_at_utc": "2026-12-12T14:29:27.103583+00:00",
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Presents two menu variations: 'tea'ramisu Matcha Latte' (Option 1) vs 'tea'ramisu Matcha Latte with Cap' (Option 2).",
+        "Uses handwritten-style font annotations to break down beverage components and flavor profile descriptors.",
+        "Polaroid frame design element creates a focal point for the product showcase."
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "① tea'ramisu Matcha Latte",
+        "(earthy, creamy, smooth)",
+        "tiramisu base",
+        "Matcha tea base",
+        "Silky cap",
+        "② tea'ramisu Matcha Latte with Cap",
+        "(layered, creamy, indulgent)"
+      ],
+      "summary": "An promotional image for CHAGEE featuring two variants of 'tea'ramisu Matcha Latte' displayed side-by-side in a Polaroid-style photo frame against a textured light backdrop.",
+      "video_scenes": [],
+      "visual_elements": [
+        "CHAGEE red logo and brand name at the top center",
+        "Polaroid-style photo frame in the center showing 2 plastic drink cups with CHAGEE branding",
+        "Left drink: Cup labeled (1) showing green matcha layer at the top and tan tea base layer at the bottom",
+        "Right drink: Cup labeled (2) showing dark cocoa top cap, tan tiramisu base layer in the middle, and green matcha layer at the bottom",
+        "Annotative text and arrows pointing to specific drink layers ('tiramisu base', 'Matcha tea base', 'Silky cap')",
+        "Light gray textured background with faint blue floral motifs"
+      ]
+    },
+    "file_size_bytes": 35060,
+    "inspected_at_utc": "2026-12-12T14:29:31.835136+00:00",
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Polaroid aesthetic with handwritten cursive fonts pointing to product features ('tiramisu Base', 'Da Hong Pao tea', 'velvety, full-bodied, smooth')",
+        "Features 'tea'ramisu Da Hong Pao Milk tea' product variant",
+        "Single cup product shot framing"
+      ],
+      "on_screen_text": [
+        "CHAGEE",
+        "velvety, full-bodied, smooth",
+        "tiramisu Base",
+        "Da Hong Pao tea",
+        "tea'ramisu Da Hong Pao Milk tea"
+      ],
+      "summary": "An promotional image for CHAGEE featuring a Polaroid-style photo of a tea cup labeled 'tea'ramisu Da Hong Pao Milk Tea' with handwritten annotations pointing out key ingredients and characteristics.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 CHAGEE paper cup with a black lid and yellow/brown patterned design featuring the CHAGEE logo",
+        "Polaroid-style photo frame containing the cup image",
+        "Stack of background polaroid frames on a textured off-white background",
+        "CHAGEE red logo icon and brand name at the top center",
+        "Handwritten brown annotation arrows pointing to parts of the beverage concept"
+      ]
+    },
+    "file_size_bytes": 37917,
+    "inspected_at_utc": "2026-12-12T14:29:37.394678+00:00",
+    "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "UGC/creator style framing showing product in hands",
+        "Price point incentive highlighted: $6 Meal Deal",
+        "Featured items: Dunkin' croissant breakfast sandwich and Dunkin' iced coffee"
+      ],
+      "on_screen_text": [
+        "trying Dunkin's $6 Meal Deal"
+      ],
+      "summary": "A young man with a beard holding a Dunkin' breakfast croissant sandwich and a plastic cup of iced coffee outside, with text overlaying his face.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 young man with dark hair and short beard",
+        "1 Dunkin' breakfast croissant sandwich wrapped in paper",
+        "1 clear plastic cup of Dunkin' iced coffee with an orange straw",
+        "1 blue t-shirt",
+        "1 silver chain necklace",
+        "Beige architectural building background"
+      ]
+    },
+    "file_size_bytes": 183713,
+    "inspected_at_utc": "2026-12-12T14:27:54.731743+00:00",
+    "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Clean e-commerce product modeling shot focusing on apparel fit and branding"
+      ],
+      "on_screen_text": [],
+      "summary": "Studio portrait of a young man wearing a black Nike polo shirt against a plain white background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 man",
+        "1 black Nike polo shirt with white Nike swoosh logo",
+        "1 pair of dark trousers",
+        "Plain white studio background",
+        "Studio lighting framing the upper body"
+      ]
+    },
+    "file_size_bytes": 15465,
+    "inspected_at_utc": "2026-12-12T15:06:42.194869+00:00",
+    "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Festive/holiday themed composition featuring Christmas ornaments and red decorative elements",
+        "Focus on mint flavor profile indicated by the green-hued drinks, fresh mint leaves, and chocolate cookies"
+      ],
+      "on_screen_text": [
+        "Mint"
+      ],
+      "summary": "A promotional image showcasing three different mint-flavored beverages arranged on a light blue surface alongside holiday decorations, cookies, and mint leaves, with cursive text reading 'Mint' at the top.",
+      "video_scenes": [],
+      "visual_elements": [
+        "3 mint-flavored beverages (1 iced mint tea with boba pearls in a short glass, 1 tall mint drink with cream/foam and cookie crumble topping, 1 layered mint slush/frappe drink with whipped topping and cookie crumbles)",
+        "A stack of chocolate sandwich cookies (Oreo style) with one cookie open showing white filling",
+        "Fresh mint leaves",
+        "Holiday decorations including a red paper Christmas tree decoration, a shiny teal ornament, a shiny red ornament, a small blue star ornament, and a red ribbon piece",
+        "Light blue/cyan background with light snowflakes/sparkles effect",
+        "Blue cursive typography reading 'Mint' with a small red star on the 'i'"
+      ]
+    },
+    "file_size_bytes": 159145,
+    "inspected_at_utc": "2026-12-12T14:27:14.166895+00:00",
+    "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Focuses on home child safety awareness messaging.",
+        "Shows a woman confidently holding a drill in the foreground while a child plays safely in the background."
+      ],
+      "on_screen_text": [
+        "Anchoring furniture keeps homes safer"
+      ],
+      "summary": "An image emphasizing home safety showing a woman holding a power drill with arms crossed, while a young toddler plays with building blocks in the background near a white dresser.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 woman holding a black electric power drill with crossed arms",
+        "1 toddler playing with wooden blocks on the floor",
+        "1 white dresser with drawers in the background",
+        "1 small white table lamp on top of the dresser",
+        "Plain grey background studio wall and floor setting"
+      ]
+    },
+    "file_size_bytes": 26369,
+    "inspected_at_utc": "2026-12-12T14:46:10.058884+00:00",
+    "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "model": "gemini-3.5-flash"
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Clean catalog style product photography against a plain white background",
+        "Display of a complete traditional three-piece children's ethnic outfit set"
+      ],
+      "on_screen_text": [
+        "s-10022669"
+      ],
+      "summary": "An overhead product shot of a traditional Indian girl's ethnic wear set, consisting of a white and gold lehenga skirt, a red short-sleeve blouse with gold embroidery, a matching white-and-gold shawl, and a string tie with red tassels, displayed on a clean white background with a product code in the bottom left corner.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 white and gold lehenga skirt with a red border and drawstring tassels",
+        "1 red blouse with elaborate gold floral embroidery on the chest",
+        "1 white and gold folded shawl or dupatta",
+        "Product SKU code text in the bottom left corner",
+        "Clean white background"
+      ]
+    },
+    "file_size_bytes": 22965,
+    "inspected_at_utc": "2026-12-12T15:06:45.711326+00:00",
+    "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Metallic finish on balloons",
+        "Purple and gold color theme"
+      ],
+      "on_screen_text": [
+        "s-100891401"
+      ],
+      "summary": "An image showing a bunch of shiny metallic purple and gold balloons against a white background, with a product code in the bottom left corner.",
+      "video_scenes": [],
+      "visual_elements": [
+        "4 metallic purple balloons",
+        "4 metallic gold balloons",
+        "white background",
+        "product code text"
+      ]
+    },
+    "file_size_bytes": 21278,
+    "inspected_at_utc": "2026-12-12T15:06:44.199178+00:00",
+    "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat, happy instrumental background music throughout the video.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "App UI displays store location 'Circle C Ecarpment' and specific order items (Iced Gingerbread Chai Latte $5.45, Iced Caffè Latte $5.25).",
+        "Holiday seasonal theme featuring holiday cup designs and snowman cookie.",
+        "Highlights payment flexibility (cash, card, app) for earning Starbucks Rewards points."
+      ],
+      "on_screen_text": [
+        "STARBUCKS REWARDS",
+        "[HAPPY MUSIC]",
+        "Order in the app & pay your way",
+        "Pay with cash, card or the app",
+        "Whatever you use, earn Rewards",
+        "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+        "Review order (2)",
+        "Circle C Ecarpment 1.5 mi",
+        "In store",
+        "5-8 mins or reschedule",
+        "Iced Gingerbread Chai Latte Grande 16 fl oz 310 calories 200 item $5.45",
+        "Iced Caffè Latte Grande 16 fl oz 350 calories 200 item $5.25"
+      ],
+      "summary": "A Starbucks Rewards promotional video displaying mobile app ordering features, flexible payment options (cash, card, or app), and holiday beverage and bakery items including iced lattes and a snowman cookie.",
+      "video_scenes": [
+        {
+          "description": "Displays smartphone screen showing Starbucks app order review with text overlay animated above it.",
+          "end_sec": 2.5,
+          "on_screen_text": "Order in the app & pay your way",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:02.5"
+        },
+        {
+          "description": "Transitions to show 3 Starbucks holiday drinks side by side with animated headline above.",
+          "end_sec": 5.5,
+          "on_screen_text": "Pay with cash, card or the app",
+          "start_sec": 2.5,
+          "timestamp_range": "00:02.5–00:05.5"
+        },
+        {
+          "description": "Transitions to show a silver tray with 2 iced coffee drinks and 1 snowman cookie, ending with fine print disclaimer text.",
+          "end_sec": 9.0,
+          "on_screen_text": "Whatever you use, earn Rewards\nMust be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+          "start_sec": 5.5,
+          "timestamp_range": "00:05.5–00:09.0"
+        }
+      ],
+      "visual_elements": [
+        "Smartphone displaying Starbucks Mobile Order UI with 'Review order (2)' screen featuring Iced Gingerbread Chai Latte and Iced Caffè Latte",
+        "3 holiday beverages with whipped cream, sprinkles, and Starbucks logo cups",
+        "Silver tray featuring 2 iced holiday beverages and 1 snowman iced cookie",
+        "Starbucks Rewards branding header",
+        "Sparkle/star graphic icons in gold accents"
+      ]
+    },
+    "file_size_bytes": 227914,
+    "inspected_at_utc": "2026-12-12T14:27:50.196847+00:00",
+    "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "model": "gemini-3.5-flash"
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "analysis": {
+      "audio_or_captions": "Funky, upbeat instrumental background music plays throughout the video with no voiceover.",
+      "cta_visual": "Download the app and join",
+      "media_type": "video",
+      "notable_creative_details": [
+        "Highlights scheduled pickup times feature in the app (ASAP in 3-6 mins vs scheduled time slots like 11:10-11:15)",
+        "Targeted towards on-the-go users (car keys shown in hand)",
+        "Legal disclaimer at bottom during final CTA frame"
+      ],
+      "on_screen_text": [
+        "STARBUCKS® REWARDS",
+        "Coffee break?",
+        "Coffee break? We've got you.",
+        "Order ahead in the app",
+        "Pick the time that works for you",
+        "Pickup time",
+        "3–6 mins or schedule",
+        "ASAP in 3-6 mins",
+        "11:10-11:15",
+        "11:15-11:20",
+        "Download the app and join",
+        "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+      ],
+      "summary": "A video promotional ad for Starbucks Rewards highlighting the mobile app's order ahead and scheduled pickup feature set to upbeat background music.",
+      "video_scenes": [
+        {
+          "description": "A woman smiles as she receives an iced green Starbucks beverage.",
+          "end_sec": 1.5,
+          "on_screen_text": "Coffee break? We've got you.",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01.5"
+        },
+        {
+          "description": "Close-up of a person holding a smartphone and car keys.",
+          "end_sec": 3.5,
+          "on_screen_text": "Order ahead in the app",
+          "start_sec": 1.5,
+          "timestamp_range": "00:01.5–00:03.5"
+        },
+        {
+          "description": "Close-up of espresso swirling with an animated overlay showing the app's pickup time UI selection menu.",
+          "end_sec": 6.5,
+          "on_screen_text": "Pick the time that works for you",
+          "start_sec": 3.5,
+          "timestamp_range": "00:03.5–00:06.5"
+        },
+        {
+          "description": "Coffee swirling footage continues as the call-to-action text and legal disclaimer appear.",
+          "end_sec": 9.0,
+          "on_screen_text": "Download the app and join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+          "start_sec": 6.5,
+          "timestamp_range": "00:06.5–00:09"
+        }
+      ],
+      "visual_elements": [
+        "Woman receiving an iced green beverage (matcha/iced tea) in a Starbucks plastic cup",
+        "Close-up of a hand holding a smartphone and car keys outdoors",
+        "Close-up of espresso/coffee liquid with crema swirling",
+        "Starbucks app UI popup showing Pickup time options ('3–6 mins or schedule', 'ASAP in 3-6 mins', '11:10-11:15', '11:15-11:20')",
+        "Starbucks Rewards header at the top of the screen"
+      ]
+    },
+    "file_size_bytes": 259367,
+    "inspected_at_utc": "2026-12-12T14:27:10.496981+00:00",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "model": "gemini-3.5-flash"
+  }
+}

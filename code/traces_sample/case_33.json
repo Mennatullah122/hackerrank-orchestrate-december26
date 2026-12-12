@@ -1,0 +1,358 @@
+{
+  "case_id": "case_33",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "question": "Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T16:04:58.794196+00:00",
+  "duration_s": 8.657,
+  "evidence_summary": {
+    "campaign_id": "campaign_19",
+    "brief_file": "flipkart.md",
+    "as_of": "2026-11-18",
+    "num_case_scopes": 1,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 1,
+    "num_peer_deliveries": 6,
+    "num_active_ad_limits": 0,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 49,
+    "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue"
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_171",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_172",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_189",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_190",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_216",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_217",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_85",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_87",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_88",
+      "ad_source": "peer",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_89",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_91",
+      "ad_source": "peer",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "timestamp": "2026-12-12T16:04:58.791240+00:00",
+        "case_id": "case_33",
+        "stage": "case_reasoning",
+        "provider": "Google Gemini (google-genai)",
+        "model": "gemini-3.5-flash-lite",
+        "input_tokens": 14198,
+        "output_tokens": 3135,
+        "total_tokens": 17333,
+        "cached_tokens": 0,
+        "latency_s": 8.641,
+        "estimated_cost_usd": 0.0026738
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "plan_snapshot": {
+        "case_id": "case_33",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_124"
+            },
+            "allocation_usd": 50.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metrics": [
+          {
+            "ad_variant_id": "ad_85",
+            "scope": {
+              "scope_id": "scope_124"
+            },
+            "spend_usd": 40.0,
+            "qualifying_outcomes": 10,
+            "primary": {
+              "name": "cost_per_outcome",
+              "value": 4.0,
+              "unit": "USD",
+              "status": "confirmed",
+              "forecast_value": null,
+              "lower_bound": null,
+              "upper_bound": null
+            },
+            "secondary": {
+              "name": "first_order_delivery_failure_rate",
+              "value": 4.0,
+              "unit": "percent",
+              "status": "confirmed",
+              "operator": "<=",
+              "limit": 10.0,
+              "meets_limit": true,
+              "numerator": 2,
+              "denominator": 50
+            }
+          }
+        ],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_85",
+            "element": "ad_copy",
+            "proposed_change": "Incorporate explicit delivery and incentive messaging (such as free delivery and pin-code service checks) inspired by peer competitor benchmarks while maintaining Flipkart brand guidelines.",
+            "reference": "ad_91",
+            "reason": "To test whether highlighting bundled delivery perks improves conversion rates among first-time shoppers in Hyderabad.",
+            "source_id": "ad_91"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Arm 1: Standard first-order copy (ad_85)",
+              "Arm 2: Delivery-incentive enhanced copy"
+            ],
+            "varied": [
+              "Ad copy text"
+            ],
+            "held_fixed": [
+              "Scope (scope_124)",
+              "Platform (Facebook)",
+              "Budget allocation"
+            ],
+            "finding": null,
+            "decision_rule": "Select the arm yielding the lower cost per first paid delivered eligible app order while keeping the first_order_delivery_failure_rate at or below 10.0%.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": 0.0,
+            "fits_budget": false,
+            "fits_deadline": true,
+            "sample_size_note": "Requires sufficient click volume to detect conversion rate differences within the 3-day decision window.",
+            "timing_note": "Test should utilize campaign testing allowance prior to the December 21 deadline."
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "case_33",
+            "detail": "Client request details, budget, and objectives for case_33."
+          },
+          {
+            "source_id": "campaign_19",
+            "detail": "Campaign brief for Flipkart first-order app campaign."
+          },
+          {
+            "source_id": "scope_124",
+            "detail": "Eligible target scope for Hyderabad Facebook feed."
+          },
+          {
+            "source_id": "ad_85",
+            "detail": "Client baseline ad variant used for rollout."
+          },
+          {
+            "source_id": "delivery_519",
+            "detail": "Historical delivery performance showing $4.00 cost per outcome and 4.0% delivery failure rate."
+          },
+          {
+            "source_id": "secondary-report_580",
+            "detail": "Confirmed secondary guardrail report verifying delivery failure rate compliance."
+          },
+          {
+            "source_id": "ad_91",
+            "detail": "Peer competitor ad variant from Meesho featuring bundled incentives."
+          },
+          {
+            "source_id": "delivery_1984",
+            "detail": "Peer delivery record demonstrating different cost structures and unavailable delivery failure metrics."
+          },
+          {
+            "source_id": "flipkart.md",
+            "detail": "Campaign brief guidelines and testing allowances."
+          }
+        ],
+        "rationale": "We allocate the entire $50.00 budget to confirmed eligible scope_124 using ad_85, which historically delivered a strong cost per outcome of $4.00 and satisfied the secondary delivery failure rate guardrail at 4.0% against the 10.0% limit. Reviewing peer competitor Meesho's ad (ad_91), bundled incentives such as 'Free Delivery' and 'up to 35% off' are prominent, but peer performance cannot serve as a fair benchmark because peer deliveries operate under different audience segments, brand offers, and lack verified first-order delivery failure rate tracking. We propose testing an approved delivery-message creative variant to evaluate messaging lift while executing the client-funded booking before the December 21 decision deadline."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_33",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "spend_usd": 40.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed",
+          "forecast_value": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_85",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate explicit delivery and incentive messaging (such as free delivery and pin-code service checks) inspired by peer competitor benchmarks while maintaining Flipkart brand guidelines.",
+        "reference": "ad_91",
+        "reason": "To test whether highlighting bundled delivery perks improves conversion rates among first-time shoppers in Hyderabad.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm 1: Standard first-order copy (ad_85)",
+          "Arm 2: Delivery-incentive enhanced copy"
+        ],
+        "varied": [
+          "Ad copy text"
+        ],
+        "held_fixed": [
+          "Scope (scope_124)",
+          "Platform (Facebook)",
+          "Budget allocation"
+        ],
+        "finding": null,
+        "decision_rule": "Select the arm yielding the lower cost per first paid delivered eligible app order while keeping the first_order_delivery_failure_rate at or below 10.0%.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": 0.0,
+        "fits_budget": false,
+        "fits_deadline": true,
+        "sample_size_note": "Requires sufficient click volume to detect conversion rate differences within the 3-day decision window.",
+        "timing_note": "Test should utilize campaign testing allowance prior to the December 21 deadline."
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_33",
+        "detail": "Client request details, budget, and objectives for case_33."
+      },
+      {
+        "source_id": "campaign_19",
+        "detail": "Campaign brief for Flipkart first-order app campaign."
+      },
+      {
+        "source_id": "scope_124",
+        "detail": "Eligible target scope for Hyderabad Facebook feed."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Client baseline ad variant used for rollout."
+      },
+      {
+        "source_id": "delivery_519",
+        "detail": "Historical delivery performance showing $4.00 cost per outcome and 4.0% delivery failure rate."
+      },
+      {
+        "source_id": "secondary-report_580",
+        "detail": "Confirmed secondary guardrail report verifying delivery failure rate compliance."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer competitor ad variant from Meesho featuring bundled incentives."
+      },
+      {
+        "source_id": "delivery_1984",
+        "detail": "Peer delivery record demonstrating different cost structures and unavailable delivery failure metrics."
+      },
+      {
+        "source_id": "flipkart.md",
+        "detail": "Campaign brief guidelines and testing allowances."
+      }
+    ],
+    "rationale": "We allocate the entire $50.00 budget to confirmed eligible scope_124 using ad_85, which historically delivered a strong cost per outcome of $4.00 and satisfied the secondary delivery failure rate guardrail at 4.0% against the 10.0% limit. Reviewing peer competitor Meesho's ad (ad_91), bundled incentives such as 'Free Delivery' and 'up to 35% off' are prominent, but peer performance cannot serve as a fair benchmark because peer deliveries operate under different audience segments, brand offers, and lack verified first-order delivery failure rate tracking. We propose testing an approved delivery-message creative variant to evaluate messaging lift while executing the client-funded booking before the December 21 decision deadline."
+  }
+}
