@@ -83,7 +83,7 @@ _HIDDEN_RULE_RX = re.compile(
 _LIMIT_RULE_RX = re.compile(
     r"\b("
     r"signed trafficking handoff|must show|must visibly|must introduce|do not ship|excluded from this placement|"
-    r"excluded from|not approved|only approved|outside this slot|outside its clearance|outside clearance|"
+    r"excluded from|not approved|only approved|outside this slot|outside this booking|not in this booking|outside its clearance|outside clearance|"
     r"cannot substitute|cannot fill|does not satisfy|requires the|cleared.*only|"
     r"apply the limit to the footage|cross-check this unit|language|body copy|unpriced|"
     r"check the media as served|product card|approved presentation"

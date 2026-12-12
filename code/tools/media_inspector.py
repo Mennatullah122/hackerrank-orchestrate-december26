@@ -51,7 +51,7 @@ _AB_VISUAL_RX = re.compile(
 _LIMIT_VISUAL_CUE_RX = re.compile(
     r"\b("
     r"signed trafficking handoff|must show|must visibly|must introduce|do not ship|excluded from this placement|"
-    r"not approved|only approved|outside this slot|outside its clearance|outside clearance|"
+    r"not approved|only approved|outside this slot|outside this booking|not in this booking|outside its clearance|outside clearance|"
     r"cannot substitute|cannot fill|does not satisfy|cleared only|"
     r"check the media as served|footage that actually played|"
     r"still|render|image|artwork|screen|visual|video|colorway|upper|swoosh|headline|caption|"
