@@ -1,0 +1,593 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "question": "California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan. Explain the result of the completed test and propose a next edit that preserves the approved SKU presentation. Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T19:40:58.440955+00:00",
+  "duration_s": 27.156,
+  "evidence_summary": {
+    "campaign_id": "campaign_20",
+    "brief_file": "nike.md",
+    "as_of": "2026-09-25",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 52,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_218",
+          "verdict": "fail",
+          "reason": "Visual shows all-black triple black colorway, not approved white SKU with light upper and contrasting Swoosh."
+        },
+        {
+          "ad_variant_id": "ad_219",
+          "verdict": "pass",
+          "reason": "Visual shows approved white SKU with light upper and contrasting Swoosh as required by trafficking handoff."
+        }
+      ],
+      "min_confirmed_outcomes": 1,
+      "excluded_ad_ids": [
+        "ad_218"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Only the white SKU presentation with light upper and contrasting Swoosh is approved per signed trafficking handoff. Ad 218 shows a triple black colorway and fails. Ad 219 matches the approved SKU and passes. No other budget or language constraints apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_218",
+            "verdict": "fail",
+            "reason": "Visual shows all-black triple black colorway, not approved white SKU with light upper and contrasting Swoosh."
+          },
+          {
+            "ad_variant_id": "ad_219",
+            "verdict": "pass",
+            "reason": "Visual shows approved white SKU with light upper and contrasting Swoosh as required by trafficking handoff."
+          }
+        ],
+        "min_confirmed_outcomes": 1,
+        "excluded_ad_ids": [
+          "ad_218"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Only the white SKU presentation with light upper and contrasting Swoosh is approved per signed trafficking handoff. Ad 218 shows a triple black colorway and fails. Ad 219 matches the approved SKU and passes. No other budget or language constraints apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1104",
+          "ad_id": "ad_218",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_219",
+          "scope": {
+            "scope_id": "scope_1104"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": false
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:40:48.647372+00:00",
+        "case_id": "case_78",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14958,
+        "output_tokens": 777,
+        "total_tokens": 15735,
+        "cached_tokens": 0,
+        "latency_s": 9.453,
+        "estimated_cost_usd": 0.0072264
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_78",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_219",
+            "scope": {
+              "scope_id": "scope_1104"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_78",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)",
+              "Arm 01 shows all-black triple black colorway; Arm 02 shows approved white SKU with light upper and contrasting Swoosh"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_218) had a cost_per_outcome of $7.51 with a 7.14% return rate, passing the secondary guardrail. Arm 02 (ad_219) had a superior cost_per_outcome of $5.57 with a 7.02% return rate, also passing the guardrail. The test changed only the visual product presentation; all else was held fixed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved white SKU creative (ad_219)",
+              "Proposed edit with same SKU but adjusted lighting to enhance contrast"
+            ],
+            "varied": [
+              "visual creative lighting adjustment preserving white SKU with light upper and contrasting Swoosh"
+            ],
+            "held_fixed": [
+              "approved SKU presentation",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm with lower cost_per_outcome and maintain eligible_air_monarch_iv_return_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_219",
+            "detail": "Visual shows approved white SKU with light upper and contrasting Swoosh as required by trafficking handoff."
+          },
+          {
+            "source_id": "ad_218",
+            "detail": "Visual shows all-black triple black colorway, not approved white SKU with light upper and contrasting Swoosh."
+          },
+          {
+            "source_id": "delivery_1992",
+            "detail": "Delivery with approved white SKU creative and confirmed cost_per_outcome $5.57 and return rate 7.02%."
+          },
+          {
+            "source_id": "delivery_1993",
+            "detail": "Delivery with disapproved all-black triple black colorway creative and cost_per_outcome $7.51 and return rate 7.14%."
+          },
+          {
+            "source_id": "ab-test_78",
+            "detail": "Completed A/B test comparing ad_218 vs ad_219 with confirmed metrics and held fixed audience, placement, offer, and destination."
+          }
+        ],
+        "rationale": "The handoff requires the white SKU with light upper and contrasting Swoosh, which only ad_219 matches, passing the visual compliance rule; ad_218 fails due to showing a triple black colorway. The completed A/B test (ab-test_78) shows ad_219 outperforms ad_218 with a cost_per_outcome of $5.57 vs $7.51 and both meet the return rate guardrail under 10%. The full $125 budget is allocated to ad_219, and a follow-up A/B test is proposed to adjust lighting while preserving the approved SKU presentation, keeping audience, placement, offer, destination, and CTA fixed."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:40:58.436246+00:00",
+        "case_id": "case_78",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15886,
+        "output_tokens": 849,
+        "total_tokens": 16735,
+        "cached_tokens": 14720,
+        "latency_s": 9.781,
+        "estimated_cost_usd": 0.0032968
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_78",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_219",
+            "scope": {
+              "scope_id": "scope_1104"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_219",
+            "element": "visual",
+            "proposed_change": "Adjust lighting to enhance contrast while preserving the white leather upper with dark navy blue accents and Swoosh logo",
+            "reference": "White leather upper with dark navy blue accents and Swoosh logo",
+            "reason": "To improve visual appeal while maintaining the approved SKU presentation per trafficking handoff",
+            "source_id": "ad_219"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_78",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)",
+              "Arm 01 shows all-black triple black colorway; Arm 02 shows approved white SKU with light upper and contrasting Swoosh"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_218) had a cost_per_outcome of $7.51 with a 7.14% return rate, passing the secondary guardrail. Arm 02 (ad_219) had a superior cost_per_outcome of $5.57 with a 7.02% return rate, also passing the guardrail. The test changed only the visual product presentation; all else was held fixed.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved white SKU creative (ad_219)",
+              "Proposed edit with same SKU but adjusted lighting to enhance contrast"
+            ],
+            "varied": [
+              "visual creative lighting adjustment preserving white SKU with light upper and contrasting Swoosh"
+            ],
+            "held_fixed": [
+              "approved SKU presentation",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm with lower cost_per_outcome and maintain eligible_air_monarch_iv_return_rate <= 10%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_219",
+            "detail": "Visual shows approved white SKU with light upper and contrasting Swoosh as required by trafficking handoff."
+          },
+          {
+            "source_id": "ad_218",
+            "detail": "Visual shows all-black triple black colorway, not approved white SKU with light upper and contrasting Swoosh."
+          },
+          {
+            "source_id": "delivery_1992",
+            "detail": "Delivery with approved white SKU creative and confirmed cost_per_outcome $5.57 and return rate 7.02%."
+          },
+          {
+            "source_id": "delivery_1993",
+            "detail": "Delivery with disapproved all-black triple black colorway creative and cost_per_outcome $7.51 and return rate 7.14%."
+          },
+          {
+            "source_id": "ab-test_78",
+            "detail": "Completed A/B test comparing ad_218 vs ad_219 with confirmed metrics and held fixed audience, placement, offer, and destination."
+          }
+        ],
+        "rationale": "The handoff requires the white SKU with light upper and contrasting Swoosh, which only ad_219 matches, passing visual compliance; ad_218 fails due to triple black colorway. The completed A/B test (ab-test_78) shows ad_219 outperforms ad_218 with cost_per_outcome $5.57 vs $7.51 and both meet the return rate guardrail under 10%. The full $125 budget is allocated to ad_219, and a follow-up A/B test is proposed to adjust lighting while preserving the approved SKU presentation, keeping audience, placement, offer, destination, and CTA fixed."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_78",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "visual",
+        "proposed_change": "Adjust lighting to enhance contrast while preserving the white leather upper with dark navy blue accents and Swoosh logo",
+        "reference": "White leather upper with dark navy blue accents and Swoosh logo",
+        "reason": "To improve visual appeal while maintaining the approved SKU presentation per trafficking handoff",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "visual creative / product render (air-monarch-work-3422506447952881.jpg vs air-monarch-on-and-off-field-1362780035846833.jpg)",
+          "Arm 01 shows all-black triple black colorway; Arm 02 shows approved white SKU with light upper and contrasting Swoosh"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_218) had a cost_per_outcome of $7.51 with a 7.14% return rate, passing the secondary guardrail. Arm 02 (ad_219) had a superior cost_per_outcome of $5.57 with a 7.02% return rate, also passing the guardrail. The test changed only the visual product presentation; all else was held fixed.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current approved white SKU creative (ad_219)",
+          "Proposed edit with same SKU but adjusted lighting to enhance contrast"
+        ],
+        "varied": [
+          "visual creative lighting adjustment preserving white SKU with light upper and contrasting Swoosh"
+        ],
+        "held_fixed": [
+          "approved SKU presentation",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the arm with lower cost_per_outcome and maintain eligible_air_monarch_iv_return_rate <= 10%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_78",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-09-25, limit eligible_air_monarch_iv_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Eligible placement in California (Google Ads). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_5271",
+        "detail": "California qualifying outcome report for ad_218: 69 confirmed outcomes on $518.14 spend."
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_218 in California: 23 of 322 over 7 days (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "California qualifying outcome report for ad_219: 93 confirmed outcomes on $518.14 spend."
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "eligible_air_monarch_iv_return_rate for ad_219 in California: 28 of 399 over 7 days (7.02%)."
+      },
+      {
+        "source_id": "ad-limit_928",
+        "detail": "Active limit for ad_218 in scope_1104 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Active limit for ad_219 in scope_1104 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-09-24."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Visual shows approved white SKU with light upper and contrasting Swoosh as required by trafficking handoff."
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Visual shows all-black triple black colorway, not approved white SKU with light upper and contrasting Swoosh."
+      },
+      {
+        "source_id": "delivery_1992",
+        "detail": "Delivery with approved white SKU creative and confirmed cost_per_outcome $5.57 and return rate 7.02%."
+      },
+      {
+        "source_id": "delivery_1993",
+        "detail": "Delivery with disapproved all-black triple black colorway creative and cost_per_outcome $7.51 and return rate 7.14%."
+      }
+    ],
+    "rationale": "The handoff requires the white SKU with light upper and contrasting Swoosh, which only ad_219 matches, passing visual compliance; ad_218 fails due to triple black colorway. The completed A/B test (ab-test_78) shows ad_219 outperforms ad_218 with cost_per_outcome $5.57 vs $7.51 and both meet the return rate guardrail under 10%. The full $125 budget is allocated to ad_219, and a follow-up A/B test is proposed to adjust lighting while preserving the approved SKU presentation, keeping audience, placement, offer, destination, and CTA fixed."
+  }
+}

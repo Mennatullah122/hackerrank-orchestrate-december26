@@ -4,8 +4,8 @@
   "as_of": "2026-11-18",
   "question": "Meesho's first-order ad mentions free delivery alongside several incentives. The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision. Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark. Propose an approved delivery-message test alongside the client-funded booking. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:09.160162+00:00",
-  "duration_s": 7.531,
+  "recorded_at_utc": "2026-12-12T19:42:54.568409+00:00",
+  "duration_s": 6.328,
   "evidence_summary": {
     "campaign_id": "campaign_19",
     "brief_file": "flipkart.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "question_visual_or_creative_cue,question_peer_creative_cue",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -113,6 +115,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_87",
       "ad_source": "campaign",
       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
@@ -131,6 +139,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_91",
       "ad_source": "peer",
       "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
@@ -143,17 +157,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:09.157862+00:00",
+        "timestamp": "2026-12-12T19:42:54.558582+00:00",
         "case_id": "case_33",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 12398,
-        "output_tokens": 460,
-        "total_tokens": 12858,
+        "input_tokens": 13136,
+        "output_tokens": 512,
+        "total_tokens": 13648,
         "cached_tokens": 1920,
-        "latency_s": 7.516,
-        "estimated_cost_usd": 0.0051192
+        "latency_s": 6.312,
+        "estimated_cost_usd": 0.0054976
       },
       "verification": {
         "passed": true,
@@ -177,9 +191,9 @@
           {
             "ad_variant_id": "ad_85",
             "element": "copy",
-            "proposed_change": "Add a bundled incentive message: 'Enjoy free delivery on your first order along with exclusive discounts!'",
+            "proposed_change": "Add a bundled incentive mention of 'Free Delivery' alongside existing first-order offer text.",
             "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
-            "reason": "To borrow Meesho's bundled incentive angle of free delivery plus discounts, enhancing appeal for Hyderabad buyers.",
+            "reason": "To borrow Meesho's bundled incentive angle which includes 'Free Delivery' to potentially improve appeal.",
             "source_id": "ad_85"
           }
         ],
@@ -188,19 +202,18 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "control: current Flipkart first-order message",
-              "test: Flipkart first-order message plus free delivery mention"
+              "Current Flipkart first-order offer message",
+              "Flipkart first-order offer message plus 'Free Delivery' mention"
             ],
             "varied": [
-              "ad copy delivery message"
+              "copy language: addition of 'Free Delivery' incentive alongside first-order offer"
             ],
             "held_fixed": [
-              "audience",
-              "budget",
-              "platform"
+              "visual: studio portrait of a young man wearing a black Nike polo shirt against a plain white background",
+              "CTA: Shop Now"
             ],
             "finding": null,
-            "decision_rule": "Select the arm with lower cost_per_outcome and first_order_delivery_failure_rate <= 10%",
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_order_delivery_failure_rate <= 10%",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -212,14 +225,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad_91",
-            "detail": "Peer Meesho ad bundling free delivery with up to 35% off and easy returns."
+            "detail": "Peer Meesho ad copy includes bundled incentives: 'Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'."
           },
           {
             "source_id": "delivery_519",
-            "detail": "Client delivery with confirmed cost_per_outcome $4.00 and delivery failure rate 4.0% within 4-day window."
+            "detail": "Flipkart delivery with confirmed cost_per_outcome $4.00 and delivery failure rate 4.0% within 4-day window."
           }
         ],
-        "rationale": "The peer Meesho ad bundles free delivery with a 35% discount and easy returns but lacks confirmed cost_per_outcome data, making it an unfair benchmark. The client ad (ad_85) has a confirmed cost_per_outcome of $4.00 and a 4% delivery failure rate, well below the 10% limit. We allocate the full $50 budget to ad_85 and propose a test adding a free delivery message to measure impact on cost_per_outcome and delivery failure rate."
+        "rationale": "The peer Meesho ad bundles 'Free Delivery' with a 35% first-order discount, but its cost_per_outcome is $9.01 vs. Flipkart's $4.00, making it an unfair benchmark. Flipkart's ad (ad_85) with a clean apparel image and 'Shop Now' CTA is allocated the full $50 budget. A proposed test adds 'Free Delivery' mention to Flipkart's existing copy to evaluate impact on cost_per_outcome and delivery failure rate ≤10%."
       }
     }
   ],
@@ -271,9 +284,9 @@
       {
         "ad_variant_id": "ad_85",
         "element": "copy",
-        "proposed_change": "Add a bundled incentive message: 'Enjoy free delivery on your first order along with exclusive discounts!'",
+        "proposed_change": "Add a bundled incentive mention of 'Free Delivery' alongside existing first-order offer text.",
         "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
-        "reason": "To borrow Meesho's bundled incentive angle of free delivery plus discounts, enhancing appeal for Hyderabad buyers.",
+        "reason": "To borrow Meesho's bundled incentive angle which includes 'Free Delivery' to potentially improve appeal.",
         "source_id": "ad_85"
       }
     ],
@@ -282,19 +295,18 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "control: current Flipkart first-order message",
-          "test: Flipkart first-order message plus free delivery mention"
+          "Current Flipkart first-order offer message",
+          "Flipkart first-order offer message plus 'Free Delivery' mention"
         ],
         "varied": [
-          "ad copy delivery message"
+          "copy language: addition of 'Free Delivery' incentive alongside first-order offer"
         ],
         "held_fixed": [
-          "audience",
-          "budget",
-          "platform"
+          "visual: studio portrait of a young man wearing a black Nike polo shirt against a plain white background",
+          "CTA: Shop Now"
         ],
         "finding": null,
-        "decision_rule": "Select the arm with lower cost_per_outcome and first_order_delivery_failure_rate <= 10%",
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_order_delivery_failure_rate <= 10%",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -322,17 +334,17 @@
       },
       {
         "source_id": "ad_91",
-        "detail": "Peer Meesho ad bundling free delivery with up to 35% off and easy returns."
+        "detail": "Peer Meesho ad copy includes bundled incentives: 'Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'."
       },
       {
         "source_id": "delivery_519",
-        "detail": "Client delivery with confirmed cost_per_outcome $4.00 and delivery failure rate 4.0% within 4-day window."
+        "detail": "Flipkart delivery with confirmed cost_per_outcome $4.00 and delivery failure rate 4.0% within 4-day window."
       },
       {
         "source_id": "ad_85",
         "detail": "Creative reference (copy): New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code."
       }
     ],
-    "rationale": "The peer Meesho ad bundles free delivery with a 35% discount and easy returns but lacks confirmed cost_per_outcome data, making it an unfair benchmark. The client ad (ad_85) has a confirmed cost_per_outcome of $4.00 and a 4% delivery failure rate, well below the 10% limit. We allocate the full $50 budget to ad_85 and propose a test adding a free delivery message to measure impact on cost_per_outcome and delivery failure rate."
+    "rationale": "The peer Meesho ad bundles 'Free Delivery' with a 35% first-order discount, but its cost_per_outcome is $9.01 vs. Flipkart's $4.00, making it an unfair benchmark. Flipkart's ad (ad_85) with a clean apparel image and 'Shop Now' CTA is allocated the full $50 budget. A proposed test adds 'Free Delivery' mention to Flipkart's existing copy to evaluate impact on cost_per_outcome and delivery failure rate ≤10%."
   }
 }

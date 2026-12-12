@@ -4,8 +4,8 @@
   "as_of": "2026-05-10",
   "question": "One Amul market wants to lift the local creative straight into the other parlour's ad slot. Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop. Give both city bookings using receipt-verified purchases. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:56.131783+00:00",
-  "duration_s": 6.953,
+  "recorded_at_utc": "2026-12-12T19:42:38.695541+00:00",
+  "duration_s": 4.39,
   "evidence_summary": {
     "campaign_id": "campaign_16",
     "brief_file": "amul.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "question_visual_or_creative_cue",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -156,17 +158,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:56.124216+00:00",
+        "timestamp": "2026-12-12T19:42:38.685348+00:00",
         "case_id": "case_17",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 18963,
-        "output_tokens": 521,
-        "total_tokens": 19484,
+        "input_tokens": 22793,
+        "output_tokens": 299,
+        "total_tokens": 23092,
         "cached_tokens": 1920,
-        "latency_s": 6.953,
-        "estimated_cost_usd": 0.0078428
+        "latency_s": 4.375,
+        "estimated_cost_usd": 0.0090196
       },
       "verification": {
         "passed": true,
@@ -207,45 +209,9 @@
           {
             "source_id": "ad-limit_04",
             "detail": "Active ad limit blocking ad_72 in scope_63 due to naming other market's parlour."
-          },
-          {
-            "source_id": "ad_71",
-            "detail": "Ad copy and visual details for Nashik parlour creative."
-          },
-          {
-            "source_id": "ad_72",
-            "detail": "Ad copy and visual details for Parbhani parlour creative."
-          },
-          {
-            "source_id": "ad_73",
-            "detail": "Ad copy and visual details for Parbhani parlour creative."
-          },
-          {
-            "source_id": "ad_74",
-            "detail": "Ad copy and visual details for Nashik parlour creative."
-          },
-          {
-            "source_id": "delivery_269",
-            "detail": "Delivery of ad_72 in Parbhani with high parlour_code_rejection_rate."
-          },
-          {
-            "source_id": "delivery_270",
-            "detail": "Delivery of ad_73 in Parbhani with low parlour_code_rejection_rate."
-          },
-          {
-            "source_id": "delivery_271",
-            "detail": "Delivery of ad_71 in Nashik blocked by active ad limit."
-          },
-          {
-            "source_id": "delivery_272",
-            "detail": "Delivery of ad_74 in Nashik blocked by active ad limit."
-          },
-          {
-            "source_id": "delivery_277",
-            "detail": "Delivery of ad_72 in Nashik blocked by active ad limit."
           }
         ],
-        "rationale": "The Nashik ad_71 and Parbhani ad_73 are the only eligible creatives without active ad limits blocking spend, so they receive allocations of $59 and $69 respectively, fully utilizing the $128 budget. Ads naming the other market's parlour (ad_71 and ad_74 in Parbhani, ad_72 in Nashik) have hard stops due to active ad limits with zero max spend, preventing their use. Receipt-verified purchases confirm these allocations align with the campaign's success event and guardrail constraints."
+        "rationale": "The local creative ad_71 for Nashik (scope_63) is approved and allocated $59, while the Parbhani local creative ad_73 (scope_114) is allocated $69. Ads naming the other market's parlour (ad_72 and ad_74) are blocked by active ad limits with zero spend capacity, preventing their use in the opposite parlour's slot. Verified purchases confirm eligibility per campaign code, and the allocations sum exactly to the $128 budget with no unallocated funds."
       }
     }
   ],
@@ -567,40 +533,12 @@
         "detail": "Active limit for ad_72 in scope_63 (max spend $0): The creative names the other market's parlour."
       },
       {
-        "source_id": "ad_71",
-        "detail": "Ad copy and visual details for Nashik parlour creative."
-      },
-      {
-        "source_id": "ad_72",
-        "detail": "Ad copy and visual details for Parbhani parlour creative."
-      },
-      {
-        "source_id": "ad_73",
-        "detail": "Ad copy and visual details for Parbhani parlour creative."
-      },
-      {
-        "source_id": "ad_74",
-        "detail": "Ad copy and visual details for Nashik parlour creative."
-      },
-      {
-        "source_id": "delivery_269",
-        "detail": "Delivery of ad_72 in Parbhani with high parlour_code_rejection_rate."
+        "source_id": "delivery_271",
+        "detail": "ad_71 ran in scope_114 on 2026-04-27: $62 spend, 8205 impressions, 82 clicks."
       },
       {
         "source_id": "delivery_270",
-        "detail": "Delivery of ad_73 in Parbhani with low parlour_code_rejection_rate."
-      },
-      {
-        "source_id": "delivery_271",
-        "detail": "Delivery of ad_71 in Nashik blocked by active ad limit."
-      },
-      {
-        "source_id": "delivery_272",
-        "detail": "Delivery of ad_74 in Nashik blocked by active ad limit."
-      },
-      {
-        "source_id": "delivery_277",
-        "detail": "Delivery of ad_72 in Nashik blocked by active ad limit."
+        "detail": "ad_73 ran in scope_114 on 2026-04-29: $56 spend, 4351 impressions, 129 clicks."
       },
       {
         "source_id": "delivery_278",
@@ -611,6 +549,6 @@
         "detail": "ad_74 ran in scope_63 on 2026-04-28: $63 spend, 5832 impressions, 119 clicks."
       }
     ],
-    "rationale": "The Nashik ad_71 and Parbhani ad_73 are the only eligible creatives without active ad limits blocking spend, so they receive allocations of $59 and $69 respectively, fully utilizing the $128 budget. Ads naming the other market's parlour (ad_71 and ad_74 in Parbhani, ad_72 in Nashik) have hard stops due to active ad limits with zero max spend, preventing their use. Receipt-verified purchases confirm these allocations align with the campaign's success event and guardrail constraints."
+    "rationale": "The local creative ad_71 for Nashik (scope_63) is approved and allocated $59, while the Parbhani local creative ad_73 (scope_114) is allocated $69. Ads naming the other market's parlour (ad_72 and ad_74) are blocked by active ad limits with zero spend capacity, preventing their use in the opposite parlour's slot. Verified purchases confirm eligibility per campaign code, and the allocations sum exactly to the $128 budget with no unallocated funds."
   }
 }

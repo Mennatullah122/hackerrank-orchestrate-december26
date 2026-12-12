@@ -4,8 +4,8 @@
   "as_of": "2026-12-16",
   "question": "Barnes & Noble has $125 to commit before the playset shipping cutoff. Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner. Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:49.957836+00:00",
-  "duration_s": 3.594,
+  "recorded_at_utc": "2026-12-12T19:42:34.192425+00:00",
+  "duration_s": 3.672,
   "evidence_summary": {
     "campaign_id": "campaign_11",
     "brief_file": "barnes-and-noble.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -143,17 +145,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:49.955919+00:00",
+        "timestamp": "2026-12-12T19:42:34.186782+00:00",
         "case_id": "case_12",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 25612,
-        "output_tokens": 197,
-        "total_tokens": 25809,
+        "input_tokens": 30581,
+        "output_tokens": 198,
+        "total_tokens": 30779,
         "cached_tokens": 1920,
-        "latency_s": 3.578,
-        "estimated_cost_usd": 0.009984
+        "latency_s": 3.531,
+        "estimated_cost_usd": 0.0119732
       },
       "verification": {
         "passed": true,
@@ -183,7 +185,7 @@
         "creative_recommendations": [],
         "comparisons": [],
         "additional_evidence_refs": [],
-        "rationale": "The $125 budget is fully allocated to ad_53 in eligible Northeast (scope_46) and Midwest (scope_101) markets with $50 and $75 respectively, matching scope max spends. Net contribution per dollar of spend is highest for ad_53 in Midwest at 5.39 and Northeast at 4.70, so this order prioritizes Midwest then Northeast inventory. Other eligible ads either fail guardrails or have lower net value per dollar, so are excluded."
+        "rationale": "The $125 budget is fully allocated to ad_53 in the eligible Northeast (scope_46) and Midwest (scope_101) markets with $50 and $75 respectively, per tool-assisted math. Ad_53 shows strong net contribution per dollar spent: 5.3934 in Midwest and 4.6986 in Northeast, both meeting the secondary guardrail of playset return rate ≤13%. Other ads failed guardrails or had zero caps and are excluded from allocation."
       }
     }
   ],
@@ -509,6 +511,6 @@
         "detail": "ad_53 ran in scope_46 on 2026-12-03: $73 spend, 5251 impressions, 101 clicks."
       }
     ],
-    "rationale": "The $125 budget is fully allocated to ad_53 in eligible Northeast (scope_46) and Midwest (scope_101) markets with $50 and $75 respectively, matching scope max spends. Net contribution per dollar of spend is highest for ad_53 in Midwest at 5.39 and Northeast at 4.70, so this order prioritizes Midwest then Northeast inventory. Other eligible ads either fail guardrails or have lower net value per dollar, so are excluded."
+    "rationale": "The $125 budget is fully allocated to ad_53 in the eligible Northeast (scope_46) and Midwest (scope_101) markets with $50 and $75 respectively, per tool-assisted math. Ad_53 shows strong net contribution per dollar spent: 5.3934 in Midwest and 4.6986 in Northeast, both meeting the secondary guardrail of playset return rate ≤13%. Other ads failed guardrails or had zero caps and are excluded from allocation."
   }
 }

@@ -4,8 +4,8 @@
   "as_of": "2026-09-30",
   "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:57.087276+00:00",
-  "duration_s": 4.125,
+  "recorded_at_utc": "2026-12-12T19:42:42.499400+00:00",
+  "duration_s": 3.891,
   "evidence_summary": {
     "campaign_id": "campaign_20",
     "brief_file": "nike.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -105,24 +107,67 @@
       }
     }
   },
-  "media_inspected": [],
+  "media_inspected": [
+    {
+      "ad_id": "ad_173",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_218",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_219",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_92",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_93",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_94",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_96",
+      "ad_source": "campaign",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cache_hit": true
+    }
+  ],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:57.083785+00:00",
+        "timestamp": "2026-12-12T19:42:42.496605+00:00",
         "case_id": "case_21",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 18634,
-        "output_tokens": 258,
-        "total_tokens": 18892,
+        "input_tokens": 22088,
+        "output_tokens": 219,
+        "total_tokens": 22307,
         "cached_tokens": 1920,
-        "latency_s": 4.125,
-        "estimated_cost_usd": 0.0072904
+        "latency_s": 3.86,
+        "estimated_cost_usd": 0.0086096
       },
       "verification": {
         "passed": true,
@@ -151,17 +196,8 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_338",
-            "detail": "California ad_92 with cost_per_outcome $3.94 and return rate 5.88%"
-          },
-          {
-            "source_id": "delivery_346",
-            "detail": "New York ad_94 with cost_per_outcome $4.71 and return rate 5.56%"
-          }
-        ],
-        "rationale": "The two ads to fund are ad_92 in California with a $99 allocation and ad_94 in New York with a $55 allocation, totaling the $154 budget. Both ads have confirmed retained order return rates well below the 10% limit, providing a cushion of 4.12 and 4.44 percentage points respectively. This allocation aligns with the tool's recommendation and respects the guardrail constraints, ensuring efficient spend near but below the return ceiling."
+        "additional_evidence_refs": [],
+        "rationale": "The two ads recommended for funding are ad_92 in California with a $99 allocation and ad_94 in New York with a $55 allocation, fully utilizing the $154 budget. Both ads clear the secondary guardrail with return rates of 5.88% (ad_92, California) and 5.56% (ad_94, New York), providing a cushion of 4.12 and 4.44 percentage points respectively below the 10% return rate limit. Retained orders are confirmed for these ads, ensuring the spend aligns with the success event criteria."
       }
     }
   ],
@@ -471,22 +507,22 @@
         "detail": "air_monarch_return_rate for ad_96 in California: 4 of 22 over 7 days (18.18%)."
       },
       {
-        "source_id": "delivery_338",
-        "detail": "California ad_92 with cost_per_outcome $3.94 and return rate 5.88%"
-      },
-      {
         "source_id": "delivery_346",
-        "detail": "New York ad_94 with cost_per_outcome $4.71 and return rate 5.56%"
+        "detail": "ad_94 ran in scope_08 on 2026-09-18: $80 spend, 6497 impressions, 140 clicks."
       },
       {
         "source_id": "delivery_347",
         "detail": "ad_96 ran in scope_08 on 2026-09-18: $77 spend, 4377 impressions, 68 clicks."
       },
       {
+        "source_id": "delivery_338",
+        "detail": "ad_92 ran in scope_68 on 2026-09-16: $63 spend, 8260 impressions, 129 clicks."
+      },
+      {
         "source_id": "delivery_339",
         "detail": "ad_93 ran in scope_68 on 2026-09-18: $63 spend, 8944 impressions, 143 clicks."
       }
     ],
-    "rationale": "The two ads to fund are ad_92 in California with a $99 allocation and ad_94 in New York with a $55 allocation, totaling the $154 budget. Both ads have confirmed retained order return rates well below the 10% limit, providing a cushion of 4.12 and 4.44 percentage points respectively. This allocation aligns with the tool's recommendation and respects the guardrail constraints, ensuring efficient spend near but below the return ceiling."
+    "rationale": "The two ads recommended for funding are ad_92 in California with a $99 allocation and ad_94 in New York with a $55 allocation, fully utilizing the $154 budget. Both ads clear the secondary guardrail with return rates of 5.88% (ad_92, California) and 5.56% (ad_94, New York), providing a cushion of 4.12 and 4.44 percentage points respectively below the 10% return rate limit. Retained orders are confirmed for these ads, ensuring the spend aligns with the success event criteria."
   }
 }

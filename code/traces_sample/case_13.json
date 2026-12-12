@@ -4,8 +4,8 @@
   "as_of": "2026-01-19",
   "question": "Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:50.698607+00:00",
-  "duration_s": 3.641,
+  "recorded_at_utc": "2026-12-12T19:42:35.984914+00:00",
+  "duration_s": 3.875,
   "evidence_summary": {
     "campaign_id": "campaign_12",
     "brief_file": "ramp.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -125,17 +127,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:50.696419+00:00",
+        "timestamp": "2026-12-12T19:42:35.979953+00:00",
         "case_id": "case_13",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15534,
-        "output_tokens": 251,
-        "total_tokens": 15785,
+        "input_tokens": 16589,
+        "output_tokens": 257,
+        "total_tokens": 16846,
         "cached_tokens": 1920,
-        "latency_s": 3.609,
-        "estimated_cost_usd": 0.0060392
+        "latency_s": 3.859,
+        "estimated_cost_usd": 0.0064708
       },
       "verification": {
         "passed": true,
@@ -152,18 +154,22 @@
         "additional_evidence_refs": [
           {
             "source_id": "scope_105",
-            "detail": "Northeast scope is blocked due to all candidates failing guardrails with secondary no-show rates exceeding 15% limit."
+            "detail": "Northeast scope max spend USD 69.0 but all candidates fail guardrail or zero cap"
           },
           {
             "source_id": "scope_25",
-            "detail": "West Coast scope is blocked because all candidates fail guardrails or have pending secondary metrics beyond the 15% no-show rate limit."
+            "detail": "West Coast scope max spend USD 85.0 but all candidates fail guardrail or zero cap"
           },
           {
-            "source_id": "ad_56",
-            "detail": "Pending Northeast candidate ad_56 (scope_105) could be revisited; it needs secondary metric settlement by 2026-01-20 to clear guardrail."
+            "source_id": "delivery_203",
+            "detail": "Pending secondary metric for ad_56 in Northeast with 1 day until settle"
+          },
+          {
+            "source_id": "delivery_211",
+            "detail": "Pending secondary metric for ad_56 in West Coast with 4 days until settle"
           }
         ],
-        "rationale": "No eligible candidates clear the secondary guardrail of <=15% no-show rate in Northeast (scope_105) or West Coast (scope_25), blocking allocations there. One pending Northeast candidate (ad_56 in scope_105) could be revisited if its secondary metric settles by 2026-01-20 to clear guardrail. Given no cleared candidates, the full $200 budget remains unallocated and available for commitment today."
+        "rationale": "The Northeast and West Coast are blocked because all eligible candidates in these scopes fail the secondary guardrail or have zero capacity, as confirmed by the filtered out candidates list and secondary metric failures. One pending Northeast candidate is ad_56 (delivery_203) which could be revisited if its secondary metric (qualified_demo_no_show_rate) clears the 15% limit after settling in 1 day. Since no candidates clear guardrails or caps, the full budget of USD 200 remains unallocated today."
       }
     }
   ],
@@ -458,12 +464,12 @@
         "detail": "qualified_demo_no_show_rate for ad_57 in West Coast pending until 2026-01-23."
       },
       {
-        "source_id": "ad_56",
-        "detail": "Pending Northeast candidate ad_56 (scope_105) could be revisited; it needs secondary metric settlement by 2026-01-20 to clear guardrail."
+        "source_id": "delivery_203",
+        "detail": "Pending secondary metric for ad_56 in Northeast with 1 day until settle"
       },
       {
-        "source_id": "delivery_203",
-        "detail": "ad_56 ran in scope_105 on 2026-01-07: $65 spend, 8654 impressions, 110 clicks."
+        "source_id": "delivery_211",
+        "detail": "Pending secondary metric for ad_56 in West Coast with 4 days until settle"
       },
       {
         "source_id": "delivery_209",
@@ -474,14 +480,10 @@
         "detail": "ad_55 ran in scope_25 on 2026-01-08: $79 spend, 8704 impressions, 129 clicks."
       },
       {
-        "source_id": "delivery_211",
-        "detail": "ad_56 ran in scope_25 on 2026-01-07: $72 spend, 3583 impressions, 66 clicks."
-      },
-      {
         "source_id": "delivery_212",
         "detail": "ad_57 ran in scope_25 on 2026-01-07: $55 spend, 6624 impressions, 108 clicks."
       }
     ],
-    "rationale": "No eligible candidates clear the secondary guardrail of <=15% no-show rate in Northeast (scope_105) or West Coast (scope_25), blocking allocations there. One pending Northeast candidate (ad_56 in scope_105) could be revisited if its secondary metric settles by 2026-01-20 to clear guardrail. Given no cleared candidates, the full $200 budget remains unallocated and available for commitment today."
+    "rationale": "The Northeast and West Coast are blocked because all eligible candidates in these scopes fail the secondary guardrail or have zero capacity, as confirmed by the filtered out candidates list and secondary metric failures. One pending Northeast candidate is ad_56 (delivery_203) which could be revisited if its secondary metric (qualified_demo_no_show_rate) clears the 15% limit after settling in 1 day. Since no candidates clear guardrails or caps, the full budget of USD 200 remains unallocated today."
   }
 }

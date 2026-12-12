@@ -4,8 +4,8 @@
   "as_of": "2026-11-27",
   "question": "Flipkart is deciding whether to extend the payday ads after order starts came in. The same creative may win in Hyderabad and Pune. Show the share of that ad's observed order starts that reached delivery in each approved scope, and build the two bookings from the paid, delivered result. Give the ad credit only when an eligible first app order after the ad click is paid for and delivered.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:01.624771+00:00",
-  "duration_s": 10.156,
+  "recorded_at_utc": "2026-12-12T19:42:42.597294+00:00",
+  "duration_s": 4.688,
   "evidence_summary": {
     "campaign_id": "campaign_19",
     "brief_file": "flipkart.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -149,6 +151,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_86",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_87",
       "ad_source": "campaign",
       "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
@@ -167,6 +175,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_90",
+      "ad_source": "campaign",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_91",
       "ad_source": "peer",
       "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
@@ -179,17 +193,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:01.624771+00:00",
+        "timestamp": "2026-12-12T19:42:42.591934+00:00",
         "case_id": "case_20",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 25310,
-        "output_tokens": 249,
-        "total_tokens": 25559,
-        "cached_tokens": 0,
-        "latency_s": 10.141,
-        "estimated_cost_usd": 0.0105224
+        "input_tokens": 28229,
+        "output_tokens": 244,
+        "total_tokens": 28473,
+        "cached_tokens": 1920,
+        "latency_s": 4.657,
+        "estimated_cost_usd": 0.011106
       },
       "verification": {
         "passed": true,
@@ -221,14 +235,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_318",
-            "detail": "Delivery of ad_87 in Hyderabad with 20 first paid delivered eligible app orders"
+            "detail": "Delivery of ad_87 in Hyderabad with 20 first_paid_delivered_eligible_app_order outcomes"
           },
           {
             "source_id": "delivery_328",
-            "detail": "Delivery of ad_87 in Pune with 18 first paid delivered eligible app orders"
+            "detail": "Delivery of ad_87 in Pune with 18 first_paid_delivered_eligible_app_order outcomes"
           }
         ],
-        "rationale": "Ad ad_87 delivered 20 first paid delivered eligible app orders in Hyderabad (scope_34) and 18 in Pune (scope_09), both eligible scopes. Allocations match the recommended USD 94 and USD 74 respectively, totaling USD 168 with USD 23 unallocated from the USD 191 budget. Only eligible scopes and ads passing guardrails were included, and ad credit is given solely for paid, delivered first app orders after ad clicks as requested."
+        "rationale": "Only ad_87 passed guardrails and caps in Hyderabad (scope_34) and Pune (scope_09) with 20 and 18 paid delivered first app orders respectively. Allocations match tool recommendations exactly: $94 in Hyderabad and $74 in Pune, leaving $23 unallocated. Ad credit is given only for eligible first paid delivered app orders as requested, referencing delivery_318 and delivery_328 outcomes."
       }
     }
   ],
@@ -605,11 +619,11 @@
       },
       {
         "source_id": "delivery_318",
-        "detail": "Delivery of ad_87 in Hyderabad with 20 first paid delivered eligible app orders"
+        "detail": "Delivery of ad_87 in Hyderabad with 20 first_paid_delivered_eligible_app_order outcomes"
       },
       {
         "source_id": "delivery_328",
-        "detail": "Delivery of ad_87 in Pune with 18 first paid delivered eligible app orders"
+        "detail": "Delivery of ad_87 in Pune with 18 first_paid_delivered_eligible_app_order outcomes"
       },
       {
         "source_id": "delivery_329",
@@ -620,6 +634,6 @@
         "detail": "ad_85 ran in scope_34 on 2026-11-15: $61 spend, 4411 impressions, 95 clicks."
       }
     ],
-    "rationale": "Ad ad_87 delivered 20 first paid delivered eligible app orders in Hyderabad (scope_34) and 18 in Pune (scope_09), both eligible scopes. Allocations match the recommended USD 94 and USD 74 respectively, totaling USD 168 with USD 23 unallocated from the USD 191 budget. Only eligible scopes and ads passing guardrails were included, and ad credit is given solely for paid, delivered first app orders after ad clicks as requested."
+    "rationale": "Only ad_87 passed guardrails and caps in Hyderabad (scope_34) and Pune (scope_09) with 20 and 18 paid delivered first app orders respectively. Allocations match tool recommendations exactly: $94 in Hyderabad and $74 in Pune, leaving $23 unallocated. Ad credit is given only for eligible first paid delivered app orders as requested, referencing delivery_318 and delivery_328 outcomes."
   }
 }

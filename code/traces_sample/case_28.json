@@ -4,8 +4,8 @@
   "as_of": "2026-05-18",
   "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:02.132757+00:00",
-  "duration_s": 3.453,
+  "recorded_at_utc": "2026-12-12T19:42:46.738319+00:00",
+  "duration_s": 3.281,
   "evidence_summary": {
     "campaign_id": "campaign_27",
     "brief_file": "hersheys.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -112,17 +114,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:02.125378+00:00",
+        "timestamp": "2026-12-12T19:42:46.732580+00:00",
         "case_id": "case_28",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20582,
-        "output_tokens": 202,
-        "total_tokens": 20784,
+        "input_tokens": 21669,
+        "output_tokens": 200,
+        "total_tokens": 21869,
         "cached_tokens": 1920,
-        "latency_s": 3.453,
-        "estimated_cost_usd": 0.00798
+        "latency_s": 3.265,
+        "estimated_cost_usd": 0.0084116
       },
       "verification": {
         "passed": true,
@@ -152,7 +154,7 @@
         "creative_recommendations": [],
         "comparisons": [],
         "additional_evidence_refs": [],
-        "rationale": "Only the strongest eligible placements ad_127 in scope_81 and ad_128 in scope_22 pass the substitution guardrail with substitution rates 4.76% and 4.76% respectively, both under the 9% limit. The recommended allocations fully commit their max spend caps of $76 and $78, totaling $154, leaving $23 unallocated due to budget constraints and guardrail compliance. Substitution error risk is minimized by excluding all filtered candidates failing guardrails or substitution limits."
+        "rationale": "The binding tool-assisted math allocates $76 to ad_127 in Northeast (scope_81) and $78 to ad_128 in Midwest (scope_22), leaving $23 unallocated, strictly following eligibility and guardrails. Both booked cohorts clear the secondary guardrail with substitution rates of 4.76% each, well below the 9% limit, confirming no substitution error risk for these placements. No further substitutions or tests are proposed due to lack of test pricing or deadlines."
       }
     }
   ],
@@ -478,6 +480,6 @@
         "detail": "ad_130 ran in scope_81 on 2026-05-07: $51 spend, 4359 impressions, 110 clicks."
       }
     ],
-    "rationale": "Only the strongest eligible placements ad_127 in scope_81 and ad_128 in scope_22 pass the substitution guardrail with substitution rates 4.76% and 4.76% respectively, both under the 9% limit. The recommended allocations fully commit their max spend caps of $76 and $78, totaling $154, leaving $23 unallocated due to budget constraints and guardrail compliance. Substitution error risk is minimized by excluding all filtered candidates failing guardrails or substitution limits."
+    "rationale": "The binding tool-assisted math allocates $76 to ad_127 in Northeast (scope_81) and $78 to ad_128 in Midwest (scope_22), leaving $23 unallocated, strictly following eligibility and guardrails. Both booked cohorts clear the secondary guardrail with substitution rates of 4.76% each, well below the 9% limit, confirming no substitution error risk for these placements. No further substitutions or tests are proposed due to lack of test pricing or deadlines."
   }
 }

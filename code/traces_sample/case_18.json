@@ -4,8 +4,8 @@
   "as_of": "2026-04-13",
   "question": "Renault's dealer review wants to turn the next media reservation into attended Kangoo E-Tech drives. Use the approved Greater London and West Midlands reports. Translate the two funded dealers' reviewed no-show counts into attendance rates so the sales team can see the difference from raw booking volume. Credit the dealer for one eligible business per attended appointment in the featured Kangoo E-Tech trim.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:53.761410+00:00",
-  "duration_s": 3.796,
+  "recorded_at_utc": "2026-12-12T19:42:40.462663+00:00",
+  "duration_s": 4.469,
   "evidence_summary": {
     "campaign_id": "campaign_17",
     "brief_file": "renault.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -105,17 +107,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:53.761410+00:00",
+        "timestamp": "2026-12-12T19:42:40.453062+00:00",
         "case_id": "case_18",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 16295,
-        "output_tokens": 266,
-        "total_tokens": 16561,
-        "cached_tokens": 1920,
-        "latency_s": 3.796,
-        "estimated_cost_usd": 0.0063676
+        "input_tokens": 17306,
+        "output_tokens": 281,
+        "total_tokens": 17587,
+        "cached_tokens": 0,
+        "latency_s": 4.438,
+        "estimated_cost_usd": 0.007372
       },
       "verification": {
         "passed": true,
@@ -147,14 +149,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_294",
-            "detail": "West Midlands delivery with 1 no-show out of 14 bookings, 7.14% no-show rate"
+            "detail": "Confirmed dealer no-show rate 7.14% (1 no-show out of 14 bookings) in West Midlands with ad_76."
           },
           {
-            "source_id": "delivery_286",
-            "detail": "Greater London delivery with 1 no-show out of 13 bookings, 7.69% no-show rate"
+            "source_id": "delivery_295",
+            "detail": "Pending dealer no-show rate with ad_75 in Greater London; 10 attended outcomes from 11 bookings."
           }
         ],
-        "rationale": "Allocated $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London per tool recommendations, leaving $54 unallocated within the $200 budget. West Midlands dealer shows a 7.14% no-show rate (1 no-show/14 bookings) and Greater London dealer a 7.69% no-show rate (1 no-show/13 bookings), both well below the 18% limit, translating raw bookings into attended test drives credited as one eligible business each."
+        "rationale": "The recommended allocations are $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London, leaving $54 unallocated per tool-assisted math. The confirmed dealer no-show rate for ad_76 in West Midlands is 7.14% (1 no-show from 14 bookings), while ad_75 in Greater London has 10 attended outcomes from 11 bookings with pending no-show rate. These translate dealer booking volumes into attendance rates, crediting one eligible business per attended Kangoo E-Tech test drive as requested."
       }
     }
   ],
@@ -465,21 +467,21 @@
       },
       {
         "source_id": "delivery_294",
-        "detail": "West Midlands delivery with 1 no-show out of 14 bookings, 7.14% no-show rate"
-      },
-      {
-        "source_id": "delivery_286",
-        "detail": "Greater London delivery with 1 no-show out of 13 bookings, 7.69% no-show rate"
+        "detail": "Confirmed dealer no-show rate 7.14% (1 no-show out of 14 bookings) in West Midlands with ad_76."
       },
       {
         "source_id": "delivery_295",
-        "detail": "ad_75 ran in scope_12 on 2026-04-02: $78 spend, 3757 impressions, 122 clicks."
+        "detail": "Pending dealer no-show rate with ad_75 in Greater London; 10 attended outcomes from 11 bookings."
+      },
+      {
+        "source_id": "delivery_286",
+        "detail": "ad_75 ran in scope_122 on 2026-04-02: $71 spend, 6523 impressions, 149 clicks."
       },
       {
         "source_id": "delivery_287",
         "detail": "ad_76 ran in scope_122 on 2026-04-02: $67 spend, 6381 impressions, 128 clicks."
       }
     ],
-    "rationale": "Allocated $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London per tool recommendations, leaving $54 unallocated within the $200 budget. West Midlands dealer shows a 7.14% no-show rate (1 no-show/14 bookings) and Greater London dealer a 7.69% no-show rate (1 no-show/13 bookings), both well below the 18% limit, translating raw bookings into attended test drives credited as one eligible business each."
+    "rationale": "The recommended allocations are $78 to ad_76 in West Midlands and $68 to ad_75 in Greater London, leaving $54 unallocated per tool-assisted math. The confirmed dealer no-show rate for ad_76 in West Midlands is 7.14% (1 no-show from 14 bookings), while ad_75 in Greater London has 10 attended outcomes from 11 bookings with pending no-show rate. These translate dealer booking volumes into attendance rates, crediting one eligible business per attended Kangoo E-Tech test drive as requested."
   }
 }

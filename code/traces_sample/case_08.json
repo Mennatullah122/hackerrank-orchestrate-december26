@@ -4,8 +4,8 @@
   "as_of": "2026-05-07",
   "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:46.363356+00:00",
-  "duration_s": 4.281,
+  "recorded_at_utc": "2026-12-12T19:42:30.509034+00:00",
+  "duration_s": 5.328,
   "evidence_summary": {
     "campaign_id": "campaign_07",
     "brief_file": "dailyobjects.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -133,17 +135,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:46.361039+00:00",
+        "timestamp": "2026-12-12T19:42:30.500119+00:00",
         "case_id": "case_08",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 21121,
-        "output_tokens": 244,
-        "total_tokens": 21365,
-        "cached_tokens": 0,
-        "latency_s": 4.265,
-        "estimated_cost_usd": 0.0088388
+        "input_tokens": 23028,
+        "output_tokens": 195,
+        "total_tokens": 23223,
+        "cached_tokens": 1920,
+        "latency_s": 5.313,
+        "estimated_cost_usd": 0.0089472
       },
       "verification": {
         "passed": true,
@@ -165,17 +167,8 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_118",
-            "detail": "Eligible Stack Leatherette orders paid, fulfilled, and kept after return window: 15 outcomes with 1 return in 16 total orders (6.25% return rate)."
-          },
-          {
-            "source_id": "scope_119",
-            "detail": "Scope max spend USD 82.0 with one Stack Leatherette buy left before stock refresh."
-          }
-        ],
-        "rationale": "The only eligible and guardrail-passing Stack Leatherette buy left is ad_36 in Mumbai (scope_119) with a max spend of $82, allocated fully. Counting one additional return in the cohort raises the return rate from 6.25% to approximately 12.5%, exceeding the 9% guardrail, which would fail release approval. The remaining $49 of the $131 budget remains unallocated due to no other eligible scopes with capacity."
+        "additional_evidence_refs": [],
+        "rationale": "The only funded variant eligible for allocation is ad_36 in scope_119 with a max spend of $82, fully allocated here, leaving $49 unallocated as per tool-assisted math. Counting eligible Stack Leatherette orders in scope_119 for ad_36 shows 16 orders (denominator) with 1 return (numerator), a 6.25% return rate confirmed below the 9% limit. Stress-testing by adding one more return raises the return rate to 12.5%, exceeding the 9% guardrail, which would fail release approval and justify holding further spend."
       }
     }
   ],
@@ -544,18 +537,18 @@
         "detail": "compatible_case_return_rate for ad_36 in Delhi NCR: 5 of 25 over 7 days (20.0%)."
       },
       {
-        "source_id": "delivery_118",
-        "detail": "Eligible Stack Leatherette orders paid, fulfilled, and kept after return window: 15 outcomes with 1 return in 16 total orders (6.25% return rate)."
-      },
-      {
         "source_id": "delivery_119",
         "detail": "ad_32 ran in scope_119 on 2026-04-24: $77 spend, 7957 impressions, 149 clicks."
+      },
+      {
+        "source_id": "delivery_118",
+        "detail": "ad_36 ran in scope_119 on 2026-04-26: $51 spend, 5623 impressions, 121 clicks."
       },
       {
         "source_id": "delivery_129",
         "detail": "ad_34 ran in scope_24 on 2026-04-25: $64 spend, 3236 impressions, 85 clicks."
       }
     ],
-    "rationale": "The only eligible and guardrail-passing Stack Leatherette buy left is ad_36 in Mumbai (scope_119) with a max spend of $82, allocated fully. Counting one additional return in the cohort raises the return rate from 6.25% to approximately 12.5%, exceeding the 9% guardrail, which would fail release approval. The remaining $49 of the $131 budget remains unallocated due to no other eligible scopes with capacity."
+    "rationale": "The only funded variant eligible for allocation is ad_36 in scope_119 with a max spend of $82, fully allocated here, leaving $49 unallocated as per tool-assisted math. Counting eligible Stack Leatherette orders in scope_119 for ad_36 shows 16 orders (denominator) with 1 return (numerator), a 6.25% return rate confirmed below the 9% limit. Stress-testing by adding one more return raises the return rate to 12.5%, exceeding the 9% guardrail, which would fail release approval and justify holding further spend."
   }
 }

@@ -10,7 +10,7 @@ from __future__ import annotations
 from collections import defaultdict
 from dataclasses import dataclass, field
 import re
-from typing import Any
+from typing import Any, Optional
 
 from agent.schemas import CampaignPlan
 from tools.data_store import MarketingRequest
@@ -25,6 +25,31 @@ _CREATIVE_TEST_CUE_RX = re.compile(
     r"framing|cup|creative|headline|cta|visual|hook|cut|text|brief)\b",
     re.I,
 )
+_TEST_PRICE_RX = re.compile(
+    r"(\$\d+(?:\.\d+)?[^.]{0,35}\b(per[- ]arm|each arm|for each arm|arm|fee|experiment)\b|"
+    r"\b(per[- ]arm|setup fee|one-time fee|production fee)\b)",
+    re.I,
+)
+_TEST_DDL_RX = re.compile(
+    r"\b(?:result(?:s)?|settle(?:d)?|readout|decision|needed|use(?:d)?|ready)\b[^.]{0,45}?\bby\s+\d{4}-\d{2}-\d{2}\b|"
+    r"\b(?:settle|finish|complete)\s+in\s+time\b",
+    re.I,
+)
+_TS_PAIR_RX = re.compile(r"(\d{1,2}):(\d{2}(?:\.\d+)?)\s*[–\-—]\s*(\d{1,2}):(\d{2}(?:\.\d+)?)")
+_GENERIC_VARIED = {
+    "ad_id",
+    "ad_variant_id",
+    "ad",
+    "variant",
+    "creative",
+    "presentation",
+    "ad variant",
+    "ad creative",
+}
+
+
+def _ts_to_ms(mins_s: str, secs_s: str) -> int:
+    return int(round((int(mins_s) * 60 + float(secs_s)) * 1000))
 
 
 @dataclass
@@ -45,6 +70,8 @@ def verify_plan(
     plan: CampaignPlan,
     request: MarketingRequest,
     dossier: dict[str, Any],
+    *,
+    tool_math: Optional[dict[str, Any]] = None,
 ) -> VerificationResult:
     """Validate a CampaignPlan against the request and as_of-filtered evidence dossier."""
     errors: list[str] = []
@@ -194,6 +221,24 @@ def verify_plan(
             f"expected budget_usd={request.budget_usd}."
         )
 
+    # Binding post-filter computed allocation check when tool_math is provided
+    if tool_math is not None:
+        expected_map = {
+            (a["ad_variant_id"], a["scope"]["scope_id"]): round(float(a["allocation_usd"]), 2)
+            for a in tool_math.get("tool_recommended_allocations", [])
+        }
+        actual_map = {
+            (a.ad_variant_id, a.scope.scope_id): round(float(a.allocation_usd), 2)
+            for a in plan.allocations
+        }
+        expected_unalloc = round(float(tool_math.get("tool_unallocated_budget_usd", 0.0)), 2)
+        if actual_map != expected_map or abs(round(plan.unallocated_budget_usd, 2) - expected_unalloc) > 0.01:
+            errors.append(
+                f"Allocations must match post-filter tool_assisted_math: got {actual_map} "
+                f"(unalloc={plan.unallocated_budget_usd}), expected {expected_map} "
+                f"(unalloc={expected_unalloc})."
+            )
+
     # 7. Evidence reference validation (no hallucinated or post-cutoff IDs)
     valid_ids = set(dossier["valid_source_ids"])
     if not plan.evidence_refs:
@@ -276,7 +321,25 @@ def verify_plan(
     # 9. Comparisons contract checks
     visible_comp_ids = {t["comparison_id"] for t in dossier.get("ab_tests", [])}
     analyzed_comp_ids = set()
+    parsed_test = dossier.get("parsed_test_terms", {})
+    question_has_test_price = (
+        parsed_test.get("per_arm_cost_usd") is not None
+        or bool(_TEST_PRICE_RX.search(request.question))
+    )
+    question_has_test_deadline = (
+        parsed_test.get("result_deadline") is not None
+        or bool(_TEST_DDL_RX.search(request.question))
+    )
+
     for comp in plan.comparisons:
+        # Reject generic placeholder values in varied
+        for v_item in comp.varied:
+            if v_item.strip().lower() in _GENERIC_VARIED:
+                errors.append(
+                    f"Comparison varied entry '{v_item}' is too generic; state the concrete "
+                    "difference (copy/language, visual render, CTA, or played video window)."
+                )
+
         if comp.status == "analyzed":
             if not comp.comparison_id:
                 errors.append("Analyzed comparison is missing comparison_id.")
@@ -297,25 +360,42 @@ def verify_plan(
                 )
             if not comp.decision_rule:
                 errors.append("Proposed comparison is missing 'decision_rule'.")
-            if (
-                comp.available_for_test_usd is not None
-                and abs(comp.available_for_test_usd - plan.unallocated_budget_usd) > 1e-4
-            ):
-                errors.append(
-                    f"Proposed comparison available_for_test_usd={comp.available_for_test_usd} "
-                    f"does not match unallocated_budget_usd={plan.unallocated_budget_usd}."
-                )
-            if (
-                comp.estimated_cost_usd is not None
-                and comp.available_for_test_usd is not None
-                and comp.fits_budget is not None
-            ):
-                expected_fit = comp.available_for_test_usd + 1e-6 >= comp.estimated_cost_usd
-                if comp.fits_budget != expected_fit:
+            if not question_has_test_price:
+                extra_fields = comp.model_extra or {}
+                if (
+                    comp.estimated_cost_usd is not None
+                    or comp.available_for_test_usd is not None
+                    or comp.fits_budget is not None
+                    or extra_fields.get("shortfall_usd") is not None
+                ):
                     errors.append(
-                        f"Proposed comparison fits_budget={comp.fits_budget} inconsistent with "
-                        f"available={comp.available_for_test_usd} vs estimated={comp.estimated_cost_usd}."
+                        "Question does NOT provide test pricing, so estimated_cost_usd, "
+                        "available_for_test_usd, fits_budget, and shortfall_usd MUST be null."
                     )
+            else:
+                if (
+                    comp.available_for_test_usd is not None
+                    and abs(comp.available_for_test_usd - plan.unallocated_budget_usd) > 1e-4
+                ):
+                    errors.append(
+                        f"Proposed comparison available_for_test_usd={comp.available_for_test_usd} "
+                        f"does not match unallocated_budget_usd={plan.unallocated_budget_usd}."
+                    )
+                if (
+                    comp.estimated_cost_usd is not None
+                    and comp.available_for_test_usd is not None
+                    and comp.fits_budget is not None
+                ):
+                    expected_fit = comp.available_for_test_usd + 1e-6 >= comp.estimated_cost_usd
+                    if comp.fits_budget != expected_fit:
+                        errors.append(
+                            f"Proposed comparison fits_budget={comp.fits_budget} inconsistent with "
+                            f"available={comp.available_for_test_usd} vs estimated={comp.estimated_cost_usd}."
+                        )
+            if not question_has_test_deadline and comp.fits_deadline is not None:
+                errors.append(
+                    "Question does NOT give a test-result deadline, so fits_deadline MUST be null."
+                )
 
     if visible_comp_ids and not analyzed_comp_ids:
         warnings.append(
@@ -342,12 +422,60 @@ def verify_plan(
                 "creative_recommendations_json MUST include the corresponding concrete edit entry."
             )
 
-    # 10. Creative recommendation source_id validation
+    # 10. Creative recommendation source_id & strict video-segment timestamp validation
+    segs_by_id: dict[str, dict[str, Any]] = {}
+    segs_by_ad: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    played_windows_by_ad: dict[str, list[tuple[int, int]]] = defaultdict(list)
+    for v in dossier.get("video_segment_metrics", []):
+        segs = v.get("segments", [])
+        if segs and v.get("ad_id"):
+            played_windows_by_ad[v["ad_id"]].append(
+                (min(s["segment_start_ms"] for s in segs), max(s["segment_end_ms"] for s in segs))
+            )
+        for s in segs:
+            segs_by_id[s["segment_report_id"]] = s
+            if v.get("ad_id"):
+                segs_by_ad[v["ad_id"]].append(s)
+
     for cr in plan.creative_recommendations:
         if cr.source_id is not None and cr.source_id not in valid_ids:
             errors.append(
                 f"creative_recommendations source_id '{cr.source_id}' not in as_of-visible records."
             )
+        ref = (cr.reference or "").strip()
+        m_pair = _TS_PAIR_RX.search(ref) if ref else None
+        if cr.source_id and cr.source_id.startswith("video-segment_") and cr.source_id in segs_by_id:
+            seg = segs_by_id[cr.source_id]
+            if not m_pair:
+                errors.append(
+                    f"creative_recommendations cites {cr.source_id} but reference '{ref}' "
+                    f"is missing exact timestamp range '{seg['timestamp_range']}'."
+                )
+            else:
+                s_ms = _ts_to_ms(m_pair.group(1), m_pair.group(2))
+                e_ms = _ts_to_ms(m_pair.group(3), m_pair.group(4))
+                if abs(s_ms - seg["segment_start_ms"]) > 150 or abs(e_ms - seg["segment_end_ms"]) > 150:
+                    errors.append(
+                        f"creative_recommendations timestamp '{m_pair.group(0)}' does not match "
+                        f"{cr.source_id} exact bounds '{seg['timestamp_range']}'."
+                    )
+        elif m_pair and cr.ad_variant_id and cr.ad_variant_id in segs_by_ad:
+            s_ms = _ts_to_ms(m_pair.group(1), m_pair.group(2))
+            e_ms = _ts_to_ms(m_pair.group(3), m_pair.group(4))
+            matches_seg = any(
+                abs(s_ms - s["segment_start_ms"]) <= 150 and abs(e_ms - s["segment_end_ms"]) <= 150
+                for s in segs_by_ad[cr.ad_variant_id]
+            )
+            matches_win = any(
+                abs(s_ms - ws) <= 150 and abs(e_ms - we) <= 150
+                for ws, we in played_windows_by_ad.get(cr.ad_variant_id, [])
+            )
+            if not (matches_seg or matches_win):
+                valid_ranges = [s["timestamp_range"] for s in segs_by_ad[cr.ad_variant_id]]
+                errors.append(
+                    f"creative_recommendations timestamp '{m_pair.group(0)}' for {cr.ad_variant_id} "
+                    f"must use exact video_segment_metrics bounds ({valid_ranges})."
+                )
 
     if not plan.rationale or not plan.rationale.strip():
         errors.append("rationale must not be empty.")

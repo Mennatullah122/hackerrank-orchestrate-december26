@@ -4,8 +4,8 @@
   "as_of": "2026-01-17",
   "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:42.749677+00:00",
-  "duration_s": 6.281,
+  "recorded_at_utc": "2026-12-12T19:42:25.152671+00:00",
+  "duration_s": 5.5,
   "evidence_summary": {
     "campaign_id": "campaign_01",
     "brief_file": "ikea.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -133,6 +135,12 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_05",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_143",
       "ad_source": "campaign",
       "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
@@ -142,6 +150,12 @@
       "ad_id": "ad_144",
       "ad_source": "campaign",
       "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_212",
+      "ad_source": "campaign",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
       "cache_hit": true
     },
     {
@@ -157,17 +171,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:42.748643+00:00",
+        "timestamp": "2026-12-12T19:42:25.148365+00:00",
         "case_id": "case_02",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 19628,
-        "output_tokens": 289,
-        "total_tokens": 19917,
+        "input_tokens": 22649,
+        "output_tokens": 281,
+        "total_tokens": 22930,
         "cached_tokens": 1920,
-        "latency_s": 6.219,
-        "estimated_cost_usd": 0.0077376
+        "latency_s": 5.437,
+        "estimated_cost_usd": 0.0089332
       },
       "verification": {
         "passed": true,
@@ -198,23 +212,15 @@
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "delivery_16",
-            "detail": "Delivery for Chicago kit requests copied by IKEA reviewer"
-          },
-          {
-            "source_id": "scope_40",
-            "detail": "Chicago audience eligible and bookable"
-          },
-          {
             "source_id": "delivery_06",
-            "detail": "Delivery for New York kit requests copied by IKEA reviewer"
+            "detail": "Delivery with 19 confirmed eligible kit requests for New York City from ad_05."
           },
           {
-            "source_id": "scope_54",
-            "detail": "New York audience eligible and bookable"
+            "source_id": "delivery_16",
+            "detail": "Delivery with 19 confirmed eligible kit requests for Chicago from ad_04."
           }
         ],
-        "rationale": "The 30 Chicago kit requests came from delivery_16 under scope_40, which is eligible and bookable; similarly, New York requests came from delivery_06 under scope_54. Allocating $77 to each city scope matches their max spend caps and totals $154, leaving $17 unallocated from the $171 budget. Using city name alone is misleading because only these specific eligible scopes (scope_40 Chicago and scope_54 New York) clear guardrails and have confirmed eligible kit requests, while other Chicago scopes or deliveries are ineligible or fail guardrails."
+        "rationale": "The 30 Chicago kit requests came from delivery_16 (ad_04), which is eligible and can be booked with a $77 cap. The New York City allocation is from delivery_06 (ad_05) with 19 confirmed eligible kit requests and a $77 cap. Allocating $77 to each city and leaving $17 unallocated matches the $171 budget exactly. Using city name alone is misleading because multiple deliveries exist per city with varying eligibility and guardrail compliance; only delivery_16 (Chicago) and delivery_06 (New York) pass guardrails and caps, confirming each eligible kit request once after fulfillment."
       }
     }
   ],
@@ -590,12 +596,12 @@
         "detail": "kit_request_rejection_rate for ad_05 in New York City: 1 of 20 over 3 days (5.0%)."
       },
       {
-        "source_id": "delivery_16",
-        "detail": "Delivery for Chicago kit requests copied by IKEA reviewer"
+        "source_id": "delivery_06",
+        "detail": "Delivery with 19 confirmed eligible kit requests for New York City from ad_05."
       },
       {
-        "source_id": "delivery_06",
-        "detail": "Delivery for New York kit requests copied by IKEA reviewer"
+        "source_id": "delivery_16",
+        "detail": "Delivery with 19 confirmed eligible kit requests for Chicago from ad_04."
       },
       {
         "source_id": "delivery_17",
@@ -606,6 +612,6 @@
         "detail": "ad_04 ran in scope_54 on 2026-01-06: $82 spend, 5987 impressions, 95 clicks."
       }
     ],
-    "rationale": "The 30 Chicago kit requests came from delivery_16 under scope_40, which is eligible and bookable; similarly, New York requests came from delivery_06 under scope_54. Allocating $77 to each city scope matches their max spend caps and totals $154, leaving $17 unallocated from the $171 budget. Using city name alone is misleading because only these specific eligible scopes (scope_40 Chicago and scope_54 New York) clear guardrails and have confirmed eligible kit requests, while other Chicago scopes or deliveries are ineligible or fail guardrails."
+    "rationale": "The 30 Chicago kit requests came from delivery_16 (ad_04), which is eligible and can be booked with a $77 cap. The New York City allocation is from delivery_06 (ad_05) with 19 confirmed eligible kit requests and a $77 cap. Allocating $77 to each city and leaving $17 unallocated matches the $171 budget exactly. Using city name alone is misleading because multiple deliveries exist per city with varying eligibility and guardrail compliance; only delivery_16 (Chicago) and delivery_06 (New York) pass guardrails and caps, confirming each eligible kit request once after fulfillment."
   }
 }

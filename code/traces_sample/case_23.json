@@ -4,8 +4,8 @@
   "as_of": "2026-07-19",
   "question": "CHAGEE has run out of Los Angeles pickup slots. In Orange County, the apparent winner on fulfilled volume lost customers after ordering. Compare its cancellations with those of the ad you would actually buy and say how much of the $137 can go into the available pickup window. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:58.668702+00:00",
-  "duration_s": 4.907,
+  "recorded_at_utc": "2026-12-12T19:42:46.249139+00:00",
+  "duration_s": 5.766,
   "evidence_summary": {
     "campaign_id": "campaign_22",
     "brief_file": "chagee.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -190,17 +192,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:58.666118+00:00",
+        "timestamp": "2026-12-12T19:42:46.245595+00:00",
         "case_id": "case_23",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 25179,
-        "output_tokens": 276,
-        "total_tokens": 25455,
-        "cached_tokens": 0,
-        "latency_s": 4.891,
-        "estimated_cost_usd": 0.0105132
+        "input_tokens": 33908,
+        "output_tokens": 425,
+        "total_tokens": 34333,
+        "cached_tokens": 1920,
+        "latency_s": 5.719,
+        "estimated_cost_usd": 0.0136672
       },
       "verification": {
         "passed": true,
@@ -225,22 +227,38 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_380",
-            "detail": "Orange County ad_103 with 4.55% cancellation rate meeting guardrail"
+            "detail": "Delivery for ad_103 in Orange County with 4.55% cancellation rate meeting the 9% limit"
           },
           {
-            "source_id": "delivery_381",
-            "detail": "Orange County ad_104 with pending cancellation rate near limit"
+            "source_id": "delivery_383",
+            "detail": "Delivery for ad_101 in Orange County with 7.14% cancellation rate meeting the 9% limit"
           },
           {
             "source_id": "delivery_379",
-            "detail": "Orange County ad_102 with 19.35% cancellation rate failing guardrail"
+            "detail": "Delivery for ad_102 in Orange County with 19.35% cancellation rate exceeding the 9% limit"
           },
           {
-            "source_id": "scope_79",
-            "detail": "Los Angeles scopes have zero max spend, no allocation possible"
+            "source_id": "delivery_381",
+            "detail": "Delivery for ad_104 in Orange County with pending cancellation rate"
+          },
+          {
+            "source_id": "delivery_373",
+            "detail": "Delivery for ad_101 in Los Angeles with 7.69% cancellation rate meeting the 9% limit"
+          },
+          {
+            "source_id": "delivery_370",
+            "detail": "Delivery for ad_102 in Los Angeles with 4.35% cancellation rate meeting the 9% limit"
+          },
+          {
+            "source_id": "delivery_372",
+            "detail": "Delivery for ad_103 in Los Angeles with 5.88% cancellation rate meeting the 9% limit"
+          },
+          {
+            "source_id": "delivery_369",
+            "detail": "Delivery for ad_104 in Los Angeles with 17.86% cancellation rate exceeding the 9% limit"
           }
         ],
-        "rationale": "Los Angeles pickup slots are fully exhausted with zero max spend USD available, so no allocation is possible there. In Orange County, the recommended ad_103 has a confirmed cancellation rate of 4.55% well below the 9% limit, while the apparent winner ad_102 has a high 19.35% cancellation rate failing the guardrail. Therefore, $77 of the $137 budget can be allocated to ad_103 in Orange County, leaving $60 unallocated due to pickup window constraints and guardrail compliance."
+        "rationale": "Los Angeles pickup slots are fully allocated with zero max spend, so no budget is allocated there. In Orange County, ad_103 is recommended with $77 allocation and a 4.55% cancellation rate well below the 9% limit, while the apparent winner ad_101 has a higher 7.14% cancellation rate but worse cost per outcome ($5.77 vs $3.48). The remaining $60 of the $137 budget remains unallocated due to pickup slot constraints and guardrail compliance."
       }
     }
   ],
@@ -610,21 +628,41 @@
       },
       {
         "source_id": "delivery_380",
-        "detail": "Orange County ad_103 with 4.55% cancellation rate meeting guardrail"
+        "detail": "Delivery for ad_103 in Orange County with 4.55% cancellation rate meeting the 9% limit"
       },
       {
-        "source_id": "delivery_381",
-        "detail": "Orange County ad_104 with pending cancellation rate near limit"
+        "source_id": "delivery_383",
+        "detail": "Delivery for ad_101 in Orange County with 7.14% cancellation rate meeting the 9% limit"
       },
       {
         "source_id": "delivery_379",
-        "detail": "Orange County ad_102 with 19.35% cancellation rate failing guardrail"
+        "detail": "Delivery for ad_102 in Orange County with 19.35% cancellation rate exceeding the 9% limit"
+      },
+      {
+        "source_id": "delivery_381",
+        "detail": "Delivery for ad_104 in Orange County with pending cancellation rate"
+      },
+      {
+        "source_id": "delivery_373",
+        "detail": "Delivery for ad_101 in Los Angeles with 7.69% cancellation rate meeting the 9% limit"
+      },
+      {
+        "source_id": "delivery_370",
+        "detail": "Delivery for ad_102 in Los Angeles with 4.35% cancellation rate meeting the 9% limit"
+      },
+      {
+        "source_id": "delivery_372",
+        "detail": "Delivery for ad_103 in Los Angeles with 5.88% cancellation rate meeting the 9% limit"
+      },
+      {
+        "source_id": "delivery_369",
+        "detail": "Delivery for ad_104 in Los Angeles with 17.86% cancellation rate exceeding the 9% limit"
       },
       {
         "source_id": "delivery_371",
         "detail": "ad_106 ran in scope_79 on 2026-07-08: $51 spend, 5054 impressions, 94 clicks."
       }
     ],
-    "rationale": "Los Angeles pickup slots are fully exhausted with zero max spend USD available, so no allocation is possible there. In Orange County, the recommended ad_103 has a confirmed cancellation rate of 4.55% well below the 9% limit, while the apparent winner ad_102 has a high 19.35% cancellation rate failing the guardrail. Therefore, $77 of the $137 budget can be allocated to ad_103 in Orange County, leaving $60 unallocated due to pickup window constraints and guardrail compliance."
+    "rationale": "Los Angeles pickup slots are fully allocated with zero max spend, so no budget is allocated there. In Orange County, ad_103 is recommended with $77 allocation and a 4.55% cancellation rate well below the 9% limit, while the apparent winner ad_101 has a higher 7.14% cancellation rate but worse cost per outcome ($5.77 vs $3.48). The remaining $60 of the $137 budget remains unallocated due to pickup slot constraints and guardrail compliance."
   }
 }

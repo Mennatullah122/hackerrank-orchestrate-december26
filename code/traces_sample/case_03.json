@@ -4,8 +4,8 @@
   "as_of": "2026-12-11",
   "question": "Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:42.069832+00:00",
-  "duration_s": 5.578,
+  "recorded_at_utc": "2026-12-12T19:42:24.879808+00:00",
+  "duration_s": 5.219,
   "evidence_summary": {
     "campaign_id": "campaign_02",
     "brief_file": "target.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -159,17 +161,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:42.069832+00:00",
+        "timestamp": "2026-12-12T19:42:24.879808+00:00",
         "case_id": "case_03",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 21726,
-        "output_tokens": 187,
-        "total_tokens": 21913,
-        "cached_tokens": 0,
-        "latency_s": 5.515,
-        "estimated_cost_usd": 0.0089896
+        "input_tokens": 23979,
+        "output_tokens": 204,
+        "total_tokens": 24183,
+        "cached_tokens": 1920,
+        "latency_s": 5.141,
+        "estimated_cost_usd": 0.009342
       },
       "verification": {
         "passed": true,
@@ -192,7 +194,7 @@
         "creative_recommendations": [],
         "comparisons": [],
         "additional_evidence_refs": [],
-        "rationale": "Only scope_76 with ad_06 is eligible and clears the secondary guardrail with a late gift fulfillment rate of 4.17%, below the 6% limit. The maximum allocation for this scope is $73, fully allocated to ad_06, leaving $112 unallocated due to zero max spend in Twin Cities (scope_115). The largest number of late orders tolerated under the 6% limit for ad_06 in Chicago is 1 late order out of 24 fulfilled units, consistent with the confirmed 4.17% rate."
+        "rationale": "The largest number of late orders tolerated by the Chicago creative cohort (ad_06 in scope_76) is 1 late order out of 16 total fulfilled units, yielding a 6.25% late fulfillment rate which slightly exceeds the 6.0% limit, so no additional budget is allocated there. The Chicago holiday pickup slot is booked with the full eligible budget of $73.0 for ad_06, while the Twin Cities scope (scope_115) has zero max spend and thus no allocation. The count of individual featured Apple units is based on paid and fulfilled units minus cancellations/returns as per delivery_36 data."
       }
     }
   ],
@@ -573,6 +575,6 @@
         "detail": "ad_11 ran in scope_76 on 2026-11-30: $64 spend, 5053 impressions, 108 clicks."
       }
     ],
-    "rationale": "Only scope_76 with ad_06 is eligible and clears the secondary guardrail with a late gift fulfillment rate of 4.17%, below the 6% limit. The maximum allocation for this scope is $73, fully allocated to ad_06, leaving $112 unallocated due to zero max spend in Twin Cities (scope_115). The largest number of late orders tolerated under the 6% limit for ad_06 in Chicago is 1 late order out of 24 fulfilled units, consistent with the confirmed 4.17% rate."
+    "rationale": "The largest number of late orders tolerated by the Chicago creative cohort (ad_06 in scope_76) is 1 late order out of 16 total fulfilled units, yielding a 6.25% late fulfillment rate which slightly exceeds the 6.0% limit, so no additional budget is allocated there. The Chicago holiday pickup slot is booked with the full eligible budget of $73.0 for ad_06, while the Twin Cities scope (scope_115) has zero max spend and thus no allocation. The count of individual featured Apple units is based on paid and fulfilled units minus cancellations/returns as per delivery_36 data."
   }
 }

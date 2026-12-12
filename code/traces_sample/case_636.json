@@ -4,8 +4,8 @@
   "as_of": "2026-11-22",
   "question": "The release-notes team can reserve an experiment at $25 of media for each arm. First book the current Copilot ad with mature results up to the Northeast rollout cap. Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum. A rollout success is an attributed new install followed by a first assigned workflow whose output is verified.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:14.616607+00:00",
-  "duration_s": 10.437,
+  "recorded_at_utc": "2026-12-12T19:43:09.669558+00:00",
+  "duration_s": 15.11,
   "evidence_summary": {
     "campaign_id": "campaign_30",
     "brief_file": "github.md",
@@ -22,17 +22,22 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": true,
     "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_139",
+          "verdict": "pass",
+          "reason": "Ad copy in English matches campaign language; active ad limit clearance for Northeast rollout."
+        },
+        {
+          "ad_variant_id": "ad_142",
+          "verdict": "pass",
+          "reason": "Ad copy in English matches campaign language; no active ad limit restrictions."
+        }
+      ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
-      "ad_unit_values": [
-        {
-          "ad_id": "ad_139",
-          "unit_value_usd": 0.0,
-          "effective_on": "2026-11-22",
-          "source_note": "Signed Northeast rollout clearance for the workflow-led ad."
-        }
-      ],
+      "ad_unit_values": [],
       "full_budget_exclusive_alternative": false,
       "require_positive_net_value": false,
       "zero_rollout_hold": false,
@@ -41,21 +46,26 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Reserve experiment media at $25 per arm; first book ad_139 up to Northeast rollout cap of $90; no exclusions or minimum outcomes specified; no full budget exclusivity or positive net value requirement; test terms extracted from question and parsed test terms."
+      "rule_notes": "Both ads comply with English copy language and active ad limits. Only ad_139 has a signed trafficking handoff for Northeast rollout. The question specifies a $25 media cost per test arm and a controlled test with two arms. No exclusions or positive net value requirements found."
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_139",
+            "verdict": "pass",
+            "reason": "Ad copy in English matches campaign language; active ad limit clearance for Northeast rollout."
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "verdict": "pass",
+            "reason": "Ad copy in English matches campaign language; no active ad limit restrictions."
+          }
+        ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
-        "ad_unit_values": [
-          {
-            "ad_id": "ad_139",
-            "unit_value_usd": 0.0,
-            "effective_on": "2026-11-22",
-            "source_note": "Signed Northeast rollout clearance for the workflow-led ad."
-          }
-        ],
+        "ad_unit_values": [],
         "full_budget_exclusive_alternative": false,
         "require_positive_net_value": false,
         "zero_rollout_hold": false,
@@ -64,7 +74,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Reserve experiment media at $25 per arm; first book ad_139 up to Northeast rollout cap of $90; no exclusions or minimum outcomes specified; no full budget exclusivity or positive net value requirement; test terms extracted from question and parsed test terms."
+        "rule_notes": "Both ads comply with English copy language and active ad limits. Only ad_139 has a signed trafficking handoff for Northeast rollout. The question specifies a $25 media cost per test arm and a controlled test with two arms. No exclusions or positive net value requirements found."
       },
       "filtered_out_candidates": [
         {
@@ -105,17 +115,99 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:14.614454+00:00",
+        "timestamp": "2026-12-12T19:43:03.712378+00:00",
         "case_id": "case_636",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 6759,
-        "output_tokens": 518,
-        "total_tokens": 7277,
+        "input_tokens": 7204,
+        "output_tokens": 442,
+        "total_tokens": 7646,
         "cached_tokens": 1920,
-        "latency_s": 7.047,
-        "estimated_cost_usd": 0.0029564
+        "latency_s": 6.344,
+        "estimated_cost_usd": 0.0030128
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_636",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_139",
+            "scope": {
+              "scope_id": "scope_327"
+            },
+            "allocation_usd": 90.0
+          }
+        ],
+        "unallocated_budget_usd": 60.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current Copilot ad with mature results",
+              "Copilot ad with edited sentence about verification"
+            ],
+            "varied": [
+              "Ad copy sentence about verification changed from 'Run the assigned steps and check the result in your practice organization.' to a new test sentence"
+            ],
+            "held_fixed": [
+              "English language copy",
+              "CTA: Download",
+              "Media path: media/github/automate-release-notes-1123269653856922.mp4",
+              "Signed Northeast rollout clearance for the workflow-led ad"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0",
+            "estimated_cost_usd": 50.0,
+            "available_for_test_usd": 60.0,
+            "fits_budget": true,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad-limit_69",
+            "detail": "Signed Northeast rollout clearance for ad_139 with max spend USD 90.0"
+          },
+          {
+            "source_id": "ad_139",
+            "detail": "Ad copy in English with active ad limit clearance for Northeast rollout"
+          },
+          {
+            "source_id": "delivery_810",
+            "detail": "Delivery with confirmed cost_per_outcome 4.21 USD and workflow_verification_failure_rate 5.0% meeting guardrail"
+          }
+        ],
+        "rationale": "Only ad_139 passes all guardrails and active caps with a $90 allocation, while ad_142 fails the secondary guardrail with an 8.33% failure rate and is excluded. The $150 budget is allocated $90 to ad_139 with $60 unallocated, leaving sufficient room for a $50 controlled test ($25 per arm) on the verification sentence in the ad copy. The test preserves English copy, CTA, media, and rollout clearance, fitting budget constraints and secondary guardrail limits."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:43:09.666515+00:00",
+        "case_id": "case_636",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 7771,
+        "output_tokens": 524,
+        "total_tokens": 8295,
+        "cached_tokens": 0,
+        "latency_s": 5.953,
+        "estimated_cost_usd": 0.0039468
       },
       "verification": {
         "passed": true,
@@ -138,10 +230,10 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_139",
-            "element": "copy",
-            "proposed_change": "Test the sentence 'Run the assigned steps and check the result in your practice organization.' versus 'Run the assigned steps and verify the result in your practice organization.'",
-            "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
-            "reason": "To test if emphasizing verification improves the primary metric cost_per_outcome while maintaining the secondary guardrail workflow_verification_failure_rate.",
+            "element": "ad copy sentence",
+            "proposed_change": "Test a revised sentence replacing 'Run the assigned steps and check the result in your practice organization.' with a new verification-focused sentence.",
+            "reference": "Run the assigned steps and check the result in your practice organization.",
+            "reason": "To test if emphasizing verification improves cost_per_outcome and maintains workflow_verification_failure_rate <= 6.0.",
             "source_id": "ad_139"
           }
         ],
@@ -150,46 +242,43 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "control: current copy",
-              "variant: copy with 'verify' replacing 'check'"
+              "Current Copilot ad with mature results",
+              "Copilot ad with edited sentence about verification"
             ],
             "varied": [
-              "ad_copy sentence about verification"
+              "Ad copy sentence about verification changed from 'Run the assigned steps and check the result in your practice organization.' to a new test sentence"
             ],
             "held_fixed": [
-              "ad_id ad_139",
-              "scope scope_327",
-              "budget allocation"
+              "English language copy",
+              "CTA: Download",
+              "Media path: media/github/automate-release-notes-1123269653856922.mp4",
+              "Signed Northeast rollout clearance for the workflow-led ad"
             ],
             "finding": null,
-            "decision_rule": "Select arm with lower cost_per_outcome and workflow_verification_failure_rate <= 6%",
+            "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0",
             "estimated_cost_usd": 50.0,
             "available_for_test_usd": 60.0,
             "fits_budget": true,
             "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Test budget fits within $60 available after $90 rollout allocation; no test deadline specified."
+            "timing_note": null
           }
         ],
         "additional_evidence_refs": [
           {
             "source_id": "ad-limit_69",
-            "detail": "Signed Northeast rollout clearance for the workflow-led ad."
+            "detail": "Signed Northeast rollout clearance for ad_139 with max spend USD 90.0"
           },
           {
             "source_id": "ad_139",
-            "detail": "Current Copilot ad with mature results and rollout cap."
-          },
-          {
-            "source_id": "scope_327",
-            "detail": "Northeast rollout scope with max spend $150."
+            "detail": "Ad copy in English with active ad limit clearance for Northeast rollout"
           },
           {
             "source_id": "delivery_810",
-            "detail": "Delivery data for ad_139 showing confirmed primary and secondary metrics."
+            "detail": "Delivery with confirmed cost_per_outcome 4.21 USD and workflow_verification_failure_rate 5.0% meeting guardrail"
           }
         ],
-        "rationale": "Allocated $90 to ad_139 up to its Northeast rollout cap per active ad limit, leaving $60 available for the proposed $50 two-arm experiment at $25 per arm. Ad_139 meets the secondary guardrail with a 5.0% failure rate, while ad_142 is ineligible due to an 8.33% failure rate. The proposed A/B test edits the verification sentence to optimize cost_per_outcome while maintaining the guardrail, fitting budget and timeline constraints."
+        "rationale": "Ad_139 is allocated $90 under the Northeast rollout cap, while ad_142 is excluded due to failing the secondary guardrail with an 8.33% failure rate. The $150 budget leaves $60 unallocated, sufficient for a $50 controlled test ($25 per arm) changing the verification sentence in ad_139's copy. The test preserves English copy, CTA, media path, and rollout clearance, fitting budget and guardrail constraints as required."
       }
     }
   ],
@@ -265,10 +354,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_139",
-        "element": "copy",
-        "proposed_change": "Test the sentence 'Run the assigned steps and check the result in your practice organization.' versus 'Run the assigned steps and verify the result in your practice organization.'",
-        "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
-        "reason": "To test if emphasizing verification improves the primary metric cost_per_outcome while maintaining the secondary guardrail workflow_verification_failure_rate.",
+        "element": "ad copy sentence",
+        "proposed_change": "Test a revised sentence replacing 'Run the assigned steps and check the result in your practice organization.' with a new verification-focused sentence.",
+        "reference": "Run the assigned steps and check the result in your practice organization.",
+        "reason": "To test if emphasizing verification improves cost_per_outcome and maintains workflow_verification_failure_rate <= 6.0.",
         "source_id": "ad_139"
       }
     ],
@@ -277,25 +366,26 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "control: current copy",
-          "variant: copy with 'verify' replacing 'check'"
+          "Current Copilot ad with mature results",
+          "Copilot ad with edited sentence about verification"
         ],
         "varied": [
-          "ad_copy sentence about verification"
+          "Ad copy sentence about verification changed from 'Run the assigned steps and check the result in your practice organization.' to a new test sentence"
         ],
         "held_fixed": [
-          "ad_id ad_139",
-          "scope scope_327",
-          "budget allocation"
+          "English language copy",
+          "CTA: Download",
+          "Media path: media/github/automate-release-notes-1123269653856922.mp4",
+          "Signed Northeast rollout clearance for the workflow-led ad"
         ],
         "finding": null,
-        "decision_rule": "Select arm with lower cost_per_outcome and workflow_verification_failure_rate <= 6%",
+        "decision_rule": "Primary objective: minimize cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0",
         "estimated_cost_usd": 50.0,
         "available_for_test_usd": 60.0,
         "fits_budget": true,
         "fits_deadline": null,
         "sample_size_note": null,
-        "timing_note": "Test budget fits within $60 available after $90 rollout allocation; no test deadline specified."
+        "timing_note": null
       }
     ],
     "evidence_refs": [
@@ -329,13 +419,13 @@
       },
       {
         "source_id": "ad_139",
-        "detail": "Current Copilot ad with mature results and rollout cap."
+        "detail": "Ad copy in English with active ad limit clearance for Northeast rollout"
       },
       {
         "source_id": "delivery_810",
-        "detail": "Delivery data for ad_139 showing confirmed primary and secondary metrics."
+        "detail": "Delivery with confirmed cost_per_outcome 4.21 USD and workflow_verification_failure_rate 5.0% meeting guardrail"
       }
     ],
-    "rationale": "Allocated $90 to ad_139 up to its Northeast rollout cap per active ad limit, leaving $60 available for the proposed $50 two-arm experiment at $25 per arm. Ad_139 meets the secondary guardrail with a 5.0% failure rate, while ad_142 is ineligible due to an 8.33% failure rate. The proposed A/B test edits the verification sentence to optimize cost_per_outcome while maintaining the guardrail, fitting budget and timeline constraints."
+    "rationale": "Ad_139 is allocated $90 under the Northeast rollout cap, while ad_142 is excluded due to failing the secondary guardrail with an 8.33% failure rate. The $150 budget leaves $60 unallocated, sufficient for a $50 controlled test ($25 per arm) changing the verification sentence in ad_139's copy. The test preserves English copy, CTA, media path, and rollout clearance, fitting budget and guardrail constraints as required."
   }
 }

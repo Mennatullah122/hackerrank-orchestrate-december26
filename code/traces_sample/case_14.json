@@ -4,8 +4,8 @@
   "as_of": "2026-04-01",
   "question": "Fanout's onboarding team sees a high number of scheduled announcements and wants to boost the prompts. Find the Pacific promo with the most confirmed two-channel publishes and check whether it qualifies. Reserve the new inventory for the prompts that actually clear the publication floor in the Eastern and Pacific audiences. A workspace counts once its first announcement is confirmed live on both assigned channels.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:52.942852+00:00",
-  "duration_s": 5.609,
+  "recorded_at_utc": "2026-12-12T19:42:36.995039+00:00",
+  "duration_s": 3.594,
   "evidence_summary": {
     "campaign_id": "campaign_13",
     "brief_file": "fanout.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -126,17 +128,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:52.942852+00:00",
+        "timestamp": "2026-12-12T19:42:36.990946+00:00",
         "case_id": "case_14",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 18130,
-        "output_tokens": 342,
-        "total_tokens": 18472,
+        "input_tokens": 19145,
+        "output_tokens": 263,
+        "total_tokens": 19408,
         "cached_tokens": 1920,
-        "latency_s": 5.593,
-        "estimated_cost_usd": 0.0072232
+        "latency_s": 3.562,
+        "estimated_cost_usd": 0.0075028
       },
       "verification": {
         "passed": true,
@@ -168,22 +170,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_228",
-            "detail": "Pacific promo with most confirmed two-channel publishes: ad_59 in scope_57 with 17 confirmed outcomes and 94.44% success rate"
+            "detail": "Confirmed 17 two-channel publishes with 94.44% success rate in US Pacific for ad_59"
           },
           {
             "source_id": "delivery_218",
-            "detail": "Eastern promo ad_60 clears publication floor with 94.12% two-channel publish success rate"
-          },
-          {
-            "source_id": "scope_57",
-            "detail": "Eligible Pacific scope with max spend 69.0 USD"
-          },
-          {
-            "source_id": "scope_14",
-            "detail": "Eligible Eastern scope with max spend 88.0 USD"
+            "detail": "Confirmed 16 two-channel publishes with 94.12% success rate in US Eastern for ad_60"
           }
         ],
-        "rationale": "The Pacific promo with the most confirmed two-channel publishes is ad_59 in scope_57 with 17 confirmed outcomes and a 94.44% success rate, exceeding the 89% floor. Both Eastern (ad_60, 94.12%) and Pacific (ad_59, 94.44%) promos clear the publication floor and are eligible for allocation. The recommended allocations fully fund these promos at their max spend caps (69.0 USD Pacific, 88.0 USD Eastern) totaling 157.0 USD, leaving 3.0 USD unallocated from the 160.0 USD budget as per tool-assisted math."
+        "rationale": "The Pacific promo with the most confirmed two-channel publishes is ad_59 in scope_57 with 17 confirmed publishes and a 94.44% success rate, which meets the secondary guardrail of >=89%. The recommended allocations reserve $69 to ad_59 (Pacific) and $88 to ad_60 (Eastern), both clearing the publication floor, with $3 unallocated per tool-assisted math. Ads failing guardrails or zero caps were excluded, ensuring only qualifying promos receive budget."
       }
     }
   ],
@@ -560,11 +554,11 @@
       },
       {
         "source_id": "delivery_228",
-        "detail": "Pacific promo with most confirmed two-channel publishes: ad_59 in scope_57 with 17 confirmed outcomes and 94.44% success rate"
+        "detail": "Confirmed 17 two-channel publishes with 94.44% success rate in US Pacific for ad_59"
       },
       {
         "source_id": "delivery_218",
-        "detail": "Eastern promo ad_60 clears publication floor with 94.12% two-channel publish success rate"
+        "detail": "Confirmed 16 two-channel publishes with 94.12% success rate in US Eastern for ad_60"
       },
       {
         "source_id": "delivery_219",
@@ -575,6 +569,6 @@
         "detail": "ad_62 ran in scope_57 on 2026-03-20: $79 spend, 3847 impressions, 154 clicks."
       }
     ],
-    "rationale": "The Pacific promo with the most confirmed two-channel publishes is ad_59 in scope_57 with 17 confirmed outcomes and a 94.44% success rate, exceeding the 89% floor. Both Eastern (ad_60, 94.12%) and Pacific (ad_59, 94.44%) promos clear the publication floor and are eligible for allocation. The recommended allocations fully fund these promos at their max spend caps (69.0 USD Pacific, 88.0 USD Eastern) totaling 157.0 USD, leaving 3.0 USD unallocated from the 160.0 USD budget as per tool-assisted math."
+    "rationale": "The Pacific promo with the most confirmed two-channel publishes is ad_59 in scope_57 with 17 confirmed publishes and a 94.44% success rate, which meets the secondary guardrail of >=89%. The recommended allocations reserve $69 to ad_59 (Pacific) and $88 to ad_60 (Eastern), both clearing the publication floor, with $3 unallocated per tool-assisted math. Ads failing guardrails or zero caps were excluded, ensuring only qualifying promos receive budget."
   }
 }

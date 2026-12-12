@@ -4,8 +4,8 @@
   "as_of": "2026-02-04",
   "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:42.268676+00:00",
-  "duration_s": 5.781,
+  "recorded_at_utc": "2026-12-12T19:42:26.123108+00:00",
+  "duration_s": 6.469,
   "evidence_summary": {
     "campaign_id": "campaign_05",
     "brief_file": "postman.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -126,17 +128,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:42.266089+00:00",
+        "timestamp": "2026-12-12T19:42:26.118987+00:00",
         "case_id": "case_06",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15832,
-        "output_tokens": 236,
-        "total_tokens": 16068,
+        "input_tokens": 16875,
+        "output_tokens": 373,
+        "total_tokens": 17248,
         "cached_tokens": 1920,
-        "latency_s": 5.718,
-        "estimated_cost_usd": 0.0061344
+        "latency_s": 6.422,
+        "estimated_cost_usd": 0.0067708
       },
       "verification": {
         "passed": true,
@@ -165,8 +167,25 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "additional_evidence_refs": [],
-        "rationale": "The combined cost-per-download for the renewed ad (ad_27) across US and Canada is approximately $2.84, calculated as a weighted average of confirmed outcomes and spend ($74 for US at $2.83 and $86 for Canada at $2.84). This differs from the form-submission story where form submissions exceed confirmed downloads and delivery failure rates vary, with some previous ads failing the 7% failure guardrail. The $160 budget is split exactly by each market's max spend cap and guardrail-passing ad: $74 to US scope_02 and $86 to Canada scope_104, fully utilizing the budget with zero unallocated funds."
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_86",
+            "detail": "US delivery of ad_27 with 18 confirmed downloads at $2.83 cost per download and 5.26% delivery failure rate"
+          },
+          {
+            "source_id": "delivery_94",
+            "detail": "Canada delivery of ad_27 with 19 confirmed downloads at $2.84 cost per download and 5.0% delivery failure rate"
+          },
+          {
+            "source_id": "delivery_85",
+            "detail": "US delivery of ad_24 with 20 confirmed downloads at $2.8 cost per download but 20% delivery failure rate (failed guardrail)"
+          },
+          {
+            "source_id": "delivery_93",
+            "detail": "Canada delivery of ad_26 with 20 confirmed downloads at $2.6 cost per download but 20% delivery failure rate (failed guardrail)"
+          }
+        ],
+        "rationale": "The combined cost-per-download for the renewed ad (ad_27) across US and Canada is approximately $2.83 and $2.84 respectively, both meeting the secondary guardrail of ≤7% delivery failure, unlike the form-submission metrics which included higher failure rates (20%) for other ads. The $160 budget is split exactly per tool recommendations: $74 to US (scope_02) and $86 to Canada (scope_104), both using ad_27 which passed guardrails and caps, ensuring one download credited per confirmed guide delivery."
       }
     }
   ],
@@ -476,22 +495,30 @@
         "detail": "guide_delivery_failure_rate for ad_27 in Canada: 1 of 20 over 3 days (5.0%)."
       },
       {
+        "source_id": "delivery_86",
+        "detail": "US delivery of ad_27 with 18 confirmed downloads at $2.83 cost per download and 5.26% delivery failure rate"
+      },
+      {
+        "source_id": "delivery_94",
+        "detail": "Canada delivery of ad_27 with 19 confirmed downloads at $2.84 cost per download and 5.0% delivery failure rate"
+      },
+      {
+        "source_id": "delivery_85",
+        "detail": "US delivery of ad_24 with 20 confirmed downloads at $2.8 cost per download but 20% delivery failure rate (failed guardrail)"
+      },
+      {
+        "source_id": "delivery_93",
+        "detail": "Canada delivery of ad_26 with 20 confirmed downloads at $2.6 cost per download but 20% delivery failure rate (failed guardrail)"
+      },
+      {
         "source_id": "delivery_87",
         "detail": "ad_25 ran in scope_02 on 2026-01-24: $63 spend, 8488 impressions, 75 clicks."
       },
       {
-        "source_id": "delivery_86",
-        "detail": "ad_27 ran in scope_02 on 2026-01-22: $51 spend, 4540 impressions, 58 clicks."
-      },
-      {
         "source_id": "delivery_95",
         "detail": "ad_24 ran in scope_104 on 2026-01-22: $71 spend, 3227 impressions, 120 clicks."
-      },
-      {
-        "source_id": "delivery_94",
-        "detail": "ad_27 ran in scope_104 on 2026-01-24: $54 spend, 9025 impressions, 136 clicks."
       }
     ],
-    "rationale": "The combined cost-per-download for the renewed ad (ad_27) across US and Canada is approximately $2.84, calculated as a weighted average of confirmed outcomes and spend ($74 for US at $2.83 and $86 for Canada at $2.84). This differs from the form-submission story where form submissions exceed confirmed downloads and delivery failure rates vary, with some previous ads failing the 7% failure guardrail. The $160 budget is split exactly by each market's max spend cap and guardrail-passing ad: $74 to US scope_02 and $86 to Canada scope_104, fully utilizing the budget with zero unallocated funds."
+    "rationale": "The combined cost-per-download for the renewed ad (ad_27) across US and Canada is approximately $2.83 and $2.84 respectively, both meeting the secondary guardrail of ≤7% delivery failure, unlike the form-submission metrics which included higher failure rates (20%) for other ads. The $160 budget is split exactly per tool recommendations: $74 to US (scope_02) and $86 to Canada (scope_104), both using ad_27 which passed guardrails and caps, ensuring one download credited per confirmed guide delivery."
   }
 }

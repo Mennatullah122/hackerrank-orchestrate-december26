@@ -4,8 +4,8 @@
   "as_of": "2026-10-16",
   "question": "PUMA's early-access report ranks ads by installs. Find the variant with the most installs in each approved market and check whether those install leaders qualify for a first-order buy. Then allocate the remaining money using the settled Texas and Colorado results. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:56.611386+00:00",
-  "duration_s": 3.422,
+  "recorded_at_utc": "2026-12-12T19:42:42.076977+00:00",
+  "duration_s": 3.375,
   "evidence_summary": {
     "campaign_id": "campaign_21",
     "brief_file": "puma.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -112,17 +114,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:56.608712+00:00",
+        "timestamp": "2026-12-12T19:42:42.073226+00:00",
         "case_id": "case_22",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15394,
-        "output_tokens": 199,
-        "total_tokens": 15593,
+        "input_tokens": 16395,
+        "output_tokens": 220,
+        "total_tokens": 16615,
         "cached_tokens": 1920,
-        "latency_s": 3.422,
-        "estimated_cost_usd": 0.0059
+        "latency_s": 3.359,
+        "estimated_cost_usd": 0.006334
       },
       "verification": {
         "passed": true,
@@ -152,7 +154,7 @@
         "creative_recommendations": [],
         "comparisons": [],
         "additional_evidence_refs": [],
-        "rationale": "For Texas (scope_23), ad_99 leads with 17 installs, confirmed cost_per_outcome $3.88 and meets the uninstall guardrail; for Colorado (scope_109), ad_100 leads with 12 installs, confirmed cost_per_outcome $4.33 and meets the uninstall guardrail. Both install leaders qualify for first-order buys and receive full allocations of $78 each, totaling $156, leaving $44 unallocated as per settled results and budget constraints."
+        "rationale": "In Texas (scope_23), ad_99 leads with 17 installs, confirmed cost_per_outcome 3.88 USD and meets the uninstall guardrail at 3.12%, qualifying for first-order buy. In Colorado (scope_109), ad_100 leads with 12 installs, confirmed cost_per_outcome 4.33 USD and uninstall rate 2.56%, also qualifying. Allocations strictly follow tool recommendations: 78 USD each to ad_99 in Texas and ad_100 in Colorado, leaving 44 USD unallocated as per budget constraints and guardrails."
       }
     }
   ],
@@ -478,6 +480,6 @@
         "detail": "ad_99 ran in scope_23 on 2026-10-04: $66 spend, 6517 impressions, 132 clicks."
       }
     ],
-    "rationale": "For Texas (scope_23), ad_99 leads with 17 installs, confirmed cost_per_outcome $3.88 and meets the uninstall guardrail; for Colorado (scope_109), ad_100 leads with 12 installs, confirmed cost_per_outcome $4.33 and meets the uninstall guardrail. Both install leaders qualify for first-order buys and receive full allocations of $78 each, totaling $156, leaving $44 unallocated as per settled results and budget constraints."
+    "rationale": "In Texas (scope_23), ad_99 leads with 17 installs, confirmed cost_per_outcome 3.88 USD and meets the uninstall guardrail at 3.12%, qualifying for first-order buy. In Colorado (scope_109), ad_100 leads with 12 installs, confirmed cost_per_outcome 4.33 USD and uninstall rate 2.56%, also qualifying. Allocations strictly follow tool recommendations: 78 USD each to ad_99 in Texas and ad_100 in Colorado, leaving 44 USD unallocated as per budget constraints and guardrails."
   }
 }

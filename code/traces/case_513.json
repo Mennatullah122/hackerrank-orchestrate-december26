@@ -1,0 +1,366 @@
+{
+  "case_id": "case_513",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "question": "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today. If the placement is blocked, tell the designer what to preserve for a later approved run. Credit each paid featured-drink order once after fulfillment.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T19:41:09.780424+00:00",
+  "duration_s": 10.0,
+  "evidence_summary": {
+    "campaign_id": "campaign_22",
+    "brief_file": "chagee.md",
+    "as_of": "2026-07-24",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 2,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 0,
+    "num_video_segment_deliveries": 0,
+    "valid_source_ids_count": 40,
+    "media_gating_reason": "question_visual_or_creative_cue,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_101",
+          "verdict": "pass",
+          "reason": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork."
+        },
+        {
+          "ad_variant_id": "ad_102",
+          "verdict": "fail",
+          "reason": "Image shows only single-serve Da Hong Pao oolong; missing both matcha presentations including green-topped cup."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_102"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Active ad limits require pickup card to show both matcha presentations including green-topped cup and exclude single-serve oolong artwork. Ad_101 complies; ad_102 fails due to showing only single-serve oolong."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_101",
+            "verdict": "pass",
+            "reason": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork."
+          },
+          {
+            "ad_variant_id": "ad_102",
+            "verdict": "fail",
+            "reason": "Image shows only single-serve Da Hong Pao oolong; missing both matcha presentations including green-topped cup."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_102"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Active ad limits require pickup card to show both matcha presentations including green-topped cup and exclude single-serve oolong artwork. Ad_101 complies; ad_102 fails due to showing only single-serve oolong."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1323",
+          "ad_id": "ad_102",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        },
+        {
+          "scope_id": "scope_1323",
+          "ad_id": "ad_101",
+          "reasons": [
+            "failed_or_pending_guardrail_or_zero_cap"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [],
+      "tool_unallocated_budget_usd": 135.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 135.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_101",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_102",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_103",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_104",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_105",
+      "ad_source": "peer",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_106",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_175",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_176",
+      "ad_source": "campaign",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cache_hit": true
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:41:09.776461+00:00",
+        "case_id": "case_513",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 15886,
+        "output_tokens": 358,
+        "total_tokens": 16244,
+        "cached_tokens": 0,
+        "latency_s": 6.375,
+        "estimated_cost_usd": 0.0069272
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_513",
+        "allocations": [],
+        "unallocated_budget_usd": 135.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_101",
+            "element": "image",
+            "proposed_change": "Preserve the image showing both matcha presentations including the green-topped cup and exclude single-serve oolong artwork for future approved runs.",
+            "reference": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork.",
+            "reason": "Current placement is blocked due to active ad limits requiring this exact visual compliance.",
+            "source_id": "ad_101"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "ad_101",
+            "detail": "Image shows both matcha presentations including green-topped cup and excludes single-serve oolong artwork, matching active ad limit requirements."
+          },
+          {
+            "source_id": "delivery_2296",
+            "detail": "Latest closed cancellation cohort shows paid pickup cancellation rate of 8.91%, exceeding the 8.0% limit, blocking allocation."
+          },
+          {
+            "source_id": "ad-limit_656",
+            "detail": "Active ad limit reason: pickup card must show both matcha presentations including green-topped cup; single-serve oolong artwork excluded."
+          }
+        ],
+        "rationale": "No budget is allocated because ad_101, which matches the required pickup card image showing both matcha presentations including the green-topped cup, fails the secondary guardrail with an 8.91% cancellation rate exceeding the 8.0% limit, while ad_102 is excluded for showing only single-serve oolong. The entire $135 remains unallocated. The designer should preserve the ad_101 image's key visual elements as detailed in delivery_2296 and ad-limit_656 for future approved runs."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_513",
+    "allocations": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "image",
+        "proposed_change": "Preserve the image showing both matcha presentations including the green-topped cup and exclude single-serve oolong artwork for future approved runs.",
+        "reference": "Image shows both matcha presentations including green-topped cup as required; excludes single-serve oolong artwork.",
+        "reason": "Current placement is blocked due to active ad limits requiring this exact visual compliance.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons": [],
+    "evidence_refs": [
+      {
+        "source_id": "case_513",
+        "detail": "Budget $135, objective cost_per_outcome, cutoff 2026-07-24, limit paid_pickup_cancellation_rate <= 8%."
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Eligible placement in Los Angeles (Facebook). Spend cap $135."
+      },
+      {
+        "source_id": "outcome-report_4823",
+        "detail": "Los Angeles qualifying outcome report for ad_101: 138 confirmed outcomes on $736.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2499",
+        "detail": "paid_pickup_cancellation_rate for ad_101 in Los Angeles: 31 of 348 over 3 days (8.91%)."
+      },
+      {
+        "source_id": "outcome-report_4821",
+        "detail": "Los Angeles qualifying outcome report for ad_102: 138 confirmed outcomes on $736.08 spend."
+      },
+      {
+        "source_id": "secondary-report_2314",
+        "detail": "paid_pickup_cancellation_rate for ad_102 in Los Angeles: 18 of 306 over 3 days (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Active limit for ad_101 in scope_1323 (max spend $135): The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Active limit for ad_102 in scope_1323 (max spend $135): Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Image shows both matcha presentations including green-topped cup and excludes single-serve oolong artwork, matching active ad limit requirements."
+      },
+      {
+        "source_id": "delivery_2296",
+        "detail": "Latest closed cancellation cohort shows paid pickup cancellation rate of 8.91%, exceeding the 8.0% limit, blocking allocation."
+      }
+    ],
+    "rationale": "No budget is allocated because ad_101, which matches the required pickup card image showing both matcha presentations including the green-topped cup, fails the secondary guardrail with an 8.91% cancellation rate exceeding the 8.0% limit, while ad_102 is excluded for showing only single-serve oolong. The entire $135 remains unallocated. The designer should preserve the ad_101 image's key visual elements as detailed in delivery_2296 and ad-limit_656 for future approved runs."
+  }
+}

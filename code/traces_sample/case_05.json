@@ -4,8 +4,8 @@
   "as_of": "2026-12-07",
   "question": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:42.599465+00:00",
-  "duration_s": 6.11,
+  "recorded_at_utc": "2026-12-12T19:42:26.547905+00:00",
+  "duration_s": 6.891,
   "evidence_summary": {
     "campaign_id": "campaign_04",
     "brief_file": "cadbury.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -143,17 +145,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:42.597301+00:00",
+        "timestamp": "2026-12-12T19:42:26.539491+00:00",
         "case_id": "case_05",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 30210,
-        "output_tokens": 235,
-        "total_tokens": 30445,
-        "cached_tokens": 1920,
-        "latency_s": 6.032,
-        "estimated_cost_usd": 0.011884
+        "input_tokens": 34670,
+        "output_tokens": 384,
+        "total_tokens": 35054,
+        "cached_tokens": 0,
+        "latency_s": 6.812,
+        "estimated_cost_usd": 0.0144824
       },
       "verification": {
         "passed": true,
@@ -182,8 +184,29 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [],
         "comparisons": [],
-        "additional_evidence_refs": [],
-        "rationale": "The recommended allocations fully utilize the booking caps for the two eligible placements: $87 to ad_21 in West Midlands (scope_117) and $74 to ad_23 in Greater London (scope_88), totaling $161 with $21 unallocated due to budget limits. The confirmed gift claims per $100 spend are 40.7 for ad_21 (22 claims/53 spend) and 28.6 for ad_23 (22 claims/77 spend), guiding the field team to prioritize West Midlands first. Rejection rates are within the 11% limit for these placements, and ineligible or guardrail-failing ads were excluded as required."
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_76",
+            "detail": "Confirmed cost_per_outcome $2.41 and gift_claim_rejection_rate 4.35% within 11% limit for ad_21 in West Midlands"
+          },
+          {
+            "source_id": "delivery_75",
+            "detail": "Confirmed cost_per_outcome $2.58 but gift_claim_rejection_rate 18.75% exceeds 11% limit for ad_23 in West Midlands"
+          },
+          {
+            "source_id": "delivery_66",
+            "detail": "Confirmed cost_per_outcome $3.5 and gift_claim_rejection_rate 4.35% within 11% limit for ad_23 in Greater London"
+          },
+          {
+            "source_id": "scope_117",
+            "detail": "West Midlands eligible scope max spend $87.0"
+          },
+          {
+            "source_id": "scope_88",
+            "detail": "Greater London eligible scope max spend $74.0"
+          }
+        ],
+        "rationale": "The binding tool-assisted allocations assign $87 to ad_21 in West Midlands (cost_per_outcome $2.41, rejection rate 4.35%) and $74 to ad_23 in Greater London (cost_per_outcome $3.5, rejection rate 4.35%), both meeting the secondary guardrail of ≤11% rejection rate. Ad_23 in West Midlands is excluded due to a high rejection rate of 18.75% exceeding the limit. The unallocated budget is $21, respecting scope max spends of $87 and $74 respectively."
       }
     }
   ],
@@ -559,22 +582,26 @@
         "detail": "gift_claim_rejection_rate for ad_23 in Greater London: 1 of 23 over 3 days (4.35%)."
       },
       {
+        "source_id": "delivery_76",
+        "detail": "Confirmed cost_per_outcome $2.41 and gift_claim_rejection_rate 4.35% within 11% limit for ad_21 in West Midlands"
+      },
+      {
+        "source_id": "delivery_75",
+        "detail": "Confirmed cost_per_outcome $2.58 but gift_claim_rejection_rate 18.75% exceeds 11% limit for ad_23 in West Midlands"
+      },
+      {
+        "source_id": "delivery_66",
+        "detail": "Confirmed cost_per_outcome $3.5 and gift_claim_rejection_rate 4.35% within 11% limit for ad_23 in Greater London"
+      },
+      {
         "source_id": "delivery_77",
         "detail": "ad_19 ran in scope_117 on 2026-11-26: $57 spend, 5733 impressions, 121 clicks."
       },
       {
-        "source_id": "delivery_76",
-        "detail": "ad_21 ran in scope_117 on 2026-11-25: $53 spend, 3683 impressions, 123 clicks."
-      },
-      {
         "source_id": "delivery_67",
         "detail": "ad_22 ran in scope_88 on 2026-11-24: $72 spend, 7845 impressions, 82 clicks."
-      },
-      {
-        "source_id": "delivery_66",
-        "detail": "ad_23 ran in scope_88 on 2026-11-26: $77 spend, 6091 impressions, 60 clicks."
       }
     ],
-    "rationale": "The recommended allocations fully utilize the booking caps for the two eligible placements: $87 to ad_21 in West Midlands (scope_117) and $74 to ad_23 in Greater London (scope_88), totaling $161 with $21 unallocated due to budget limits. The confirmed gift claims per $100 spend are 40.7 for ad_21 (22 claims/53 spend) and 28.6 for ad_23 (22 claims/77 spend), guiding the field team to prioritize West Midlands first. Rejection rates are within the 11% limit for these placements, and ineligible or guardrail-failing ads were excluded as required."
+    "rationale": "The binding tool-assisted allocations assign $87 to ad_21 in West Midlands (cost_per_outcome $2.41, rejection rate 4.35%) and $74 to ad_23 in Greater London (cost_per_outcome $3.5, rejection rate 4.35%), both meeting the secondary guardrail of ≤11% rejection rate. Ad_23 in West Midlands is excluded due to a high rejection rate of 18.75% exceeding the limit. The unallocated budget is $21, respecting scope max spends of $87 and $74 respectively."
   }
 }

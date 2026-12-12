@@ -4,8 +4,8 @@
   "as_of": "2026-03-21",
   "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:47.521078+00:00",
-  "duration_s": 4.921,
+  "recorded_at_utc": "2026-12-12T19:42:32.101032+00:00",
+  "duration_s": 5.532,
   "evidence_summary": {
     "campaign_id": "campaign_09",
     "brief_file": "samsung.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -119,24 +121,49 @@
       }
     }
   },
-  "media_inspected": [],
+  "media_inspected": [
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": true
+    }
+  ],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:47.521078+00:00",
+        "timestamp": "2026-12-12T19:42:32.097220+00:00",
         "case_id": "case_10",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 23353,
-        "output_tokens": 358,
-        "total_tokens": 23711,
-        "cached_tokens": 2432,
-        "latency_s": 4.89,
-        "estimated_cost_usd": 0.0091844
+        "input_tokens": 31576,
+        "output_tokens": 288,
+        "total_tokens": 31864,
+        "cached_tokens": 1920,
+        "latency_s": 5.5,
+        "estimated_cost_usd": 0.0125152
       },
       "verification": {
         "passed": true,
@@ -167,27 +194,15 @@
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "scope_42",
-            "detail": "California market eligible scope with max spend 103.0 USD"
-          },
-          {
-            "source_id": "scope_36",
-            "detail": "Texas market eligible scope with max spend 77.0 USD"
-          },
-          {
-            "source_id": "ad_41",
-            "detail": "Fold8 creative used in both California and Texas markets, cleared guardrails and positive secondary metric"
-          },
-          {
             "source_id": "delivery_154",
-            "detail": "California delivery with ad_41, confirmed cost_per_outcome 4.57 USD and fold8_switcher_return_rate 6.67%"
+            "detail": "Fold8 keep-group-chats ad_41 in California with confirmed secondary metric 6.67% return rate meeting 8% limit"
           },
           {
             "source_id": "delivery_162",
-            "detail": "Texas delivery with ad_41, confirmed cost_per_outcome 4.92 USD and fold8_switcher_return_rate 7.14%"
+            "detail": "Fold8 keep-group-chats ad_41 in Texas with confirmed secondary metric 7.14% return rate meeting 8% limit"
           }
         ],
-        "rationale": "The entire 177 USD budget is allocated to ad_41 in California (103 USD) and Texas (74 USD) markets, matching their respective max spend caps and clearing all guardrails with secondary metrics below the 8% return rate limit. No budget remains unallocated, and no other placements have room for additional spend without breaching guardrails. The Fold8 creative (ad_41) is recommended to be kept the same across both markets as requested, supported by confirmed positive local evidence and compliance with the secondary guardrail."
+        "rationale": "The budget is fully allocated to ad_41 in California (scope_42) at $103 and Texas (scope_36) at $74, matching the tool-assisted math exactly with zero unallocated budget. Both placements use the Fold8 keep-group-chats creative (ad_41), which passes the secondary guardrail with return rates of 6.67% in California and 7.14% in Texas, both under the 8% limit. No other placements have room or pass guardrails, so no additional budget room exists beyond these allocations."
       }
     }
   ],
@@ -497,16 +512,12 @@
         "detail": "fold8_switcher_return_rate for ad_45 in California: 1 of 7 over 7 days (14.29%)."
       },
       {
-        "source_id": "ad_41",
-        "detail": "Fold8 creative used in both California and Texas markets, cleared guardrails and positive secondary metric"
-      },
-      {
         "source_id": "delivery_154",
-        "detail": "California delivery with ad_41, confirmed cost_per_outcome 4.57 USD and fold8_switcher_return_rate 6.67%"
+        "detail": "Fold8 keep-group-chats ad_41 in California with confirmed secondary metric 6.67% return rate meeting 8% limit"
       },
       {
         "source_id": "delivery_162",
-        "detail": "Texas delivery with ad_41, confirmed cost_per_outcome 4.92 USD and fold8_switcher_return_rate 7.14%"
+        "detail": "Fold8 keep-group-chats ad_41 in Texas with confirmed secondary metric 7.14% return rate meeting 8% limit"
       },
       {
         "source_id": "delivery_163",
@@ -517,6 +528,6 @@
         "detail": "ad_43 ran in scope_42 on 2026-03-09: $66 spend, 3166 impressions, 147 clicks."
       }
     ],
-    "rationale": "The entire 177 USD budget is allocated to ad_41 in California (103 USD) and Texas (74 USD) markets, matching their respective max spend caps and clearing all guardrails with secondary metrics below the 8% return rate limit. No budget remains unallocated, and no other placements have room for additional spend without breaching guardrails. The Fold8 creative (ad_41) is recommended to be kept the same across both markets as requested, supported by confirmed positive local evidence and compliance with the secondary guardrail."
+    "rationale": "The budget is fully allocated to ad_41 in California (scope_42) at $103 and Texas (scope_36) at $74, matching the tool-assisted math exactly with zero unallocated budget. Both placements use the Fold8 keep-group-chats creative (ad_41), which passes the secondary guardrail with return rates of 6.67% in California and 7.14% in Texas, both under the 8% limit. No other placements have room or pass guardrails, so no additional budget room exists beyond these allocations."
   }
 }

@@ -4,8 +4,8 @@
   "as_of": "2026-10-21",
   "question": "Cursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that tells developers when to run the starter tests and specify the qualifying review result that would justify switching the copy. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:34:50.798108+00:00",
-  "duration_s": 22.032,
+  "recorded_at_utc": "2026-12-12T19:43:10.890619+00:00",
+  "duration_s": 24.625,
   "evidence_summary": {
     "campaign_id": "campaign_29",
     "brief_file": "cursor.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -112,67 +114,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:34:34.083527+00:00",
+        "timestamp": "2026-12-12T19:42:56.276868+00:00",
         "case_id": "case_30",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20672,
-        "output_tokens": 185,
-        "total_tokens": 20857,
-        "cached_tokens": 0,
-        "latency_s": 5.266,
-        "estimated_cost_usd": 0.0085648
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_30",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_135",
-            "scope": {
-              "scope_id": "scope_71"
-            },
-            "allocation_usd": 71.0
-          },
-          {
-            "ad_variant_id": "ad_137",
-            "scope": {
-              "scope_id": "scope_27"
-            },
-            "allocation_usd": 81.0
-          }
-        ],
-        "unallocated_budget_usd": 36.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [],
-        "comparisons": [],
-        "additional_evidence_refs": [],
-        "rationale": "The recommended allocations fund ad_135 in the US West Coast scope with $71 and ad_137 in the US Northeast scope with $81, totaling $152, leaving $36 unallocated for testing as per budget $188. Both ads clear guardrails and have confirmed secondary metrics below the 16% failure rate limit. This provides a contrasting pair at the market level for the requested booking before the review window ends."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T18:34:41.267207+00:00",
-        "case_id": "case_30",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 20973,
-        "output_tokens": 558,
-        "total_tokens": 21531,
-        "cached_tokens": 20480,
-        "latency_s": 7.171,
-        "estimated_cost_usd": 0.003138
+        "input_tokens": 21673,
+        "output_tokens": 625,
+        "total_tokens": 22298,
+        "cached_tokens": 1920,
+        "latency_s": 10.0,
+        "estimated_cost_usd": 0.0090932
       },
       "verification": {
         "passed": false,
@@ -211,77 +163,71 @@
               "ad_137 in US Northeast"
             ],
             "varied": [
-              "ad copy"
+              "ad_copy and video creative"
             ],
             "held_fixed": [
-              "platform (Facebook)",
-              "channel (facebook_feed)",
-              "device (desktop)",
-              "language (en-US)"
+              "platform Facebook",
+              "channel facebook_feed",
+              "device desktop",
+              "os web",
+              "language en-US",
+              "age_band 18+"
             ],
             "finding": null,
-            "decision_rule": "Select the ad with the lower cost per first verified agent-change review (primary objective) and starter review test failure rate ≤ 16% (secondary guardrail).",
+            "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
             "estimated_cost_usd": null,
-            "available_for_test_usd": 36.0,
-            "fits_budget": true,
-            "fits_deadline": true,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Run starter tests immediately to complete before the 3-day review window ends, enabling credit for one review per eligible developer once the assigned change passes and the review is submitted."
+            "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
           }
         ],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_135",
-            "detail": "Ad copy and delivery data for US West Coast scope"
-          },
-          {
-            "source_id": "ad_137",
-            "detail": "Ad copy and delivery data for US Northeast scope"
-          },
-          {
-            "source_id": "scope_71",
-            "detail": "US West Coast eligible scope with max spend $71"
-          },
-          {
-            "source_id": "scope_27",
-            "detail": "US Northeast eligible scope with max spend $81"
-          },
-          {
             "source_id": "delivery_494",
-            "detail": "Delivery data for ad_135 in scope_71"
+            "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
           },
           {
             "source_id": "delivery_486",
-            "detail": "Delivery data for ad_137 in scope_27"
+            "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
           },
           {
-            "source_id": "secondary-report_552",
-            "detail": "Secondary metric confirming starter review test failure rate for ad_135 in scope_71"
+            "source_id": "video-segment_397",
+            "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
           },
           {
-            "source_id": "secondary-report_543",
-            "detail": "Secondary metric confirming starter review test failure rate for ad_137 in scope_27"
+            "source_id": "video-segment_398",
+            "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+          },
+          {
+            "source_id": "video-segment_381",
+            "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+          },
+          {
+            "source_id": "video-segment_382",
+            "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
           }
         ],
-        "rationale": "The recommended allocations fund ad_135 in US West Coast with $71 and ad_137 in US Northeast with $81, totaling $152, leaving $36 unallocated for testing within the $188 budget. Both ads clear guardrails with confirmed secondary metrics below the 16% failure rate limit, providing a contrasting pair at the market level. The proposed test instructs running starter tests immediately to meet the 3-day review window, crediting one review per eligible developer upon passing and submission, aligning with the primary objective and secondary guardrail."
+        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in the US West Coast and $81 to ad_137 in the US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
       }
     },
     {
-      "attempt": 3,
+      "attempt": 2,
       "stage": "verifier_retry",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:34:50.796252+00:00",
+        "timestamp": "2026-12-12T19:43:10.890619+00:00",
         "case_id": "case_30",
         "stage": "verifier_retry",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 21377,
-        "output_tokens": 738,
-        "total_tokens": 22115,
-        "cached_tokens": 20352,
-        "latency_s": 9.532,
-        "estimated_cost_usd": 0.003626
+        "input_tokens": 22442,
+        "output_tokens": 1209,
+        "total_tokens": 23651,
+        "cached_tokens": 21504,
+        "latency_s": 14.609,
+        "estimated_cost_usd": 0.00446
       },
       "verification": {
         "passed": true,
@@ -311,11 +257,35 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_135",
-            "element": "copy",
-            "proposed_change": "Test the ad copy variation between 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' (ad_135) and 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' (ad_137) to identify which drives more first verified agent-change reviews.",
-            "reference": "Ad copy from ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\"",
-            "reason": "The testable copy difference between ad_135 and ad_137 in their respective markets provides a clear contrast for evaluating cost per outcome and review test failure rate.",
+            "element": "ad_copy",
+            "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+            "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+            "reason": "Preserve the existing copy for ad_135 in US West Coast as the baseline for the test.",
             "source_id": "ad_135"
+          },
+          {
+            "ad_variant_id": "ad_135",
+            "element": "video creative",
+            "proposed_change": "Use video segments from 00:00–00:03.2 and 00:03.2–00:07.1 showing high retention (69.35% and 81.97%) for ad_135 in US West Coast.",
+            "reference": "Video segments 00:00–00:03.2 and 00:03.2–00:07.1 retention rates 69.35% and 81.97%.",
+            "reason": "Preserve the existing video creative for ad_135 in US West Coast as the baseline for the test.",
+            "source_id": "ad_135"
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "element": "ad_copy",
+            "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+            "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+            "reason": "Preserve the existing copy for ad_137 in US Northeast as the variant for the test.",
+            "source_id": "ad_137"
+          },
+          {
+            "ad_variant_id": "ad_137",
+            "element": "video creative",
+            "proposed_change": "Use video segments from 00:00–00:03.7 and 00:03.7–00:10.3 showing retention rates 50.13% and 43.11% for ad_137 in US Northeast.",
+            "reference": "Video segments 00:00–00:03.7 and 00:03.7–00:10.3 retention rates 50.13% and 43.11%.",
+            "reason": "Preserve the existing video creative for ad_137 in US Northeast as the variant for the test.",
+            "source_id": "ad_137"
           }
         ],
         "comparisons": [
@@ -327,59 +297,54 @@
               "ad_137 in US Northeast"
             ],
             "varied": [
-              "ad copy"
+              "ad_copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' vs 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.'",
+              "video creative: ad_135 segments 00:00–00:03.2 and 00:03.2–00:07.1 vs ad_137 segments 00:00–00:03.7 and 00:03.7–00:10.3"
             ],
             "held_fixed": [
-              "platform (Facebook)",
-              "channel (facebook_feed)",
-              "device (desktop)",
-              "language (en-US)"
+              "platform Facebook",
+              "channel facebook_feed",
+              "device desktop",
+              "os web",
+              "language en-US",
+              "age_band 18+"
             ],
             "finding": null,
-            "decision_rule": "Select the ad with the lower cost per first verified agent-change review (primary objective) and starter review test failure rate ≤ 16% (secondary guardrail).",
+            "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
             "estimated_cost_usd": null,
-            "available_for_test_usd": 36.0,
-            "fits_budget": true,
-            "fits_deadline": true,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Run starter tests immediately to complete before the 3-day review window ends, enabling credit for one review per eligible developer once the assigned change passes and the review is submitted."
+            "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
           }
         ],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_135",
-            "detail": "Ad copy and delivery data for US West Coast scope"
-          },
-          {
-            "source_id": "ad_137",
-            "detail": "Ad copy and delivery data for US Northeast scope"
-          },
-          {
-            "source_id": "scope_71",
-            "detail": "US West Coast eligible scope with max spend $71"
-          },
-          {
-            "source_id": "scope_27",
-            "detail": "US Northeast eligible scope with max spend $81"
-          },
-          {
             "source_id": "delivery_494",
-            "detail": "Delivery data for ad_135 in scope_71"
+            "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
           },
           {
             "source_id": "delivery_486",
-            "detail": "Delivery data for ad_137 in scope_27"
+            "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
           },
           {
-            "source_id": "secondary-report_552",
-            "detail": "Secondary metric confirming starter review test failure rate for ad_135 in scope_71"
+            "source_id": "video-segment_397",
+            "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
           },
           {
-            "source_id": "secondary-report_543",
-            "detail": "Secondary metric confirming starter review test failure rate for ad_137 in scope_27"
+            "source_id": "video-segment_398",
+            "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+          },
+          {
+            "source_id": "video-segment_381",
+            "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+          },
+          {
+            "source_id": "video-segment_382",
+            "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
           }
         ],
-        "rationale": "Allocations fund ad_135 in US West Coast with $71 and ad_137 in US Northeast with $81, totaling $152, leaving $36 unallocated for testing within the $188 budget. Both ads clear guardrails with confirmed secondary metrics below the 16% failure rate limit, providing a contrasting pair at the market level. The proposed test instructs running starter tests immediately to meet the 3-day review window, crediting one review per eligible developer upon passing and submission, aligning with the primary objective and secondary guardrail."
+        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
       }
     }
   ],
@@ -612,11 +577,35 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_135",
-        "element": "copy",
-        "proposed_change": "Test the ad copy variation between 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' (ad_135) and 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' (ad_137) to identify which drives more first verified agent-change reviews.",
-        "reference": "Ad copy from ad_135: \"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\"",
-        "reason": "The testable copy difference between ad_135 and ad_137 in their respective markets provides a clear contrast for evaluating cost per outcome and review test failure rate.",
+        "element": "ad_copy",
+        "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "reason": "Preserve the existing copy for ad_135 in US West Coast as the baseline for the test.",
         "source_id": "ad_135"
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "element": "video creative",
+        "proposed_change": "Use video segments from 00:00–00:03.2 and 00:03.2–00:07.1 showing high retention (69.35% and 81.97%) for ad_135 in US West Coast.",
+        "reference": "Video segments 00:00–00:03.2 and 00:03.2–00:07.1 retention rates 69.35% and 81.97%.",
+        "reason": "Preserve the existing video creative for ad_135 in US West Coast as the baseline for the test.",
+        "source_id": "ad_135"
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "element": "ad_copy",
+        "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+        "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+        "reason": "Preserve the existing copy for ad_137 in US Northeast as the variant for the test.",
+        "source_id": "ad_137"
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "element": "video creative",
+        "proposed_change": "Use video segments from 00:00–00:03.7 and 00:03.7–00:10.3 showing retention rates 50.13% and 43.11% for ad_137 in US Northeast.",
+        "reference": "Video segments 00:00–00:03.7 and 00:03.7–00:10.3 retention rates 50.13% and 43.11%.",
+        "reason": "Preserve the existing video creative for ad_137 in US Northeast as the variant for the test.",
+        "source_id": "ad_137"
       }
     ],
     "comparisons": [
@@ -628,22 +617,25 @@
           "ad_137 in US Northeast"
         ],
         "varied": [
-          "ad copy"
+          "ad_copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' vs 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.'",
+          "video creative: ad_135 segments 00:00–00:03.2 and 00:03.2–00:07.1 vs ad_137 segments 00:00–00:03.7 and 00:03.7–00:10.3"
         ],
         "held_fixed": [
-          "platform (Facebook)",
-          "channel (facebook_feed)",
-          "device (desktop)",
-          "language (en-US)"
+          "platform Facebook",
+          "channel facebook_feed",
+          "device desktop",
+          "os web",
+          "language en-US",
+          "age_band 18+"
         ],
         "finding": null,
-        "decision_rule": "Select the ad with the lower cost per first verified agent-change review (primary objective) and starter review test failure rate ≤ 16% (secondary guardrail).",
+        "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
         "estimated_cost_usd": null,
-        "available_for_test_usd": 36.0,
-        "fits_budget": true,
-        "fits_deadline": true,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
         "sample_size_note": null,
-        "timing_note": "Run starter tests immediately to complete before the 3-day review window ends, enabling credit for one review per eligible developer once the assigned change passes and the review is submitted."
+        "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
       }
     ],
     "evidence_refs": [
@@ -724,20 +716,28 @@
         "detail": "starter_review_test_failure_rate for ad_138 in West Coast pending until 2026-10-22."
       },
       {
-        "source_id": "ad_135",
-        "detail": "Ad copy and delivery data for US West Coast scope"
-      },
-      {
-        "source_id": "ad_137",
-        "detail": "Ad copy and delivery data for US Northeast scope"
-      },
-      {
         "source_id": "delivery_494",
-        "detail": "Delivery data for ad_135 in scope_71"
+        "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
       },
       {
         "source_id": "delivery_486",
-        "detail": "Delivery data for ad_137 in scope_27"
+        "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
+      },
+      {
+        "source_id": "video-segment_397",
+        "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
+      },
+      {
+        "source_id": "video-segment_398",
+        "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+      },
+      {
+        "source_id": "video-segment_381",
+        "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+      },
+      {
+        "source_id": "video-segment_382",
+        "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
       },
       {
         "source_id": "delivery_487",
@@ -746,8 +746,16 @@
       {
         "source_id": "delivery_495",
         "detail": "ad_138 ran in scope_71 on 2026-10-10: $77 spend, 6002 impressions, 127 clicks."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Creative reference (ad_copy): Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs."
+      },
+      {
+        "source_id": "ad_137",
+        "detail": "Creative reference (ad_copy): Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs."
       }
     ],
-    "rationale": "Allocations fund ad_135 in US West Coast with $71 and ad_137 in US Northeast with $81, totaling $152, leaving $36 unallocated for testing within the $188 budget. Both ads clear guardrails with confirmed secondary metrics below the 16% failure rate limit, providing a contrasting pair at the market level. The proposed test instructs running starter tests immediately to meet the 3-day review window, crediting one review per eligible developer upon passing and submission, aligning with the primary objective and secondary guardrail."
+    "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
   }
 }

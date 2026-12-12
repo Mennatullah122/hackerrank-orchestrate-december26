@@ -4,8 +4,8 @@
   "as_of": "2026-02-15",
   "question": "Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection. Apply the operator in the request and reserve the supported spend. Then calculate the rate if one of the currently verified projects failed review with the cohort size held fixed. Count one first published project per builder after its URL and prescribed workflow are verified.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:59.283165+00:00",
-  "duration_s": 3.156,
+  "recorded_at_utc": "2026-12-12T19:42:45.289429+00:00",
+  "duration_s": 3.203,
   "evidence_summary": {
     "campaign_id": "campaign_24",
     "brief_file": "lovable.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -126,17 +128,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:59.283165+00:00",
+        "timestamp": "2026-12-12T19:42:45.286448+00:00",
         "case_id": "case_25",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20543,
-        "output_tokens": 179,
-        "total_tokens": 20722,
-        "cached_tokens": 1920,
-        "latency_s": 3.141,
-        "estimated_cost_usd": 0.0079276
+        "input_tokens": 21486,
+        "output_tokens": 190,
+        "total_tokens": 21676,
+        "cached_tokens": 0,
+        "latency_s": 3.172,
+        "estimated_cost_usd": 0.0088984
       },
       "verification": {
         "passed": true,
@@ -159,7 +161,7 @@
         "creative_recommendations": [],
         "comparisons": [],
         "additional_evidence_refs": [],
-        "rationale": "Lovable's West Coast reviewer treats a result exactly at the quality floor (94%) as a rejection, so only the West Coast scope with ad_113 is funded at its max spend of $65, reserving $106 unallocated from the $171 budget. If one verified project failed review with the cohort size fixed, the published workflow verification rate would drop below 94%, failing the secondary guardrail. The Northeast scope has zero max spend and all other candidates fail guardrails, so no other allocations are made."
+        "rationale": "Lovable's West Coast reviewer treats a result exactly at the quality floor (94.0%) as a rejection, so only the verified scope_94 with ad_113 meets the secondary guardrail and is allocated $65.0, reserving $106.0 unallocated. If one verified project failed review with cohort size fixed, the published workflow verification rate would drop below 94%, failing the secondary guardrail. Only one first published project per builder is counted after URL and workflow verification, consistent with the verified delivery_414 for ad_113 in scope_94."
       }
     }
   ],
@@ -474,6 +476,6 @@
         "detail": "ad_114 ran in scope_94 on 2026-02-03: $57 spend, 6321 impressions, 90 clicks."
       }
     ],
-    "rationale": "Lovable's West Coast reviewer treats a result exactly at the quality floor (94%) as a rejection, so only the West Coast scope with ad_113 is funded at its max spend of $65, reserving $106 unallocated from the $171 budget. If one verified project failed review with the cohort size fixed, the published workflow verification rate would drop below 94%, failing the secondary guardrail. The Northeast scope has zero max spend and all other candidates fail guardrails, so no other allocations are made."
+    "rationale": "Lovable's West Coast reviewer treats a result exactly at the quality floor (94.0%) as a rejection, so only the verified scope_94 with ad_113 meets the secondary guardrail and is allocated $65.0, reserving $106.0 unallocated. If one verified project failed review with cohort size fixed, the published workflow verification rate would drop below 94%, failing the secondary guardrail. Only one first published project per builder is counted after URL and workflow verification, consistent with the verified delivery_414 for ad_113 in scope_94."
   }
 }

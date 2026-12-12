@@ -4,8 +4,8 @@
   "as_of": "2026-09-20",
   "question": "Kickoff is tomorrow, and the buyer has funding for the active DraftKings slot in designated area B. A historic area B delivery looks stronger, and area A still shows eligible audiences. Check which area B audience is actually bookable. Explain the separate exclusion for the archive and for the area A inventory. Count one eligible first app open following a new install attributed to the ad.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:51.464118+00:00",
-  "duration_s": 3.938,
+  "recorded_at_utc": "2026-12-12T19:42:37.906128+00:00",
+  "duration_s": 3.844,
   "evidence_summary": {
     "campaign_id": "campaign_14",
     "brief_file": "draftkings.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -119,17 +121,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:51.461755+00:00",
+        "timestamp": "2026-12-12T19:42:37.903015+00:00",
         "case_id": "case_15",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15604,
-        "output_tokens": 275,
-        "total_tokens": 15879,
-        "cached_tokens": 1920,
-        "latency_s": 3.922,
-        "estimated_cost_usd": 0.0061056
+        "input_tokens": 16647,
+        "output_tokens": 234,
+        "total_tokens": 16881,
+        "cached_tokens": 2560,
+        "latency_s": 3.812,
+        "estimated_cost_usd": 0.0062652
       },
       "verification": {
         "passed": true,
@@ -153,19 +155,15 @@
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "scope_73",
-            "detail": "Area A scope is eligible but has zero max spend USD, thus no budget allocation."
-          },
-          {
-            "source_id": "scope_99",
-            "detail": "Area B scope is eligible with max spend USD 70, allowing allocation only here."
-          },
-          {
             "source_id": "delivery_237",
-            "detail": "Area A delivery with ad_64 fails secondary guardrail with 19.23% rejection rate, excluded from allocation."
+            "detail": "Area A delivery with ad_64 has 19.23% secondary metric exceeding 5% limit, thus excluded."
+          },
+          {
+            "source_id": "scope_73",
+            "detail": "Area A inventory has max spend USD 0.0, so no budget allocated."
           }
         ],
-        "rationale": "Only scope_99 (Area B, en-US, Android) is bookable with a max spend of $70, so the entire allocation of $70 is assigned to ad_63 there, leaving $101 unallocated due to zero max spend in Area A (scope_73). Area A scopes are excluded because their max spend USD is zero despite eligibility, and the archive (scope_73) is excluded for the same reason. The eligible first app open is counted as the qualifying outcome event per ad and scope, consistent with the primary metric definition."
+        "rationale": "Only the DraftKings slot in designated area B with ad_63 and scope_99 is bookable with a max spend of USD 70.0 and a confirmed secondary metric of 4.0% within the 5% limit. Area B archive ads and area A inventory are excluded due to failing guardrails or zero max spend (area A max spend USD 0.0). The eligible outcome counted is one eligible first app open attributed to ad_63 in area B."
       }
     }
   ],
@@ -469,7 +467,7 @@
       },
       {
         "source_id": "delivery_237",
-        "detail": "Area A delivery with ad_64 fails secondary guardrail with 19.23% rejection rate, excluded from allocation."
+        "detail": "Area A delivery with ad_64 has 19.23% secondary metric exceeding 5% limit, thus excluded."
       },
       {
         "source_id": "delivery_239",
@@ -484,6 +482,6 @@
         "detail": "ad_65 ran in scope_99 on 2026-09-07: $64 spend, 3551 impressions, 96 clicks."
       }
     ],
-    "rationale": "Only scope_99 (Area B, en-US, Android) is bookable with a max spend of $70, so the entire allocation of $70 is assigned to ad_63 there, leaving $101 unallocated due to zero max spend in Area A (scope_73). Area A scopes are excluded because their max spend USD is zero despite eligibility, and the archive (scope_73) is excluded for the same reason. The eligible first app open is counted as the qualifying outcome event per ad and scope, consistent with the primary metric definition."
+    "rationale": "Only the DraftKings slot in designated area B with ad_63 and scope_99 is bookable with a max spend of USD 70.0 and a confirmed secondary metric of 4.0% within the 5% limit. Area B archive ads and area A inventory are excluded due to failing guardrails or zero max spend (area A max spend USD 0.0). The eligible outcome counted is one eligible first app open attributed to ad_63 in area B."
   }
 }

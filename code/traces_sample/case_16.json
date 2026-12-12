@@ -4,8 +4,8 @@
   "as_of": "2026-12-17",
   "question": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere. Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking. Reconcile what remains after all three. Count each paid order for the featured multipack once it is fulfilled.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:53.175059+00:00",
-  "duration_s": 4.641,
+  "recorded_at_utc": "2026-12-12T19:42:38.609175+00:00",
+  "duration_s": 4.406,
   "evidence_summary": {
     "campaign_id": "campaign_15",
     "brief_file": "red-bull.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -119,17 +121,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:53.175059+00:00",
+        "timestamp": "2026-12-12T19:42:38.605739+00:00",
         "case_id": "case_16",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20642,
-        "output_tokens": 264,
-        "total_tokens": 20906,
+        "input_tokens": 21733,
+        "output_tokens": 313,
+        "total_tokens": 22046,
         "cached_tokens": 1920,
-        "latency_s": 4.641,
-        "estimated_cost_usd": 0.0081032
+        "latency_s": 4.39,
+        "estimated_cost_usd": 0.008618
       },
       "verification": {
         "passed": true,
@@ -168,10 +170,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad-limit_05",
-            "detail": "Active ad limit capping ad_69 in scope_93 at $30 due to stock availability."
+            "detail": "Active ad limit capping ad_69 in scope_93 to $30 additional spend due to stock availability."
+          },
+          {
+            "source_id": "delivery_254",
+            "detail": "Delivery of ad_69 in scope_93 with active ad limit reason: The available stock supports only $30 of additional spend for this version in the scope."
           }
         ],
-        "rationale": "The order of placing budget is first the London top-up with ad_69 at $30 due to the active ad limit, then the West Midlands buy with ad_70 at $89, followed by the other London booking with ad_70 at $45, totaling $164 allocated and leaving $36 unallocated from the $200 budget. Each paid order for the featured multipack is counted once as per the success event, and all allocations respect guardrails and caps. The unallocated $36 remains available for rollout or testing as no further eligible capacity is identified."
+        "rationale": "The Red Bull retailer's London booking top-up is the $30 allocation to ad_69 in scope_93, the cheapest qualifying multipack ad with an active $30 spend cap due to stock limits. Next is the West Midlands buy of $89 to ad_70 in scope_121, followed by the other London booking of $45 to ad_70 in scope_93. After these three allocations totaling $164, $36 remains unallocated from the $200 budget, fully reconciling the spend and respecting all guardrails and caps."
       }
     }
   ],
@@ -492,6 +498,10 @@
         "detail": "Active limit for ad_69 in scope_93 (max spend $30): The available stock supports only $30 of additional spend for this version in the scope."
       },
       {
+        "source_id": "delivery_254",
+        "detail": "Delivery of ad_69 in scope_93 with active ad limit reason: The available stock supports only $30 of additional spend for this version in the scope."
+      },
+      {
         "source_id": "delivery_263",
         "detail": "ad_69 ran in scope_121 on 2026-12-04: $61 spend, 5021 impressions, 145 clicks."
       },
@@ -504,14 +514,10 @@
         "detail": "ad_67 ran in scope_93 on 2026-12-04: $52 spend, 8772 impressions, 83 clicks."
       },
       {
-        "source_id": "delivery_254",
-        "detail": "ad_69 ran in scope_93 on 2026-12-05: $58 spend, 6384 impressions, 132 clicks."
-      },
-      {
         "source_id": "delivery_256",
         "detail": "ad_70 ran in scope_93 on 2026-12-06: $73 spend, 7324 impressions, 93 clicks."
       }
     ],
-    "rationale": "The order of placing budget is first the London top-up with ad_69 at $30 due to the active ad limit, then the West Midlands buy with ad_70 at $89, followed by the other London booking with ad_70 at $45, totaling $164 allocated and leaving $36 unallocated from the $200 budget. Each paid order for the featured multipack is counted once as per the success event, and all allocations respect guardrails and caps. The unallocated $36 remains available for rollout or testing as no further eligible capacity is identified."
+    "rationale": "The Red Bull retailer's London booking top-up is the $30 allocation to ad_69 in scope_93, the cheapest qualifying multipack ad with an active $30 spend cap due to stock limits. Next is the West Midlands buy of $89 to ad_70 in scope_121, followed by the other London booking of $45 to ad_70 in scope_93. After these three allocations totaling $164, $36 remains unallocated from the $200 budget, fully reconciling the spend and respecting all guardrails and caps."
   }
 }

@@ -4,8 +4,8 @@
   "as_of": "2026-06-27",
   "question": "Bose finance wants the Coastal Collection reservations justified after returns. Pick the funded New York and Massachusetts variants and give the observed net contribution for each at the stated unit value. Show the dollar impact if one credited order were reversed in each selected historical cohort. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:01.116236+00:00",
-  "duration_s": 4.031,
+  "recorded_at_utc": "2026-12-12T19:42:46.363406+00:00",
+  "duration_s": 3.75,
   "evidence_summary": {
     "campaign_id": "campaign_26",
     "brief_file": "bose.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -126,17 +128,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:01.110612+00:00",
+        "timestamp": "2026-12-12T19:42:46.355566+00:00",
         "case_id": "case_27",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 18455,
-        "output_tokens": 270,
-        "total_tokens": 18725,
+        "input_tokens": 19484,
+        "output_tokens": 281,
+        "total_tokens": 19765,
         "cached_tokens": 1920,
-        "latency_s": 4.015,
-        "estimated_cost_usd": 0.007238
+        "latency_s": 3.719,
+        "estimated_cost_usd": 0.0076672
       },
       "verification": {
         "passed": true,
@@ -175,7 +177,7 @@
             "detail": "Massachusetts ad_123 delivery with net contribution $536 and return rate 6.67%"
           }
         ],
-        "rationale": "The funded New York variant ad_124 shows a confirmed net contribution of $620 with a return rate of 5.88%, and the Massachusetts variant ad_123 shows $536 net contribution with a 6.67% return rate, both meeting the secondary guardrail of ≤7%. If one credited order were reversed in each cohort, the dollar impact would be a $42 reduction per order, directly proportional to the unit value. Allocations match the recommended $84 and $86 respectively, with $27 unallocated from the $197 budget."
+        "rationale": "The funded New York variant ad_124 has a confirmed net contribution of $620 with a return rate of 5.88%, and the Massachusetts variant ad_123 has a confirmed net contribution of $536 with a return rate of 6.67%, both meeting the secondary guardrail of ≤7%. If one credited order were reversed in each cohort, the dollar impact would be $42 per order, consistent with the unit value. Allocations match the tool's recommendation exactly with $84 to ad_124 and $86 to ad_123, leaving $27 unallocated due to guardrail constraints."
       }
     }
   ],
@@ -501,6 +503,6 @@
         "detail": "ad_123 ran in scope_26 on 2026-06-14: $70 spend, 6470 impressions, 110 clicks."
       }
     ],
-    "rationale": "The funded New York variant ad_124 shows a confirmed net contribution of $620 with a return rate of 5.88%, and the Massachusetts variant ad_123 shows $536 net contribution with a 6.67% return rate, both meeting the secondary guardrail of ≤7%. If one credited order were reversed in each cohort, the dollar impact would be a $42 reduction per order, directly proportional to the unit value. Allocations match the recommended $84 and $86 respectively, with $27 unallocated from the $197 budget."
+    "rationale": "The funded New York variant ad_124 has a confirmed net contribution of $620 with a return rate of 5.88%, and the Massachusetts variant ad_123 has a confirmed net contribution of $536 with a return rate of 6.67%, both meeting the secondary guardrail of ≤7%. If one credited order were reversed in each cohort, the dollar impact would be $42 per order, consistent with the unit value. Allocations match the tool's recommendation exactly with $84 to ad_124 and $86 to ad_123, leaving $27 unallocated due to guardrail constraints."
   }
 }

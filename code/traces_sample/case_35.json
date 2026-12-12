@@ -4,8 +4,8 @@
   "as_of": "2026-04-15",
   "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:06.964195+00:00",
-  "duration_s": 3.907,
+  "recorded_at_utc": "2026-12-12T19:42:54.558582+00:00",
+  "duration_s": 3.422,
   "evidence_summary": {
     "campaign_id": "campaign_17",
     "brief_file": "renault.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -84,17 +86,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:06.964195+00:00",
+        "timestamp": "2026-12-12T19:42:54.552791+00:00",
         "case_id": "case_35",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 8420,
-        "output_tokens": 279,
-        "total_tokens": 8699,
+        "input_tokens": 8812,
+        "output_tokens": 230,
+        "total_tokens": 9042,
         "cached_tokens": 1920,
-        "latency_s": 3.891,
-        "estimated_cost_usd": 0.0032384
+        "latency_s": 3.375,
+        "estimated_cost_usd": 0.0033168
       },
       "verification": {
         "passed": true,
@@ -118,23 +120,15 @@
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "ad-limit_07",
-            "detail": "Zero max spend due to dealer no remaining eligible appointments for ad_75"
-          },
-          {
-            "source_id": "ad-limit_08",
-            "detail": "Max spend $50 allowed for ad_76"
-          },
-          {
             "source_id": "delivery_521",
-            "detail": "Historical cost per attended drive $3.00 for ad_75"
+            "detail": "Historical cost per attended drive $3.00, but dealer has no remaining eligible appointments, blocking spend."
           },
           {
             "source_id": "delivery_522",
-            "detail": "Historical cost per attended drive $5.00 for ad_76"
+            "detail": "Historical cost per attended drive $5.00, dealer can support $50 additional spend."
           }
         ],
-        "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining appointments, so no allocation is possible there. The entire $50 allocation is placed on ad_76, which has a $50 max spend cap and a historical cost per attended drive of $5.00; $20 remains unallocated due to these limits. We recommend requesting the reopening of the route served by ad_75, which historically achieved a lower cost per attended drive of $3.00, to absorb the unused budget and improve cost efficiency."
+        "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining eligible appointments, so no allocation is possible there; ad_76 is allocated $50 per active ad limit. The $20 unallocated budget remains unused. Recommend asking the dealer on ad_75's route to reopen appointments to absorb the unused $20, supported by its historical cost per attended drive of $3.00 versus $5.00 for ad_76."
       }
     }
   ],
@@ -244,13 +238,13 @@
       },
       {
         "source_id": "delivery_521",
-        "detail": "Historical cost per attended drive $3.00 for ad_75"
+        "detail": "Historical cost per attended drive $3.00, but dealer has no remaining eligible appointments, blocking spend."
       },
       {
         "source_id": "delivery_522",
-        "detail": "Historical cost per attended drive $5.00 for ad_76"
+        "detail": "Historical cost per attended drive $5.00, dealer can support $50 additional spend."
       }
     ],
-    "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining appointments, so no allocation is possible there. The entire $50 allocation is placed on ad_76, which has a $50 max spend cap and a historical cost per attended drive of $5.00; $20 remains unallocated due to these limits. We recommend requesting the reopening of the route served by ad_75, which historically achieved a lower cost per attended drive of $3.00, to absorb the unused budget and improve cost efficiency."
+    "rationale": "The cheaper West Midlands Renault dealer ad_75 is zero capped with $0 max spend due to no remaining eligible appointments, so no allocation is possible there; ad_76 is allocated $50 per active ad limit. The $20 unallocated budget remains unused. Recommend asking the dealer on ad_75's route to reopen appointments to absorb the unused $20, supported by its historical cost per attended drive of $3.00 versus $5.00 for ad_76."
   }
 }

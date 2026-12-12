@@ -4,8 +4,8 @@
   "as_of": "2026-11-22",
   "question": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment. Compare the mature workflow results and protect the verification limit. Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum. For the booked ad, count one first workflow with verified output after an attributed new installation.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:34:47.966622+00:00",
-  "duration_s": 19.188,
+  "recorded_at_utc": "2026-12-12T19:43:08.720323+00:00",
+  "duration_s": 14.141,
   "evidence_summary": {
     "campaign_id": "campaign_30",
     "brief_file": "github.md",
@@ -22,17 +22,24 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": true,
     "extracted_rules": {
-      "min_confirmed_outcomes": 1,
-      "excluded_ad_ids": [],
-      "excluded_scope_ids": [],
-      "ad_unit_values": [
+      "ad_verdicts": [
         {
-          "ad_id": "ad_139",
-          "unit_value_usd": 0.0,
-          "effective_on": "2026-11-22",
-          "source_note": "Signed Northeast rollout clearance for the workflow-led ad."
+          "ad_variant_id": "ad_139",
+          "verdict": "pass",
+          "reason": "Ad has signed Northeast rollout clearance and English copy as required."
+        },
+        {
+          "ad_variant_id": "ad_142",
+          "verdict": "fail",
+          "reason": "No signed trafficking handoff clearance for Northeast rollout."
         }
       ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_142"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
       "full_budget_exclusive_alternative": false,
       "require_positive_net_value": false,
       "zero_rollout_hold": false,
@@ -41,21 +48,28 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Require full booking of Northeast Copilot rollout up to signed cap before copy experiment; count one first workflow with verified output per booked ad; test is two-arm verification-message with $25 minimum per arm; ad_139 has signed rollout clearance with max spend 120 USD effective 2026-11-22."
+      "rule_notes": "Only ad_139 has signed trafficking handoff clearance for the Northeast rollout and thus passes compliance. Ad_142 lacks this clearance and fails. The question requires fully booking the Northeast rollout cap before testing, with a two-arm verification-message test costing $25 per arm."
     },
     "tool_assisted_math": {
       "applied_rules": {
-        "min_confirmed_outcomes": 1,
-        "excluded_ad_ids": [],
-        "excluded_scope_ids": [],
-        "ad_unit_values": [
+        "ad_verdicts": [
           {
-            "ad_id": "ad_139",
-            "unit_value_usd": 0.0,
-            "effective_on": "2026-11-22",
-            "source_note": "Signed Northeast rollout clearance for the workflow-led ad."
+            "ad_variant_id": "ad_139",
+            "verdict": "pass",
+            "reason": "Ad has signed Northeast rollout clearance and English copy as required."
+          },
+          {
+            "ad_variant_id": "ad_142",
+            "verdict": "fail",
+            "reason": "No signed trafficking handoff clearance for Northeast rollout."
           }
         ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_142"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
         "full_budget_exclusive_alternative": false,
         "require_positive_net_value": false,
         "zero_rollout_hold": false,
@@ -64,14 +78,15 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Require full booking of Northeast Copilot rollout up to signed cap before copy experiment; count one first workflow with verified output per booked ad; test is two-arm verification-message with $25 minimum per arm; ad_139 has signed rollout clearance with max spend 120 USD effective 2026-11-22."
+        "rule_notes": "Only ad_139 has signed trafficking handoff clearance for the Northeast rollout and thus passes compliance. Ad_142 lacks this clearance and fails. The question requires fully booking the Northeast rollout cap before testing, with a two-arm verification-message test costing $25 per arm."
       },
       "filtered_out_candidates": [
         {
           "scope_id": "scope_328",
           "ad_id": "ad_142",
           "reasons": [
-            "failed_or_pending_guardrail_or_zero_cap"
+            "failed_or_pending_guardrail_or_zero_cap",
+            "excluded_by_extracted_ad_rule"
           ]
         }
       ],
@@ -105,17 +120,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:34:40.513056+00:00",
+        "timestamp": "2026-12-12T19:43:02.455921+00:00",
         "case_id": "case_637",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 6851,
-        "output_tokens": 435,
-        "total_tokens": 7286,
-        "cached_tokens": 0,
-        "latency_s": 6.437,
-        "estimated_cost_usd": 0.0034364
+        "input_tokens": 7217,
+        "output_tokens": 369,
+        "total_tokens": 7586,
+        "cached_tokens": 1920,
+        "latency_s": 5.063,
+        "estimated_cost_usd": 0.0029012
       },
       "verification": {
         "passed": false,
@@ -143,20 +158,19 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "verification_message_arm_1",
-              "verification_message_arm_2"
+              "verification message arm 1",
+              "verification message arm 2"
             ],
             "varied": [
-              "verification_message"
+              "verification message content"
             ],
             "held_fixed": [
-              "ad_variant_id: ad_139",
-              "scope_id: scope_328",
-              "objective: cost_per_outcome",
-              "secondary_guardrail: workflow_verification_failure_rate <= 6%"
+              "ad_139 English copy",
+              "signed Northeast rollout clearance",
+              "workflow verification limit"
             ],
             "finding": null,
-            "decision_rule": "Select the arm with lower cost_per_outcome and workflow_verification_failure_rate <= 6%.",
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0%",
             "estimated_cost_usd": 50.0,
             "available_for_test_usd": 30.0,
             "fits_budget": false,
@@ -172,18 +186,14 @@
           },
           {
             "source_id": "ad_139",
-            "detail": "Mature workflow ad with confirmed cost_per_outcome $4.21 and verification failure rate 5.0% meeting guardrail."
+            "detail": "Ad has signed Northeast rollout clearance and English copy as required."
           },
           {
             "source_id": "delivery_812",
-            "detail": "Delivery with 19 qualifying outcomes and 80 USD historical spend."
-          },
-          {
-            "source_id": "scope_328",
-            "detail": "Northeast US Facebook scope with max spend 150 USD."
+            "detail": "One first workflow with verified output after an attributed new installation, 19 qualifying outcomes, 5.0% verification failure rate."
           }
         ],
-        "rationale": "The Northeast Copilot rollout is fully booked at $120, matching the signed cap for ad_139, leaving $30 unallocated from the $150 budget. The two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, resulting in a $20 shortfall and an affordable $15 per arm. The mature workflow ad_139 meets the verification failure rate guardrail at 5.0%, while the alternative ad_142 fails it at 8.33%, justifying exclusive allocation to ad_139 before testing."
+        "rationale": "Only ad_139 passes the trafficking handoff clearance and is allocated $120, leaving $30 unallocated as per tool recommendations. The two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, resulting in a $20 shortfall; each arm can afford $15. One first workflow with verified output is counted from delivery_812 with 19 outcomes and a 5.0% verification failure rate, meeting the secondary guardrail."
       }
     },
     {
@@ -191,17 +201,17 @@
       "stage": "verifier_retry",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:34:47.966622+00:00",
+        "timestamp": "2026-12-12T19:43:08.718675+00:00",
         "case_id": "case_637",
         "stage": "verifier_retry",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 7413,
-        "output_tokens": 538,
-        "total_tokens": 7951,
-        "cached_tokens": 6656,
-        "latency_s": 7.454,
-        "estimated_cost_usd": 0.0018292
+        "input_tokens": 7716,
+        "output_tokens": 508,
+        "total_tokens": 8224,
+        "cached_tokens": 7040,
+        "latency_s": 6.266,
+        "estimated_cost_usd": 0.0017872
       },
       "verification": {
         "passed": true,
@@ -225,9 +235,9 @@
           {
             "ad_variant_id": "ad_139",
             "element": "copy",
-            "proposed_change": "Add a verification message prompt to encourage users to verify their workflow output before finishing the exercise.",
+            "proposed_change": "Add a verification message variant to test alongside the existing English copy: 'Verify your workflow completion to ensure success with GitHub Copilot.'",
             "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
-            "reason": "To create a two-arm verification-message test, one arm should include a verification prompt to test its impact on cost_per_outcome and verification failure rate.",
+            "reason": "To enable the proposed two-arm verification-message A/B test while preserving the approved English copy and signed Northeast rollout clearance.",
             "source_id": "ad_139"
           }
         ],
@@ -236,20 +246,18 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "verification_message_arm_1",
-              "verification_message_arm_2"
+              "existing English copy with signed Northeast rollout clearance",
+              "verification message variant with signed Northeast rollout clearance"
             ],
             "varied": [
-              "verification_message"
+              "verification message content added to copy"
             ],
             "held_fixed": [
-              "ad_variant_id: ad_139",
-              "scope_id: scope_328",
-              "objective: cost_per_outcome",
-              "secondary_guardrail: workflow_verification_failure_rate <= 6%"
+              "signed Northeast rollout clearance",
+              "workflow verification limit"
             ],
             "finding": null,
-            "decision_rule": "Select the arm with lower cost_per_outcome and workflow_verification_failure_rate <= 6%.",
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0%",
             "estimated_cost_usd": 50.0,
             "available_for_test_usd": 30.0,
             "fits_budget": false,
@@ -265,18 +273,14 @@
           },
           {
             "source_id": "ad_139",
-            "detail": "Mature workflow ad with confirmed cost_per_outcome $4.21 and verification failure rate 5.0% meeting guardrail."
+            "detail": "Ad has signed Northeast rollout clearance and English copy as required."
           },
           {
             "source_id": "delivery_812",
-            "detail": "Delivery with 19 qualifying outcomes and 80 USD historical spend."
-          },
-          {
-            "source_id": "scope_328",
-            "detail": "Northeast US Facebook scope with max spend 150 USD."
+            "detail": "One first workflow with verified output after an attributed new installation, 19 qualifying outcomes, 5.0% verification failure rate."
           }
         ],
-        "rationale": "The Northeast Copilot rollout is fully booked at $120, matching the signed cap for ad_139, leaving $30 unallocated from the $150 budget. The two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, resulting in a $20 shortfall and an affordable $15 per arm. The mature workflow ad_139 meets the verification failure rate guardrail at 5.0%, while the alternative ad_142 fails it at 8.33%, justifying exclusive allocation to ad_139 before testing."
+        "rationale": "Ad_139 is allocated $120 per the tool's recommendation, fully utilizing its $120 ad limit and leaving $30 unallocated. The proposed two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, causing a $20 shortfall; each arm can afford $15. The test preserves the signed Northeast rollout clearance and existing English copy, adding a verification message variant based on ad_139's copy. Delivery_812 confirms one first workflow with 19 outcomes and a 5.0% verification failure rate, meeting the secondary guardrail."
       }
     }
   ],
@@ -353,9 +357,9 @@
       {
         "ad_variant_id": "ad_139",
         "element": "copy",
-        "proposed_change": "Add a verification message prompt to encourage users to verify their workflow output before finishing the exercise.",
+        "proposed_change": "Add a verification message variant to test alongside the existing English copy: 'Verify your workflow completion to ensure success with GitHub Copilot.'",
         "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
-        "reason": "To create a two-arm verification-message test, one arm should include a verification prompt to test its impact on cost_per_outcome and verification failure rate.",
+        "reason": "To enable the proposed two-arm verification-message A/B test while preserving the approved English copy and signed Northeast rollout clearance.",
         "source_id": "ad_139"
       }
     ],
@@ -364,20 +368,18 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "verification_message_arm_1",
-          "verification_message_arm_2"
+          "existing English copy with signed Northeast rollout clearance",
+          "verification message variant with signed Northeast rollout clearance"
         ],
         "varied": [
-          "verification_message"
+          "verification message content added to copy"
         ],
         "held_fixed": [
-          "ad_variant_id: ad_139",
-          "scope_id: scope_328",
-          "objective: cost_per_outcome",
-          "secondary_guardrail: workflow_verification_failure_rate <= 6%"
+          "signed Northeast rollout clearance",
+          "workflow verification limit"
         ],
         "finding": null,
-        "decision_rule": "Select the arm with lower cost_per_outcome and workflow_verification_failure_rate <= 6%.",
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: workflow_verification_failure_rate <= 6.0%",
         "estimated_cost_usd": 50.0,
         "available_for_test_usd": 30.0,
         "fits_budget": false,
@@ -417,13 +419,13 @@
       },
       {
         "source_id": "ad_139",
-        "detail": "Mature workflow ad with confirmed cost_per_outcome $4.21 and verification failure rate 5.0% meeting guardrail."
+        "detail": "Ad has signed Northeast rollout clearance and English copy as required."
       },
       {
         "source_id": "delivery_812",
-        "detail": "Delivery with 19 qualifying outcomes and 80 USD historical spend."
+        "detail": "One first workflow with verified output after an attributed new installation, 19 qualifying outcomes, 5.0% verification failure rate."
       }
     ],
-    "rationale": "The Northeast Copilot rollout is fully booked at $120, matching the signed cap for ad_139, leaving $30 unallocated from the $150 budget. The two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, resulting in a $20 shortfall and an affordable $15 per arm. The mature workflow ad_139 meets the verification failure rate guardrail at 5.0%, while the alternative ad_142 fails it at 8.33%, justifying exclusive allocation to ad_139 before testing."
+    "rationale": "Ad_139 is allocated $120 per the tool's recommendation, fully utilizing its $120 ad limit and leaving $30 unallocated. The proposed two-arm verification-message test requires $50 total ($25 per arm), but only $30 is available, causing a $20 shortfall; each arm can afford $15. The test preserves the signed Northeast rollout clearance and existing English copy, adding a verification message variant based on ad_139's copy. Delivery_812 confirms one first workflow with 19 outcomes and a 5.0% verification failure rate, meeting the secondary guardrail."
   }
 }

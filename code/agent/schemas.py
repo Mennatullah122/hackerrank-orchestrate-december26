@@ -321,9 +321,21 @@ class ExtractedAdUnitValue(BaseModel):
     source_note: Optional[str] = None
 
 
-class ExtractedCaseRules(BaseModel):
-    """Structured hidden constraints extracted by the LLM from question, brief, limits, and media."""
+class AdComplianceVerdict(BaseModel):
+    ad_variant_id: str
+    verdict: Literal["pass", "fail"]
+    reason: str = Field(
+        description="Concise 1-line factual reason citing copy language, visual detail, or played video footage."
+    )
 
+
+class ExtractedCaseRules(BaseModel):
+    """Structured hidden constraints and per-ad compliance verdicts extracted by Stage-1 LLM."""
+
+    ad_verdicts: list[AdComplianceVerdict] = Field(
+        default_factory=list,
+        description="Explicit pass/fail compliance verdict for every eligible campaign ad_variant_id against question + active_ad_limits.reason.",
+    )
     min_confirmed_outcomes: Optional[int] = Field(
         default=None,
         description="Minimum confirmed qualifying outcomes required to fund an ad (e.g., 10 if 'Require at least 10 confirmed outcomes').",

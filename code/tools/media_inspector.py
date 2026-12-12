@@ -29,18 +29,28 @@ from config import (
 # Visual / video / creative / peer / product-creative cues indicating multimodal inspection can change the decision
 _VISUAL_CUE_RX = re.compile(
     r"\b("
-    r"video|timestamp|opening|opener|scene|shot|clip|cut|playback|segment|"
-    r"image|product still|which still|the still|stills|visual|framing|cup|cups|photo|picture|background|on[- ]screen|"
+    r"video|timestamp|opening|opener|scene|shot|clip|cut|cuts|playback|segment|"
+    r"image|product still|which still|the still|shoe still|stills|visual|framing|cup|cups|photo|picture|background|on[- ]screen|"
     r"carousel|thumbnail|product demo|video demo|audio|voiceover|caption|creative edit|"
     r"new creative|creative brief|designer|borrow|peer|competitor|benchmark|lift the local creative|"
     r"viewer|viewers|saw|heard|shown first|keep visible|shipped creative|placement review|"
-    r"what exactly should we keep|creative to use|must show|must feature|showcasing|depicts|packaging|logo|banner"
+    r"what exactly should we keep|creative to use|must show|must feature|showcasing|depicts|packaging|logo|banner|"
+    r"render|artwork|product card|handoff|footage|edits actually shown"
     r")\b",
     re.I,
 )
 _PEER_CUE_RX = re.compile(r"\b(peer|competitor|benchmark|borrow|similar company)\b", re.I)
 _AB_VISUAL_RX = re.compile(
-    r"\b(video|image|still|visual|framing|composition|opening|media|thumbnail|scene|cut|attachment|cup|photo)\b",
+    r"\b(video|image|still|visual|framing|composition|opening|media|thumbnail|scene|cut|attachment|cup|photo|presentation|playback)\b",
+    re.I,
+)
+_LIMIT_VISUAL_CUE_RX = re.compile(
+    r"\b("
+    r"signed trafficking handoff|must show|must visibly|do not ship|excluded from this placement|"
+    r"not approved|only approved|check the media as served|footage that actually played|"
+    r"still|render|image|artwork|screen|visual|video|colorway|upper|swoosh|headline|caption|"
+    r"cup|phone|device|product card|tilt|green[- ]topped|quick share|same phones"
+    r")\b",
     re.I,
 )
 
@@ -71,12 +81,23 @@ def decide_media_inspection(
     if ab_visual:
         reasons.append("ab_test_visual_change")
 
+    limit_visual = False
+    for lim in dossier.get("active_ad_limits", []):
+        if _LIMIT_VISUAL_CUE_RX.search(lim.get("reason", "") or ""):
+            limit_visual = True
+            break
+    if limit_visual:
+        reasons.append("ad_limit_handoff_visual_cue")
+
     should_inspect = bool(reasons)
     if not should_inspect:
         return False, set(), "tabular_allocation_only"
 
-    # Target only ads actually involved in this case's deliveries (and peer deliveries if peer-relevant)
+    # Target all ads involved in client deliveries, active limits, and A/B tests (plus peer ads if peer-relevant)
     target_ads: set[str] = {d["ad_id"] for d in dossier.get("client_deliveries", [])}
+    for lim in dossier.get("active_ad_limits", []):
+        if lim.get("ad_id"):
+            target_ads.add(lim["ad_id"])
     for test in dossier.get("ab_tests", []):
         for arm in test.get("arms", []):
             target_ads.update(arm.get("ad_ids", []))
@@ -94,12 +115,12 @@ def decide_media_inspection(
 MEDIA_INSPECTION_PROMPT = """You are inspecting a marketing ad creative asset (image or video) for an agency budget and creative review.
 Be strictly factual, literal, and thorough—do not speculate beyond what is visibly or audibly present.
 
-Focus on details that affect marketing decisions, A/B comparisons, and creative edits:
-1. Visual elements: people, products, exact counts of featured items (e.g., 1 cup vs. 2 cups, single vs. multi-pack), framing, background, and device/app UI screens.
-2. On-screen text: transcribe exact headlines, offers, discounts, free-delivery callouts, incentives, prices, promo codes, badges, and disclaimers verbatim.
-3. Call to action (CTA): any visible button, prompt, or interactive UI element (e.g., pickup-time selector, "Order ahead in the app").
-4. For videos ONLY: provide a chronological `video_scenes` breakdown from 0.0s to the end of the video with accurate timestamps (`MM:SS–MM:SS` or `MM:SS–MM:SS.t`), describing each scene, demo moment, UI reveal, and on-screen text/audio.
-5. Notable creative details: flag bundled incentives, specific product flavors/models shown, city/store names mentioned visually, or delayed product demos.
+Focus on details that affect trafficking approval, marketing decisions, A/B comparisons, and creative edits:
+1. Visual elements: people, products, exact colors/colorways (e.g., white shoe upper with contrasting Swoosh vs dark shoe; dark phone hero vs silver front-and-back render; green-topped matcha cups vs single oolong cup), exact item counts, framing, background, and device/app UI screens.
+2. On-screen text: transcribe EVERY visible headline, caption, UI label (e.g., "Quick Share", "Same phones"), offer, price/dollar figure (note clearly if prices ARE or ARE NOT shown!), discount, badge, or disclaimer verbatim.
+3. Call to action (CTA): any visible button, prompt, or interactive UI element.
+4. For videos ONLY: provide a fine-grained chronological `video_scenes` breakdown from 0.0s to the end of the video (splitting every ~1.5-2.0s or whenever the shot or on-screen text changes!) with accurate `start_sec`, `end_sec`, `timestamp_range` (`MM:SS–MM:SS` or `MM:SS–MM:SS.t`), describing each shot, UI label, and exact verbatim `on_screen_text` visible during THAT specific window.
+5. Notable creative details: flag product colorways, whether pricing appears on screen, specific UI screen labels, demonstration-only tilt visuals vs written safety headlines, bundled incentives, or delayed demos.
 
 Return ONLY valid JSON matching the requested schema."""
 

@@ -4,8 +4,8 @@
   "as_of": "2026-11-26",
   "question": "The GitHub Copilot install chart is being used to justify the next rollout. Rebuild the comparison around first verified workflow completions for the two funded cohorts. Give their cost per verified workflow and show which current booking could still expand if a small amount of new money became available. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:11.292793+00:00",
-  "duration_s": 10.375,
+  "recorded_at_utc": "2026-12-12T19:42:51.132305+00:00",
+  "duration_s": 4.75,
   "evidence_summary": {
     "campaign_id": "campaign_30",
     "brief_file": "github.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -126,99 +128,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:07.258655+00:00",
+        "timestamp": "2026-12-12T19:42:51.125531+00:00",
         "case_id": "case_31",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20693,
-        "output_tokens": 463,
-        "total_tokens": 21156,
-        "cached_tokens": 1920,
-        "latency_s": 6.328,
-        "estimated_cost_usd": 0.008442
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Analyzed comparison_id 'delivery_502_vs_delivery_510' not found in as_of-visible ab_tests."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_31",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_82"
-            },
-            "allocation_usd": 79.0
-          },
-          {
-            "ad_variant_id": "ad_139",
-            "scope": {
-              "scope_id": "scope_61"
-            },
-            "allocation_usd": 72.0
-          }
-        ],
-        "unallocated_budget_usd": 0.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [],
-        "comparisons": [
-          {
-            "status": "analyzed",
-            "comparison_id": "delivery_502_vs_delivery_510",
-            "arms": [
-              "delivery_502",
-              "delivery_510"
-            ],
-            "varied": [
-              "scope"
-            ],
-            "held_fixed": [
-              "ad_variant_id"
-            ],
-            "finding": "Delivery 502 (scope_82) has a cost per verified workflow of $3.06 with a 5.56% failure rate meeting the 6% guardrail, while Delivery 510 (scope_61) has a cost of $3.75 with a 5.88% failure rate also meeting the guardrail. Both are funded cohorts with scope_82 having a slightly better cost efficiency. Current booking with ad_139 in scope_82 can still expand up to $79.0, fully utilizing the budget.",
-            "decision_rule": null,
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_502",
-            "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
-          },
-          {
-            "source_id": "delivery_510",
-            "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
-          }
-        ],
-        "rationale": "The comparison rebuilt around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows costs per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T18:27:11.290780+00:00",
-        "case_id": "case_31",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 21277,
+        "input_tokens": 21754,
         "output_tokens": 286,
-        "total_tokens": 21563,
-        "cached_tokens": 20480,
-        "latency_s": 4.047,
-        "estimated_cost_usd": 0.0028244
+        "total_tokens": 22040,
+        "cached_tokens": 1920,
+        "latency_s": 4.735,
+        "estimated_cost_usd": 0.0085832
       },
       "verification": {
         "passed": true,
@@ -250,14 +170,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_502",
-            "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
+            "detail": "Delivery with ad_139 in scope_82 showing cost per verified workflow $3.06 and workflow verification failure rate 5.56%"
           },
           {
             "source_id": "delivery_510",
-            "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
+            "detail": "Delivery with ad_139 in scope_61 showing cost per verified workflow $3.75 and workflow verification failure rate 5.88%"
           }
         ],
-        "rationale": "Rebuilding the comparison around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds. No analyzed A/B tests exist for these deliveries, so no analyzed comparisons are included."
+        "rationale": "The two funded cohorts using ad_139 in scope_82 and scope_61 have cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail with failure rates of 5.56% and 5.88%. The recommended allocation fully spends the $151 budget with $79 to scope_82 and $72 to scope_61, both eligible and passing guardrails. No additional budget remains unallocated, and no other current bookings can expand due to guardrail failures or zero caps."
       }
     }
   ],
@@ -568,11 +488,11 @@
       },
       {
         "source_id": "delivery_502",
-        "detail": "Delivery with ad_139 in scope_82, cost per verified workflow $3.06, failure rate 5.56%"
+        "detail": "Delivery with ad_139 in scope_82 showing cost per verified workflow $3.06 and workflow verification failure rate 5.56%"
       },
       {
         "source_id": "delivery_510",
-        "detail": "Delivery with ad_139 in scope_61, cost per verified workflow $3.75, failure rate 5.88%"
+        "detail": "Delivery with ad_139 in scope_61 showing cost per verified workflow $3.75 and workflow verification failure rate 5.88%"
       },
       {
         "source_id": "delivery_511",
@@ -583,6 +503,6 @@
         "detail": "ad_142 ran in scope_82 on 2026-11-13: $52 spend, 2903 impressions, 75 clicks."
       }
     ],
-    "rationale": "Rebuilding the comparison around first verified workflow completions for the two funded cohorts (ad_139 in scope_82 and scope_61) shows cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail of ≤6% failure rate. The current booking with ad_139 in scope_82 can still expand up to its max spend of $79.0, fully utilizing the $151 budget with zero unallocated funds. No analyzed A/B tests exist for these deliveries, so no analyzed comparisons are included."
+    "rationale": "The two funded cohorts using ad_139 in scope_82 and scope_61 have cost per verified workflow of $3.06 and $3.75 respectively, both meeting the secondary guardrail with failure rates of 5.56% and 5.88%. The recommended allocation fully spends the $151 budget with $79 to scope_82 and $72 to scope_61, both eligible and passing guardrails. No additional budget remains unallocated, and no other current bookings can expand due to guardrail failures or zero caps."
   }
 }

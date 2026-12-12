@@ -4,8 +4,8 @@
   "as_of": "2026-07-07",
   "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:54.991032+00:00",
-  "duration_s": 4.281,
+  "recorded_at_utc": "2026-12-12T19:42:40.852525+00:00",
+  "duration_s": 3.844,
   "evidence_summary": {
     "campaign_id": "campaign_18",
     "brief_file": "amazon.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -105,17 +107,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:54.989448+00:00",
+        "timestamp": "2026-12-12T19:42:40.848812+00:00",
         "case_id": "case_19",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20374,
-        "output_tokens": 242,
-        "total_tokens": 20616,
+        "input_tokens": 21495,
+        "output_tokens": 268,
+        "total_tokens": 21763,
         "cached_tokens": 1920,
-        "latency_s": 4.265,
-        "estimated_cost_usd": 0.0079608
+        "latency_s": 3.813,
+        "estimated_cost_usd": 0.0084508
       },
       "verification": {
         "passed": true,
@@ -139,15 +141,15 @@
         "comparisons": [],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_84",
-            "detail": "Pending substitution rate review for Atlanta candidate ad_84 with secondary metric status 'pending' and settles on 2026-07-08."
+            "source_id": "delivery_303",
+            "detail": "Pending substitution rate for ad_84 in Atlanta (scope_74) with substitution_rate status pending, settles on 2026-07-08"
           },
           {
-            "source_id": "scope_74",
-            "detail": "Atlanta scope has max spend USD 81.0 and one eligible candidate with allocation recommended."
+            "source_id": "delivery_311",
+            "detail": "Pending substitution rate for ad_84 in Chicago (scope_28) with substitution_rate status pending, settles on 2026-07-08"
           }
         ],
-        "rationale": "Only the Atlanta scope (scope_74) with ad_82 is eligible and has a max spend of USD 81.0, so we allocate USD 81.0 accordingly and leave USD 101.0 unallocated from the total USD 182.0 budget. The pending Atlanta candidate ad_84 is currently in substitution rate review with a pending secondary metric and settles on 2026-07-08; it is worth revisiting if its substitution rate clears the 7% limit."
+        "rationale": "Only ad_82 in Atlanta (scope_74) clears guardrails and has a max spend of $81, so $81 is allocated there with $101 unallocated due to zero caps in Chicago. The pending candidate ad_84 in Atlanta has a substitution rate pending with a review settling on 2026-07-08; if it clears the substitution rate guardrail (<=7%), it would be worth revisiting given its confirmed cost_per_outcome of $3.18. Chicago delivery slots have zero max spend, so no allocation is possible there now."
       }
     }
   ],
@@ -450,22 +452,18 @@
         "detail": "substitution_rate for ad_84 in Atlanta pending until 2026-07-08."
       },
       {
-        "source_id": "ad_84",
-        "detail": "Pending substitution rate review for Atlanta candidate ad_84 with secondary metric status 'pending' and settles on 2026-07-08."
+        "source_id": "delivery_303",
+        "detail": "Pending substitution rate for ad_84 in Atlanta (scope_74) with substitution_rate status pending, settles on 2026-07-08"
       },
       {
         "source_id": "delivery_311",
-        "detail": "ad_84 ran in scope_28 on 2026-06-25: $56 spend, 6843 impressions, 151 clicks."
+        "detail": "Pending substitution rate for ad_84 in Chicago (scope_28) with substitution_rate status pending, settles on 2026-07-08"
       },
       {
         "source_id": "delivery_302",
         "detail": "ad_82 ran in scope_74 on 2026-06-25: $69 spend, 3188 impressions, 84 clicks."
-      },
-      {
-        "source_id": "delivery_303",
-        "detail": "ad_84 ran in scope_74 on 2026-06-26: $54 spend, 3315 impressions, 75 clicks."
       }
     ],
-    "rationale": "Only the Atlanta scope (scope_74) with ad_82 is eligible and has a max spend of USD 81.0, so we allocate USD 81.0 accordingly and leave USD 101.0 unallocated from the total USD 182.0 budget. The pending Atlanta candidate ad_84 is currently in substitution rate review with a pending secondary metric and settles on 2026-07-08; it is worth revisiting if its substitution rate clears the 7% limit."
+    "rationale": "Only ad_82 in Atlanta (scope_74) clears guardrails and has a max spend of $81, so $81 is allocated there with $101 unallocated due to zero caps in Chicago. The pending candidate ad_84 in Atlanta has a substitution rate pending with a review settling on 2026-07-08; if it clears the substitution rate guardrail (<=7%), it would be worth revisiting given its confirmed cost_per_outcome of $3.18. Chicago delivery slots have zero max spend, so no allocation is possible there now."
   }
 }

@@ -1,0 +1,586 @@
+{
+  "case_id": "case_456",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "question": "The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the current brief for the placement. How much of the observed lift can the team use, and what should a follow-up isolate? Count one paid, fulfilled Fold8 switcher order per eligible household after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T19:41:34.225196+00:00",
+  "duration_s": 35.5,
+  "evidence_summary": {
+    "campaign_id": "campaign_09",
+    "brief_file": "samsung.md",
+    "as_of": "2026-03-26",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 4,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 58,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_194",
+          "verdict": "pass",
+          "reason": "Played window scenes 7.8s–12.0s include explicit 'Quick Share' UI label as required by trafficking handoff."
+        },
+        {
+          "ad_variant_id": "ad_195",
+          "verdict": "fail",
+          "reason": "Played window scenes 0.0s–5.2s do NOT include the required 'Quick Share' UI label; only 'SAMSUNG presents switchers' text appears."
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_195"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have signed trafficking handoffs requiring visible 'Quick Share' UI label in the played video window. Only ad_194 meets this requirement within its played window (7.8s–12.0s). Ad_195 fails because its played window (0.0s–5.2s) lacks the required label. No other language or creative restrictions apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_194",
+            "verdict": "pass",
+            "reason": "Played window scenes 7.8s–12.0s include explicit 'Quick Share' UI label as required by trafficking handoff."
+          },
+          {
+            "ad_variant_id": "ad_195",
+            "verdict": "fail",
+            "reason": "Played window scenes 0.0s–5.2s do NOT include the required 'Quick Share' UI label; only 'SAMSUNG presents switchers' text appears."
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_195"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have signed trafficking handoffs requiring visible 'Quick Share' UI label in the played video window. Only ad_194 meets this requirement within its played window (7.8s–12.0s). Ad_195 fails because its played window (0.0s–5.2s) lacks the required label. No other language or creative restrictions apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1303",
+          "ad_id": "ad_195",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_194",
+          "scope": {
+            "scope_id": "scope_1303"
+          },
+          "allocation_usd": 160.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 7
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_194",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_195",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_42",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_45",
+      "ad_source": "campaign",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cache_hit": false
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:41:21.337371+00:00",
+        "case_id": "case_456",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 19839,
+        "output_tokens": 1002,
+        "total_tokens": 20841,
+        "cached_tokens": 1920,
+        "latency_s": 11.422,
+        "estimated_cost_usd": 0.0089628
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_456",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_194",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_456",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:07.8–00:12 vs arm_02 00:00–00:05.2 from shared video)",
+              "arm_01 ad_194 with visible 'Quick Share' UI label in 00:08.0–00:11.0",
+              "arm_02 ad_195 without 'Quick Share' UI label, only 'SAMSUNG presents switchers' text in 00:00–00:05.2"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_194) spent $775.44 with 69 outcomes at $11.24 cost_per_outcome and 7.46% return rate passing the 10% guardrail; Arm_02 (ad_195) spent $775.44 with 93 outcomes at $8.34 cost_per_outcome and 6.56% return rate passing guardrail. Arm_01 meets trafficking handoff with visible 'Quick Share' UI label in 00:08.0–00:11.0; Arm_02 fails handoff due to missing label in 00:00–00:05.2.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "control: current approved ad_194 with 'Quick Share' UI label visible in 00:08.0–00:11.0",
+              "test: same ad_194 with isolated creative edit removing the man taking off his green knit shirt scene (00:07.0–00:08.0) to test impact on engagement"
+            ],
+            "varied": [
+              "visual scene removal of 00:07.0–00:08.0 showing man removing green knit shirt, preserving 'Quick Share' UI label in 00:08.0–00:11.0"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "approved trafficking cue: visible 'Quick Share' UI label"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm with lower cost_per_outcome and eligible_fold8_return_rate <= 10% guardrail.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2269",
+            "detail": "Delivery with ad_194 showing played window 00:07.8–00:12 with visible 'Quick Share' UI label in 00:08.0–00:11.0."
+          },
+          {
+            "source_id": "delivery_2268",
+            "detail": "Delivery with ad_195 showing played window 00:00–00:05.2 lacking required 'Quick Share' UI label."
+          },
+          {
+            "source_id": "video-segment_525",
+            "detail": "Video segment 00:07.8–00:09.1 for ad_194."
+          },
+          {
+            "source_id": "video-segment_526",
+            "detail": "Video segment 00:09.1–00:10.8 for ad_194."
+          },
+          {
+            "source_id": "video-segment_527",
+            "detail": "Video segment 00:10.8–00:12 for ad_194."
+          }
+        ],
+        "rationale": "Only ad_194 passes the trafficking handoff with visible 'Quick Share' UI label in the played window 00:07.8–00:12, specifically 00:08.0–00:11.0, while ad_195 fails due to missing label in 00:00–00:05.2. The completed A/B test (ab-test_456) shows ad_194 at $11.24 cost_per_outcome with 7.46% return rate passing the 10% guardrail, and ad_195 at $8.34 cost_per_outcome with 6.56% return rate but fails handoff. Allocate full $160 to ad_194 today and propose a follow-up A/B test isolating the removal of the 00:07.0–00:08.0 scene (man removing green knit shirt) while preserving the approved 'Quick Share' UI label cue to optimize engagement and cost efficiency."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:41:34.219670+00:00",
+        "case_id": "case_456",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 20995,
+        "output_tokens": 1118,
+        "total_tokens": 22113,
+        "cached_tokens": 19328,
+        "latency_s": 12.875,
+        "estimated_cost_usd": 0.0043884
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_456",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_194",
+            "scope": {
+              "scope_id": "scope_1303"
+            },
+            "allocation_usd": 160.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_194",
+            "element": "visual scene",
+            "proposed_change": "Remove the scene from 00:07.0–00:08.0 showing the man taking off his green knit shirt, preserving the 'Quick Share' UI label visible in 00:08.0–00:11.0.",
+            "reference": "The man taking off his green knit shirt, revealing a white tank top underneath.",
+            "reason": "To isolate the impact of this scene removal on engagement while keeping the approved 'Quick Share' UI label cue intact.",
+            "source_id": "ad_194"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_456",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "played video segment window (arm_01 00:07.8–00:12 vs arm_02 00:00–00:05.2 from shared video)",
+              "arm_01 ad_194 with visible 'Quick Share' UI label in 00:08.0–00:11.0",
+              "arm_02 ad_195 without 'Quick Share' UI label, only 'SAMSUNG presents switchers' text in 00:00–00:05.2"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm_01 (ad_194) spent $775.44 with 69 outcomes at $11.24 cost_per_outcome and 7.46% return rate passing the 10% guardrail; Arm_02 (ad_195) spent $775.44 with 93 outcomes at $8.34 cost_per_outcome and 6.56% return rate passing guardrail. Arm_01 meets trafficking handoff with visible 'Quick Share' UI label in 00:08.0–00:11.0; Arm_02 fails handoff due to missing label in 00:00–00:05.2.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "control: current approved ad_194 with 'Quick Share' UI label visible in 00:08.0–00:11.0",
+              "test: same ad_194 with isolated creative edit removing the man taking off his green knit shirt scene (00:07.0–00:08.0) to test impact on engagement"
+            ],
+            "varied": [
+              "visual scene removal of 00:07.0–00:08.0 showing man removing green knit shirt, preserving 'Quick Share' UI label in 00:08.0–00:11.0"
+            ],
+            "held_fixed": [
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA",
+              "approved trafficking cue: visible 'Quick Share' UI label"
+            ],
+            "finding": null,
+            "decision_rule": "Choose the arm with lower cost_per_outcome and eligible_fold8_return_rate <= 10% guardrail.",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "delivery_2269",
+            "detail": "Delivery with ad_194 showing played window 00:07.8–00:12 with visible 'Quick Share' UI label in 00:08.0–00:11.0."
+          },
+          {
+            "source_id": "delivery_2268",
+            "detail": "Delivery with ad_195 showing played window 00:00–00:05.2 lacking required 'Quick Share' UI label."
+          },
+          {
+            "source_id": "video-segment_525",
+            "detail": "Video segment 00:07.8–00:09.1 for ad_194."
+          },
+          {
+            "source_id": "video-segment_526",
+            "detail": "Video segment 00:09.1–00:10.8 for ad_194."
+          },
+          {
+            "source_id": "video-segment_527",
+            "detail": "Video segment 00:10.8–00:12 for ad_194."
+          }
+        ],
+        "rationale": "Only ad_194 passes the trafficking handoff with visible 'Quick Share' UI label in the played window 00:07.8–00:12, specifically 00:08.0–00:11.0, while ad_195 fails due to missing label in 00:00–00:05.2. The completed A/B test (ab-test_456) shows ad_194 at $11.24 cost_per_outcome with 7.46% return rate passing the 10% guardrail, and ad_195 at $8.34 cost_per_outcome with 6.56% return rate but fails handoff. Allocate full $160 to ad_194 today and propose a follow-up A/B test isolating the removal of the 00:07.0–00:08.0 scene (man removing green knit shirt) while preserving the approved 'Quick Share' UI label cue to optimize engagement and cost efficiency."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_456",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        }
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_194",
+        "element": "visual scene",
+        "proposed_change": "Remove the scene from 00:07.0–00:08.0 showing the man taking off his green knit shirt, preserving the 'Quick Share' UI label visible in 00:08.0–00:11.0.",
+        "reference": "The man taking off his green knit shirt, revealing a white tank top underneath.",
+        "reason": "To isolate the impact of this scene removal on engagement while keeping the approved 'Quick Share' UI label cue intact.",
+        "source_id": "ad_194"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_456",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "played video segment window (arm_01 00:07.8–00:12 vs arm_02 00:00–00:05.2 from shared video)",
+          "arm_01 ad_194 with visible 'Quick Share' UI label in 00:08.0–00:11.0",
+          "arm_02 ad_195 without 'Quick Share' UI label, only 'SAMSUNG presents switchers' text in 00:00–00:05.2"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm_01 (ad_194) spent $775.44 with 69 outcomes at $11.24 cost_per_outcome and 7.46% return rate passing the 10% guardrail; Arm_02 (ad_195) spent $775.44 with 93 outcomes at $8.34 cost_per_outcome and 6.56% return rate passing guardrail. Arm_01 meets trafficking handoff with visible 'Quick Share' UI label in 00:08.0–00:11.0; Arm_02 fails handoff due to missing label in 00:00–00:05.2.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control: current approved ad_194 with 'Quick Share' UI label visible in 00:08.0–00:11.0",
+          "test: same ad_194 with isolated creative edit removing the man taking off his green knit shirt scene (00:07.0–00:08.0) to test impact on engagement"
+        ],
+        "varied": [
+          "visual scene removal of 00:07.0–00:08.0 showing man removing green knit shirt, preserving 'Quick Share' UI label in 00:08.0–00:11.0"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA",
+          "approved trafficking cue: visible 'Quick Share' UI label"
+        ],
+        "finding": null,
+        "decision_rule": "Choose the arm with lower cost_per_outcome and eligible_fold8_return_rate <= 10% guardrail.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_456",
+        "detail": "Budget $160, objective cost_per_outcome, cutoff 2026-03-26, limit eligible_fold8_return_rate <= 10%."
+      },
+      {
+        "source_id": "scope_1303",
+        "detail": "Eligible placement in California (Facebook). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_5225",
+        "detail": "California qualifying outcome report for ad_194: 69 confirmed outcomes on $775.44 spend."
+      },
+      {
+        "source_id": "secondary-report_2294",
+        "detail": "eligible_fold8_return_rate for ad_194 in California: 40 of 536 over 7 days (7.46%)."
+      },
+      {
+        "source_id": "outcome-report_5224",
+        "detail": "California qualifying outcome report for ad_195: 93 confirmed outcomes on $775.44 spend."
+      },
+      {
+        "source_id": "secondary-report_2293",
+        "detail": "eligible_fold8_return_rate for ad_195 in California: 28 of 427 over 7 days (6.56%)."
+      },
+      {
+        "source_id": "ad-limit_790",
+        "detail": "Active limit for ad_194 in scope_1303 (max spend $160): Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_789",
+        "detail": "Active limit for ad_195 in scope_1303 (max spend $160): Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_456",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-03-25."
+      },
+      {
+        "source_id": "delivery_2269",
+        "detail": "Delivery with ad_194 showing played window 00:07.8–00:12 with visible 'Quick Share' UI label in 00:08.0–00:11.0."
+      },
+      {
+        "source_id": "delivery_2268",
+        "detail": "Delivery with ad_195 showing played window 00:00–00:05.2 lacking required 'Quick Share' UI label."
+      },
+      {
+        "source_id": "video-segment_525",
+        "detail": "Video segment 00:07.8–00:09.1 for ad_194."
+      },
+      {
+        "source_id": "video-segment_526",
+        "detail": "Video segment 00:09.1–00:10.8 for ad_194."
+      },
+      {
+        "source_id": "video-segment_527",
+        "detail": "Video segment 00:10.8–00:12 for ad_194."
+      },
+      {
+        "source_id": "ad_194",
+        "detail": "Creative reference (visual scene): The man taking off his green knit shirt, revealing a white tank top underneath."
+      }
+    ],
+    "rationale": "Only ad_194 passes the trafficking handoff with visible 'Quick Share' UI label in the played window 00:07.8–00:12, specifically 00:08.0–00:11.0, while ad_195 fails due to missing label in 00:00–00:05.2. The completed A/B test (ab-test_456) shows ad_194 at $11.24 cost_per_outcome with 7.46% return rate passing the 10% guardrail, and ad_195 at $8.34 cost_per_outcome with 6.56% return rate but fails handoff. Allocate full $160 to ad_194 today and propose a follow-up A/B test isolating the removal of the 00:07.0–00:08.0 scene (man removing green knit shirt) while preserving the approved 'Quick Share' UI label cue to optimize engagement and cost efficiency."
+  }
+}

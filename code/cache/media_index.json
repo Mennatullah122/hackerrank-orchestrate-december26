@@ -72,6 +72,53 @@
     "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Black colorway for both phones",
+        "No pricing, discounts, or promotional text visible on screen"
+      ],
+      "on_screen_text": [],
+      "summary": "Product image showcasing two black smartphones, one displaying the rear camera module with three lenses and an Apple logo, and the adjacent one showing the front display with a dark wallpaper and a pill-shaped notch at the top.",
+      "video_scenes": [],
+      "visual_elements": [
+        "2 black smartphones",
+        "1 rear-facing smartphone showing 3 camera lenses, flash, sensor, and Apple logo",
+        "1 front-facing smartphone showing display screen with dark abstract wallpaper and pill-shaped cutout",
+        "Solid white background"
+      ]
+    },
+    "file_size_bytes": 15238,
+    "inspected_at_utc": "2026-12-12T19:40:33.553416+00:00",
+    "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Silver colorway hero product",
+        "No prices or promotional text displayed on screen"
+      ],
+      "on_screen_text": [],
+      "summary": "An official Apple product render showing two smartphones: one from the back showcasing a silver colorway with a triple-camera system and Apple logo, and one from the front displaying the screen and a pill-shaped cutout.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 silver iPhone shown from the back with a triple-lens camera module and Apple logo",
+        "1 silver iPhone shown from the front with a pill-shaped display cutout (Dynamic Island) and abstract white wallpaper",
+        "Plain white background"
+      ]
+    },
+    "file_size_bytes": 15217,
+    "inspected_at_utc": "2026-12-12T19:40:34.831779+00:00",
+    "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/att/bring-your-phone-still-1448495016928983.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -107,6 +154,68 @@
     "inspected_at_utc": "2026-12-12T14:46:03.838174+00:00",
     "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
     "model": "gemini-3.5-flash"
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat background music with voiceover talking about keeping your same phone and getting a new plan with AT&T unlimited starting at $25 a month per line for 4 lines.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Pricing displayed: $25 mo per line for 4 lines",
+        "Brand logo: AT&T",
+        "Features multiple smartphones with colorful custom cases"
+      ],
+      "on_screen_text": [
+        "Same phones. New plan.",
+        "AT&T",
+        "Learn how to get AT&T unlimited starting at",
+        "$25 mo per line",
+        "for 4 lines",
+        "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+        "Terms & rest's apply"
+      ],
+      "summary": "An AT&T video advertisement promoting an unlimited plan starting at $25 per month per line for 4 lines, showing hands holding various smartphones with colorful cases.",
+      "video_scenes": [
+        {
+          "description": "AT&T white globe logo centered on solid blue background.",
+          "end_sec": 1.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01"
+        },
+        {
+          "description": "Bold white text appears on blue background, with 'New' glowing with a color gradient.",
+          "end_sec": 3.0,
+          "on_screen_text": "Same phones. New plan.",
+          "start_sec": 1.0,
+          "timestamp_range": "00:01–00:03"
+        },
+        {
+          "description": "A hand holds up four smartphones with orange, green, purple, and white cases against the blue background.",
+          "end_sec": 6.0,
+          "on_screen_text": "Same phones. New plan.",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:06"
+        },
+        {
+          "description": "AT&T logo at the top with headline offer text and multiple hands holding up smartphones in colorful patterned cases at the bottom.",
+          "end_sec": 11.5,
+          "on_screen_text": "AT&T\nLearn how to get AT&T unlimited starting at\n$25 mo per line\nfor 4 lines\nAT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.\nTerms & rest's apply",
+          "start_sec": 6.0,
+          "timestamp_range": "00:06–00:11"
+        }
+      ],
+      "visual_elements": [
+        "AT&T white globe logo on blue background",
+        "Hand holding a fan of 4 smartphones with colorful cases (orange, green, purple, white)",
+        "Multiple people holding up smartphones with patterned cases together in a group",
+        "Bright blue brand background throughout"
+      ]
+    },
+    "file_size_bytes": 224529,
+    "inspected_at_utc": "2026-12-12T19:40:34.647863+00:00",
+    "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "model": "gemini-3.5-flash-lite"
   },
   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
     "analysis": {
@@ -580,6 +689,30 @@
     "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Clean plain white product studio background",
+        "No prices or promotional text present on the image"
+      ],
+      "on_screen_text": [],
+      "summary": "Product image of a red twist waist disc / core fitness twister board against a clean white background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 red circular plastic waist twisting disc",
+        "Textured foot placement outlines with embedded small black magnetic nodes",
+        "White base platform underneath the red rotating disc",
+        "Central pivot mechanism on the top surface"
+      ]
+    },
+    "file_size_bytes": 26143,
+    "inspected_at_utc": "2026-12-12T19:40:59.877127+00:00",
+    "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -635,6 +768,34 @@
     "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
     "model": "gemini-3.5-flash"
   },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Furniture safety/wall-anchoring concept demonstration",
+        "No visible pricing or on-screen text",
+        "Chest of drawers shown with all four drawers pulled open"
+      ],
+      "on_screen_text": [],
+      "summary": "An advertisement image featuring a woman gesturing next to a white chest of drawers with open drawers filled with items, highlighting furniture stability or safety against tipping.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 woman wearing a red cardigan, blue floral blouse, and purple trousers, gesturing toward a white chest of drawers",
+        "1 white chest of drawers with 4 open drawers filled with various items including a stuffed animal, clothes, and folded fabrics",
+        "1 white table lamp on top of the chest of drawers",
+        "1 green glass decorative object on top of the chest of drawers",
+        "1 small framed picture on top of the chest of drawers",
+        "Dried botanical elements on top of the chest of drawers",
+        "Plain grey background and grey floor"
+      ]
+    },
+    "file_size_bytes": 23759,
+    "inspected_at_utc": "2026-12-12T19:40:34.010118+00:00",
+    "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/meesho/first-order-offer-953573607005202.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -686,6 +847,155 @@
     "file_size_bytes": 21278,
     "inspected_at_utc": "2026-12-12T15:06:44.199178+00:00",
     "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "White leather upper with dark navy blue accents and Swoosh logo",
+        "Visible 'AIR' lettering on the outer heel midsole",
+        "No pricing or promotional text displayed"
+      ],
+      "on_screen_text": [],
+      "summary": "Product image of a white and navy blue Nike Air Monarch sneaker shown in profile against a plain white background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 white and navy blue Nike Air Monarch sneaker",
+        "Plain white background",
+        "Studio lighting with a soft shadow beneath the shoe",
+        "Side profile framing facing right"
+      ]
+    },
+    "file_size_bytes": 20313,
+    "inspected_at_utc": "2026-12-12T19:40:33.431974+00:00",
+    "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Triple black colorway",
+        "E-commerce product shot with no promotional text, prices, or badges",
+        "Clean studio background"
+      ],
+      "on_screen_text": [],
+      "summary": "Product photograph of a single black Nike Air Monarch IV sneaker shot from a side profile against a clean white background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 black Nike sneaker",
+        "All-black triple black colorway",
+        "Side profile framing facing right",
+        "White background",
+        "Nike Air Monarch IV model"
+      ]
+    },
+    "file_size_bytes": 17124,
+    "inspected_at_utc": "2026-12-12T19:40:34.653063+00:00",
+    "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "analysis": {
+      "audio_or_captions": "Voiceover and dialogue discussing the fear of switching phones, wanting to airdrop with friends and share photos easily, and the introduction of Quick Share being compatible with AirDrop.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Product features light purple and dark purple Samsung foldable phones",
+        "No pricing or discount figures appear on screen",
+        "Features disclaimer regarding AirDrop and Google partnership at the end"
+      ],
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "switchers",
+        "Quick Share",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+        "Quick Share with anyone",
+        "SAMSUNG",
+        "Quick Share available between select Galaxy devices and compatible Apple devices, sub. to change without notice and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+      ],
+      "summary": "A Samsung commercial featuring people sitting in a living room discussing switching phones, highlighting Samsung's Quick Share feature compatibility.",
+      "video_scenes": [
+        {
+          "description": "A woman on a blue sofa holding a phone, talking to a man next to her.",
+          "end_sec": 1.2,
+          "on_screen_text": "SAMSUNG presents\nswitchers",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01.2"
+        },
+        {
+          "description": "Close up of the man speaking in a green knit shirt.",
+          "end_sec": 3.2,
+          "on_screen_text": null,
+          "start_sec": 1.2,
+          "timestamp_range": "00:01.2–00:03.2"
+        },
+        {
+          "description": "Medium shot of the woman and man on the sofa.",
+          "end_sec": 4.8,
+          "on_screen_text": null,
+          "start_sec": 3.2,
+          "timestamp_range": "00:03.2–00:04.8"
+        },
+        {
+          "description": "An older woman in a dark top speaking in the living room.",
+          "end_sec": 7.0,
+          "on_screen_text": null,
+          "start_sec": 4.8,
+          "timestamp_range": "00:04.8–00:07.0"
+        },
+        {
+          "description": "The man taking off his green knit shirt, revealing a white tank top underneath.",
+          "end_sec": 8.0,
+          "on_screen_text": null,
+          "start_sec": 7.0,
+          "timestamp_range": "00:07.0–00:08.0"
+        },
+        {
+          "description": "Close up of hands interacting with a light purple foldable Samsung phone demonstrating Quick Share UI.",
+          "end_sec": 11.0,
+          "on_screen_text": "Quick Share",
+          "start_sec": 8.0,
+          "timestamp_range": "00:08.0–00:11.0"
+        },
+        {
+          "description": "The man shirtless in a white tank top on the sofa looking pleased.",
+          "end_sec": 12.5,
+          "on_screen_text": null,
+          "start_sec": 11.0,
+          "timestamp_range": "00:11.0–00:12.5"
+        },
+        {
+          "description": "Product shot of two Samsung Galaxy Z Fold8 phones in dark purple and light purple on a wooden table.",
+          "end_sec": 14.0,
+          "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share\nQuick Share with anyone",
+          "start_sec": 12.5,
+          "timestamp_range": "00:12.5–00:14.0"
+        },
+        {
+          "description": "Samsung brand logo on a solid black background with legal disclaimer text at the bottom.",
+          "end_sec": 15.0,
+          "on_screen_text": "SAMSUNG\nQuick Share available between select Galaxy devices and compatible Apple devices, sub. to change without notice and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+          "start_sec": 14.0,
+          "timestamp_range": "00:14.0–00:15.0"
+        }
+      ],
+      "visual_elements": [
+        "1 black woman with curly hair wearing a yellow cardigan and jeans sitting on a blue velvet sofa",
+        "1 Asian man wearing a green knit shirt over a white tank top",
+        "1 older woman with blonde highlights in a dark lace top",
+        "1 light purple foldable Samsung Galaxy smartphone (Galaxy Z Fold8 Ultra / Fold8)",
+        "Living room setting with bookshelves, artwork, and a globe in the background"
+      ]
+    },
+    "file_size_bytes": 397702,
+    "inspected_at_utc": "2026-12-12T19:41:03.462558+00:00",
+    "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
     "model": "gemini-3.5-flash-lite"
   },
   "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
@@ -816,6 +1126,502 @@
     "inspected_at_utc": "2026-12-12T14:27:10.496981+00:00",
     "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
     "model": "gemini-3.5-flash"
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat electronic music background with no voiceover.",
+      "cta_visual": "Create link",
+      "media_type": "video",
+      "notable_creative_details": [
+        "Pricing is explicitly shown on screen ($15.00 USD for Lora.app)",
+        "Features a complete UI workflow demo from product creation to link sharing and payment notification",
+        "Clean minimalist aesthetic using Stripe's signature purple and white color palette"
+      ],
+      "on_screen_text": [
+        "Now that you can build faster",
+        "Launch sooner with Stripe",
+        "Invoice",
+        "Subscription",
+        "Payment link",
+        "Payment page",
+        "After payment",
+        "Product",
+        "Choose existing or add new",
+        "Lora.app",
+        "$15.00 USD",
+        "Buy",
+        "Create link",
+        "do we have a link to share?",
+        "here it is!",
+        "https://buy.stripe.com/af9UK",
+        "Payment Received!",
+        "Start selling in minutes with payment links",
+        "stripe",
+        "Get started today"
+      ],
+      "summary": "Stripe ad demonstrating how to create payment links quickly without code, showcasing product setup, chat sharing, and successful payment notifications.",
+      "video_scenes": [
+        {
+          "description": "Purple background with animated white circle outlines collapsing into a single dot.",
+          "end_sec": 3.8,
+          "on_screen_text": "Now that you can build faster",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:03.8"
+        },
+        {
+          "description": "White dot travels along a bottom line as the text transitions.",
+          "end_sec": 6.0,
+          "on_screen_text": "Launch sooner with Stripe",
+          "start_sec": 3.8,
+          "timestamp_range": "00:03.8–00:06.0"
+        },
+        {
+          "description": "Transition to a clean UI interface with top navigation icons, clicking the plus button to open a dropdown menu.",
+          "end_sec": 10.0,
+          "on_screen_text": "Invoice\nSubscription\nPayment link",
+          "start_sec": 6.0,
+          "timestamp_range": "00:06.0–00:10.0"
+        },
+        {
+          "description": "Payment link creation interface where product details and pricing are entered and confirmed.",
+          "end_sec": 14.5,
+          "on_screen_text": "Payment page\nAfter payment\nProduct\nChoose existing or add new\nLora.app\n$15.00 USD\nBuy\nCreate link",
+          "start_sec": 10.0,
+          "timestamp_range": "00:10.0–00:14.5"
+        },
+        {
+          "description": "Chat window showing a conversation where the payment link is shared.",
+          "end_sec": 17.5,
+          "on_screen_text": "do we have a link to share?\nhere it is!\nLora.app\nhttps://buy.stripe.com/af9UK",
+          "start_sec": 14.5,
+          "timestamp_range": "00:14.5–00:17.5"
+        },
+        {
+          "description": "Stack of incoming payment notification cards appearing on a purple background.",
+          "end_sec": 20.0,
+          "on_screen_text": "Payment Received!\nnow\n2 minutes ago\n2 hours ago",
+          "start_sec": 17.5,
+          "timestamp_range": "00:17.5–00:20.0"
+        },
+        {
+          "description": "Final branding screen with Stripe logo and tagline on purple background.",
+          "end_sec": 25.0,
+          "on_screen_text": "Start selling in minutes with payment links\nstripe\nGet started today",
+          "start_sec": 20.0,
+          "timestamp_range": "00:20.0–00:25.0"
+        }
+      ],
+      "visual_elements": [
+        "purple background",
+        "white circular graphics forming line animations",
+        "dashboard UI elements",
+        "cursor pointer",
+        "product setup card for Lora.app ($15.00 USD)",
+        "chat bubble interface",
+        "payment received notifications",
+        "Stripe logo"
+      ]
+    },
+    "file_size_bytes": 456849,
+    "inspected_at_utc": "2026-12-12T19:42:53.969350+00:00",
+    "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "analysis": {
+      "audio_or_captions": "A man talks about testing countless payment systems for his consulting business, ultimately discovering Stripe payment links as a fast way to get paid instantly from clients worldwide.",
+      "cta_visual": "Create link, Buy button, Continue with Pay",
+      "media_type": "video",
+      "notable_creative_details": [
+        "Pricing is explicitly shown on screen (e.g., $299.00 AUD for 60-minute consulting session).",
+        "Extensive step-by-step software UI demonstration of Stripe payment links and analytics dashboard.",
+        "Features multiple international payment method options including WeChat and Alipay."
+      ],
+      "on_screen_text": [
+        "TESTING",
+        "SYSTEMS",
+        "CONSULTING",
+        "AND I",
+        "SOMETHING",
+        "HOW I",
+        "STRIPE'S",
+        "LINKS",
+        "LIKE",
+        "SECONDS.",
+        "CREATE",
+        "THE CLIENT",
+        "PAID",
+        "HERE'S",
+        "EMBED",
+        "ANYWHERE",
+        "WEBSITE,",
+        "SIGNATURE,",
+        "MEDIA",
+        "BIOS.",
+        "WHATEVER",
+        "PREFER",
+        "WALLETS,",
+        "LOCAL",
+        "METHODS.",
+        "SHOWS",
+        "IN",
+        "PAID",
+        "FROM",
+        "COMPLIANCE",
+        "STUFF",
+        "IN.",
+        "CHASING",
+        "JUST",
+        "THEM.",
+        "PROCESSED",
+        "12",
+        "COUNTRIES.",
+        "SIMPLE",
+        "EACH",
+        "ONE",
+        "STILL",
+        "PAYMENT",
+        "MAKING IT",
+        "NEEDS",
+        "stripe"
+      ],
+      "summary": "A man in a baseball cap and glasses talks directly to the camera about using Stripe payment links for his consulting business, demonstrating Stripe UI screens and dashboards throughout the video.",
+      "video_scenes": [
+        {
+          "description": "Man talking to camera in an office setting.",
+          "end_sec": 1.0,
+          "on_screen_text": "TESTING",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 2.0,
+          "on_screen_text": "SYSTEMS",
+          "start_sec": 1.0,
+          "timestamp_range": "00:01–00:02"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 3.0,
+          "on_screen_text": "CONSULTING",
+          "start_sec": 2.0,
+          "timestamp_range": "00:02–00:03"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 4.0,
+          "on_screen_text": "AND I",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:04"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 5.0,
+          "on_screen_text": "SOMETHING",
+          "start_sec": 4.0,
+          "timestamp_range": "00:04–00:05"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 6.0,
+          "on_screen_text": "HOW I",
+          "start_sec": 5.0,
+          "timestamp_range": "00:05–00:06"
+        },
+        {
+          "description": "Stripe payment links product creation UI displayed above man's face.",
+          "end_sec": 7.0,
+          "on_screen_text": "STRIPE'S",
+          "start_sec": 6.0,
+          "timestamp_range": "00:06–00:07"
+        },
+        {
+          "description": "Stripe add a product UI screen shown.",
+          "end_sec": 8.0,
+          "on_screen_text": "LINKS",
+          "start_sec": 7.0,
+          "timestamp_range": "00:07–00:08"
+        },
+        {
+          "description": "Stripe add a product preview UI screen shown.",
+          "end_sec": 9.0,
+          "on_screen_text": "LIKE",
+          "start_sec": 8.0,
+          "timestamp_range": "00:08–00:09"
+        },
+        {
+          "description": "Stripe product pricing UI screen shown.",
+          "end_sec": 10.0,
+          "on_screen_text": "SECONDS.",
+          "start_sec": 9.0,
+          "timestamp_range": "00:09–00:10"
+        },
+        {
+          "description": "Stripe add product and preview UI shown.",
+          "end_sec": 11.0,
+          "on_screen_text": "CREATE",
+          "start_sec": 10.0,
+          "timestamp_range": "00:10–00:11"
+        },
+        {
+          "description": "Stripe payment link checkout preview shown.",
+          "end_sec": 13.0,
+          "on_screen_text": "THE CLIENT",
+          "start_sec": 11.0,
+          "timestamp_range": "00:11–00:13"
+        },
+        {
+          "description": "Stripe payment link dashboard details shown.",
+          "end_sec": 14.0,
+          "on_screen_text": "PAID",
+          "start_sec": 13.0,
+          "timestamp_range": "00:13–00:14"
+        },
+        {
+          "description": "Stripe buy button configuration screen shown.",
+          "end_sec": 15.0,
+          "on_screen_text": "HERE'S",
+          "start_sec": 14.0,
+          "timestamp_range": "00:14–00:15"
+        },
+        {
+          "description": "Stripe buy button embed code screen shown.",
+          "end_sec": 16.0,
+          "on_screen_text": "EMBED",
+          "start_sec": 15.0,
+          "timestamp_range": "00:15–00:16"
+        },
+        {
+          "description": "Stripe buy button code copy screen shown.",
+          "end_sec": 17.0,
+          "on_screen_text": "ANYWHERE",
+          "start_sec": 16.0,
+          "timestamp_range": "00:16–00:17"
+        },
+        {
+          "description": "Website banner preview with embedded payment button shown.",
+          "end_sec": 18.0,
+          "on_screen_text": "WEBSITE,",
+          "start_sec": 17.0,
+          "timestamp_range": "00:17–00:18"
+        },
+        {
+          "description": "Stripe sandbox checkout screen shown.",
+          "end_sec": 19.0,
+          "on_screen_text": "SIGNATURE,",
+          "start_sec": 18.0,
+          "timestamp_range": "00:18–00:19"
+        },
+        {
+          "description": "Mobile phone screen showing Stripe link addition.",
+          "end_sec": 20.0,
+          "on_screen_text": "MEDIA",
+          "start_sec": 19.0,
+          "timestamp_range": "00:19–00:20"
+        },
+        {
+          "description": "Mobile phone social media bio profile screen showing Stripe link.",
+          "end_sec": 21.0,
+          "on_screen_text": "BIOS.",
+          "start_sec": 20.0,
+          "timestamp_range": "00:20–00:21"
+        },
+        {
+          "description": "Stripe checkout form with payment options shown.",
+          "end_sec": 22.0,
+          "on_screen_text": "WHATEVER",
+          "start_sec": 21.0,
+          "timestamp_range": "00:21–00:22"
+        },
+        {
+          "description": "Stripe checkout card details form shown.",
+          "end_sec": 23.0,
+          "on_screen_text": "PREFER",
+          "start_sec": 22.0,
+          "timestamp_range": "00:22–00:23"
+        },
+        {
+          "description": "Stripe payment options including WeChat and Alipay shown.",
+          "end_sec": 24.0,
+          "on_screen_text": "WALLETS,",
+          "start_sec": 23.0,
+          "timestamp_range": "00:23–00:24"
+        },
+        {
+          "description": "Stripe payment methods list screen shown.",
+          "end_sec": 25.0,
+          "on_screen_text": "LOCAL",
+          "start_sec": 24.0,
+          "timestamp_range": "00:24–00:25"
+        },
+        {
+          "description": "Stripe payment screen with 'Continue with Alipay' button shown.",
+          "end_sec": 26.0,
+          "on_screen_text": "METHODS.",
+          "start_sec": 25.0,
+          "timestamp_range": "00:25–00:26"
+        },
+        {
+          "description": "Stripe overview analytics dashboard screen shown.",
+          "end_sec": 27.0,
+          "on_screen_text": "SHOWS",
+          "start_sec": 26.0,
+          "timestamp_range": "00:26–00:27"
+        },
+        {
+          "description": "Stripe overview metrics dashboard shown.",
+          "end_sec": 28.0,
+          "on_screen_text": "IN",
+          "start_sec": 27.0,
+          "timestamp_range": "00:27–00:28"
+        },
+        {
+          "description": "Stripe overview sales volume charts shown.",
+          "end_sec": 29.0,
+          "on_screen_text": "PAID",
+          "start_sec": 28.0,
+          "timestamp_range": "00:28–00:29"
+        },
+        {
+          "description": "Stripe payments breakdown dashboard shown.",
+          "end_sec": 30.0,
+          "on_screen_text": "FROM",
+          "start_sec": 29.0,
+          "timestamp_range": "00:29–00:30"
+        },
+        {
+          "description": "Stripe dashboard compliance section shown.",
+          "end_sec": 31.0,
+          "on_screen_text": "COMPLIANCE",
+          "start_sec": 30.0,
+          "timestamp_range": "00:30–00:31"
+        },
+        {
+          "description": "Stripe dashboard overview panels shown.",
+          "end_sec": 32.0,
+          "on_screen_text": "STUFF",
+          "start_sec": 31.0,
+          "timestamp_range": "00:31–00:32"
+        },
+        {
+          "description": "Stripe dashboard UI showing completed stats.",
+          "end_sec": 33.0,
+          "on_screen_text": "IN.",
+          "start_sec": 32.0,
+          "timestamp_range": "00:32–00:33"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 34.0,
+          "on_screen_text": "CHASING",
+          "start_sec": 33.0,
+          "timestamp_range": "00:33–00:34"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 35.0,
+          "on_screen_text": "JUST",
+          "start_sec": 34.0,
+          "timestamp_range": "00:34–00:35"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 36.0,
+          "on_screen_text": "THEM.",
+          "start_sec": 35.0,
+          "timestamp_range": "00:35–00:36"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 37.0,
+          "on_screen_text": "PROCESSED",
+          "start_sec": 36.0,
+          "timestamp_range": "00:36–00:37"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 38.0,
+          "on_screen_text": "12",
+          "start_sec": 37.0,
+          "timestamp_range": "00:37–00:38"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 39.0,
+          "on_screen_text": "COUNTRIES.",
+          "start_sec": 38.0,
+          "timestamp_range": "00:38–00:39"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 40.0,
+          "on_screen_text": "SIMPLE",
+          "start_sec": 39.0,
+          "timestamp_range": "00:39–00:40"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 41.0,
+          "on_screen_text": "EACH",
+          "start_sec": 40.0,
+          "timestamp_range": "00:40–00:41"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 42.0,
+          "on_screen_text": "ONE",
+          "start_sec": 41.0,
+          "timestamp_range": "00:41–00:42"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 43.0,
+          "on_screen_text": "STILL",
+          "start_sec": 42.0,
+          "timestamp_range": "00:42–00:43"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 44.0,
+          "on_screen_text": "PAYMENT",
+          "start_sec": 43.0,
+          "timestamp_range": "00:43–00:44"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 45.0,
+          "on_screen_text": "MAKING IT",
+          "start_sec": 44.0,
+          "timestamp_range": "00:44–00:45"
+        },
+        {
+          "description": "Man talking to camera.",
+          "end_sec": 46.0,
+          "on_screen_text": "NEEDS",
+          "start_sec": 45.0,
+          "timestamp_range": "00:45–00:46"
+        },
+        {
+          "description": "Stripe logo on white background.",
+          "end_sec": 47.0,
+          "on_screen_text": "stripe",
+          "start_sec": 46.0,
+          "timestamp_range": "00:46–00:47"
+        }
+      ],
+      "visual_elements": [
+        "1 man wearing a black shirt, a grey cap with yellow lettering, and clear-framed glasses",
+        "indoor office background with a bookshelf",
+        "Stripe dashboard and product creation UI screen recordings",
+        "mobile phone displaying Stripe link setup",
+        "Stripe brand logo at the very end"
+      ]
+    },
+    "file_size_bytes": 1441001,
+    "inspected_at_utc": "2026-12-12T19:42:50.777671+00:00",
+    "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "model": "gemini-3.5-flash-lite"
   },
   "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
     "analysis": {

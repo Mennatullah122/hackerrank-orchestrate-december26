@@ -1129,6 +1129,226 @@ def build_baseline_evidence_refs(
     return [EvidenceRefItem(source_id=sid, detail=det) for sid, det in refs_by_id.items()]
 
 
+def detect_copy_language(text: Optional[str]) -> str:
+    """Detect primary language/script of ad copy using Unicode ranges and common stopwords."""
+    if not text or not text.strip():
+        return "none"
+    s = text.strip()
+    if any("\u0c00" <= ch <= "\u0c7f" for ch in s):
+        return "Telugu"
+    if any("\u0900" <= ch <= "\u097f" for ch in s):
+        return "Hindi (Devanagari)"
+    if any("\u0b80" <= ch <= "\u0bff" for ch in s):
+        return "Tamil"
+    if any("\u0c80" <= ch <= "\u0cff" for ch in s):
+        return "Kannada"
+    if any("\u0d00" <= ch <= "\u0d7f" for ch in s):
+        return "Malayalam"
+    if any("\u0980" <= ch <= "\u09ff" for ch in s):
+        return "Bengali"
+    if any("\u0a80" <= ch <= "\u0aff" for ch in s):
+        return "Gujarati"
+    if any("\u0600" <= ch <= "\u06ff" for ch in s):
+        return "Arabic"
+    if any("\u4e00" <= ch <= "\u9fff" for ch in s):
+        return "Chinese"
+    low = f" {s.lower()} "
+    if any(w in low for w in (" para ", " con ", " tu ", " oferta ", " pedido ", " envío ", " gratis ")) or any(
+        ch in s for ch in "¿¡ñáéíóú"
+    ):
+        return "Spanish"
+    if any(w in low for w in (" pour ", " votre ", " avec ", " livraison ", " commande ")) or any(
+        ch in s for ch in "çœàèêëîïôùû"
+    ):
+        return "French"
+    if any(w in low for w in (" für ", " oder ", " jetzt ", " mit ")) or any(ch in s for ch in "äöüß"):
+        return "German"
+    return "English"
+
+
+def build_delivery_creative_facts(
+    dossier: dict[str, Any],
+    media_by_ad_id: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Build per-delivery creative & played-window facts BEFORE Stage-1 rule extraction.
+
+    For video deliveries with video_segment_metrics, computes the exact played window
+    [min_start_sec, max_end_sec] and slices cached video scenes strictly to that window.
+    """
+    ads_by_id = {a["ad_id"]: a for a in dossier.get("ads_catalog", [])}
+    vsm_by_delivery = {
+        v["delivery_id"]: v["segments"] for v in dossier.get("video_segment_metrics", [])
+    }
+    facts: list[dict[str, Any]] = []
+
+    for d in dossier.get("client_deliveries", []):
+        if d.get("scope_eligible") != 1 or d.get("ad_source") != "campaign":
+            continue
+        aid = d["ad_id"]
+        sid = d["scope_id"]
+        did = d["delivery_id"]
+        ad = ads_by_id.get(aid, {})
+        media_info = media_by_ad_id.get(aid, {})
+        segs = vsm_by_delivery.get(did, [])
+        lim = d.get("active_ad_limit")
+
+        entry: dict[str, Any] = {
+            "ad_variant_id": aid,
+            "scope_id": sid,
+            "delivery_id": did,
+            "ad_copy": ad.get("ad_copy"),
+            "copy_language": detect_copy_language(ad.get("ad_copy")),
+            "cta": ad.get("cta"),
+            "media_path": ad.get("media_path"),
+            "active_ad_limit_reason": lim.get("reason") if lim else None,
+        }
+
+        if media_info:
+            if "assets" in media_info:
+                entry["media_type"] = "carousel"
+                entry["visual_summary"] = [
+                    {
+                        "media_path": a.get("media_path"),
+                        "summary": a.get("summary"),
+                        "visual_elements": a.get("visual_elements", []),
+                        "on_screen_text": a.get("on_screen_text", []),
+                        "notable_creative_details": a.get("notable_creative_details", []),
+                    }
+                    for a in media_info["assets"]
+                ]
+            elif media_info.get("media_type") == "video" and segs:
+                min_ms = min(s["segment_start_ms"] for s in segs)
+                max_ms = max(s["segment_end_ms"] for s in segs)
+                start_sec = round(min_ms / 1000.0, 2)
+                end_sec = round(max_ms / 1000.0, 2)
+                played_ts = f"{format_ms_timestamp(min_ms)}–{format_ms_timestamp(max_ms)}"
+
+                # Slice scenes strictly to this delivery's played window [start_sec, end_sec]
+                all_scenes = media_info.get("video_scenes", []) or []
+                played_scenes = [
+                    sc
+                    for sc in all_scenes
+                    if float(sc.get("end_sec", 0.0)) > start_sec - 0.25
+                    and float(sc.get("start_sec", 0.0)) < end_sec + 0.25
+                ]
+                played_text = [
+                    sc["on_screen_text"]
+                    for sc in played_scenes
+                    if sc.get("on_screen_text")
+                ]
+                entry["media_type"] = "video"
+                entry["played_window_start_sec"] = start_sec
+                entry["played_window_end_sec"] = end_sec
+                entry["played_window_timestamp"] = played_ts
+                entry["video_segments"] = [
+                    {
+                        "segment_report_id": s["segment_report_id"],
+                        "timestamp_range": s["timestamp_range"],
+                        "playbacks_at_start": s["playbacks_at_start"],
+                        "cta_clicks": s["cta_clicks"],
+                        "cta_clicks_per_100_playbacks": s["cta_clicks_per_100_playbacks"],
+                    }
+                    for s in segs
+                ]
+                entry["played_window_scenes"] = played_scenes
+                entry["played_window_on_screen_text"] = played_text
+                entry["played_window_note"] = (
+                    f"ONLY footage from {played_ts} ({start_sec}s–{end_sec}s) actually played for "
+                    f"{aid} ({did}). Do NOT credit scenes or text outside this window!"
+                )
+            else:
+                entry["media_type"] = media_info.get("media_type", "image")
+                entry["visual_summary"] = media_info.get("summary")
+                entry["visual_elements"] = media_info.get("visual_elements", [])
+                entry["on_screen_text"] = media_info.get("on_screen_text", [])
+                entry["cta_visual"] = media_info.get("cta_visual")
+                entry["notable_creative_details"] = media_info.get("notable_creative_details", [])
+                if media_info.get("video_scenes"):
+                    entry["video_scenes"] = media_info["video_scenes"]
+
+        facts.append(entry)
+    return facts
+
+
+def compute_ab_arm_differences(
+    dossier: dict[str, Any],
+    delivery_creative_facts: list[dict[str, Any]],
+) -> dict[str, list[str]]:
+    """Derive concrete `varied` descriptions for each completed A/B test from actual arm assets."""
+    facts_by_delivery = {f["delivery_id"]: f for f in delivery_creative_facts}
+    ads_by_id = {a["ad_id"]: a for a in dossier.get("ads_catalog", [])}
+    vsm_by_delivery = {
+        v["delivery_id"]: v["segments"] for v in dossier.get("video_segment_metrics", [])
+    }
+
+    diffs_by_comp: dict[str, list[str]] = {}
+    for test in dossier.get("ab_tests", []):
+        comp_id = test["comparison_id"]
+        arms = test.get("arms", [])
+        if len(arms) < 2:
+            continue
+
+        arm_profiles = []
+        for arm in arms:
+            dids = arm.get("delivery_ids", [])
+            aids = arm.get("ad_ids", [])
+            ad = ads_by_id.get(aids[0], {}) if aids else {}
+            fact = facts_by_delivery.get(dids[0], {}) if dids else {}
+            segs = vsm_by_delivery.get(dids[0], []) if dids else []
+            played_ts = None
+            if segs:
+                played_ts = (
+                    f"{format_ms_timestamp(min(s['segment_start_ms'] for s in segs))}–"
+                    f"{format_ms_timestamp(max(s['segment_end_ms'] for s in segs))}"
+                )
+            arm_profiles.append(
+                {
+                    "arm_id": arm["arm_id"],
+                    "ad_id": aids[0] if aids else "",
+                    "copy": (ad.get("ad_copy") or "").strip(),
+                    "lang": fact.get("copy_language") or detect_copy_language(ad.get("ad_copy")),
+                    "cta": (ad.get("cta") or "").strip(),
+                    "media_path": (ad.get("media_path") or "").strip(),
+                    "played_ts": played_ts,
+                }
+            )
+
+        varied: list[str] = []
+        langs = {p["lang"] for p in arm_profiles}
+        copies = {p["copy"] for p in arm_profiles}
+        ctas = {p["cta"] for p in arm_profiles}
+        mpaths = {p["media_path"] for p in arm_profiles}
+        windows = {p["played_ts"] for p in arm_profiles if p["played_ts"]}
+
+        if len(langs) > 1:
+            lang_pair = " vs ".join(p["lang"] for p in arm_profiles)
+            varied.append(f"body copy language ({lang_pair})")
+        elif len(copies) > 1:
+            varied.append("ad copy wording")
+
+        if len(ctas) > 1:
+            cta_pair = " vs ".join(f"'{p['cta'] or 'none'}'" for p in arm_profiles)
+            varied.append(f"CTA label ({cta_pair})")
+
+        if len(mpaths) > 1:
+            has_empty = "" in mpaths
+            if has_empty:
+                varied.append("media attachment (media attached vs text only)")
+            else:
+                names = " vs ".join(
+                    p["media_path"].split("/")[-1] if p["media_path"] else "none"
+                    for p in arm_profiles
+                )
+                varied.append(f"visual creative / product render ({names})")
+        elif len(windows) > 1:
+            win_pair = " vs ".join(f"{p['arm_id']} {p['played_ts']}" for p in arm_profiles)
+            varied.append(f"played video segment window ({win_pair} from shared video)")
+
+        if varied:
+            diffs_by_comp[comp_id] = varied
+    return diffs_by_comp
+
+
 def compute_tool_allocation_and_test_math(
     request: MarketingRequest,
     dossier: dict[str, Any],
@@ -1138,7 +1358,11 @@ def compute_tool_allocation_and_test_math(
     r = rules or ExtractedCaseRules()
     budget = float(request.budget_usd)
 
+    # Strictly exclude any ad_variant_id with verdict == 'fail' OR listed in excluded_ad_ids
     excluded_ads = set(r.excluded_ad_ids)
+    for v in r.ad_verdicts:
+        if v.verdict == "fail":
+            excluded_ads.add(v.ad_variant_id)
     excluded_scopes = set(r.excluded_scope_ids)
     min_outcomes = r.min_confirmed_outcomes
     full_budget_alt = (

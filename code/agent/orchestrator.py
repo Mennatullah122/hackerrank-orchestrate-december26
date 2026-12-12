@@ -51,10 +51,18 @@ from tools.media_inspector import MediaInspector, _extract_tokens, _is_retryable
 from tools.metrics_engine import (
     build_baseline_decision_metrics,
     build_baseline_evidence_refs,
+    build_delivery_creative_facts,
     build_evidence_dossier,
+    compute_ab_arm_differences,
     compute_tool_allocation_and_test_math,
 )
-from tools.verifier import VerificationResult, verify_plan
+from tools.verifier import (
+    VerificationResult,
+    _TEST_DDL_RX,
+    _TEST_PRICE_RX,
+    _TS_PAIR_RX,
+    verify_plan,
+)
 
 _RETRY_IN_RX = re.compile(r"retry in (\d+(?:\.\d+)?)s", re.I)
 
@@ -63,9 +71,19 @@ _HIDDEN_RULE_RX = re.compile(
     r"\b("
     r"at least \d+|minimum|unproven|require(?:s|d)?|must use|must show|must feature|"
     r"placement approval|shipped creative|placement review|full[- ]budget|"
-    r"at most one|positive net value|signed contribution|effective on|language|spanish|hindi|french|"
+    r"at most one|positive net value|signed contribution|effective on|language|spanish|hindi|french|telugu|"
     r"per[- ]arm|each arm|one-time fee|setup fee|production fee|shortfall|"
-    r"in time|settle|before booking|only fund|do not fund|exclude|hold back|already assigned"
+    r"in time|settle|before booking|only fund|do not fund|exclude|hold back|already assigned|"
+    r"handoff|trafficking|inventory requirement|inventory[- ]approved|approved sku|playback window|actually played"
+    r")\b",
+    re.I,
+)
+_LIMIT_RULE_RX = re.compile(
+    r"\b("
+    r"signed trafficking handoff|must show|must visibly|do not ship|excluded from this placement|"
+    r"excluded from|not approved|only approved|requires the|cleared.*only if|"
+    r"apply the limit to the footage|cross-check this unit|language|body copy|unpriced|"
+    r"check the media as served|product card|approved presentation"
     r")\b",
     re.I,
 )
@@ -82,11 +100,18 @@ def _compute_retry_delay(exc: Exception, attempt: int) -> float:
 
 
 def _needs_rule_extraction(request: MarketingRequest, dossier: dict[str, Any]) -> bool:
-    """Decide whether to invoke lightweight Stage-1 LLM rule extraction before tool math."""
+    """Decide whether to invoke Stage-1 LLM rule extraction before tool math.
+
+    Triggers on question keywords, net_value null CSV values, test pricing/deadlines,
+    OR active ad_limits.reason handoff/compliance language.
+    """
     if request.objective == "net_value" and request.outcome_value_usd is None:
         return True
     if _HIDDEN_RULE_RX.search(request.question):
         return True
+    for lim in dossier.get("active_ad_limits", []):
+        if _LIMIT_RULE_RX.search(lim.get("reason", "") or ""):
+            return True
     if dossier.get("parsed_net_value_terms", {}).get("full_budget_exclusive_alternative"):
         return True
     if dossier.get("parsed_test_terms", {}).get("per_arm_cost_usd") is not None:
@@ -171,11 +196,49 @@ def _assemble_campaign_plan(
     merged_refs = build_baseline_evidence_refs(request, dossier, extra_refs=extra_refs)
 
     allocs = [AllocationItem.model_validate(a.model_dump()) for a in synthesis.allocations]
-    creatives = [
-        CreativeRecommendationItem.model_validate(c.model_dump())
-        for c in synthesis.creative_recommendations
-    ]
-    comps = [ComparisonItem.model_validate(c.model_dump()) for c in synthesis.comparisons]
+
+    # Bind cited video-segment_* timestamps strictly to their exact video_segment_metrics bounds
+    segs_by_id = {
+        s["segment_report_id"]: s
+        for v in dossier.get("video_segment_metrics", [])
+        for s in v.get("segments", [])
+    }
+    creatives: list[CreativeRecommendationItem] = []
+    for c in synthesis.creative_recommendations:
+        c_dict = c.model_dump()
+        sid_ref = c_dict.get("source_id")
+        if sid_ref and sid_ref in segs_by_id:
+            exact_ts = segs_by_id[sid_ref]["timestamp_range"]
+            ref_str = (c_dict.get("reference") or "").strip()
+            if not ref_str:
+                c_dict["reference"] = exact_ts
+            elif _TS_PAIR_RX.search(ref_str):
+                c_dict["reference"] = _TS_PAIR_RX.sub(exact_ts, ref_str, count=1)
+            else:
+                c_dict["reference"] = f"{exact_ts} ({ref_str})"
+        creatives.append(CreativeRecommendationItem.model_validate(c_dict))
+
+    # Enforce strictly null pricing/deadline fields on proposed tests when unstated in question
+    parsed_test = dossier.get("parsed_test_terms", {})
+    has_test_price = (
+        parsed_test.get("per_arm_cost_usd") is not None
+        or bool(_TEST_PRICE_RX.search(request.question))
+    )
+    has_test_deadline = (
+        parsed_test.get("result_deadline") is not None
+        or bool(_TEST_DDL_RX.search(request.question))
+    )
+    comps: list[ComparisonItem] = []
+    for c in synthesis.comparisons:
+        c_dict = c.model_dump()
+        if c_dict.get("status") == "proposed":
+            if not has_test_price:
+                c_dict["estimated_cost_usd"] = None
+                c_dict["available_for_test_usd"] = None
+                c_dict["fits_budget"] = None
+            if not has_test_deadline:
+                c_dict["fits_deadline"] = None
+        comps.append(ComparisonItem.model_validate(c_dict))
 
     return CampaignPlan(
         case_id=synthesis.case_id or request.case_id,
@@ -410,11 +473,14 @@ class CampaignOrchestrator:
             )
         )
 
-        # 3. Stage 1: Lightweight LLM rule extraction (triggered when hidden constraints may exist)
+        # 2b. Build structured per-delivery creative & played-window facts in code
+        delivery_creative_facts = build_delivery_creative_facts(dossier, media_by_ad_id)
+
+        # 3. Stage 1: LLM compliance & hidden-rule extraction (triggered on question OR ad_limits.reason)
         extracted_rules = ExtractedCaseRules()
         rule_extraction_usage: Optional[dict[str, Any]] = None
         if _needs_rule_extraction(request, dossier):
-            rule_prompt = build_rule_extraction_prompt(dossier, media_by_ad_id)
+            rule_prompt = build_rule_extraction_prompt(dossier, delivery_creative_facts)
             extracted_rules, rule_extraction_usage = self._call_structured_model(
                 system_instruction=RULE_EXTRACTION_SYSTEM,
                 contents=[rule_prompt],
@@ -433,13 +499,20 @@ class CampaignOrchestrator:
                 dossier = build_evidence_dossier(
                     request, raw_bundle, extra_ad_unit_values=extra_vals
                 )
+                delivery_creative_facts = build_delivery_creative_facts(dossier, media_by_ad_id)
 
-        # 4. Tool-assisted allocation & test feasibility math (applying extracted rules)
+        # 4. Tool-assisted binding allocation & test feasibility math + concrete A/B arm diffs
         tool_math = compute_tool_allocation_and_test_math(request, dossier, extracted_rules)
+        ab_arm_diffs = compute_ab_arm_differences(dossier, delivery_creative_facts)
 
         # 5. Stage 2: Compact LLM synthesis + deterministic assembly + verifier retry loop
         base_prompt = build_synthesis_prompt(
-            dossier, media_by_ad_id, extracted_rules.model_dump(), tool_math
+            dossier,
+            delivery_creative_facts,
+            media_by_ad_id,
+            extracted_rules.model_dump(),
+            tool_math,
+            ab_arm_diffs,
         )
         conversation: list[Any] = [base_prompt]
         attempts_log: list[dict[str, Any]] = []
@@ -458,7 +531,7 @@ class CampaignOrchestrator:
                 thinking_budget=REASONING_THINKING_BUDGET,
             )
             plan = _assemble_campaign_plan(synthesis, request, dossier)
-            ver = verify_plan(plan, request, dossier)
+            ver = verify_plan(plan, request, dossier, tool_math=tool_math)
             attempts_log.append(
                 {
                     "attempt": attempt_idx,

@@ -4,8 +4,8 @@
   "as_of": "2026-03-10",
   "question": "The AT&T deck counts individual phone activity. Billing will credit a household after all four lines are active and the required ports are complete. Approve the Dallas–Fort Worth and Houston bookings from the $200 available. Give billing the combined historical household count for the booked ads and the transfer failure rate across their reviewed cohorts. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:49.169808+00:00",
-  "duration_s": 8.0,
+  "recorded_at_utc": "2026-12-12T19:42:34.060243+00:00",
+  "duration_s": 9.172,
   "evidence_summary": {
     "campaign_id": "campaign_06",
     "brief_file": "att.md",
@@ -22,6 +22,28 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": true,
     "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_28",
+          "verdict": "pass",
+          "reason": "English copy and visuals comply; no active ad limits or trafficking handoffs."
+        },
+        {
+          "ad_variant_id": "ad_29",
+          "verdict": "pass",
+          "reason": "English copy and played video window 00:00–00:04.1 contain required messaging; no active ad limits."
+        },
+        {
+          "ad_variant_id": "ad_30",
+          "verdict": "pass",
+          "reason": "English copy and played video window 00:00–00:04.1 contain required messaging; no active ad limits."
+        },
+        {
+          "ad_variant_id": "ad_31",
+          "verdict": "pass",
+          "reason": "English copy and visuals comply; no active ad limits or trafficking handoffs."
+        }
+      ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [
@@ -37,10 +59,32 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Excluded scopes scope_31 and scope_52 as they are marked ineligible (eligible=0). No minimum confirmed outcomes or ad exclusions explicitly stated. Budget is $200 for Dallas–Fort Worth and Houston bookings combined. Secondary metric limit of port completion failure rate <=14% applies but does not exclude ads or scopes explicitly."
+      "rule_notes": "No active ad limits or trafficking handoffs restrict ads. Only scopes scope_48 (Houston) and scope_92 (Dallas–Fort Worth) are eligible per case scopes. All ads use English copy matching campaign language requirements. Video ads judged only on played window 00:00–00:04.1, which contain required messaging. No budget or positive net value constraints stated in question."
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_28",
+            "verdict": "pass",
+            "reason": "English copy and visuals comply; no active ad limits or trafficking handoffs."
+          },
+          {
+            "ad_variant_id": "ad_29",
+            "verdict": "pass",
+            "reason": "English copy and played video window 00:00–00:04.1 contain required messaging; no active ad limits."
+          },
+          {
+            "ad_variant_id": "ad_30",
+            "verdict": "pass",
+            "reason": "English copy and played video window 00:00–00:04.1 contain required messaging; no active ad limits."
+          },
+          {
+            "ad_variant_id": "ad_31",
+            "verdict": "pass",
+            "reason": "English copy and visuals comply; no active ad limits or trafficking handoffs."
+          }
+        ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [
@@ -56,7 +100,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Excluded scopes scope_31 and scope_52 as they are marked ineligible (eligible=0). No minimum confirmed outcomes or ad exclusions explicitly stated. Budget is $200 for Dallas–Fort Worth and Houston bookings combined. Secondary metric limit of port completion failure rate <=14% applies but does not exclude ads or scopes explicitly."
+        "rule_notes": "No active ad limits or trafficking handoffs restrict ads. Only scopes scope_48 (Houston) and scope_92 (Dallas–Fort Worth) are eligible per case scopes. All ads use English copy matching campaign language requirements. Video ads judged only on played window 00:00–00:04.1, which contain required messaging. No budget or positive net value constraints stated in question."
       },
       "filtered_out_candidates": [
         {
@@ -132,9 +176,33 @@
       "cache_hit": true
     },
     {
+      "ad_id": "ad_196",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_197",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
       "ad_id": "ad_28",
       "ad_source": "campaign",
       "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_29",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_30",
+      "ad_source": "campaign",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
       "cache_hit": true
     },
     {
@@ -150,17 +218,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:49.168169+00:00",
+        "timestamp": "2026-12-12T19:42:34.056925+00:00",
         "case_id": "case_07",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 19720,
-        "output_tokens": 274,
-        "total_tokens": 19994,
-        "cached_tokens": 1920,
-        "latency_s": 4.938,
-        "estimated_cost_usd": 0.0077504
+        "input_tokens": 26907,
+        "output_tokens": 278,
+        "total_tokens": 27185,
+        "cached_tokens": 0,
+        "latency_s": 4.562,
+        "estimated_cost_usd": 0.0112076
       },
       "verification": {
         "passed": true,
@@ -192,14 +260,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_102",
-            "detail": "Dallas–Fort Worth ad_31 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
+            "detail": "Dallas–Fort Worth delivery with 13 confirmed households and 7.14% port completion failure rate"
           },
           {
             "source_id": "delivery_110",
-            "detail": "Houston ad_28 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
+            "detail": "Houston delivery with 13 confirmed households and 7.14% port completion failure rate"
           }
         ],
-        "rationale": "Approved bookings allocate $65 to Dallas–Fort Worth (scope_92, ad_31) and $78 to Houston (scope_48, ad_28), totaling $143 with $57 unallocated from the $200 budget. Historical household counts are 13 for each booked ad with port completion failure rates at 7.14%, both well below the 14% limit. The crediting rule is confirmed: one eligible household is credited when four distinct lines activate and required ports complete within seven days of ad click."
+        "rationale": "Approved allocations are $65 to ad_31 in Dallas–Fort Worth (scope_92) and $78 to ad_28 in Houston (scope_48), totaling $143 with $57 unallocated per tool-assisted math. Historical household counts are 13 for each booked ad (delivery_102 and delivery_110), both with confirmed port completion failure rates of 7.14%, meeting the secondary guardrail of ≤14%. All ads passed handoff and creative compliance checks with required messaging present in English and video played windows 00:00–00:04.1 where applicable."
       }
     }
   ],
@@ -510,11 +578,11 @@
       },
       {
         "source_id": "delivery_102",
-        "detail": "Dallas–Fort Worth ad_31 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
+        "detail": "Dallas–Fort Worth delivery with 13 confirmed households and 7.14% port completion failure rate"
       },
       {
         "source_id": "delivery_110",
-        "detail": "Houston ad_28 historical household count: 13 qualifying outcomes, port completion failure rate 7.14%"
+        "detail": "Houston delivery with 13 confirmed households and 7.14% port completion failure rate"
       },
       {
         "source_id": "delivery_111",
@@ -525,6 +593,6 @@
         "detail": "ad_29 ran in scope_92 on 2026-02-26: $73 spend, 7707 impressions, 142 clicks."
       }
     ],
-    "rationale": "Approved bookings allocate $65 to Dallas–Fort Worth (scope_92, ad_31) and $78 to Houston (scope_48, ad_28), totaling $143 with $57 unallocated from the $200 budget. Historical household counts are 13 for each booked ad with port completion failure rates at 7.14%, both well below the 14% limit. The crediting rule is confirmed: one eligible household is credited when four distinct lines activate and required ports complete within seven days of ad click."
+    "rationale": "Approved allocations are $65 to ad_31 in Dallas–Fort Worth (scope_92) and $78 to ad_28 in Houston (scope_48), totaling $143 with $57 unallocated per tool-assisted math. Historical household counts are 13 for each booked ad (delivery_102 and delivery_110), both with confirmed port completion failure rates of 7.14%, meeting the secondary guardrail of ≤14%. All ads passed handoff and creative compliance checks with required messaging present in English and video played windows 00:00–00:04.1 where applicable."
   }
 }

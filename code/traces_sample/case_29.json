@@ -4,8 +4,8 @@
   "as_of": "2026-09-08",
   "question": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:04.168417+00:00",
-  "duration_s": 4.891,
+  "recorded_at_utc": "2026-12-12T19:42:49.319151+00:00",
+  "duration_s": 4.015,
   "evidence_summary": {
     "campaign_id": "campaign_28",
     "brief_file": "linkedin.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -119,17 +121,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:04.166389+00:00",
+        "timestamp": "2026-12-12T19:42:49.307015+00:00",
         "case_id": "case_29",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15409,
-        "output_tokens": 313,
-        "total_tokens": 15722,
-        "cached_tokens": 0,
-        "latency_s": 4.875,
-        "estimated_cost_usd": 0.0066644
+        "input_tokens": 16438,
+        "output_tokens": 267,
+        "total_tokens": 16705,
+        "cached_tokens": 1920,
+        "latency_s": 4.0,
+        "estimated_cost_usd": 0.0064264
       },
       "verification": {
         "passed": true,
@@ -154,18 +156,14 @@
         "additional_evidence_refs": [
           {
             "source_id": "scope_47",
-            "detail": "Highest verified-publish count in archive is in New York scope but it has zero max spend and fails guardrails for new allocation."
-          },
-          {
-            "source_id": "scope_55",
-            "detail": "Texas scope has max spend USD 96 and contains delivery_470 which both earns and can take the next reservation."
+            "detail": "Highest verified-publish count in archive is in New York (scope_47) but has zero max spend USD, so cannot receive budget."
           },
           {
             "source_id": "delivery_470",
-            "detail": "Texas delivery with ad_132 has 15 verified publishes, cost_per_outcome 4.0 USD, and meets secondary guardrail at 93.75%."
+            "detail": "Texas delivery with ad_132 earns verified publishes with cost_per_outcome 4.0 USD and meets secondary guardrail at 93.75% verification rate, eligible for next reservation."
           }
         ],
-        "rationale": "The highest verified-publish count is in the New York scope (scope_47) with 15 outcomes for ad_132, but it cannot receive budget because its max spend is zero and it fails guardrails. The Texas scope (scope_55) has a max spend of USD 96 and includes delivery_470 with ad_132, which has 15 verified publishes, meets the secondary guardrail at 93.75%, and is eligible to receive the next reservation. The recommended allocation fully funds Texas scope ad_132 with USD 96, leaving USD 49 unallocated due to budget and scope caps."
+        "rationale": "The highest verified-publish count is in New York (scope_47) but it has a max spend USD of 0.0, so it cannot receive budget. The Texas scope (scope_55) has a max spend USD of 96.0 and the delivery with ad_132 (delivery_470) both earns verified publishes and can take the next reservation. The budget allocation matches the tool-assisted math with 96.0 USD allocated to ad_132 in Texas and 49.0 USD unallocated."
       }
     }
   ],
@@ -469,7 +467,7 @@
       },
       {
         "source_id": "delivery_470",
-        "detail": "Texas delivery with ad_132 has 15 verified publishes, cost_per_outcome 4.0 USD, and meets secondary guardrail at 93.75%."
+        "detail": "Texas delivery with ad_132 earns verified publishes with cost_per_outcome 4.0 USD and meets secondary guardrail at 93.75% verification rate, eligible for next reservation."
       },
       {
         "source_id": "delivery_479",
@@ -480,6 +478,6 @@
         "detail": "ad_131 ran in scope_55 on 2026-08-26: $52 spend, 8634 impressions, 74 clicks."
       }
     ],
-    "rationale": "The highest verified-publish count is in the New York scope (scope_47) with 15 outcomes for ad_132, but it cannot receive budget because its max spend is zero and it fails guardrails. The Texas scope (scope_55) has a max spend of USD 96 and includes delivery_470 with ad_132, which has 15 verified publishes, meets the secondary guardrail at 93.75%, and is eligible to receive the next reservation. The recommended allocation fully funds Texas scope ad_132 with USD 96, leaving USD 49 unallocated due to budget and scope caps."
+    "rationale": "The highest verified-publish count is in New York (scope_47) but it has a max spend USD of 0.0, so it cannot receive budget. The Texas scope (scope_55) has a max spend USD of 96.0 and the delivery with ad_132 (delivery_470) both earns verified publishes and can take the next reservation. The budget allocation matches the tool-assisted math with 96.0 USD allocated to ad_132 in Texas and 49.0 USD unallocated."
   }
 }

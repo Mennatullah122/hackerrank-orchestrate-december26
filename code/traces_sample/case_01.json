@@ -4,8 +4,8 @@
   "as_of": "2026-06-05",
   "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:34:49.503439+00:00",
-  "duration_s": 20.735,
+  "recorded_at_utc": "2026-12-12T19:42:30.504746+00:00",
+  "duration_s": 10.844,
   "evidence_summary": {
     "campaign_id": "campaign_03",
     "brief_file": "starbucks.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -147,130 +149,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:34:39.055407+00:00",
+        "timestamp": "2026-12-12T19:42:30.490959+00:00",
         "case_id": "case_01",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 18677,
-        "output_tokens": 667,
-        "total_tokens": 19344,
+        "input_tokens": 20643,
+        "output_tokens": 802,
+        "total_tokens": 21445,
         "cached_tokens": 0,
-        "latency_s": 10.25,
-        "estimated_cost_usd": 0.008538
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present)."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_01",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_13",
-            "scope": {
-              "scope_id": "scope_29"
-            },
-            "allocation_usd": 110.0
-          },
-          {
-            "ad_variant_id": "ad_12",
-            "scope": {
-              "scope_id": "scope_110"
-            },
-            "allocation_usd": 55.0
-          }
-        ],
-        "unallocated_budget_usd": 15.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [
-          {
-            "ad_variant_id": "ad_13",
-            "element": "video opening shot",
-            "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
-            "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
-            "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
-            "source_id": "ad_13"
-          }
-        ],
-        "comparisons": [
-          {
-            "status": "analyzed",
-            "comparison_id": "ab-test_01",
-            "arms": [
-              "arm_01",
-              "arm_02"
-            ],
-            "varied": [
-              "media type (video vs text)"
-            ],
-            "held_fixed": [
-              "copy",
-              "CTA label",
-              "offer",
-              "audience",
-              "placement",
-              "delivery dates",
-              "total arm spend"
-            ],
-            "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
-            "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "ab-test_01",
-            "detail": "Completed Boston video vs text ad A/B test with cost_per_outcome and uninstall rate metrics."
-          },
-          {
-            "source_id": "delivery_03",
-            "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
-          },
-          {
-            "source_id": "delivery_04",
-            "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
-          },
-          {
-            "source_id": "delivery_01",
-            "detail": "Boston video ad delivery with secondary metric failing guardrail."
-          },
-          {
-            "source_id": "delivery_02",
-            "detail": "Boston text ad delivery with secondary metric passing guardrail."
-          },
-          {
-            "source_id": "ad_13",
-            "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
-          }
-        ],
-        "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T18:34:49.501422+00:00",
-        "case_id": "case_01",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 19515,
-        "output_tokens": 824,
-        "total_tokens": 20339,
-        "cached_tokens": 18432,
-        "latency_s": 10.438,
-        "estimated_cost_usd": 0.0035948
+        "latency_s": 10.797,
+        "estimated_cost_usd": 0.0095404
       },
       "verification": {
         "passed": true,
@@ -300,10 +189,10 @@
         "creative_recommendations": [
           {
             "ad_variant_id": "ad_13",
-            "element": "video opening shot",
-            "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
-            "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
-            "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
+            "element": "video segment",
+            "proposed_change": "Test opening shot from 00:03–00:04 where CTA clicks per 100 playbacks peak at 5.22 to optimize engagement.",
+            "reference": "video-segment_02 timestamp 00:03–00:04 with 36 CTA clicks and 5.22 clicks per 100 playbacks",
+            "reason": "This segment shows the highest CTA engagement and is ideal for an opening-shot A/B test to improve performance.",
             "source_id": "ad_13"
           }
         ],
@@ -316,7 +205,7 @@
               "arm_02"
             ],
             "varied": [
-              "media type (video vs text)"
+              "media attachment (media attached vs text only)"
             ],
             "held_fixed": [
               "copy",
@@ -327,8 +216,8 @@
               "delivery dates",
               "total arm spend"
             ],
-            "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
-            "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
+            "finding": "Arm 01 (video ad_13) in Boston had a cost_per_outcome of $6.00 with a 12.0% seven_day_uninstall_rate failing the secondary guardrail (limit 10%). Arm 02 (text ad_12) had a cost_per_outcome of $9.00 with a 4.0% uninstall rate passing the guardrail. Both shared copy and CTA; only media attachment varied.",
+            "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -340,11 +229,11 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "shorter opening shot of Boston video ad",
-              "original Boston video ad opening shot"
+              "Opening shot 00:00–00:03",
+              "Opening shot 00:03–00:04"
             ],
             "varied": [
-              "video opening shot length and focus"
+              "video opening shot segment"
             ],
             "held_fixed": [
               "copy",
@@ -356,42 +245,30 @@
               "total arm spend"
             ],
             "finding": null,
-            "decision_rule": "Select the variant with lower cost_per_outcome and acceptable seven_day_uninstall_rate (<=10%).",
-            "estimated_cost_usd": 0.0,
+            "decision_rule": "Choose the opening shot with the lower cost_per_outcome and seven_day_uninstall_rate ≤ 10% to optimize cost efficiency and user retention.",
+            "estimated_cost_usd": null,
             "available_for_test_usd": 15.0,
             "fits_budget": true,
             "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Test fits within the $15 unallocated budget and can start immediately."
+            "timing_note": null
           }
         ],
         "additional_evidence_refs": [
           {
+            "source_id": "video-segment_02",
+            "detail": "Highest CTA clicks per 100 playbacks (5.22) in Seattle video ad_13 segment 00:03–00:04."
+          },
+          {
             "source_id": "ab-test_01",
-            "detail": "Completed Boston video vs text ad A/B test with cost_per_outcome and uninstall rate metrics."
+            "detail": "Boston A/B test comparing video ad_13 vs text ad_12 with cost_per_outcome and uninstall rate metrics."
           },
           {
-            "source_id": "delivery_03",
-            "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
-          },
-          {
-            "source_id": "delivery_04",
-            "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
-          },
-          {
-            "source_id": "delivery_01",
-            "detail": "Boston video ad delivery with secondary metric failing guardrail."
-          },
-          {
-            "source_id": "delivery_02",
-            "detail": "Boston text ad delivery with secondary metric passing guardrail."
-          },
-          {
-            "source_id": "ad_13",
-            "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
+            "source_id": "ad-limit_01",
+            "detail": "Boston ad_12 active spend cap at $55 with 12 remaining outcome units."
           }
         ],
-        "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed A/B test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR, fitting within the $15 unallocated budget."
+        "rationale": "The $180 budget is allocated as $110 to Seattle video ad_13 and $55 to Boston text ad_12 per tool-assisted math, leaving $15 unallocated. The Boston text ad_12 passes the secondary uninstall guardrail at 4.0%, while the Boston video ad_13 fails at 12.0%, so the pending Seattle text ad_12 with a pending uninstall rate cannot affect today's booking. The completed Boston A/B test shows video attachment lowers cost_per_outcome to $6.00 but raises uninstall rate above 10%. A proposed opening-shot test for Seattle video ad_13 targets the 00:03–00:04 segment with peak CTA clicks (5.22 per 100 playbacks) to optimize engagement."
       }
     }
   ],
@@ -524,10 +401,10 @@
     "creative_recommendations": [
       {
         "ad_variant_id": "ad_13",
-        "element": "video opening shot",
-        "proposed_change": "Test a shorter opening shot focusing on the woman smiling as she receives an iced green Starbucks beverage to increase early engagement.",
-        "reference": "Timestamp 00:00–00:01.5, segment_report_id video-segment_01, showing a woman smiling as she receives an iced green Starbucks beverage.",
-        "reason": "This segment has high retention (58.47%) and could be optimized to boost initial viewer engagement and CTR.",
+        "element": "video segment",
+        "proposed_change": "Test opening shot from 00:03–00:04 where CTA clicks per 100 playbacks peak at 5.22 to optimize engagement.",
+        "reference": "video-segment_02 timestamp 00:03–00:04 with 36 CTA clicks and 5.22 clicks per 100 playbacks",
+        "reason": "This segment shows the highest CTA engagement and is ideal for an opening-shot A/B test to improve performance.",
         "source_id": "ad_13"
       }
     ],
@@ -540,7 +417,7 @@
           "arm_02"
         ],
         "varied": [
-          "media type (video vs text)"
+          "media attachment (media attached vs text only)"
         ],
         "held_fixed": [
           "copy",
@@ -551,8 +428,8 @@
           "delivery dates",
           "total arm spend"
         ],
-        "finding": "Arm 01 (video, ad_13) in Boston had 12 outcomes at $6.00 cost_per_outcome with 12% uninstall rate (failed secondary guardrail). Arm 02 (text, ad_12) had 8 outcomes at $9.00 cost_per_outcome with 4% uninstall rate (passed guardrail).",
-        "decision_rule": "Choose arm with lower cost_per_outcome and acceptable uninstall rate (<=10%).",
+        "finding": "Arm 01 (video ad_13) in Boston had a cost_per_outcome of $6.00 with a 12.0% seven_day_uninstall_rate failing the secondary guardrail (limit 10%). Arm 02 (text ad_12) had a cost_per_outcome of $9.00 with a 4.0% uninstall rate passing the guardrail. Both shared copy and CTA; only media attachment varied.",
+        "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -564,11 +441,11 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "shorter opening shot of Boston video ad",
-          "original Boston video ad opening shot"
+          "Opening shot 00:00–00:03",
+          "Opening shot 00:03–00:04"
         ],
         "varied": [
-          "video opening shot length and focus"
+          "video opening shot segment"
         ],
         "held_fixed": [
           "copy",
@@ -580,13 +457,13 @@
           "total arm spend"
         ],
         "finding": null,
-        "decision_rule": "Select the variant with lower cost_per_outcome and acceptable seven_day_uninstall_rate (<=10%).",
-        "estimated_cost_usd": 0.0,
-        "available_for_test_usd": 15.0,
-        "fits_budget": true,
+        "decision_rule": "Choose the opening shot with the lower cost_per_outcome and seven_day_uninstall_rate ≤ 10% to optimize cost efficiency and user retention.",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
         "fits_deadline": null,
         "sample_size_note": null,
-        "timing_note": "Test fits within the $15 unallocated budget and can start immediately."
+        "timing_note": null
       }
     ],
     "evidence_refs": [
@@ -643,26 +520,26 @@
         "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-06-03."
       },
       {
-        "source_id": "delivery_03",
-        "detail": "Seattle video ad delivery with confirmed cost_per_outcome and uninstall rate."
-      },
-      {
-        "source_id": "delivery_04",
-        "detail": "Seattle text ad delivery with pending uninstall rate report, thus not influencing today's booking."
-      },
-      {
-        "source_id": "delivery_01",
-        "detail": "Boston video ad delivery with secondary metric failing guardrail."
+        "source_id": "video-segment_02",
+        "detail": "Highest CTA clicks per 100 playbacks (5.22) in Seattle video ad_13 segment 00:03–00:04."
       },
       {
         "source_id": "delivery_02",
-        "detail": "Boston text ad delivery with secondary metric passing guardrail."
+        "detail": "ad_12 ran in scope_110 on 2026-05-26: $72 spend, 6400 impressions, 132 clicks."
+      },
+      {
+        "source_id": "delivery_04",
+        "detail": "ad_12 ran in scope_29 on 2026-05-31: $90 spend, 7430 impressions, 151 clicks."
+      },
+      {
+        "source_id": "delivery_03",
+        "detail": "ad_13 ran in scope_29 on 2026-05-27: $90 spend, 7550 impressions, 193 clicks."
       },
       {
         "source_id": "ad_13",
-        "detail": "Seattle and Boston video ad with media inspection and video segment metrics."
+        "detail": "Creative reference (video segment): video-segment_02 timestamp 00:03–00:04 with 36 CTA clicks and 5.22 clicks per 100 playbacks"
       }
     ],
-    "rationale": "The $180 budget is allocated as $110 to Seattle video (ad_13) and $55 to Boston text (ad_12) per tool recommendations, leaving $15 unallocated for testing. The Boston video ad fails the secondary uninstall rate guardrail at 12%, so the text ad with 4% uninstall rate is preferred despite higher cost_per_outcome. The Seattle text ad's uninstall rate is pending and cannot influence today's booking. A proposed A/B test is a shorter opening shot (00:00–00:01.5) of the Boston video ad to improve engagement and CTR, fitting within the $15 unallocated budget."
+    "rationale": "The $180 budget is allocated as $110 to Seattle video ad_13 and $55 to Boston text ad_12 per tool-assisted math, leaving $15 unallocated. The Boston text ad_12 passes the secondary uninstall guardrail at 4.0%, while the Boston video ad_13 fails at 12.0%, so the pending Seattle text ad_12 with a pending uninstall rate cannot affect today's booking. The completed Boston A/B test shows video attachment lowers cost_per_outcome to $6.00 but raises uninstall rate above 10%. A proposed opening-shot test for Seattle video ad_13 targets the 00:03–00:04 segment with peak CTA clicks (5.22 per 100 playbacks) to optimize engagement."
   }
 }

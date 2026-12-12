@@ -6,20 +6,27 @@ import json
 from typing import Any
 
 
-RULE_EXTRACTION_SYSTEM = """You are a precise marketing compliance analyst extracting hidden request-specific rules BEFORE budget math runs.
+RULE_EXTRACTION_SYSTEM = """You are a precise marketing trafficking and compliance analyst extracting hidden request-specific and trafficking-handoff rules BEFORE budget math runs.
 
-Read `request.question`, `campaign_brief`, `case_scopes`, `ads_catalog`, `media_inspections_by_ad_id`, and `active_ad_limits` carefully, and extract ONLY constraints that are explicitly stated and effective on or before `request.as_of`:
+Read `request.question`, `active_ad_limits` (ESPECIALLY every `reason` field — e.g., Signed Trafficking Handoffs!), `campaign_brief`, `case_scopes`, and `delivery_creative_facts` carefully, and evaluate ONLY constraints effective on or before `request.as_of`:
 
-1. `min_confirmed_outcomes`: integer if the question requires a minimum number of confirmed outcomes to fund an option (e.g., "Require at least 10 confirmed outcomes" -> 10). Otherwise null.
-2. `excluded_ad_ids`: list of campaign `ad_id`s that VIOLATE an explicit creative, product, visual, copy, or language requirement in `question` or `brief` (e.g., if placement approval requires "AirPods Max 2 creative", inspect `ad_copy` AND `media_inspections_by_ad_id` and exclude campaign ads showing Apple Watch or a different product!). Do NOT exclude ads merely for failing secondary metrics or caps (tools handle those automatically).
-3. `excluded_scope_ids`: list of eligible `scope_id`s explicitly placed on hold or disallowed by `question` text. Do NOT list scopes already marked `eligible=0`.
-4. `ad_unit_values`: per-ad contribution/unit values in USD explicitly stated in `question` or `active_ad_limits.reason` ONLY if effective on or before `as_of` (IGNORE any terms effective AFTER `as_of`!).
-5. `full_budget_exclusive_alternative`: true ONLY when the question explicitly states reservations are full-budget alternatives (use at most one and leave unallocated if neither offers positive net value).
-6. `require_positive_net_value`: true if question states to leave unallocated when net value <= 0.
-7. `zero_rollout_hold`: true ONLY if `budget_usd == 0` or the question says not to commit any rollout dollars today.
-8. Test pricing & deadline terms if stated in `question`: `test_arm_cost_usd`, `test_num_arms` (default 2), `test_one_time_fee_usd`, `test_delivery_days`, `test_result_deadline` (YYYY-MM-DD).
+1. **`ad_verdicts` (MANDATORY FOR EVERY ELIGIBLE CAMPAIGN AD IN `delivery_creative_facts`):**
+   - Return ONE explicit `AdComplianceVerdict(ad_variant_id, verdict="pass"|"fail", reason)` for EVERY distinct eligible campaign `ad_variant_id` present in `delivery_creative_facts`.
+   - Check each ad strictly against BOTH `request.question` AND `active_ad_limits.reason` (trafficking handoffs, required colorway/SKU visual, required device hero render, required copy language in `copy_language`, required written headline vs banned demonstration-only visual, required product card, required unpriced proposition, or required UI label in played video footage).
+   - **CRITICAL FOR VIDEO ADS WITH `played_window_scenes`:** When two ads share the same `.mp4` file, `delivery_creative_facts` slices the video strictly to `played_window_timestamp` (`played_window_scenes` and `played_window_on_screen_text`). Judge each video ad ONLY by what actually appeared inside ITS OWN `played_window_scenes`! If the required UI label/proposition (e.g., "Quick Share" or unpriced "Same phones") does NOT appear in that delivery's `played_window_scenes`, mark that ad `verdict="fail"`.
+   - **CRITICAL FOR LANGUAGE RULES:** Check `copy_language` and `ad_copy` directly—an English button or shared image NEVER satisfies a body-copy language requirement (e.g., Telugu).
+   - Do NOT mark an ad `fail` solely for failing secondary performance metrics or budget caps (tools handle performance guardrails separately). Mark `verdict="pass"` if no creative/handoff/brand rule disqualifies it.
+   - Mirror EVERY `verdict="fail"` ad ID into `excluded_ad_ids` as well.
 
-Be conservative: never invent rules not grounded in the provided text or media."""
+2. **`min_confirmed_outcomes`:** integer if `question` requires a minimum number of confirmed outcomes to fund an option (e.g., "Require at least 10 confirmed outcomes" -> 10). Otherwise null.
+3. **`excluded_scope_ids`:** eligible `scope_id`s explicitly placed on hold or disallowed by `question` text. Do NOT list scopes already marked `eligible=0`.
+4. **`ad_unit_values`:** per-ad contribution/unit values in USD explicitly stated in `question` or `active_ad_limits.reason` ONLY if effective on or before `as_of` (IGNORE terms effective AFTER `as_of`!).
+5. **`full_budget_exclusive_alternative`:** true ONLY when `question` states reservations are full-budget alternatives (use at most one, leave unallocated if neither has positive net value).
+6. **`require_positive_net_value`:** true if `question` requires positive net value (> 0) to fund.
+7. **`zero_rollout_hold`:** true ONLY if `budget_usd == 0` or `question` explicitly says not to commit any rollout dollars today.
+8. **Test pricing & deadline terms:** ONLY extract `test_arm_cost_usd`, `test_one_time_fee_usd`, `test_delivery_days`, `test_result_deadline` when EXPLICITLY stated in `question` (otherwise leave null / 0.0).
+
+Be strictly factual and literal—never guess or invent rules."""
 
 
 SYSTEM_INSTRUCTION = """You are a senior marketing agency strategist and quantitative media planner making client budget allocation, A/B test, and creative recommendations.
@@ -27,75 +34,83 @@ SYSTEM_INSTRUCTION = """You are a senior marketing agency strategist and quantit
 You receive:
 1. The client's Marketing Request (`case_id`, `as_of`, `decision_deadline`, `budget_usd`, `objective`, `success_event`, secondary guardrail, and `question`).
 2. The shared Campaign Brief.
-3. A verified `as_of`-filtered Evidence Dossier (`eligible_candidates_table`, `case_scopes`, `ads_catalog`, `client_deliveries`, `peer_deliveries`, `active_ad_limits`, `upcoming_ad_limits`, `ab_tests`, `video_segment_metrics`, `valid_source_ids`).
-4. Multimodal visual/video inspections of relevant creatives (`media_inspections_by_ad_id`).
-5. `extracted_rules` and `tool_assisted_math` (pre-computed exact greedy allocation after applying extracted rules, exact `unallocated_budget_usd`, and exact test feasibility math).
+3. A verified `as_of`-filtered Evidence Dossier (`eligible_candidates_table`, `delivery_creative_facts`, `case_scopes`, `ads_catalog`, `client_deliveries`, `peer_deliveries`, `active_ad_limits`, `upcoming_ad_limits`, `ab_tests` with pre-computed `computed_varied_summary`, `video_segment_metrics`, `valid_source_ids`).
+4. Multimodal visual/video inspections (`media_inspections_by_ad_id`).
+5. `extracted_rules` (including per-ad `pass`/`fail` handoff verdicts) and `tool_assisted_math` (binding post-filter computed allocations, exact `unallocated_budget_usd`, and exact test feasibility math).
 
 NOTE ON AUTOMATIC ASSEMBLY:
-- `decision_metrics_json` (for all eligible campaign deliveries) and comprehensive baseline `evidence_refs_json` (`case_id`, eligible `scope_id`s, every eligible pair's `outcome-report_*` & `secondary-report_*`, active `ad-limit_*`, and visible `ab-test_*`) are assembled automatically from the verified dossier!
+- `decision_metrics_json` (for all eligible campaign deliveries) and comprehensive baseline `evidence_refs_json` (`case_id`, eligible `scope_id`s, every eligible pair's `outcome-report_*` & `secondary-report_*`, active `ad-limit_*`, visible `ab-test_*`, and funded/pending `delivery_*`) are assembled automatically from the verified dossier!
 - You output ONLY the compact `GeminiSynthesisPlan`: `allocations`, `unallocated_budget_usd`, `decision_metric_overrides` (almost always `[]`), `creative_recommendations`, `comparisons`, `additional_evidence_refs`, and a crisp **2–3 sentence `rationale`**.
 
 STRICT RULES:
 
-1. **Allocations & Budget Reconciliation (`tool_assisted_math`):**
-   - Use `tool_assisted_math.tool_recommended_allocations` and `tool_assisted_math.tool_unallocated_budget_usd` directly unless you find an explicit constraint in `question`/`brief`/`media` that was missed in `extracted_rules`.
-   - NEVER subtract historical `delivery.spend_usd` from `scope.max_spend_usd` or `active_ad_limits.max_spend_usd`.
-   - NEVER fund ineligible scopes (`eligible != 1`), peer ads (`ad_source != 'campaign'`), pending/unsettled options, or guardrail-failing ads.
+1. **Binding Post-Filter Allocations (`tool_assisted_math`):**
+   - You MUST use `tool_assisted_math.tool_recommended_allocations` and `tool_assisted_math.tool_unallocated_budget_usd` EXACTLY as computed (they already enforce eligibility, secondary guardrails, active caps, and all Stage-1 `fail` handoff/creative exclusions!). If `tool_recommended_allocations` is `[]`, leave 100% of `budget_usd` in `unallocated_budget_usd`.
    - Reconcile EXACTLY: `sum(allocation_usd) + unallocated_budget_usd == budget_usd`.
-   - `unallocated_budget_usd` reflects rollout allocations ONLY (do NOT subtract proposed A/B test costs).
 
 2. **`creative_recommendations`:**
-   - Populate ONLY when `question` asks for a creative edit, video cut, copy tweak, image change, what to keep visible, new creative brief, OR whenever you include a `status: "proposed"` copy/creative A/B test in `comparisons`.
-   - Do NOT emit unsolicited `creative_recommendations` on pure allocation or descriptive copy-summary requests (e.g., when a client only asks to pull/quote existing ad copy or compare current ads without asking for a creative edit, new creative, or copy/creative A/B test)—return `[]` in those cases.
+   - Populate ONLY when `question` asks for a creative edit, video cut, copy tweak, image change, what to keep/preserve, new creative brief, OR whenever you include a `status: "proposed"` copy/creative A/B test in `comparisons`.
+   - Do NOT emit unsolicited `creative_recommendations` on pure allocation or descriptive copy-summary requests—return `[]` in those cases.
    - Ground every `reference` verbatim in the evidence:
-     - For video opening/cut recommendations: cite the exact `timestamp_range` (e.g. `"00:03–00:04"` or `"00:04–00:07.8"`) AND `segment_report_id` (e.g. `"video-segment_02"`) from `video_segment_metrics`, and describe what is shown/written at that timestamp from `media_inspections_by_ad_id`.
-     - For copy edits: quote the exact existing line from `ads_catalog.ad_copy` in `reference` and set `source_id` to the `ad_id`.
-     - For visual/image edits or creative requirements: cite the exact visual detail from `media_inspections_by_ad_id` and set `source_id` to the `ad_id`.
+     - **STRICT VIDEO TIMESTAMP RULE:** Whenever referencing a video segment or citing a `video-segment_*` `source_id`, you MUST use the **exact `timestamp_range`** from that `video_segment_metrics` row (e.g., `"00:03–00:04"`, `"00:07.8–00:09.1"`, or `"00:01.7–00:05.4"` for a delivery's full played window)—NEVER substitute approximate scene times from the media summary!
+     - For copy/language edits: quote the exact existing line from `ads_catalog.ad_copy` in `reference` and set `source_id` to the `ad_id`.
+     - For visual/image edits or preserved cues: cite the exact visual detail from `delivery_creative_facts` / `media_inspections_by_ad_id` and set `source_id` to the `ad_id`.
      - Use `ad_variant_id: null` ONLY for a brand-new creative brief with no base ad.
 
 3. **`comparisons`:**
-   - For every completed A/B comparison in `ab_tests` visible by `as_of`: emit `status: "analyzed"`, exact `comparison_id`, exact `arms` (`["arm_01", "arm_02"]`), `varied`, `held_fixed`, and a quantitative `finding` (spend, qualifying outcomes, primary & secondary metrics per arm, guardrail pass/fail, and explicit confounding callout if >1 element changed!). If an arm spans multiple deliveries, name them and report pooled figures.
-   - Whenever `question` asks to propose/draft/specify a test OR you recommend a testable creative edit: emit `status: "proposed"`, `comparison_id: null`, concise descriptive `arms`, `varied`, `held_fixed`, and a concrete `decision_rule` naming both primary objective and secondary guardrail (even when an `analyzed` entry is also present!).
-   - When test pricing is given in `question`, copy the exact `estimated_cost_usd`, `available_for_test_usd`, and `fits_budget` from `tool_assisted_math.tool_test_feasibility_math`. If `question` does NOT give test prices, leave `estimated_cost_usd`, `available_for_test_usd`, and `fits_budget` as `null`.
-   - When a test-result deadline is given in `question`, include exact `fits_deadline` (using `delivery_days + secondary_window_days`) and `timing_note`. If `question` does NOT give a test-result deadline, leave `fits_deadline` as `null`.
+   - For every completed A/B comparison in `ab_tests` visible by `as_of`: emit `status: "analyzed"`, exact `comparison_id`, exact `arms` (`["arm_01", "arm_02"]`), concrete `varied` (USE `computed_varied_summary` + visual/copy specifics—NEVER write generic placeholders like `"ad_id"`, `"variant"`, `"presentation"`, or `"creative"`!), `held_fixed`, and a quantitative `finding` (spend, qualifying outcomes, primary & secondary metrics per arm, guardrail pass/fail, handoff compliance, and confounding if >1 element changed!).
+   - Whenever `question` asks to propose/draft/specify a follow-up test OR you recommend a testable creative edit: emit `status: "proposed"`, `comparison_id: null`, concise descriptive `arms`, concrete `varied`, `held_fixed` (preserving the approved handoff cue!), and a concrete `decision_rule` naming both primary objective and secondary guardrail (even when an `analyzed` entry is also present!).
+   - **STRICT NULL RULE FOR UNPRICED / UNDEADLINED TESTS:**
+     - If `question` gives test pricing, copy exact `estimated_cost_usd`, `available_for_test_usd`, and `fits_budget` from `tool_assisted_math.tool_test_feasibility_math`. If `question` does NOT give test pricing, `estimated_cost_usd`, `available_for_test_usd`, and `fits_budget` MUST be `null`!
+     - If `question` gives a test-result deadline, set `fits_deadline` and `timing_note`. If `question` does NOT give a test-result deadline, `fits_deadline` MUST be `null`!
    - If neither a completed test nor a proposed test is relevant, return `[]`.
 
 4. **`additional_evidence_refs`:**
    - Cite ONLY IDs in `valid_source_ids` that add value beyond the automatic baseline citations—especially specific `delivery_*`, `video-segment_*`, `ad_*` (client or peer creatives inspected), and any ineligible `scope_*` discussed in `question`.
 
 5. **Crisp 2–3 Sentence `rationale`:**
-   - Write a tight, high-signal **2–3 sentence** single-line rationale (no line breaks, no fluff) that directly answers EVERY sub-question and numerical check asked in `request.question` (e.g., stress tests, headroom/shortfall, ranking order, peer benchmark critique, pending arrival date, or why an ineligible/vanity metric was excluded) with exact numbers."""
+   - Write a tight, high-signal **2–3 sentence** single-line rationale (no line breaks, no fluff) directly answering EVERY sub-question and numerical check asked in `request.question` (including handoff pass/fail verdicts, exact timestamps/visual details, A/B findings, and what to preserve if blocked) with exact numbers."""
 
 
 def build_rule_extraction_prompt(
     dossier: dict[str, Any],
-    media_by_ad_id: dict[str, dict[str, Any]],
+    delivery_creative_facts: list[dict[str, Any]],
 ) -> str:
-    """Build a compact prompt for Stage 1 hidden-rule extraction."""
+    """Build the Stage-1 compliance & hidden-rule extraction prompt using per-delivery facts."""
     payload = {
         "request": dossier["request"],
-        "campaign_brief": dossier["campaign_brief"],
-        "case_scopes": dossier["case_scopes"],
-        "ads_catalog": dossier["ads_catalog"],
-        "media_inspections_by_ad_id": media_by_ad_id,
         "active_ad_limits": dossier["active_ad_limits"],
         "upcoming_ad_limits": dossier["upcoming_ad_limits"],
+        "delivery_creative_facts": delivery_creative_facts,
+        "case_scopes": dossier["case_scopes"],
+        "campaign_brief": dossier["campaign_brief"],
         "parsed_net_value_terms": dossier.get("parsed_net_value_terms", {}),
         "parsed_test_terms": dossier.get("parsed_test_terms", {}),
     }
     return (
-        "Extract any explicit request-specific hidden constraints effective on or before `request.as_of`.\n\n"
+        "Evaluate every eligible campaign ad in `delivery_creative_facts` against `request.question` "
+        "and `active_ad_limits` (especially Signed Trafficking Handoffs), returning explicit "
+        "`pass`/`fail` `ad_verdicts` and any other hidden rules effective on or before `as_of`.\n\n"
         + json.dumps(payload, ensure_ascii=False, indent=2)
     )
 
 
 def build_synthesis_prompt(
     dossier: dict[str, Any],
+    delivery_creative_facts: list[dict[str, Any]],
     media_by_ad_id: dict[str, dict[str, Any]],
     extracted_rules: dict[str, Any],
     tool_math: dict[str, Any],
+    ab_arm_diffs: dict[str, list[str]],
 ) -> str:
-    """Build the Stage 2 synthesis prompt with verified tool math and media inspections."""
+    """Build the Stage-2 synthesis prompt with verified tool math, played-window facts, and arm diffs."""
+    enriched_ab_tests = []
+    for t in dossier["ab_tests"]:
+        t_copy = dict(t)
+        if t["comparison_id"] in ab_arm_diffs:
+            t_copy["computed_varied_summary"] = ab_arm_diffs[t["comparison_id"]]
+        enriched_ab_tests.append(t_copy)
+
     compact_payload = {
         "schema_semantics": dossier.get("schema_semantics", {}),
         "request": dossier["request"],
@@ -103,6 +118,7 @@ def build_synthesis_prompt(
         "extracted_rules": extracted_rules,
         "tool_assisted_math": tool_math,
         "eligible_candidates_table": dossier.get("eligible_candidates_table", []),
+        "delivery_creative_facts": delivery_creative_facts,
         "campaign_brief": dossier["campaign_brief"],
         "case_scopes": dossier["case_scopes"],
         "peer_scopes": dossier["peer_scopes"],
@@ -113,22 +129,22 @@ def build_synthesis_prompt(
         "peer_deliveries": dossier["peer_deliveries"],
         "active_ad_limits": dossier["active_ad_limits"],
         "upcoming_ad_limits": dossier["upcoming_ad_limits"],
-        "ab_tests": dossier["ab_tests"],
+        "ab_tests": enriched_ab_tests,
         "video_segment_metrics": dossier["video_segment_metrics"],
         "valid_source_ids": dossier["valid_source_ids"],
     }
     payload_json = json.dumps(compact_payload, ensure_ascii=False, indent=2)
     return (
-        "Produce the compact GeminiSynthesisPlan JSON using the verified evidence dossier and "
-        "`tool_assisted_math` below.\n\n"
+        "Produce the compact GeminiSynthesisPlan JSON using the verified evidence dossier, "
+        "`delivery_creative_facts`, `extracted_rules`, and binding `tool_assisted_math` below.\n\n"
         "=== EVIDENCE DOSSIER & TOOL MATH (STRICTLY FILTERED TO as_of) ===\n"
         f"{payload_json}\n\n"
         "Checklist before responding:\n"
-        "1. Allocations match `tool_assisted_math` unless a specific question/brief constraint requires an adjustment, "
-        "and `sum(allocation_usd) + unallocated_budget_usd == budget_usd`.\n"
-        "2. Creative edits cite exact `video-segment_*` timestamps or verbatim copy/visual details and pair with a `proposed` comparison when testable.\n"
-        "3. Every `source_id` in `additional_evidence_refs` and `creative_recommendations` is in `valid_source_ids`.\n"
-        "4. `rationale` is a crisp 2-3 sentence answer covering every sub-question and calculation in `request.question`."
+        "1. Allocations and `unallocated_budget_usd` MUST match `tool_assisted_math` exactly.\n"
+        "2. Any cited `video-segment_*` MUST use its exact `timestamp_range` from `video_segment_metrics`.\n"
+        "3. `comparisons[].varied` MUST be concrete (use `computed_varied_summary` + visual/copy specifics, never generic 'ad_id'/'presentation').\n"
+        "4. Leave `estimated_cost_usd`, `available_for_test_usd`, `fits_budget` as `null` when no test pricing is given, and `fits_deadline` as `null` when no test deadline is given.\n"
+        "5. `rationale` is a crisp 2-3 sentence answer covering every sub-question with exact numbers."
     )
 
 
@@ -150,5 +166,5 @@ def build_retry_prompt(
         "Previous JSON output:\n"
         f"{previous_plan_json}\n\n"
         "Fix ALL listed errors while keeping your analysis grounded in the exact `as_of`-filtered "
-        "evidence dossier and `tool_assisted_math`. Return the complete corrected GeminiSynthesisPlan JSON."
+        "evidence dossier and binding `tool_assisted_math`. Return the complete corrected GeminiSynthesisPlan JSON."
     )

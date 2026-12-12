@@ -4,8 +4,8 @@
   "as_of": "2026-06-15",
   "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:13.410851+00:00",
-  "duration_s": 11.266,
+  "recorded_at_utc": "2026-12-12T19:43:07.444696+00:00",
+  "duration_s": 18.109,
   "evidence_summary": {
     "campaign_id": "campaign_03",
     "brief_file": "starbucks.md",
@@ -22,10 +22,15 @@
     "media_gating_reason": "question_visual_or_creative_cue",
     "rule_extraction_triggered": true,
     "extracted_rules": {
-      "min_confirmed_outcomes": null,
-      "excluded_ad_ids": [
-        "ad_17"
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_13",
+          "verdict": "pass",
+          "reason": "Ad copy in English matches campaign language; no active ad limits or trafficking handoffs; video footage within played window contains required app order and pickup time UI scenes."
+        }
       ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [],
       "excluded_scope_ids": [],
       "ad_unit_values": [],
       "full_budget_exclusive_alternative": false,
@@ -36,14 +41,19 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": "Budget is zero, so zero rollout hold is true. Ad ad_17 is excluded because it is a Dunkin' ad, not Starbucks, violating brand requirements. No minimum confirmed outcomes or positive net value requirement stated. Test terms specify 2 arms and zero one-time fee."
+      "rule_notes": "No active ad limits or trafficking handoffs apply. Budget is zero, so zero rollout hold is true. The single eligible ad passes all creative and language checks within its played video window."
     },
     "tool_assisted_math": {
       "applied_rules": {
-        "min_confirmed_outcomes": null,
-        "excluded_ad_ids": [
-          "ad_17"
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_13",
+            "verdict": "pass",
+            "reason": "Ad copy in English matches campaign language; no active ad limits or trafficking handoffs; video footage within played window contains required app order and pickup time UI scenes."
+          }
         ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [],
         "excluded_scope_ids": [],
         "ad_unit_values": [],
         "full_budget_exclusive_alternative": false,
@@ -54,7 +64,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": "Budget is zero, so zero rollout hold is true. Ad ad_17 is excluded because it is a Dunkin' ad, not Starbucks, violating brand requirements. No minimum confirmed outcomes or positive net value requirement stated. Test terms specify 2 arms and zero one-time fee."
+        "rule_notes": "No active ad limits or trafficking handoffs apply. Budget is zero, so zero rollout hold is true. The single eligible ad passes all creative and language checks within its played video window."
       },
       "filtered_out_candidates": [],
       "tool_recommended_allocations": [],
@@ -121,17 +131,83 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:13.407545+00:00",
+        "timestamp": "2026-12-12T19:42:58.094546+00:00",
         "case_id": "case_34",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 14382,
-        "output_tokens": 661,
-        "total_tokens": 15043,
-        "cached_tokens": 0,
-        "latency_s": 8.094,
-        "estimated_cost_usd": 0.0068104
+        "input_tokens": 15463,
+        "output_tokens": 497,
+        "total_tokens": 15960,
+        "cached_tokens": 1920,
+        "latency_s": 6.032,
+        "estimated_cost_usd": 0.0064044
+      },
+      "verification": {
+        "passed": false,
+        "hard_errors": [
+          "Question explicitly asks to propose/design/specify a follow-up test, so comparisons_json MUST include a status='proposed' entry (even when a status='analyzed' entry is also present).",
+          "creative_recommendations timestamp '00:03.5–00:06.5' for ad_13 must use exact video_segment_metrics bounds (['00:00–00:03', '00:03–00:04', '00:04–00:07.8', '00:07.8–00:10.0'])."
+        ],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_34",
+        "allocations": [],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_13",
+            "element": "video segment",
+            "proposed_change": "Test an edit shortening the opening scene from 00:00–00:03 to focus on the pickup time selector segment from 00:03.5–00:06.5, which has the highest CTA clicks per 100 playbacks (5.28).",
+            "reference": "Video segment with pickup time UI selection menu at 00:03.5–00:06.5 showing 'Pick the time that works for you'",
+            "reason": "This segment has the highest CTA clicks per 100 playbacks (5.28), indicating strong engagement at the pickup time selector.",
+            "source_id": "ad_13"
+          }
+        ],
+        "comparisons": [],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_443",
+            "detail": "CTA clicks per 100 playbacks 0.71 at 00:00–00:03 start of video"
+          },
+          {
+            "source_id": "video-segment_444",
+            "detail": "CTA clicks per 100 playbacks 1.84 at 00:03–00:04"
+          },
+          {
+            "source_id": "video-segment_473",
+            "detail": "Highest CTA clicks per 100 playbacks 5.28 at 00:04–00:07.8 covering pickup time UI"
+          },
+          {
+            "source_id": "delivery_520",
+            "detail": "Delivery with confirmed 9 first fulfilled app orders and 7.14% seven day uninstall rate meeting guardrail"
+          },
+          {
+            "source_id": "ad_13",
+            "detail": "Ad copy and video content with pickup time UI scenes within 00:00–00:10 played window"
+          }
+        ],
+        "rationale": "No budget is allocated due to zero budget cap. The ad 'ad_13' passes all creative and language checks and contains the required pickup time UI scenes within the 00:00–00:10 played window. The pickup time selector segment from 00:03.5–00:06.5 has the highest CTA clicks per 100 playbacks at 5.28, compared to 0.71 at the opening 00:00–00:03 segment, so a future test should focus on shortening the opening to emphasize this segment and evaluate success by fulfilled first paid orders from new customers post-click, ensuring the seven day uninstall rate remains below 10%."
+      }
+    },
+    {
+      "attempt": 2,
+      "stage": "verifier_retry",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T19:43:07.444345+00:00",
+        "case_id": "case_34",
+        "stage": "verifier_retry",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 16170,
+        "output_tokens": 712,
+        "total_tokens": 16882,
+        "cached_tokens": 1920,
+        "latency_s": 9.343,
+        "estimated_cost_usd": 0.0070312
       },
       "verification": {
         "passed": true,
@@ -147,9 +223,9 @@
           {
             "ad_variant_id": "ad_13",
             "element": "video segment",
-            "proposed_change": "Replace the opening segment (00:00–00:03) showing a woman smiling with the espresso swirling segment (00:04–00:07.8) that has higher CTA clicks per 100 playbacks (5.28 vs 0.71) to test if this increases engagement.",
-            "reference": "Video segment 00:00–00:03 shows a woman smiling as she receives an iced green Starbucks beverage with 0.71 CTA clicks per 100 playbacks; segment 00:04–00:07.8 shows close-up espresso swirling with app pickup time UI and 5.28 CTA clicks per 100 playbacks.",
-            "reason": "The later pickup-time selector segment (00:04–00:07.8) has 7.4x higher CTA clicks per 100 playbacks than the opening segment (00:00–00:03), suggesting a more engaging start could improve outcomes.",
+            "proposed_change": "Test an edit shortening the opening scene from 00:00–00:03 to focus on the pickup time selector segment from 00:04–00:07.8, which has the highest CTA clicks per 100 playbacks (5.28).",
+            "reference": "Video segment with pickup time UI selection menu at 00:04–00:07.8 showing 'Pick the time that works for you'",
+            "reason": "This segment has the highest CTA clicks per 100 playbacks (5.28), indicating strong engagement at the pickup time selector.",
             "source_id": "ad_13"
           }
         ],
@@ -158,51 +234,55 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "current opening segment (00:00–00:03)",
-              "edited opening segment replacing with 00:04–00:07.8 espresso swirling"
+              "Original full opening 00:00–00:10",
+              "Edited opening shortened to emphasize 00:04–00:07.8 pickup time selector segment"
             ],
             "varied": [
-              "video opening segment content"
+              "Video segment timing from 00:00–00:03 opening scene shortened",
+              "Focus on pickup time UI selection segment 00:04–00:07.8"
             ],
             "held_fixed": [
-              "ad copy",
-              "CTA",
-              "audience",
-              "platform"
+              "Ad copy 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+              "CTA 'Install Now'",
+              "Seven day uninstall rate guardrail <= 10%"
             ],
             "finding": null,
-            "decision_rule": "Evaluate on cost per first fulfilled attributed app order from new customers who installed after clicking the ad, with a guardrail of seven_day_uninstall_rate <= 10%.",
+            "decision_rule": "Primary objective: reduce cost per first fulfilled attributed app order; Secondary guardrail: seven day uninstall rate <= 10%.",
             "estimated_cost_usd": null,
-            "available_for_test_usd": 0.0,
-            "fits_budget": false,
+            "available_for_test_usd": null,
+            "fits_budget": null,
             "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Evaluate results after fulfillment and uninstall data settle, respecting the 7-day uninstall window."
+            "timing_note": null
           }
         ],
         "additional_evidence_refs": [
           {
-            "source_id": "ad_13",
-            "detail": "Video segments and CTA clicks per 100 playbacks data"
+            "source_id": "video-segment_443",
+            "detail": "CTA clicks per 100 playbacks 0.71 at 00:00–00:03 start of video"
           },
           {
             "source_id": "video-segment_444",
-            "detail": "CTA clicks per 100 playbacks at 00:03–00:04"
+            "detail": "CTA clicks per 100 playbacks 1.84 at 00:03–00:04"
           },
           {
             "source_id": "video-segment_473",
-            "detail": "CTA clicks per 100 playbacks at 00:04–00:07.8"
+            "detail": "Highest CTA clicks per 100 playbacks 5.28 at 00:04–00:07.8 covering pickup time UI"
+          },
+          {
+            "source_id": "video-segment_474",
+            "detail": "CTA clicks per 100 playbacks 1.99 at 00:07.8–00:10.0"
           },
           {
             "source_id": "delivery_520",
-            "detail": "Delivery metrics for ad_13 in scope_125"
+            "detail": "Delivery with confirmed 9 first fulfilled app orders and 7.14% seven day uninstall rate meeting guardrail"
           },
           {
-            "source_id": "secondary-report_581",
-            "detail": "Seven day uninstall rate for ad_13 delivery_520"
+            "source_id": "ad_13",
+            "detail": "Ad copy and video content with pickup time UI scenes within 00:00–00:10 played window"
           }
         ],
-        "rationale": "Seattle's Starbucks ad_13 shows 0.71 CTA clicks per 100 playbacks at the opening (00:00–00:03) versus 5.28 at the later pickup-time selector (00:04–00:07.8), a 7.4x increase. With zero budget for rollout, recommend testing a single opening edit replacing the initial segment with the higher-engagement espresso swirling segment. Evaluate success by cost per first fulfilled attributed app order from new installs post-click, ensuring seven_day_uninstall_rate remains <=10% after data settles."
+        "rationale": "With zero budget, no allocations are made. The ad 'ad_13' passes all checks and contains required pickup time UI scenes within the 00:00–00:10 played window. The segment 00:04–00:07.8 has the highest CTA clicks per 100 playbacks at 5.28 versus 0.71 at the opening 00:00–00:03, so a future test should shorten the opening to emphasize this segment and evaluate success by fulfilled first paid orders from new customers post-click, ensuring the seven day uninstall rate remains below 10%."
       }
     }
   ],
@@ -246,9 +326,9 @@
       {
         "ad_variant_id": "ad_13",
         "element": "video segment",
-        "proposed_change": "Replace the opening segment (00:00–00:03) showing a woman smiling with the espresso swirling segment (00:04–00:07.8) that has higher CTA clicks per 100 playbacks (5.28 vs 0.71) to test if this increases engagement.",
-        "reference": "Video segment 00:00–00:03 shows a woman smiling as she receives an iced green Starbucks beverage with 0.71 CTA clicks per 100 playbacks; segment 00:04–00:07.8 shows close-up espresso swirling with app pickup time UI and 5.28 CTA clicks per 100 playbacks.",
-        "reason": "The later pickup-time selector segment (00:04–00:07.8) has 7.4x higher CTA clicks per 100 playbacks than the opening segment (00:00–00:03), suggesting a more engaging start could improve outcomes.",
+        "proposed_change": "Test an edit shortening the opening scene from 00:00–00:03 to focus on the pickup time selector segment from 00:04–00:07.8, which has the highest CTA clicks per 100 playbacks (5.28).",
+        "reference": "Video segment with pickup time UI selection menu at 00:04–00:07.8 showing 'Pick the time that works for you'",
+        "reason": "This segment has the highest CTA clicks per 100 playbacks (5.28), indicating strong engagement at the pickup time selector.",
         "source_id": "ad_13"
       }
     ],
@@ -257,26 +337,26 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "current opening segment (00:00–00:03)",
-          "edited opening segment replacing with 00:04–00:07.8 espresso swirling"
+          "Original full opening 00:00–00:10",
+          "Edited opening shortened to emphasize 00:04–00:07.8 pickup time selector segment"
         ],
         "varied": [
-          "video opening segment content"
+          "Video segment timing from 00:00–00:03 opening scene shortened",
+          "Focus on pickup time UI selection segment 00:04–00:07.8"
         ],
         "held_fixed": [
-          "ad copy",
-          "CTA",
-          "audience",
-          "platform"
+          "Ad copy 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.'",
+          "CTA 'Install Now'",
+          "Seven day uninstall rate guardrail <= 10%"
         ],
         "finding": null,
-        "decision_rule": "Evaluate on cost per first fulfilled attributed app order from new customers who installed after clicking the ad, with a guardrail of seven_day_uninstall_rate <= 10%.",
+        "decision_rule": "Primary objective: reduce cost per first fulfilled attributed app order; Secondary guardrail: seven day uninstall rate <= 10%.",
         "estimated_cost_usd": null,
-        "available_for_test_usd": 0.0,
-        "fits_budget": false,
+        "available_for_test_usd": null,
+        "fits_budget": null,
         "fits_deadline": null,
         "sample_size_note": null,
-        "timing_note": "Evaluate results after fulfillment and uninstall data settle, respecting the 7-day uninstall window."
+        "timing_note": null
       }
     ],
     "evidence_refs": [
@@ -297,22 +377,30 @@
         "detail": "seven_day_uninstall_rate for ad_13 in Seattle: 3 of 42 over 7 days (7.14%)."
       },
       {
-        "source_id": "ad_13",
-        "detail": "Video segments and CTA clicks per 100 playbacks data"
+        "source_id": "video-segment_443",
+        "detail": "CTA clicks per 100 playbacks 0.71 at 00:00–00:03 start of video"
       },
       {
         "source_id": "video-segment_444",
-        "detail": "CTA clicks per 100 playbacks at 00:03–00:04"
+        "detail": "CTA clicks per 100 playbacks 1.84 at 00:03–00:04"
       },
       {
         "source_id": "video-segment_473",
-        "detail": "CTA clicks per 100 playbacks at 00:04–00:07.8"
+        "detail": "Highest CTA clicks per 100 playbacks 5.28 at 00:04–00:07.8 covering pickup time UI"
+      },
+      {
+        "source_id": "video-segment_474",
+        "detail": "CTA clicks per 100 playbacks 1.99 at 00:07.8–00:10.0"
       },
       {
         "source_id": "delivery_520",
-        "detail": "Delivery metrics for ad_13 in scope_125"
+        "detail": "Delivery with confirmed 9 first fulfilled app orders and 7.14% seven day uninstall rate meeting guardrail"
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Ad copy and video content with pickup time UI scenes within 00:00–00:10 played window"
       }
     ],
-    "rationale": "Seattle's Starbucks ad_13 shows 0.71 CTA clicks per 100 playbacks at the opening (00:00–00:03) versus 5.28 at the later pickup-time selector (00:04–00:07.8), a 7.4x increase. With zero budget for rollout, recommend testing a single opening edit replacing the initial segment with the higher-engagement espresso swirling segment. Evaluate success by cost per first fulfilled attributed app order from new installs post-click, ensuring seven_day_uninstall_rate remains <=10% after data settles."
+    "rationale": "With zero budget, no allocations are made. The ad 'ad_13' passes all checks and contains required pickup time UI scenes within the 00:00–00:10 played window. The segment 00:04–00:07.8 has the highest CTA clicks per 100 playbacks at 5.28 versus 0.71 at the opening 00:00–00:03, so a future test should shorten the opening to emphasize this segment and evaluate success by fulfilled first paid orders from new customers post-click, ensuring the seven day uninstall rate remains below 10%."
   }
 }

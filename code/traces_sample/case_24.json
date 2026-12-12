@@ -4,8 +4,8 @@
   "as_of": "2026-10-08",
   "question": "The Stripe handoff shows zero misroutes for one cohort and a blank for another. Decide where to buy the next US Eastern and US Pacific traffic for completed test-mode checkouts. Identify a concrete example of each reporting state and explain how the two states affect today's approval. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:26:59.580034+00:00",
-  "duration_s": 4.594,
+  "recorded_at_utc": "2026-12-12T19:43:04.360568+00:00",
+  "duration_s": 23.5,
   "evidence_summary": {
     "campaign_id": "campaign_23",
     "brief_file": "stripe.md",
@@ -19,12 +19,37 @@
     "num_ab_tests": 0,
     "num_video_segment_deliveries": 16,
     "valid_source_ids_count": 114,
-    "media_gating_reason": "tabular_allocation_only",
-    "rule_extraction_triggered": false,
+    "media_gating_reason": "question_visual_or_creative_cue",
+    "rule_extraction_triggered": true,
     "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_107",
+          "verdict": "pass",
+          "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+        },
+        {
+          "ad_variant_id": "ad_108",
+          "verdict": "pass",
+          "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+        },
+        {
+          "ad_variant_id": "ad_111",
+          "verdict": "pass",
+          "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+        },
+        {
+          "ad_variant_id": "ad_112",
+          "verdict": "pass",
+          "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+        }
+      ],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
-      "excluded_scope_ids": [],
+      "excluded_scope_ids": [
+        "scope_19",
+        "scope_83"
+      ],
       "ad_unit_values": [],
       "full_budget_exclusive_alternative": false,
       "require_positive_net_value": false,
@@ -34,13 +59,38 @@
       "test_one_time_fee_usd": 0.0,
       "test_delivery_days": null,
       "test_result_deadline": null,
-      "rule_notes": ""
+      "rule_notes": "No active ad limits or trafficking handoffs restrict ads. Only US Eastern and Pacific scopes eligible; others excluded. All ads have English copy and relevant video content consistent with test mode checkout focus, so all pass compliance."
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_107",
+            "verdict": "pass",
+            "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+          },
+          {
+            "ad_variant_id": "ad_108",
+            "verdict": "pass",
+            "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+          },
+          {
+            "ad_variant_id": "ad_111",
+            "verdict": "pass",
+            "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+          },
+          {
+            "ad_variant_id": "ad_112",
+            "verdict": "pass",
+            "reason": "No active ad limits or question rules disqualify; English copy and video scenes consistent with test mode checkout focus."
+          }
+        ],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
-        "excluded_scope_ids": [],
+        "excluded_scope_ids": [
+          "scope_19",
+          "scope_83"
+        ],
         "ad_unit_values": [],
         "full_budget_exclusive_alternative": false,
         "require_positive_net_value": false,
@@ -50,7 +100,7 @@
         "test_one_time_fee_usd": 0.0,
         "test_delivery_days": null,
         "test_result_deadline": null,
-        "rule_notes": ""
+        "rule_notes": "No active ad limits or trafficking handoffs restrict ads. Only US Eastern and Pacific scopes eligible; others excluded. All ads have English copy and relevant video content consistent with test mode checkout focus, so all pass compliance."
       },
       "filtered_out_candidates": [
         {
@@ -119,24 +169,79 @@
       }
     }
   },
-  "media_inspected": [],
+  "media_inspected": [
+    {
+      "ad_id": "ad_107",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_108",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_111",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_112",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_177",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_178",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_191",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_204",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_205",
+      "ad_source": "campaign",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cache_hit": false
+    }
+  ],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:26:59.580034+00:00",
+        "timestamp": "2026-12-12T19:43:04.359946+00:00",
         "case_id": "case_24",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 20961,
-        "output_tokens": 298,
-        "total_tokens": 21259,
+        "input_tokens": 50446,
+        "output_tokens": 384,
+        "total_tokens": 50830,
         "cached_tokens": 1920,
-        "latency_s": 4.578,
-        "estimated_cost_usd": 0.0082852
+        "latency_s": 6.14,
+        "estimated_cost_usd": 0.0202168
       },
       "verification": {
         "passed": true,
@@ -168,22 +273,22 @@
         "additional_evidence_refs": [
           {
             "source_id": "delivery_390",
-            "detail": "Zero misroutes example with 0.0% misrouting rate, confirmed secondary metric"
+            "detail": "ad_107 in US Eastern with zero misroutes confirmed at 0.0% test_checkout_misrouting_rate"
+          },
+          {
+            "source_id": "delivery_398",
+            "detail": "ad_108 in US Pacific with confirmed 3.57% test_checkout_misrouting_rate"
           },
           {
             "source_id": "delivery_389",
-            "detail": "High misroutes example with 17.39% misrouting rate, confirmed secondary metric"
+            "detail": "ad_108 in US Eastern with 17.39% misrouting (fails guardrail, excluded)"
           },
           {
-            "source_id": "scope_38",
-            "detail": "US Eastern eligible scope"
-          },
-          {
-            "source_id": "scope_66",
-            "detail": "US Pacific eligible scope"
+            "source_id": "delivery_397",
+            "detail": "ad_111 in US Pacific with 20.0% misrouting (fails guardrail, excluded)"
           }
         ],
-        "rationale": "Allocate the full $177 budget to ad_107 in US Eastern ($84) and ad_108 in US Pacific ($93), both clearing the 4% misrouting guardrail with confirmed rates of 0.0% and 3.57% respectively. Delivery_390 exemplifies zero misroutes (0.0%), while delivery_389 shows a high misrouting rate (17.39%) causing ineligibility; thus, only guardrail-passing scopes are funded. This ensures crediting first completed test checkouts in approved cohorts within the decision deadline."
+        "rationale": "The Stripe handoff shows zero misroutes for ad_107 in US Eastern (delivery_390, 0.0% misrouting) and a confirmed 3.57% misrouting for ad_108 in US Pacific (delivery_398), both passing the 4.0% guardrail. Conversely, ad_108 in US Eastern (delivery_389) and ad_111 in US Pacific (delivery_397) have high misrouting rates (17.39% and 20.0%, respectively) and are excluded from today's allocation. Therefore, the entire $177 budget is allocated as $84 to ad_107 in US Eastern and $93 to ad_108 in US Pacific, with zero unallocated budget, fully complying with the guardrail and handoff requirements."
       }
     }
   ],
@@ -494,11 +599,19 @@
       },
       {
         "source_id": "delivery_390",
-        "detail": "Zero misroutes example with 0.0% misrouting rate, confirmed secondary metric"
+        "detail": "ad_107 in US Eastern with zero misroutes confirmed at 0.0% test_checkout_misrouting_rate"
+      },
+      {
+        "source_id": "delivery_398",
+        "detail": "ad_108 in US Pacific with confirmed 3.57% test_checkout_misrouting_rate"
       },
       {
         "source_id": "delivery_389",
-        "detail": "High misroutes example with 17.39% misrouting rate, confirmed secondary metric"
+        "detail": "ad_108 in US Eastern with 17.39% misrouting (fails guardrail, excluded)"
+      },
+      {
+        "source_id": "delivery_397",
+        "detail": "ad_111 in US Pacific with 20.0% misrouting (fails guardrail, excluded)"
       },
       {
         "source_id": "delivery_391",
@@ -507,12 +620,8 @@
       {
         "source_id": "delivery_399",
         "detail": "ad_107 ran in scope_66 on 2026-09-26: $71 spend, 2916 impressions, 83 clicks."
-      },
-      {
-        "source_id": "delivery_398",
-        "detail": "ad_108 ran in scope_66 on 2026-09-26: $82 spend, 5254 impressions, 147 clicks."
       }
     ],
-    "rationale": "Allocate the full $177 budget to ad_107 in US Eastern ($84) and ad_108 in US Pacific ($93), both clearing the 4% misrouting guardrail with confirmed rates of 0.0% and 3.57% respectively. Delivery_390 exemplifies zero misroutes (0.0%), while delivery_389 shows a high misrouting rate (17.39%) causing ineligibility; thus, only guardrail-passing scopes are funded. This ensures crediting first completed test checkouts in approved cohorts within the decision deadline."
+    "rationale": "The Stripe handoff shows zero misroutes for ad_107 in US Eastern (delivery_390, 0.0% misrouting) and a confirmed 3.57% misrouting for ad_108 in US Pacific (delivery_398), both passing the 4.0% guardrail. Conversely, ad_108 in US Eastern (delivery_389) and ad_111 in US Pacific (delivery_397) have high misrouting rates (17.39% and 20.0%, respectively) and are excluded from today's allocation. Therefore, the entire $177 budget is allocated as $84 to ad_107 in US Eastern and $93 to ad_108 in US Pacific, with zero unallocated budget, fully complying with the guardrail and handoff requirements."
   }
 }

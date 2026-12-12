@@ -4,8 +4,8 @@
   "as_of": "2026-07-23",
   "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T18:27:00.910999+00:00",
-  "duration_s": 4.297,
+  "recorded_at_utc": "2026-12-12T19:42:48.213452+00:00",
+  "duration_s": 5.719,
   "evidence_summary": {
     "campaign_id": "campaign_25",
     "brief_file": "jbl.md",
@@ -22,6 +22,7 @@
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
     "extracted_rules": {
+      "ad_verdicts": [],
       "min_confirmed_outcomes": null,
       "excluded_ad_ids": [],
       "excluded_scope_ids": [],
@@ -38,6 +39,7 @@
     },
     "tool_assisted_math": {
       "applied_rules": {
+        "ad_verdicts": [],
         "min_confirmed_outcomes": null,
         "excluded_ad_ids": [],
         "excluded_scope_ids": [],
@@ -119,17 +121,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T18:27:00.910373+00:00",
+        "timestamp": "2026-12-12T19:42:48.210601+00:00",
         "case_id": "case_26",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 25635,
-        "output_tokens": 290,
-        "total_tokens": 25925,
+        "input_tokens": 26724,
+        "output_tokens": 413,
+        "total_tokens": 27137,
         "cached_tokens": 1920,
-        "latency_s": 4.281,
-        "estimated_cost_usd": 0.010142
+        "latency_s": 5.688,
+        "estimated_cost_usd": 0.0107744
       },
       "verification": {
         "passed": true,
@@ -168,26 +170,38 @@
         "additional_evidence_refs": [
           {
             "source_id": "ad-limit_06",
-            "detail": "Florida ad cap of $25 for ad_120"
+            "detail": "Active ad limit of $25 spend for ad_120 in Florida scope_70"
+          },
+          {
+            "source_id": "delivery_430",
+            "detail": "Delivery of ad_120 in Florida with active ad limit of $25"
+          },
+          {
+            "source_id": "delivery_422",
+            "detail": "Delivery of ad_120 in California scope_113, best California slot filled"
+          },
+          {
+            "source_id": "delivery_432",
+            "detail": "Delivery of ad_117 in Florida scope_70, remaining Florida delivery to take balance"
           },
           {
             "source_id": "scope_70",
-            "detail": "Florida market scope"
+            "detail": "Florida market scope with ad caps and delivery details"
           },
           {
             "source_id": "scope_113",
-            "detail": "California market scope"
+            "detail": "California market scope with delivery details"
           },
           {
             "source_id": "ad_120",
-            "detail": "Ad variant limited in Florida and used in California"
+            "detail": "Ad variant used in Florida and California allocations"
           },
           {
             "source_id": "ad_117",
-            "detail": "Florida ad variant used for remaining Florida budget"
+            "detail": "Ad variant used in Florida allocation to take remaining balance"
           }
         ],
-        "rationale": "The Florida ad cap for ad_120 is $25, which is allocated first. Then the full California slot for ad_120 is filled with $87. The remaining $50 is allocated to the next best Florida delivery, ad_117, respecting the Florida budget cap of $105 and the total budget of $162. All allocations sum exactly to the budget with no unallocated funds."
+        "rationale": "The spending order uses the Florida ad cap for ad_120 at $25 (scope_70), then fills the best California slot with ad_120 at $87 (scope_113), and finally allocates the remaining $50 to Florida delivery ad_117 (scope_70). All allocations sum exactly to the $162 budget with zero unallocated. The Florida ad cap for ad_120 is confirmed by active_ad_limit_06, and the chosen deliveries correspond to paid, fulfilled Soundgear Clips orders retained through the return window as requested."
       }
     }
   ],
@@ -508,34 +522,34 @@
         "detail": "Active limit for ad_120 in scope_70 (max spend $25): The available stock supports only $25 of additional spend for this version in the scope."
       },
       {
+        "source_id": "delivery_430",
+        "detail": "Delivery of ad_120 in Florida with active ad limit of $25"
+      },
+      {
+        "source_id": "delivery_422",
+        "detail": "Delivery of ad_120 in California scope_113, best California slot filled"
+      },
+      {
+        "source_id": "delivery_432",
+        "detail": "Delivery of ad_117 in Florida scope_70, remaining Florida delivery to take balance"
+      },
+      {
         "source_id": "ad_120",
-        "detail": "Ad variant limited in Florida and used in California"
+        "detail": "Ad variant used in Florida and California allocations"
       },
       {
         "source_id": "ad_117",
-        "detail": "Florida ad variant used for remaining Florida budget"
+        "detail": "Ad variant used in Florida allocation to take remaining balance"
       },
       {
         "source_id": "delivery_423",
         "detail": "ad_117 ran in scope_113 on 2026-07-10: $82 spend, 4640 impressions, 101 clicks."
       },
       {
-        "source_id": "delivery_422",
-        "detail": "ad_120 ran in scope_113 on 2026-07-11: $82 spend, 2970 impressions, 130 clicks."
-      },
-      {
-        "source_id": "delivery_432",
-        "detail": "ad_117 ran in scope_70 on 2026-07-10: $64 spend, 7241 impressions, 115 clicks."
-      },
-      {
         "source_id": "delivery_431",
         "detail": "ad_118 ran in scope_70 on 2026-07-11: $60 spend, 5717 impressions, 76 clicks."
-      },
-      {
-        "source_id": "delivery_430",
-        "detail": "ad_120 ran in scope_70 on 2026-07-12: $72 spend, 3701 impressions, 83 clicks."
       }
     ],
-    "rationale": "The Florida ad cap for ad_120 is $25, which is allocated first. Then the full California slot for ad_120 is filled with $87. The remaining $50 is allocated to the next best Florida delivery, ad_117, respecting the Florida budget cap of $105 and the total budget of $162. All allocations sum exactly to the budget with no unallocated funds."
+    "rationale": "The spending order uses the Florida ad cap for ad_120 at $25 (scope_70), then fills the best California slot with ad_120 at $87 (scope_113), and finally allocates the remaining $50 to Florida delivery ad_117 (scope_70). All allocations sum exactly to the $162 budget with zero unallocated. The Florida ad cap for ad_120 is confirmed by active_ad_limit_06, and the chosen deliveries correspond to paid, fulfilled Soundgear Clips orders retained through the return window as requested."
   }
 }
