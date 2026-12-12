@@ -309,6 +309,60 @@
     "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Product features a purple colorway with decorative crystal/jewel element resembling a jewelry piece or clip-on accessory",
+        "No pricing or promotional offer is shown on screen"
+      ],
+      "on_screen_text": [
+        "ANKER"
+      ],
+      "summary": "Anker brand ad image showing a person inserting a purple and jeweled open-ear earbud into their ear.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 person's ear",
+        "1 hand holding an earbud",
+        "1 purple open-ear earbud with a jeweled/crystal attachment",
+        "Anker logo in the upper left corner"
+      ]
+    },
+    "file_size_bytes": 77247,
+    "inspected_at_utc": "2026-12-12T21:35:49.511900+00:00",
+    "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Product is held extremely close to the camera lens in crisp focus while the person is out of focus.",
+        "No price or discount is shown on screen.",
+        "Subtitles or captions appear prominently in the middle of the frame with a blue outline."
+      ],
+      "on_screen_text": [
+        "The Anker"
+      ],
+      "summary": "A man holds up a pair of Anker earphones close to the camera while smiling, with on-screen text reading 'The Anker'.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 man holding an electronic product",
+        "1 pair of dark-colored clip-on earphones",
+        "dark blue t-shirt with white lettering",
+        "indoor room setting with a round gold decorative piece in the background",
+        "shallow depth of field with the foreground product in focus and the man slightly blurred"
+      ]
+    },
+    "file_size_bytes": 77587,
+    "inspected_at_utc": "2026-12-12T21:35:51.420965+00:00",
+    "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/apple/android-trade-in-1059952120380116.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -732,6 +786,133 @@
     "inspected_at_utc": "2026-12-12T14:27:08.404708+00:00",
     "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
     "model": "gemini-3.5-flash"
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Prominent monetary discount offer of $250 savings displayed in top left",
+        "Holiday-themed background design indicating a seasonal sale",
+        "Black smartwatch product colorway with orange accents on the watch face"
+      ],
+      "on_screen_text": [
+        "Save $250",
+        "FÉNIX"
+      ],
+      "summary": "An advertisement featuring a Garmin smartwatch in front of a yellow price tag shape, set against a blue background with holiday-themed line art and yellow ornaments.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 black Garmin Fenix smartwatch",
+        "1 yellow price tag",
+        "2 yellow holiday ornaments hanging from the top right",
+        "Blue background with subtle holiday line art patterns (trees, hats, gifts)",
+        "Product screen showing digital watch face with fitness metrics (10:10 time, battery percentage, heart rate indicators)"
+      ]
+    },
+    "file_size_bytes": 43953,
+    "inspected_at_utc": "2026-12-12T21:36:12.148500+00:00",
+    "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat rhythmic electronic music playing throughout the video with sound effects matching the visual beats.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Product colorway is light blue (Coastal collection)",
+        "No pricing or discounts appear on screen",
+        "Features both over-ear headphones and earbuds"
+      ],
+      "on_screen_text": [
+        "BOSE",
+        "COASTAL LIMITED-EDITION COLLECTION",
+        "Soak up epic sound",
+        "QuietComfort Headphones (2nd Gen)"
+      ],
+      "summary": "A Bose brand commercial featuring the Coastal Limited-Edition Collection, showcasing the QuietComfort Headphones (2nd Gen) and earbuds in a blue colorway with a model dancing in a denim jacket against a blue background.",
+      "video_scenes": [
+        {
+          "description": "Product showcase shot against a blue background displaying stacked earbud cases and a pair of light blue over-ear headphones.",
+          "end_sec": 2.0,
+          "on_screen_text": "BOSE COASTAL LIMITED-EDITION COLLECTION",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:02"
+        },
+        {
+          "description": "A female model wearing light blue over-ear headphones and a denim jacket dances and poses against a blue background.",
+          "end_sec": 5.0,
+          "on_screen_text": "Soak up epic sound",
+          "start_sec": 2.0,
+          "timestamp_range": "00:02–00:05"
+        },
+        {
+          "description": "Close up profile of the female model wearing the headphones and adjusting her denim collar.",
+          "end_sec": 7.0,
+          "on_screen_text": "QuietComfort Headphones (2nd Gen)",
+          "start_sec": 5.0,
+          "timestamp_range": "00:05–00:07"
+        },
+        {
+          "description": "The over-ear headphones resting on a folded piece of denim fabric.",
+          "end_sec": 9.0,
+          "on_screen_text": null,
+          "start_sec": 7.0,
+          "timestamp_range": "00:07–00:09"
+        },
+        {
+          "description": "Split screen effect showing profile of the model dancing with hair blowing and the Bose brand graphic in the center bar.",
+          "end_sec": 12.0,
+          "on_screen_text": "BOSE",
+          "start_sec": 9.0,
+          "timestamp_range": "00:09–00:12"
+        }
+      ],
+      "visual_elements": [
+        "Bose logo",
+        "1 pair of blue over-ear headphones (QuietComfort Headphones 2nd Gen)",
+        "3 pairs of wireless earbuds in charging cases stacked on the left",
+        "Young female model with blonde hair wearing blue headphones and a denim jacket and jeans",
+        "Blue background studio setting"
+      ]
+    },
+    "file_size_bytes": 509367,
+    "inspected_at_utc": "2026-12-12T21:38:59.220945+00:00",
+    "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Product is Bose Sport Open Earbuds in blue colorway",
+        "No pricing or promotional discounts appear on screen",
+        "Features a split-panel creative layout showcasing lifestyle wear and a close-up product shot"
+      ],
+      "on_screen_text": [
+        "Flex a cool hue",
+        "BOSE",
+        "Sport Open Earbuds"
+      ],
+      "summary": "An advertisement for Bose Sport Open Earbuds showing a young man wearing the blue earbuds and a blue jacket with a green shirt underneath. The creative is split into two panels, with the top panel featuring the headline 'Flex a cool hue' and the Bose logo, and the bottom panel showing a close-up of the earbud on his ear with the text 'Sport Open Earbuds'.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 young man with brown hair and earrings",
+        "1 pair of blue Bose Sport Open Earbuds",
+        "1 navy blue zip-up hoodie/jacket",
+        "1 green t-shirt with yellow collar trim",
+        "Light blue studio background",
+        "Split-screen layout with top and bottom panels"
+      ]
+    },
+    "file_size_bytes": 40986,
+    "inspected_at_utc": "2026-12-12T21:38:48.733617+00:00",
+    "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "model": "gemini-3.5-flash-lite"
   },
   "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
     "analysis": {
@@ -1613,6 +1794,91 @@
     "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "No prices or financial offers are shown on screen",
+        "Features official DraftKings and NFL branding",
+        "Includes mandatory gambling helpline and age restriction disclaimers"
+      ],
+      "on_screen_text": [
+        "INTRODUCING",
+        "BATTLE ROYALE",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL"
+      ],
+      "summary": "DraftKings Battle Royale promotional graphic introducing a new product feature against a dark textured background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 orange banner at the top",
+        "1 orange crown icon above the text",
+        "1 white and black bold text title 'BATTLE ROYALE'",
+        "1 orange corner frame bracket on the top right",
+        "1 orange corner frame bracket on the bottom left",
+        "1 DraftKings logo with an orange crown",
+        "1 NFL shield logo",
+        "Dark scaled or textured background surface"
+      ]
+    },
+    "file_size_bytes": 28951,
+    "inspected_at_utc": "2026-12-12T21:11:04.035245+00:00",
+    "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/draftkings/football-season-app-1321092556798997.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Features exact cash prize of $50,000 and entry fee of $3",
+        "Includes required responsible gambling hotline and regulatory disclaimers at the bottom",
+        "App UI screen shows specific player names, ownership percentages, player salaries, and fantasy points"
+      ],
+      "on_screen_text": [
+        "DRAFT KINGS",
+        "Official Daily Fantasy Partner of the NFL",
+        "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+        "Could your lineup be next? Play for BIG weekly prizes.",
+        "Winning lineup for NFL Play-Action contest",
+        "WINNING LINEUP!",
+        "NFL $700K Play-Action Contest",
+        "RANK 1",
+        "WINNING $50,000",
+        "PLAYER",
+        "FPTS",
+        "J. Winston | 4.9% $4,300 29.74",
+        "A. Jones Sr. | 14.1% $6,500 22.70",
+        "D. Swift | 18.5% $6,200 17.30",
+        "C. Watson | 8.6% $6,400 35.30",
+        "M. Nabers | 10.4% $6,300 32.10",
+        "M. Golden | 8.1% $5,700 23.30",
+        "FANTASY POINTS 243.64",
+        "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (46769) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+        "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+        "*Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+      ],
+      "summary": "DraftKings marketing ad image showing a football field background, the DraftKings and NFL logos, and a mobile app screenshot displaying a winning fantasy lineup that won $50,000 from a $3 lineup, accompanied by mandatory gambling problem helpline text and disclaimers.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 DraftKings logo with crown",
+        "1 NFL shield logo",
+        "1 smartphone UI showing a fantasy lineup",
+        "1 orange 'WINNING LINEUP!' badge/circle",
+        "football field turf background with yard lines",
+        "dark textured overlay with vertical lighting effect"
+      ]
+    },
+    "file_size_bytes": 27870,
+    "inspected_at_utc": "2026-12-12T21:11:08.225631+00:00",
+    "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -1688,6 +1954,70 @@
     "file_size_bytes": 26143,
     "inspected_at_utc": "2026-12-12T19:40:59.877127+00:00",
     "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "No prices or financial offers are shown on screen.",
+        "Promotes the All-Electric Ford E-Transit Custom with the campaign tagline 'CLOCK IN, FULLY CHARGED'."
+      ],
+      "on_screen_text": [
+        "CLOCK IN, FULLY CHARGED",
+        "Discover more today",
+        "ALL-ELECTRIC FORD E-TRANSIT CUSTOM",
+        "READY SET FORD"
+      ],
+      "summary": "An image advertisement featuring two people unloading a white Ford E-Transit Custom electric van in a city street at dusk, with large blue bold text on a black background below.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 white electric van (Ford E-Transit Custom)",
+        "2 people unloading crates from the back of the van",
+        "Blue boxes and crates inside the illuminated cargo area of the van",
+        "Urban street setting with buildings at dusk",
+        "Large blue bold text block and white secondary text on a black background in the lower half of the frame",
+        "Ready Set Ford logo in the bottom right corner"
+      ]
+    },
+    "file_size_bytes": 54739,
+    "inspected_at_utc": "2026-12-12T21:40:05.549070+00:00",
+    "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Product colorway is orange",
+        "No pricing appears on screen",
+        "Features two award badges for 'Van of the Year Awards 2026 Best Pick-Up Truck' and '2026 Ford Ranger PHEV'",
+        "Includes legal disclaimer 'Colour coded door handles not UK specification'"
+      ],
+      "on_screen_text": [
+        "2026 Ford Ranger PHEV PICK UP TRUCK",
+        "WHAT CAR? VAN OF THE YEAR AWARDS 2026 BEST PICK-UP TRUCK FORD RANGER",
+        "DO MORE. BOOK A 72HR TEST DRIVE.",
+        "FORD RANGER PLUG-IN HYBRID",
+        "Colour coded door handles not UK specification",
+        "READY SET Ford"
+      ],
+      "summary": "An image ad for Ford Pro UK featuring an orange Ford Ranger Plug-In Hybrid parked outdoors in front of mountains with two award badges on the left. The bottom half is a solid black section with blue and white promotional text.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 orange Ford Ranger Plug-In Hybrid pickup truck",
+        "Outdoor mountainous and cloudy landscape setting",
+        "2 circular award badges on the upper left",
+        "Black bottom panel background"
+      ]
+    },
+    "file_size_bytes": 25198,
+    "inspected_at_utc": "2026-12-12T21:40:02.671116+00:00",
+    "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
     "model": "gemini-3.5-flash-lite"
   },
   "media/github/automate-release-notes-1123269653856922.mp4": {
@@ -1979,6 +2309,33 @@
     "inspected_at_utc": "2026-12-12T14:27:14.166895+00:00",
     "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
     "model": "gemini-3.5-flash"
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "messaging feature style notification bubble resembling WhatsApp",
+        "no pricing is shown on screen",
+        "close-up product framing focusing on display notification"
+      ],
+      "on_screen_text": [
+        "You're glowing 10:01 AM"
+      ],
+      "summary": "An image showing a close-up of a dark-colored smartwatch or device against a solid pinkish-red background, featuring a notification bubble that reads 'You're glowing 10:01 AM' with double checkmarks.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 dark smartwatch or tech device",
+        "pinkish-red background",
+        "1 notification chat bubble in green with white text",
+        "glowing blue/green light on the device screen"
+      ]
+    },
+    "file_size_bytes": 21573,
+    "inspected_at_utc": "2026-12-12T21:37:01.298444+00:00",
+    "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "model": "gemini-3.5-flash-lite"
   },
   "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
     "analysis": {
@@ -2735,6 +3092,106 @@
     "window_end_sec": 35.8,
     "window_start_sec": 31.7
   },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Brand is Lindt",
+        "Holiday/Christmas theme with a decorated tree and gift boxes",
+        "Gold Lindt logo prominently displayed at the top",
+        "No pricing or discount offers are shown on screen",
+        "Text overlays state 'Lindt Chocolate Gifts Delivered to your Door'"
+      ],
+      "on_screen_text": [
+        "Lindt",
+        "Chocolate Gifts Delivered to your Door"
+      ],
+      "summary": "Lindt holiday advertisement showing a decorated Christmas tree with wrapped chocolate gifts at its base, set against a red background with a curtain and a star topper.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 decorated Christmas tree with a gold star topper",
+        "1 gold Lindt logo",
+        "red ribbon wrapped around the Christmas tree",
+        "red and gold Christmas ornaments",
+        "wrapped holiday gift boxes in red and green at the base of the tree",
+        "1 gold cylindrical gift box with a red ribbon",
+        "1 round green gift box with a red ribbon",
+        "1 round dark red gift box with a red ribbon",
+        "1 small round gold gift box with a red ribbon",
+        "1 green rectangular gift box with red ribbon",
+        "1 large red rectangular gift box with red ribbon",
+        "red curtains on the left",
+        "red paneled wall background",
+        "small Christmas garland hanging on the right wall"
+      ]
+    },
+    "file_size_bytes": 51600,
+    "inspected_at_utc": "2026-12-12T21:36:36.744929+00:00",
+    "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/linkedin/designed-to-work-1117316390974202.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Punchy headline utilizing a play on words with a dollar sign: 'Cut the bull$pend.'",
+        "Features the LinkedIn logo prominently at the bottom left.",
+        "No pricing is shown on screen."
+      ],
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "summary": "An image ad for LinkedIn featuring a man lounging in a unique modern green armchair in an office, using a laptop, with bold text overlaying the left side.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 man wearing a red sweater and dark pants",
+        "1 laptop",
+        "1 modern green textured armchair",
+        "office setting with wooden flooring and light walls",
+        "LinkedIn logo"
+      ]
+    },
+    "file_size_bytes": 31184,
+    "inspected_at_utc": "2026-12-12T21:11:11.396483+00:00",
+    "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Pun on 'bullshit' and 'spend' using a dollar sign instead of 's'",
+        "LinkedIn logo prominently placed bottom-left",
+        "Humorous corporate/marketing satire theme"
+      ],
+      "on_screen_text": [
+        "Cut the bull$pend.",
+        "Linked in"
+      ],
+      "summary": "An advertisement image featuring a woman in an office setting waving away smoke from a strange apparatus on a wooden tray, with bold text reading 'Cut the bull$pend.' and the LinkedIn logo.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 woman with blonde hair wearing a red/rust-colored top and layered gold necklaces",
+        "1 white coffee mug held in the woman's left hand",
+        "1 small glass flask containing a dark liquid on a circular wooden tray surrounded by coffee beans",
+        "1 piece of food on a small stone slab on the counter",
+        "Wafting white smoke or steam rising from the apparatus",
+        "Office setting with glass partitions in the background",
+        "Vertical framing"
+      ]
+    },
+    "file_size_bytes": 30936,
+    "inspected_at_utc": "2026-12-12T21:11:19.969430+00:00",
+    "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
     "analysis": {
       "audio_or_captions": null,
@@ -3006,6 +3463,34 @@
     "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Shopping bags feature the New Balance wordmark branding",
+        "Color scheme consists of beige, white, red, and dark grey",
+        "Detailed terms and conditions and date range are included at the bottom in small text"
+      ],
+      "on_screen_text": [
+        "Up to 40% off select styles",
+        "new balance (on shopping bags)",
+        "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+      ],
+      "summary": "A New Balance promotional advertisement on a neutral beige background featuring three shopping bags and text announcing a holiday sale offering up to 40% off select styles.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 New Balance brand logo at the top center",
+        "3 shopping bags with tissue paper: 1 small white bag with red tissue on the left, 1 medium red bag in the center, and 1 medium dark grey bag on the right",
+        "neutral beige background and flat surface"
+      ]
+    },
+    "file_size_bytes": 27962,
+    "inspected_at_utc": "2026-12-12T21:11:16.045597+00:00",
+    "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -3055,6 +3540,61 @@
     "file_size_bytes": 17124,
     "inspected_at_utc": "2026-12-12T19:40:34.653063+00:00",
     "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Branding clearly shows the NVIDIA logo vertically along the server handle bezel.",
+        "No prices or promotional discounts appear on screen.",
+        "Industrial data center setting with textured beige server panels contrasting against dark racks."
+      ],
+      "on_screen_text": [
+        "NVIDIA"
+      ],
+      "summary": "A close-up vertical image of a woman with long red braided hair, wearing a black top, interacting with server racks in a data center. She is installing or adjusting an NVIDIA server unit.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 woman with long red/auburn box braids",
+        "black long-sleeved top",
+        "gold hoop earrings",
+        "green earbud or small accessory",
+        "1 NVIDIA branded server rack unit with textured beige and metallic front panels",
+        "vertical NVIDIA logo clearly visible on the server bezel",
+        "dark server hardware background with rows of ventilation slots",
+        "hands of the woman holding and sliding a server blade/enclosure into the rack"
+      ]
+    },
+    "file_size_bytes": 49800,
+    "inspected_at_utc": "2026-12-12T21:11:24.106988+00:00",
+    "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "No prices or text overlays are present in this image."
+      ],
+      "on_screen_text": [],
+      "summary": "An interior shot of a modern server room or data center aisle, featuring rows of server racks with beige faceplates and a raised white grated floor under bright ceiling lights.",
+      "video_scenes": [],
+      "visual_elements": [
+        "server racks with beige and black hardware",
+        "rows of server enclosures",
+        "raised white grated floor",
+        "overhead fluorescent or LED strip lighting",
+        "corridor looking down the server aisle"
+      ]
+    },
+    "file_size_bytes": 56290,
+    "inspected_at_utc": "2026-12-12T21:35:15.205123+00:00",
+    "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
     "model": "gemini-3.5-flash-lite"
   },
   "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
@@ -3118,6 +3658,62 @@
     "file_size_bytes": 41351,
     "inspected_at_utc": "2026-12-12T20:14:42.991487+00:00",
     "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/puma/app-early-access-1829335934289583.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Puma branding logo placed prominently in the top left corner",
+        "No prices or offers shown on screen",
+        "Retro lifestyle setting with vintage props like a boombox and analog posters"
+      ],
+      "on_screen_text": [],
+      "summary": "A Puma promotional image featuring two models posing in a retro-styled room decorated with posters, a boombox, and a cart. The Puma logo is in the upper left corner.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 white Puma logo in the upper left corner",
+        "2 people (1 male model seated, 1 female model standing in the background)",
+        "1 boombox on a wooden table",
+        "1 utility cart with wheels and a fan on top",
+        "2 posters on the wall",
+        "Retro-styled room with beige walls and a concrete floor",
+        "Red and patterned apparel and sneakers"
+      ]
+    },
+    "file_size_bytes": 28906,
+    "inspected_at_utc": "2026-12-12T21:35:23.487622+00:00",
+    "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "PUMA brand logo prominently displayed in the top right corner",
+        "No pricing or promotional offers visible",
+        "Model wearing a classic black and white PUMA track jacket"
+      ],
+      "on_screen_text": [],
+      "summary": "A woman wearing a PUMA black and white tracksuit leans on a white block in a pink-lit studio setting while holding a smartphone in her hand. The PUMA logo is visible in the upper right corner.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 woman",
+        "1 smartphone",
+        "1 PUMA black track jacket with white stripes",
+        "1 white t-shirt",
+        "1 white studio block",
+        "PUMA leaping cat logo in top right corner",
+        "pink and white studio background"
+      ]
+    },
+    "file_size_bytes": 21194,
+    "inspected_at_utc": "2026-12-12T21:35:26.806472+00:00",
+    "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
     "model": "gemini-3.5-flash-lite"
   },
   "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
@@ -3202,6 +3798,114 @@
     "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
     "model": "gemini-3.5-flash-lite"
   },
+  "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+    "analysis": {
+      "audio_or_captions": "A lively Christmas-themed jingle plays with vocals singing about Christmas time, followed by a voiceover saying 'Red Bull gives you wiiings.'",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Features Red Bull Zero and The Pink Edition Forest Fruits",
+        "No pricing or discounts shown on screen",
+        "Includes festive Christmas animation and music"
+      ],
+      "on_screen_text": [
+        "Red Bull gives you wiiings."
+      ],
+      "summary": "An animated Christmas-themed Red Bull commercial featuring people and cartoon reindeer dancing to music, followed by a product shot of Red Bull Zero and The Pink Edition in a tiny sleigh with the tagline 'Red Bull gives you wiiings.'",
+      "video_scenes": [
+        {
+          "description": "Animated scene of a man, a woman, and two reindeer dancing under string lights while holding Red Bull cans.",
+          "end_sec": 2.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:02"
+        },
+        {
+          "description": "Close-up of a cartoon reindeer holding a Red Bull can walking away.",
+          "end_sec": 3.0,
+          "on_screen_text": null,
+          "start_sec": 2.0,
+          "timestamp_range": "00:02–00:03"
+        },
+        {
+          "description": "Product shot of a Red Bull Zero can and a Red Bull The Pink Edition Forest Fruits can sitting inside a miniature sleigh, with the text 'Red Bull gives you wiiings.' at the bottom.",
+          "end_sec": 5.0,
+          "on_screen_text": "Red Bull gives you wiiings.",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:05"
+        }
+      ],
+      "visual_elements": [
+        "1 woman with reindeer antlers and halo",
+        "1 man with angel wings and yellow sweater",
+        "2 cartoon reindeer dancing",
+        "1 small red sleigh",
+        "1 Red Bull Zero can (silver)",
+        "1 Red Bull The Pink Edition Forest Fruits can (pink)",
+        "white background with string lights and musical notes"
+      ]
+    },
+    "file_size_bytes": 646494,
+    "inspected_at_utc": "2026-12-12T21:35:38.795342+00:00",
+    "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat Christmas themed music with vocals singing about Christmas time.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Product colorways shown: Red Bull Zero (silver/red) and The Pink Edition Sugarfree (pink/blue).",
+        "No pricing or discounts are shown on screen.",
+        "Verbatim tagline: Red Bull gives you wiiings."
+      ],
+      "on_screen_text": [
+        "ZERO CALORIES",
+        "Red Bull ZERO",
+        "THE PINK EDITION SUGARFREE",
+        "Forest Fruits",
+        "ENERGY DRINK",
+        "Red Bull gives you wiiings."
+      ],
+      "summary": "An animated Christmas-themed Red Bull commercial featuring cartoon characters and reindeer dancing to music, followed by a product shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+      "video_scenes": [
+        {
+          "description": "Animated scene of a woman with antlers and a man with angel wings dancing with two reindeer under Christmas lights.",
+          "end_sec": 1.5,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01.5"
+        },
+        {
+          "description": "The characters continue dancing while holding Red Bull cans.",
+          "end_sec": 3.0,
+          "on_screen_text": null,
+          "start_sec": 1.5,
+          "timestamp_range": "00:01.5–00:03"
+        },
+        {
+          "description": "A close up of a reindeer holding a Red Bull can, transitioning to a pink sleigh carrying a Red Bull Zero can and a Red Bull The Pink Edition can.",
+          "end_sec": 5.0,
+          "on_screen_text": "ZERO CALORIES, Red Bull ZERO, THE PINK EDITION SUGARFREE, Forest Fruits, ENERGY DRINK, Red Bull gives you wiiings.",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:05"
+        }
+      ],
+      "visual_elements": [
+        "2 cartoon humans (1 woman with reindeer antlers, 1 man with angel wings)",
+        "2 cartoon reindeer dancing",
+        "Christmas string lights in the background",
+        "1 Red Bull Zero can",
+        "1 Red Bull The Pink Edition Sugarfree Forest Fruits can",
+        "1 pink sleigh"
+      ]
+    },
+    "file_size_bytes": 523867,
+    "inspected_at_utc": "2026-12-12T21:35:42.752106+00:00",
+    "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/renault/discover-kangoo-28046608111677272.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -3255,6 +3959,94 @@
     "file_size_bytes": 23901,
     "inspected_at_utc": "2026-12-12T21:06:48.354675+00:00",
     "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+    "analysis": {
+      "audio_or_captions": "A therapeutic group session where men talk about being 'green bubble guys' and worrying about clear photos, videos, and emoji reactions, ultimately welcoming a new member to the team and promoting the Samsung Galaxy Z Fold8 with RCS Messaging.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Humorous take on the blue bubble vs green bubble messaging dynamic",
+        "No pricing displayed on screen",
+        "Features extensive legal disclaimer text overlay regarding RCS availability"
+      ],
+      "on_screen_text": [
+        "SAMSUNG presents",
+        "Switchers",
+        "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+        "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+        "SAMSUNG"
+      ],
+      "summary": "A Samsung commercial featuring a support group setting where men discuss green bubble anxiety and messaging, transitioning into an introduction of the Galaxy Z Fold8 Ultra and Galaxy Z Fold8 with RCS Messaging.",
+      "video_scenes": [
+        {
+          "description": "Therapist speaking to men sitting on a couch in a room.",
+          "end_sec": 1.2,
+          "on_screen_text": "SAMSUNG presents",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01.2"
+        },
+        {
+          "description": "Man speaking to another man on the couch, putting a hand on his shoulder.",
+          "end_sec": 2.5,
+          "on_screen_text": "Switchers",
+          "start_sec": 1.2,
+          "timestamp_range": "00:01.2–00:02.5"
+        },
+        {
+          "description": "Therapist talking to the group.",
+          "end_sec": 5.0,
+          "on_screen_text": null,
+          "start_sec": 2.5,
+          "timestamp_range": "00:02.5–00:05"
+        },
+        {
+          "description": "Man holding a smartphone and explaining features.",
+          "end_sec": 7.0,
+          "on_screen_text": null,
+          "start_sec": 5.0,
+          "timestamp_range": "00:05–00:07"
+        },
+        {
+          "description": "Close ups of the men talking about emojis and message threads.",
+          "end_sec": 11.0,
+          "on_screen_text": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+          "start_sec": 7.0,
+          "timestamp_range": "00:07–00:11"
+        },
+        {
+          "description": "Men on the couch shaking hands/welcoming each other.",
+          "end_sec": 12.0,
+          "on_screen_text": "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images.",
+          "start_sec": 11.0,
+          "timestamp_range": "00:11–00:12"
+        },
+        {
+          "description": "Product shot of two Galaxy Z Fold devices on a wooden surface against a dark background.",
+          "end_sec": 13.5,
+          "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+          "start_sec": 12.0,
+          "timestamp_range": "00:12–00:13.5"
+        },
+        {
+          "description": "Samsung logo on black screen.",
+          "end_sec": 14.2,
+          "on_screen_text": "SAMSUNG",
+          "start_sec": 13.5,
+          "timestamp_range": "00:13.5–00:14.2"
+        }
+      ],
+      "visual_elements": [
+        "1 female therapist",
+        "2 men sitting on a blue couch",
+        "living room or office setting with bookshelf",
+        "Samsung smartphones"
+      ]
+    },
+    "file_size_bytes": 371425,
+    "inspected_at_utc": "2026-12-12T21:36:59.789082+00:00",
+    "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
     "model": "gemini-3.5-flash-lite"
   },
   "media/samsung/fold8-quick-share-2640137879781161.mp4": {
@@ -3478,6 +4270,70 @@
     },
     "window_end_sec": 12.0,
     "window_start_sec": 7.8
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Features the Square logo in the upper left corner above the headline",
+        "No prices or financial offers are shown on screen",
+        "Action-shot aesthetic with motion blur to convey business activity and fast setup"
+      ],
+      "on_screen_text": [
+        "Easy to set up.",
+        "Ready to sell."
+      ],
+      "summary": "An advertisement for Square showing a busy bakery setting with a cashier assisting customers, paired with the headline 'Easy to set up. Ready to sell.'",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 Square brand logo icon",
+        "1 cashier woman wearing glasses and an apron",
+        "1 male coworker in the background",
+        "1 customer in a green jacket in the foreground",
+        "1 customer holding a credit card",
+        "1 Square payment terminal device on the counter",
+        "1 tray of wrapped sandwiches and fries on the counter",
+        "wooden counter and bakery/cafe interior background",
+        "motion blur effect simulating a busy shop"
+      ]
+    },
+    "file_size_bytes": 25428,
+    "inspected_at_utc": "2026-12-12T21:36:53.025172+00:00",
+    "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "image",
+      "notable_creative_details": [
+        "Brand logo is shown at the top with the Square icon and text 'Square'",
+        "Main headline uses a serif font",
+        "Photo depicts a real-world checkout scenario in a hospitality setting"
+      ],
+      "on_screen_text": [
+        "Square",
+        "Switch to Square and get paid faster."
+      ],
+      "summary": "An advertisement for Square featuring the Square logo and the headline 'Switch to Square and get paid faster.' above a photo of a restaurant or bar scene with a customer paying via a Square terminal at the counter.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 Square logo",
+        "1 redhead female cashier wearing glasses and a light top behind a wooden counter",
+        "1 customer with long dark hair inserting a card into a Square Reader on the counter",
+        "1 customer facing away from the camera in the foreground",
+        "1 Square Register on a stand facing the cashier",
+        "1 Square Reader connected via cable on the counter",
+        "Background showing a wooden bar setup with glassware and taps"
+      ]
+    },
+    "file_size_bytes": 34345,
+    "inspected_at_utc": "2026-12-12T21:36:49.075838+00:00",
+    "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+    "model": "gemini-3.5-flash-lite"
   },
   "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
     "analysis": {
