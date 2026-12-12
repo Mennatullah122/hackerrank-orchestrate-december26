@@ -14,8 +14,10 @@ from google.genai import types
 from openai import OpenAI
 
 from agent.prompts import (
+    HANDOFF_TIEBREAK_SYSTEM,
     RULE_EXTRACTION_SYSTEM,
     SYSTEM_INSTRUCTION,
+    build_handoff_tiebreak_prompt,
     build_retry_prompt,
     build_rule_extraction_prompt,
     build_synthesis_prompt,
@@ -80,13 +82,24 @@ _HIDDEN_RULE_RX = re.compile(
 )
 _LIMIT_RULE_RX = re.compile(
     r"\b("
-    r"signed trafficking handoff|must show|must visibly|do not ship|excluded from this placement|"
-    r"excluded from|not approved|only approved|requires the|cleared.*only if|"
+    r"signed trafficking handoff|must show|must visibly|must introduce|do not ship|excluded from this placement|"
+    r"excluded from|not approved|only approved|outside this slot|outside its clearance|outside clearance|"
+    r"cannot substitute|cannot fill|does not satisfy|requires the|cleared.*only|"
     r"apply the limit to the footage|cross-check this unit|language|body copy|unpriced|"
     r"check the media as served|product card|approved presentation"
     r")\b",
     re.I,
 )
+
+
+def _handoff_scopes(dossier: dict[str, Any]) -> set[str]:
+    """Return eligible scope_ids that carry an active creative/trafficking handoff limit."""
+    elig_ids = {s["scope_id"] for s in dossier.get("case_scopes", []) if s.get("eligible") == 1}
+    matched: set[str] = set()
+    for lim in dossier.get("active_ad_limits", []):
+        if lim.get("scope_id") in elig_ids and _LIMIT_RULE_RX.search(lim.get("reason", "") or ""):
+            matched.add(lim["scope_id"])
+    return matched
 
 
 def _compute_retry_delay(exc: Exception, attempt: int) -> float:
@@ -294,6 +307,8 @@ class CampaignOrchestrator:
             client=self.gemini_client,
             usage_tracker=self.usage_tracker,
             model=self.vision_model,
+            openai_client=self.openai_client,
+            openai_vision_model=self.model if self.use_openai else "gpt-4.1-mini",
         )
 
     def _call_structured_openai(
@@ -479,6 +494,7 @@ class CampaignOrchestrator:
         # 3. Stage 1: LLM compliance & hidden-rule extraction (triggered on question OR ad_limits.reason)
         extracted_rules = ExtractedCaseRules()
         rule_extraction_usage: Optional[dict[str, Any]] = None
+        tiebreak_triggered = False
         if _needs_rule_extraction(request, dossier):
             rule_prompt = build_rule_extraction_prompt(dossier, delivery_creative_facts)
             extracted_rules, rule_extraction_usage = self._call_structured_model(
@@ -489,6 +505,75 @@ class CampaignOrchestrator:
                 stage="rule_extraction",
                 thinking_budget=min(512, REASONING_THINKING_BUDGET),
             )
+
+            # 3b. Automatic side-by-side tie-break re-check if an active handoff scope marked EVERY candidate pass OR EVERY candidate fail
+            handoff_sids = _handoff_scopes(dossier)
+            if handoff_sids:
+                verdict_by_ad = {v.ad_variant_id: v.verdict for v in extracted_rules.ad_verdicts}
+                excl_set = set(extracted_rules.excluded_ad_ids)
+                for h_sid in sorted(handoff_sids):
+                    scope_facts = [
+                        f for f in delivery_creative_facts if f.get("scope_id") == h_sid
+                    ]
+                    scope_ads = sorted({f["ad_variant_id"] for f in scope_facts})
+                    if len(scope_ads) >= 2:
+                        failed_in_scope = [
+                            aid for aid in scope_ads
+                            if verdict_by_ad.get(aid) == "fail" or aid in excl_set
+                        ]
+                        tiebreak_mode = (
+                            "all_passed"
+                            if len(failed_in_scope) == 0
+                            else ("all_failed" if len(failed_in_scope) == len(scope_ads) else "")
+                        )
+                        if tiebreak_mode:
+                            tiebreak_triggered = True
+                            tb_prompt = build_handoff_tiebreak_prompt(
+                                dossier,
+                                h_sid,
+                                scope_facts,
+                                extracted_rules.model_dump(),
+                                tiebreak_mode=tiebreak_mode,
+                            )
+                            tb_rules, _ = self._call_structured_model(
+                                system_instruction=HANDOFF_TIEBREAK_SYSTEM,
+                                contents=[tb_prompt],
+                                schema_cls=ExtractedCaseRules,
+                                case_id=request.case_id,
+                                stage="rule_tiebreak",
+                                thinking_budget=min(512, REASONING_THINKING_BUDGET),
+                            )
+                            # Replace verdicts & exclusions for this scope's ads using the tie-break outcome
+                            tb_verdict_map = {v.ad_variant_id: v for v in tb_rules.ad_verdicts}
+                            merged_verdicts = [
+                                tb_verdict_map.get(v.ad_variant_id, v)
+                                for v in extracted_rules.ad_verdicts
+                            ]
+                            seen_v_ads = {v.ad_variant_id for v in merged_verdicts}
+                            for v in tb_rules.ad_verdicts:
+                                if v.ad_variant_id not in seen_v_ads:
+                                    merged_verdicts.append(v)
+                            tb_passed_ads = {
+                                v.ad_variant_id for v in tb_rules.ad_verdicts if v.verdict == "pass"
+                            }
+                            merged_excl = sorted(
+                                (
+                                    (set(extracted_rules.excluded_ad_ids) - tb_passed_ads)
+                                    | set(tb_rules.excluded_ad_ids)
+                                    | {v.ad_variant_id for v in merged_verdicts if v.verdict == "fail"}
+                                )
+                                - tb_passed_ads
+                            )
+                            extracted_rules = extracted_rules.model_copy(
+                                update={
+                                    "ad_verdicts": merged_verdicts,
+                                    "excluded_ad_ids": merged_excl,
+                                    "rule_notes": (
+                                        (extracted_rules.rule_notes + f" | Tie-break ({tiebreak_mode}): " + tb_rules.rule_notes).strip(" |")
+                                    ),
+                                }
+                            )
+
             # Enforce strict as_of cutoff on any LLM-extracted ad_unit_values
             extra_vals: dict[str, float] = {}
             for item in extracted_rules.ad_unit_values:
@@ -572,6 +657,7 @@ class CampaignOrchestrator:
             "valid_source_ids_count": len(dossier["valid_source_ids"]),
             "media_gating_reason": media_gating_reason,
             "rule_extraction_triggered": rule_extraction_usage is not None,
+            "handoff_tiebreak_triggered": tiebreak_triggered,
             "extracted_rules": extracted_rules.model_dump(),
             "tool_assisted_math": tool_math,
         }

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import mimetypes
 import random
@@ -20,9 +21,11 @@ from agent.usage_tracker import UsageTracker
 from config import (
     BASE_BACKOFF_SECONDS,
     DATASET_DIR,
+    GEMINI_PROVIDER_NAME,
     MAX_API_RETRIES,
     MAX_BACKOFF_SECONDS,
     MEDIA_CACHE_PATH,
+    OPENAI_PROVIDER_NAME,
     VISION_MODEL,
 )
 
@@ -46,10 +49,12 @@ _AB_VISUAL_RX = re.compile(
 )
 _LIMIT_VISUAL_CUE_RX = re.compile(
     r"\b("
-    r"signed trafficking handoff|must show|must visibly|do not ship|excluded from this placement|"
-    r"not approved|only approved|check the media as served|footage that actually played|"
+    r"signed trafficking handoff|must show|must visibly|must introduce|do not ship|excluded from this placement|"
+    r"not approved|only approved|outside this slot|outside its clearance|outside clearance|"
+    r"cannot substitute|cannot fill|does not satisfy|cleared only|"
+    r"check the media as served|footage that actually played|"
     r"still|render|image|artwork|screen|visual|video|colorway|upper|swoosh|headline|caption|"
-    r"cup|phone|device|product card|tilt|green[- ]topped|quick share|same phones"
+    r"cup|phone|device|product card|tilt|green[- ]topped|quick share|same phones|laptop|table|pdf|cover|train rider|pack shot"
     r")\b",
     re.I,
 )
@@ -125,10 +130,18 @@ Focus on details that affect trafficking approval, marketing decisions, A/B comp
 Return ONLY valid JSON matching the requested schema."""
 
 
+_RETRY_IN_RX = re.compile(r"retry in (\d+(?:\.\d+)?)s", re.I)
+
+
+def _is_daily_quota_error(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    return "perday" in msg or "requests per day" in msg
+
+
 def _is_retryable_error(exc: Exception) -> bool:
     msg = str(exc).lower()
     # Daily quota exhaustion cannot be resolved by short backoff retries — fail fast
-    if "perday" in msg or "requests per day" in msg:
+    if _is_daily_quota_error(exc):
         return False
     retry_signals = (
         "429",
@@ -150,6 +163,16 @@ def _is_retryable_error(exc: Exception) -> bool:
     return any(s in msg for s in retry_signals)
 
 
+def _media_retry_delay(exc: Exception, attempt: int) -> float:
+    m = _RETRY_IN_RX.search(str(exc))
+    if m:
+        return min(MAX_BACKOFF_SECONDS, float(m.group(1)) + random.uniform(0.5, 2.0))
+    return min(
+        MAX_BACKOFF_SECONDS,
+        BASE_BACKOFF_SECONDS * (2 ** (attempt - 1)) + random.uniform(0, 1.0),
+    )
+
+
 def _extract_tokens(response: Any) -> tuple[int, int, int]:
     """Return (input_tokens, billable_output_tokens, cached_tokens) from Gemini response."""
     um = getattr(response, "usage_metadata", None)
@@ -164,7 +187,7 @@ def _extract_tokens(response: Any) -> tuple[int, int, int]:
 
 
 class MediaInspector:
-    """Inspects .jpg/.mp4 ad assets with Gemini 2.5 Flash and caches results on disk."""
+    """Inspects .jpg/.mp4 ad assets with Gemini VLM (+ OpenAI image fallback) and caches on disk."""
 
     def __init__(
         self,
@@ -173,15 +196,93 @@ class MediaInspector:
         cache_path: Path = MEDIA_CACHE_PATH,
         dataset_dir: Path = DATASET_DIR,
         model: str = VISION_MODEL,
+        openai_client: Optional[Any] = None,
+        openai_vision_model: str = "gpt-4.1-mini",
+        min_gemini_interval_s: float = 4.2,
     ) -> None:
         self.client = client
         self.usage_tracker = usage_tracker
         self.cache_path = cache_path
         self.dataset_dir = dataset_dir
         self.model = model
+        self.openai_client = openai_client
+        self.openai_vision_model = openai_vision_model
+        self.min_gemini_interval_s = min_gemini_interval_s
         self._cache_lock = threading.Lock()
         self._path_locks: dict[str, threading.Lock] = {}
+        self._gemini_pace_lock = threading.Lock()
+        self._last_gemini_call_ts = 0.0
+        self._gemini_daily_exhausted = False
         self._cache: dict[str, dict[str, Any]] = self._load_cache()
+
+    def _pace_gemini_call(self) -> None:
+        """Space fresh Gemini VLM calls to stay gently below 15 RPM under concurrency."""
+        if self.min_gemini_interval_s <= 0:
+            return
+        with self._gemini_pace_lock:
+            now = time.monotonic()
+            wait = self.min_gemini_interval_s - (now - self._last_gemini_call_ts)
+            if wait > 0:
+                time.sleep(wait)
+            self._last_gemini_call_ts = time.monotonic()
+
+    def _inspect_image_with_openai(
+        self,
+        raw_bytes: bytes,
+        mime_type: str,
+        prompt_text: str,
+        case_id: str,
+    ) -> dict[str, Any]:
+        """Fallback image inspection via OpenAI gpt-4.1-mini vision when Gemini daily quota is hit."""
+        assert self.openai_client is not None
+        b64 = base64.b64encode(raw_bytes).decode("ascii")
+        data_url = f"data:{mime_type};base64,{b64}"
+        last_err: Optional[Exception] = None
+        for attempt in range(1, MAX_API_RETRIES + 1):
+            t0 = time.monotonic()
+            try:
+                response = self.openai_client.chat.completions.parse(
+                    model=self.openai_vision_model,
+                    temperature=0.0,
+                    messages=[
+                        {
+                            "role": "user",
+                            "content": [
+                                {"type": "text", "text": prompt_text},
+                                {"type": "image_url", "image_url": {"url": data_url}},
+                            ],
+                        }
+                    ],
+                    response_format=MediaInspectionResult,
+                )
+                latency = time.monotonic() - t0
+                usage = response.usage
+                in_tok = int(getattr(usage, "prompt_tokens", 0) or 0)
+                out_tok = int(getattr(usage, "completion_tokens", 0) or 0)
+                p_details = getattr(usage, "prompt_tokens_details", None)
+                cached_tok = int(getattr(p_details, "cached_tokens", 0) or 0) if p_details else 0
+                self.usage_tracker.record_call(
+                    case_id=case_id,
+                    stage="media_inspection_fallback",
+                    model=self.openai_vision_model,
+                    input_tokens=in_tok,
+                    output_tokens=out_tok,
+                    cached_tokens=cached_tok,
+                    latency_s=latency,
+                    provider=OPENAI_PROVIDER_NAME,
+                )
+                msg = response.choices[0].message
+                parsed = getattr(msg, "parsed", None)
+                if parsed is None:
+                    parsed = MediaInspectionResult.model_validate_json(msg.content)
+                return parsed.model_dump()
+            except Exception as exc:
+                last_err = exc
+                if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
+                    time.sleep(_media_retry_delay(exc, attempt))
+                    continue
+                raise
+        raise RuntimeError(f"OpenAI vision fallback failed: {last_err}")
 
     def _load_cache(self) -> dict[str, dict[str, Any]]:
         if not self.cache_path.exists():
@@ -257,56 +358,72 @@ class MediaInspector:
                 )
 
             prompt_text = MEDIA_INSPECTION_PROMPT + context_note
-            part_media = types.Part.from_bytes(data=raw_bytes, mime_type=mime_type)
-
+            used_model = self.model
             analysis_dict: Optional[dict[str, Any]] = None
-            last_err: Optional[Exception] = None
-            for attempt in range(1, MAX_API_RETRIES + 1):
-                t0 = time.monotonic()
-                try:
-                    cfg_kwargs: dict[str, Any] = {
-                        "temperature": 0.0,
-                        "response_mime_type": "application/json",
-                        "response_schema": MediaInspectionResult,
-                    }
-                    if "lite" not in self.model.lower():
-                        cfg_kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=512)
-                    response = self.client.models.generate_content(
-                        model=self.model,
-                        contents=[part_media, prompt_text],
-                        config=types.GenerateContentConfig(**cfg_kwargs),
-                    )
-                    latency = time.monotonic() - t0
-                    in_tok, out_tok, cached_tok = _extract_tokens(response)
-                    self.usage_tracker.record_call(
-                        case_id=case_id,
-                        stage="media_inspection",
-                        model=self.model,
-                        input_tokens=in_tok,
-                        output_tokens=out_tok,
-                        cached_tokens=cached_tok,
-                        latency_s=latency,
-                    )
-                    parsed = response.parsed
-                    if parsed is None:
-                        parsed = MediaInspectionResult.model_validate_json(response.text)
-                    analysis_dict = parsed.model_dump()
-                    break
-                except Exception as exc:
-                    last_err = exc
-                    if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
-                        delay = min(
-                            MAX_BACKOFF_SECONDS,
-                            BASE_BACKOFF_SECONDS * (2 ** (attempt - 1)) + random.uniform(0, 1.0),
-                        )
-                        time.sleep(delay)
-                        continue
-                    raise
 
-            assert analysis_dict is not None, f"Failed media inspection for {norm_path}: {last_err}"
+            # If Gemini daily quota was already exhausted earlier in this run, route images straight to OpenAI fallback
+            if self._gemini_daily_exhausted and media_kind == "image" and self.openai_client is not None:
+                analysis_dict = self._inspect_image_with_openai(
+                    raw_bytes, mime_type, prompt_text, case_id
+                )
+                used_model = self.openai_vision_model
+            else:
+                part_media = types.Part.from_bytes(data=raw_bytes, mime_type=mime_type)
+                last_err: Optional[Exception] = None
+                for attempt in range(1, MAX_API_RETRIES + 1):
+                    self._pace_gemini_call()
+                    t0 = time.monotonic()
+                    try:
+                        cfg_kwargs: dict[str, Any] = {
+                            "temperature": 0.0,
+                            "response_mime_type": "application/json",
+                            "response_schema": MediaInspectionResult,
+                        }
+                        if "lite" not in self.model.lower():
+                            cfg_kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=512)
+                        response = self.client.models.generate_content(
+                            model=self.model,
+                            contents=[part_media, prompt_text],
+                            config=types.GenerateContentConfig(**cfg_kwargs),
+                        )
+                        latency = time.monotonic() - t0
+                        in_tok, out_tok, cached_tok = _extract_tokens(response)
+                        self.usage_tracker.record_call(
+                            case_id=case_id,
+                            stage="media_inspection",
+                            model=self.model,
+                            input_tokens=in_tok,
+                            output_tokens=out_tok,
+                            cached_tokens=cached_tok,
+                            latency_s=latency,
+                            provider=GEMINI_PROVIDER_NAME,
+                        )
+                        parsed = response.parsed
+                        if parsed is None:
+                            parsed = MediaInspectionResult.model_validate_json(response.text)
+                        analysis_dict = parsed.model_dump()
+                        break
+                    except Exception as exc:
+                        last_err = exc
+                        if _is_daily_quota_error(exc):
+                            self._gemini_daily_exhausted = True
+                            if media_kind == "image" and self.openai_client is not None:
+                                analysis_dict = self._inspect_image_with_openai(
+                                    raw_bytes, mime_type, prompt_text, case_id
+                                )
+                                used_model = self.openai_vision_model
+                                break
+                            raise
+                        if attempt < MAX_API_RETRIES and _is_retryable_error(exc):
+                            time.sleep(_media_retry_delay(exc, attempt))
+                            continue
+                        raise
+
+                assert analysis_dict is not None, f"Failed media inspection for {norm_path}: {last_err}"
+
             entry = {
                 "media_path": norm_path,
-                "model": self.model,
+                "model": used_model,
                 "file_size_bytes": len(raw_bytes),
                 "inspected_at_utc": datetime.now(timezone.utc).isoformat(),
                 "analysis": analysis_dict,

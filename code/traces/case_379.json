@@ -1,0 +1,426 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "question": "The Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current production clearance. Interpret the existing experiment and propose one change the client could actually test. Count one first submitted review of the assigned agent change after it passes the starter tests. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+  "status": "completed",
+  "recorded_at_utc": "2026-12-12T20:14:37.307310+00:00",
+  "duration_s": 34.5,
+  "evidence_summary": {
+    "campaign_id": "campaign_29",
+    "brief_file": "cursor.md",
+    "as_of": "2026-10-08",
+    "num_case_scopes": 2,
+    "num_eligible_scopes": 1,
+    "num_client_deliveries": 3,
+    "num_peer_deliveries": 0,
+    "num_active_ad_limits": 2,
+    "num_upcoming_ad_limits": 0,
+    "num_ab_tests": 1,
+    "num_video_segment_deliveries": 2,
+    "valid_source_ids_count": 40,
+    "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change,ad_limit_handoff_visual_cue",
+    "rule_extraction_triggered": true,
+    "handoff_tiebreak_triggered": false,
+    "extracted_rules": {
+      "ad_verdicts": [
+        {
+          "ad_variant_id": "ad_206",
+          "verdict": "fail",
+          "reason": "Missing required opening shot with presenter visibly at an open laptop in played window 00:00–00:02.9"
+        },
+        {
+          "ad_variant_id": "ad_207",
+          "verdict": "pass",
+          "reason": "Contains required opening shot with presenter visibly at an open laptop within played window 00:00–00:03"
+        }
+      ],
+      "min_confirmed_outcomes": null,
+      "excluded_ad_ids": [
+        "ad_206"
+      ],
+      "excluded_scope_ids": [],
+      "ad_unit_values": [],
+      "full_budget_exclusive_alternative": false,
+      "require_positive_net_value": false,
+      "zero_rollout_hold": false,
+      "test_arm_cost_usd": null,
+      "test_num_arms": 2,
+      "test_one_time_fee_usd": 0.0,
+      "test_delivery_days": null,
+      "test_result_deadline": null,
+      "rule_notes": "Both ads have signed trafficking handoffs requiring the opening shot with presenter visibly at an open laptop. Ad_206's played window (00:00–00:02.9) lacks this required visual, so it fails. Ad_207's played window (00:00–00:03) includes the required visual, so it passes. No other language or budget constraints apply."
+    },
+    "tool_assisted_math": {
+      "applied_rules": {
+        "ad_verdicts": [
+          {
+            "ad_variant_id": "ad_206",
+            "verdict": "fail",
+            "reason": "Missing required opening shot with presenter visibly at an open laptop in played window 00:00–00:02.9"
+          },
+          {
+            "ad_variant_id": "ad_207",
+            "verdict": "pass",
+            "reason": "Contains required opening shot with presenter visibly at an open laptop within played window 00:00–00:03"
+          }
+        ],
+        "min_confirmed_outcomes": null,
+        "excluded_ad_ids": [
+          "ad_206"
+        ],
+        "excluded_scope_ids": [],
+        "ad_unit_values": [],
+        "full_budget_exclusive_alternative": false,
+        "require_positive_net_value": false,
+        "zero_rollout_hold": false,
+        "test_arm_cost_usd": null,
+        "test_num_arms": 2,
+        "test_one_time_fee_usd": 0.0,
+        "test_delivery_days": null,
+        "test_result_deadline": null,
+        "rule_notes": "Both ads have signed trafficking handoffs requiring the opening shot with presenter visibly at an open laptop. Ad_206's played window (00:00–00:02.9) lacks this required visual, so it fails. Ad_207's played window (00:00–00:03) includes the required visual, so it passes. No other language or budget constraints apply."
+      },
+      "filtered_out_candidates": [
+        {
+          "scope_id": "scope_1268",
+          "ad_id": "ad_206",
+          "reasons": [
+            "excluded_by_extracted_ad_rule"
+          ]
+        }
+      ],
+      "tool_recommended_allocations": [
+        {
+          "ad_variant_id": "ad_207",
+          "scope": {
+            "scope_id": "scope_1268"
+          },
+          "allocation_usd": 125.0
+        }
+      ],
+      "tool_unallocated_budget_usd": 0.0,
+      "tool_test_feasibility_math": {
+        "available_for_test_usd": 0.0,
+        "secondary_window_days": 3
+      }
+    }
+  },
+  "media_inspected": [
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": false
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": false
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "stage": "case_reasoning",
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "timestamp": "2026-12-12T20:14:37.306761+00:00",
+        "case_id": "case_379",
+        "stage": "case_reasoning",
+        "provider": "OpenAI (openai)",
+        "model": "gpt-4.1-mini",
+        "input_tokens": 14391,
+        "output_tokens": 740,
+        "total_tokens": 15131,
+        "cached_tokens": 0,
+        "latency_s": 8.875,
+        "estimated_cost_usd": 0.0069404
+      },
+      "verification": {
+        "passed": true,
+        "hard_errors": [],
+        "warnings": []
+      },
+      "synthesis_snapshot": {
+        "case_id": "case_379",
+        "allocations": [
+          {
+            "ad_variant_id": "ad_207",
+            "scope": {
+              "scope_id": "scope_1268"
+            },
+            "allocation_usd": 125.0
+          }
+        ],
+        "unallocated_budget_usd": 0.0,
+        "decision_metric_overrides": [],
+        "creative_recommendations": [
+          {
+            "ad_variant_id": "ad_207",
+            "element": "video opening shot",
+            "proposed_change": "Test a version with the same opening shot but change the CTA from 'Sign Up' to 'Open the starter exercise' to isolate CTA impact while preserving the approved visual cue.",
+            "reference": "Played window 00:00–00:03 with presenter visibly at an open laptop",
+            "reason": "Ad_207 passes the required opening shot and has the approved visual; changing only the CTA label allows a clean test of CTA effect.",
+            "source_id": "video-segment_600"
+          }
+        ],
+        "comparisons": [
+          {
+            "status": "analyzed",
+            "comparison_id": "ab-test_379",
+            "arms": [
+              "arm_01",
+              "arm_02"
+            ],
+            "varied": [
+              "CTA label ('Open the starter exercise' vs 'Sign Up')",
+              "visual creative / product render (review-agent-work-faster-1594766782215046.mp4 vs demo-first-review-1533986461599660.mp4)"
+            ],
+            "held_fixed": [
+              "eligible randomized audience",
+              "placement",
+              "delivery dates",
+              "qualifying cohort",
+              "offer",
+              "destination"
+            ],
+            "finding": "Arm 01 (ad_206) spent $473.16 for 31 outcomes at $15.26 cost_per_outcome with 8.96% failure rate passing guardrail; Arm 02 (ad_207) spent $473.16 for 42 outcomes at $11.27 cost_per_outcome with 8.7% failure rate passing guardrail; both arms meet secondary guardrail with no confounding beyond CTA and visual creative differences.",
+            "decision_rule": null,
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          },
+          {
+            "status": "proposed",
+            "comparison_id": null,
+            "arms": [
+              "Current approved video with CTA 'Sign Up'",
+              "Same video with CTA changed to 'Open the starter exercise'"
+            ],
+            "varied": [
+              "CTA label only"
+            ],
+            "held_fixed": [
+              "opening shot with presenter visibly at an open laptop",
+              "audience",
+              "placement",
+              "offer",
+              "destination",
+              "CTA style except label"
+            ],
+            "finding": null,
+            "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12%",
+            "estimated_cost_usd": null,
+            "available_for_test_usd": null,
+            "fits_budget": null,
+            "fits_deadline": null,
+            "sample_size_note": null,
+            "timing_note": null
+          }
+        ],
+        "additional_evidence_refs": [
+          {
+            "source_id": "video-segment_600",
+            "detail": "Played window 00:00–00:01.0 of ad_207 showing required opening shot with presenter at open laptop"
+          }
+        ],
+        "rationale": "Ad_206 fails the required opening shot in 00:00–00:02.9 and is excluded; ad_207 passes with the required opening shot in 00:00–00:03 and is allocated full $125 budget. The existing A/B test (ab-test_379) shows ad_207 outperforms ad_206 with $11.27 vs $15.26 cost_per_outcome and both meet the secondary guardrail under 12% failure. A proposed follow-up test changes only the CTA label on ad_207's approved video segment 00:00–00:01.0 to isolate CTA impact while preserving all other approved elements."
+      }
+    }
+  ],
+  "final_verification": {
+    "passed": true,
+    "hard_errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "case_id": "case_379",
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "video opening shot",
+        "proposed_change": "Test a version with the same opening shot but change the CTA from 'Sign Up' to 'Open the starter exercise' to isolate CTA impact while preserving the approved visual cue.",
+        "reference": "Played window 00:00–00:01.0 with presenter visibly at an open laptop",
+        "reason": "Ad_207 passes the required opening shot and has the approved visual; changing only the CTA label allows a clean test of CTA effect.",
+        "source_id": "video-segment_600"
+      }
+    ],
+    "comparisons": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA label ('Open the starter exercise' vs 'Sign Up')",
+          "visual creative / product render (review-agent-work-faster-1594766782215046.mp4 vs demo-first-review-1533986461599660.mp4)"
+        ],
+        "held_fixed": [
+          "eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 01 (ad_206) spent $473.16 for 31 outcomes at $15.26 cost_per_outcome with 8.96% failure rate passing guardrail; Arm 02 (ad_207) spent $473.16 for 42 outcomes at $11.27 cost_per_outcome with 8.7% failure rate passing guardrail; both arms meet secondary guardrail with no confounding beyond CTA and visual creative differences.",
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current approved video with CTA 'Sign Up'",
+          "Same video with CTA changed to 'Open the starter exercise'"
+        ],
+        "varied": [
+          "CTA label only"
+        ],
+        "held_fixed": [
+          "opening shot with presenter visibly at an open laptop",
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA style except label"
+        ],
+        "finding": null,
+        "decision_rule": "Primary objective: cost_per_outcome; Secondary guardrail: first_exercise_test_failure_rate <= 12%",
+        "estimated_cost_usd": null,
+        "available_for_test_usd": null,
+        "fits_budget": null,
+        "fits_deadline": null,
+        "sample_size_note": null,
+        "timing_note": null
+      }
+    ],
+    "evidence_refs": [
+      {
+        "source_id": "case_379",
+        "detail": "Budget $125, objective cost_per_outcome, cutoff 2026-10-08, limit first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Eligible placement in Northeast (LinkedIn). Spend cap $125."
+      },
+      {
+        "source_id": "outcome-report_5248",
+        "detail": "Northeast qualifying outcome report for ad_206: 31 confirmed outcomes on $473.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2248",
+        "detail": "first_exercise_test_failure_rate for ad_206 in Northeast: 36 of 402 over 3 days (8.96%)."
+      },
+      {
+        "source_id": "outcome-report_5249",
+        "detail": "Northeast qualifying outcome report for ad_207: 42 confirmed outcomes on $473.16 spend."
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "first_exercise_test_failure_rate for ad_207 in Northeast: 36 of 414 over 3 days (8.7%)."
+      },
+      {
+        "source_id": "ad-limit_861",
+        "detail": "Active limit for ad_206 in scope_1268 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ad-limit_862",
+        "detail": "Active limit for ad_207 in scope_1268 (max spend $125): Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-10-07."
+      },
+      {
+        "source_id": "video-segment_600",
+        "detail": "Played window 00:00–00:01.0 of ad_207 showing required opening shot with presenter at open laptop"
+      },
+      {
+        "source_id": "delivery_2220",
+        "detail": "ad_207 ran in scope_1268 on 2026-09-18: $473.16 spend, 36415 impressions, 960 clicks."
+      }
+    ],
+    "rationale": "Ad_206 fails the required opening shot in 00:00–00:02.9 and is excluded; ad_207 passes with the required opening shot in 00:00–00:03 and is allocated full $125 budget. The existing A/B test (ab-test_379) shows ad_207 outperforms ad_206 with $11.27 vs $15.26 cost_per_outcome and both meet the secondary guardrail under 12% failure. A proposed follow-up test changes only the CTA label on ad_207's approved video segment 00:00–00:01.0 to isolate CTA impact while preserving all other approved elements."
+  }
+}

@@ -4,8 +4,8 @@
   "as_of": "2026-10-21",
   "question": "Cursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that tells developers when to run the starter tests and specify the qualifying review result that would justify switching the copy. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:43:10.890619+00:00",
-  "duration_s": 24.625,
+  "recorded_at_utc": "2026-12-12T20:15:57.374503+00:00",
+  "duration_s": 20.969,
   "evidence_summary": {
     "campaign_id": "campaign_29",
     "brief_file": "cursor.md",
@@ -21,6 +21,7 @@
     "valid_source_ids_count": 111,
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [],
       "min_confirmed_outcomes": null,
@@ -107,24 +108,73 @@
       }
     }
   },
-  "media_inspected": [],
+  "media_inspected": [
+    {
+      "ad_id": "ad_135",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_136",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_137",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_138",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_185",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_186",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_206",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cache_hit": true
+    },
+    {
+      "ad_id": "ad_207",
+      "ad_source": "campaign",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cache_hit": true
+    }
+  ],
   "attempts": [
     {
       "attempt": 1,
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:42:56.276868+00:00",
+        "timestamp": "2026-12-12T20:15:47.155525+00:00",
         "case_id": "case_30",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 21673,
-        "output_tokens": 625,
-        "total_tokens": 22298,
-        "cached_tokens": 1920,
-        "latency_s": 10.0,
-        "estimated_cost_usd": 0.0090932
+        "input_tokens": 31210,
+        "output_tokens": 627,
+        "total_tokens": 31837,
+        "cached_tokens": 0,
+        "latency_s": 10.719,
+        "estimated_cost_usd": 0.0134872
       },
       "verification": {
         "passed": false,
@@ -163,53 +213,53 @@
               "ad_137 in US Northeast"
             ],
             "varied": [
-              "ad_copy and video creative"
+              "ad copy and video creative"
             ],
             "held_fixed": [
-              "platform Facebook",
-              "channel facebook_feed",
-              "device desktop",
-              "os web",
-              "language en-US",
-              "age_band 18+"
+              "platform: Facebook",
+              "channel: facebook_feed",
+              "device: desktop",
+              "language: English",
+              "objective: cost_per_outcome",
+              "secondary guardrail: starter_review_test_failure_rate <= 16%"
             ],
             "finding": null,
-            "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
+            "decision_rule": "Switch copy if ad_137 achieves lower cost_per_outcome and starter_review_test_failure_rate <= 16%",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
             "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
+            "timing_note": null
           }
         ],
         "additional_evidence_refs": [
           {
             "source_id": "delivery_494",
-            "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
+            "detail": "Delivery of ad_135 in US West Coast with confirmed cost_per_outcome 3.62 USD and secondary metric 5.88% starter_review_test_failure_rate"
           },
           {
             "source_id": "delivery_486",
-            "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
+            "detail": "Delivery of ad_137 in US Northeast with confirmed cost_per_outcome 3.93 USD and secondary metric 6.67% starter_review_test_failure_rate"
           },
           {
             "source_id": "video-segment_397",
-            "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
+            "detail": "Video segment 00:00–00:03.2 of delivery_494 (ad_135, West Coast) with 69.35% retention"
           },
           {
             "source_id": "video-segment_398",
-            "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+            "detail": "Video segment 00:03.2–00:07.1 of delivery_494 (ad_135, West Coast) with 81.97% retention"
           },
           {
             "source_id": "video-segment_381",
-            "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+            "detail": "Video segment 00:00–00:03.7 of delivery_486 (ad_137, Northeast) with 50.13% retention"
           },
           {
             "source_id": "video-segment_382",
-            "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
+            "detail": "Video segment 00:03.7–00:10.3 of delivery_486 (ad_137, Northeast) with 43.11% retention"
           }
         ],
-        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in the US West Coast and $81 to ad_137 in the US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
+        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in the US West Coast and $81 to ad_137 in the US Northeast, leaving $36 unallocated. Both ads clear guardrails with secondary metrics below 16% failure rate and have confirmed cost_per_outcome near $3.62 and $3.93 respectively. A proposed test compares these two ads' copy and video creative, holding platform, channel, device, language, and metrics fixed, with a decision rule to switch if ad_137 improves cost_per_outcome while maintaining the secondary guardrail."
       }
     },
     {
@@ -217,17 +267,17 @@
       "stage": "verifier_retry",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:43:10.890619+00:00",
+        "timestamp": "2026-12-12T20:15:57.372828+00:00",
         "case_id": "case_30",
         "stage": "verifier_retry",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 22442,
-        "output_tokens": 1209,
-        "total_tokens": 23651,
-        "cached_tokens": 21504,
-        "latency_s": 14.609,
-        "estimated_cost_usd": 0.00446
+        "input_tokens": 31979,
+        "output_tokens": 907,
+        "total_tokens": 32886,
+        "cached_tokens": 30976,
+        "latency_s": 10.219,
+        "estimated_cost_usd": 0.00495
       },
       "verification": {
         "passed": true,
@@ -256,35 +306,11 @@
         "decision_metric_overrides": [],
         "creative_recommendations": [
           {
-            "ad_variant_id": "ad_135",
-            "element": "ad_copy",
-            "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
-            "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
-            "reason": "Preserve the existing copy for ad_135 in US West Coast as the baseline for the test.",
-            "source_id": "ad_135"
-          },
-          {
-            "ad_variant_id": "ad_135",
-            "element": "video creative",
-            "proposed_change": "Use video segments from 00:00–00:03.2 and 00:03.2–00:07.1 showing high retention (69.35% and 81.97%) for ad_135 in US West Coast.",
-            "reference": "Video segments 00:00–00:03.2 and 00:03.2–00:07.1 retention rates 69.35% and 81.97%.",
-            "reason": "Preserve the existing video creative for ad_135 in US West Coast as the baseline for the test.",
-            "source_id": "ad_135"
-          },
-          {
             "ad_variant_id": "ad_137",
-            "element": "ad_copy",
-            "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+            "element": "copy",
+            "proposed_change": "Test the ad copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' in the US Northeast market.",
             "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
-            "reason": "Preserve the existing copy for ad_137 in US Northeast as the variant for the test.",
-            "source_id": "ad_137"
-          },
-          {
-            "ad_variant_id": "ad_137",
-            "element": "video creative",
-            "proposed_change": "Use video segments from 00:00–00:03.7 and 00:03.7–00:10.3 showing retention rates 50.13% and 43.11% for ad_137 in US Northeast.",
-            "reference": "Video segments 00:00–00:03.7 and 00:03.7–00:10.3 retention rates 50.13% and 43.11%.",
-            "reason": "Preserve the existing video creative for ad_137 in US Northeast as the variant for the test.",
+            "reason": "This copy is used in ad_137 for the Northeast market and contrasts with ad_135's copy in the West Coast market, enabling a clear A/B test of messaging effectiveness.",
             "source_id": "ad_137"
           }
         ],
@@ -297,54 +323,54 @@
               "ad_137 in US Northeast"
             ],
             "varied": [
-              "ad_copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' vs 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.'",
-              "video creative: ad_135 segments 00:00–00:03.2 and 00:03.2–00:07.1 vs ad_137 segments 00:00–00:03.7 and 00:03.7–00:10.3"
+              "ad copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' vs. 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.'",
+              "video creative: delivery_494 (ad_135) segments 00:00–00:03.2 and 00:03.2–00:07.1 vs. delivery_486 (ad_137) segments 00:00–00:03.7 and 00:03.7–00:10.3"
             ],
             "held_fixed": [
-              "platform Facebook",
-              "channel facebook_feed",
-              "device desktop",
-              "os web",
-              "language en-US",
-              "age_band 18+"
+              "platform: Facebook",
+              "channel: facebook_feed",
+              "device: desktop",
+              "language: English",
+              "objective: cost_per_outcome",
+              "secondary guardrail: starter_review_test_failure_rate <= 16%"
             ],
             "finding": null,
-            "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
+            "decision_rule": "Switch copy if ad_137 achieves lower cost_per_outcome and starter_review_test_failure_rate <= 16%",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
             "fits_deadline": null,
             "sample_size_note": null,
-            "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
+            "timing_note": null
           }
         ],
         "additional_evidence_refs": [
           {
             "source_id": "delivery_494",
-            "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
+            "detail": "Delivery of ad_135 in US West Coast with confirmed cost_per_outcome 3.62 USD and secondary metric 5.88% starter_review_test_failure_rate"
           },
           {
             "source_id": "delivery_486",
-            "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
+            "detail": "Delivery of ad_137 in US Northeast with confirmed cost_per_outcome 3.93 USD and secondary metric 6.67% starter_review_test_failure_rate"
           },
           {
             "source_id": "video-segment_397",
-            "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
+            "detail": "Video segment 00:00–00:03.2 of delivery_494 (ad_135, West Coast) with 69.35% retention"
           },
           {
             "source_id": "video-segment_398",
-            "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+            "detail": "Video segment 00:03.2–00:07.1 of delivery_494 (ad_135, West Coast) with 81.97% retention"
           },
           {
             "source_id": "video-segment_381",
-            "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+            "detail": "Video segment 00:00–00:03.7 of delivery_486 (ad_137, Northeast) with 50.13% retention"
           },
           {
             "source_id": "video-segment_382",
-            "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
+            "detail": "Video segment 00:03.7–00:10.3 of delivery_486 (ad_137, Northeast) with 43.11% retention"
           }
         ],
-        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
+        "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads meet the secondary guardrail with failure rates below 16% and have confirmed cost_per_outcome near $3.62 and $3.93 respectively. A proposed test contrasts ad_135's copy and video segments 00:00–00:07.1 (delivery_494) with ad_137's copy and video segments 00:00–00:10.3 (delivery_486), holding platform, channel, device, language, and metrics fixed, with a decision rule to switch if ad_137 improves cost_per_outcome while maintaining the secondary guardrail."
       }
     }
   ],
@@ -576,35 +602,11 @@
     ],
     "creative_recommendations": [
       {
-        "ad_variant_id": "ad_135",
-        "element": "ad_copy",
-        "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
-        "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
-        "reason": "Preserve the existing copy for ad_135 in US West Coast as the baseline for the test.",
-        "source_id": "ad_135"
-      },
-      {
-        "ad_variant_id": "ad_135",
-        "element": "video creative",
-        "proposed_change": "Use video segments from 00:00–00:03.2 and 00:03.2–00:07.1 showing high retention (69.35% and 81.97%) for ad_135 in US West Coast.",
-        "reference": "Video segments 00:00–00:03.2 and 00:03.2–00:07.1 retention rates 69.35% and 81.97%.",
-        "reason": "Preserve the existing video creative for ad_135 in US West Coast as the baseline for the test.",
-        "source_id": "ad_135"
-      },
-      {
         "ad_variant_id": "ad_137",
-        "element": "ad_copy",
-        "proposed_change": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+        "element": "copy",
+        "proposed_change": "Test the ad copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' in the US Northeast market.",
         "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
-        "reason": "Preserve the existing copy for ad_137 in US Northeast as the variant for the test.",
-        "source_id": "ad_137"
-      },
-      {
-        "ad_variant_id": "ad_137",
-        "element": "video creative",
-        "proposed_change": "Use video segments from 00:00–00:03.7 and 00:03.7–00:10.3 showing retention rates 50.13% and 43.11% for ad_137 in US Northeast.",
-        "reference": "Video segments 00:00–00:03.7 and 00:03.7–00:10.3 retention rates 50.13% and 43.11%.",
-        "reason": "Preserve the existing video creative for ad_137 in US Northeast as the variant for the test.",
+        "reason": "This copy is used in ad_137 for the Northeast market and contrasts with ad_135's copy in the West Coast market, enabling a clear A/B test of messaging effectiveness.",
         "source_id": "ad_137"
       }
     ],
@@ -617,25 +619,25 @@
           "ad_137 in US Northeast"
         ],
         "varied": [
-          "ad_copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.' vs 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.'",
-          "video creative: ad_135 segments 00:00–00:03.2 and 00:03.2–00:07.1 vs ad_137 segments 00:00–00:03.7 and 00:03.7–00:10.3"
+          "ad copy: 'Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.' vs. 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.'",
+          "video creative: delivery_494 (ad_135) segments 00:00–00:03.2 and 00:03.2–00:07.1 vs. delivery_486 (ad_137) segments 00:00–00:03.7 and 00:03.7–00:10.3"
         ],
         "held_fixed": [
-          "platform Facebook",
-          "channel facebook_feed",
-          "device desktop",
-          "os web",
-          "language en-US",
-          "age_band 18+"
+          "platform: Facebook",
+          "channel: facebook_feed",
+          "device: desktop",
+          "language: English",
+          "objective: cost_per_outcome",
+          "secondary guardrail: starter_review_test_failure_rate <= 16%"
         ],
         "finding": null,
-        "decision_rule": "Switch copy if cost_per_outcome decreases and starter_review_test_failure_rate remains <= 16%",
+        "decision_rule": "Switch copy if ad_137 achieves lower cost_per_outcome and starter_review_test_failure_rate <= 16%",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
         "fits_deadline": null,
         "sample_size_note": null,
-        "timing_note": "Run starter tests before the current review window ends (by 2026-10-24), crediting one review per eligible developer once the assigned change passes the tests and submits the review."
+        "timing_note": null
       }
     ],
     "evidence_refs": [
@@ -717,27 +719,27 @@
       },
       {
         "source_id": "delivery_494",
-        "detail": "ad_135 delivery in US West Coast with confirmed cost_per_outcome 3.62 and secondary metric 5.88% starter_review_test_failure_rate"
+        "detail": "Delivery of ad_135 in US West Coast with confirmed cost_per_outcome 3.62 USD and secondary metric 5.88% starter_review_test_failure_rate"
       },
       {
         "source_id": "delivery_486",
-        "detail": "ad_137 delivery in US Northeast with confirmed cost_per_outcome 3.93 and secondary metric 6.67% starter_review_test_failure_rate"
+        "detail": "Delivery of ad_137 in US Northeast with confirmed cost_per_outcome 3.93 USD and secondary metric 6.67% starter_review_test_failure_rate"
       },
       {
         "source_id": "video-segment_397",
-        "detail": "ad_135 video segment 00:00–00:03.2 retention 69.35%"
+        "detail": "Video segment 00:00–00:03.2 of delivery_494 (ad_135, West Coast) with 69.35% retention"
       },
       {
         "source_id": "video-segment_398",
-        "detail": "ad_135 video segment 00:03.2–00:07.1 retention 81.97%"
+        "detail": "Video segment 00:03.2–00:07.1 of delivery_494 (ad_135, West Coast) with 81.97% retention"
       },
       {
         "source_id": "video-segment_381",
-        "detail": "ad_137 video segment 00:00–00:03.7 retention 50.13%"
+        "detail": "Video segment 00:00–00:03.7 of delivery_486 (ad_137, Northeast) with 50.13% retention"
       },
       {
         "source_id": "video-segment_382",
-        "detail": "ad_137 video segment 00:03.7–00:10.3 retention 43.11%"
+        "detail": "Video segment 00:03.7–00:10.3 of delivery_486 (ad_137, Northeast) with 43.11% retention"
       },
       {
         "source_id": "delivery_487",
@@ -748,14 +750,10 @@
         "detail": "ad_138 ran in scope_71 on 2026-10-10: $77 spend, 6002 impressions, 127 clicks."
       },
       {
-        "source_id": "ad_135",
-        "detail": "Creative reference (ad_copy): Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs."
-      },
-      {
         "source_id": "ad_137",
-        "detail": "Creative reference (ad_copy): Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs."
+        "detail": "Creative reference (copy): Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs."
       }
     ],
-    "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads clear guardrails with confirmed cost_per_outcome of 3.62 and 3.93 USD and starter_review_test_failure_rate below 16%. A proposed test compares ad_135's copy and video (retention 00:00–00:07.1) against ad_137's copy and video (retention 00:00–00:10.3), running starter tests before 2026-10-24 and crediting one review per eligible developer upon passing and submission."
+    "rationale": "The binding tool-assisted math allocates $71 to ad_135 in US West Coast and $81 to ad_137 in US Northeast, leaving $36 unallocated. Both ads meet the secondary guardrail with failure rates below 16% and have confirmed cost_per_outcome near $3.62 and $3.93 respectively. A proposed test contrasts ad_135's copy and video segments 00:00–00:07.1 (delivery_494) with ad_137's copy and video segments 00:00–00:10.3 (delivery_486), holding platform, channel, device, language, and metrics fixed, with a decision rule to switch if ad_137 improves cost_per_outcome while maintaining the secondary guardrail."
   }
 }

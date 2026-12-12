@@ -4,8 +4,8 @@
   "as_of": "2026-07-12",
   "question": "CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:43:17.869363+00:00",
-  "duration_s": 31.125,
+  "recorded_at_utc": "2026-12-12T20:16:06.723709+00:00",
+  "duration_s": 30.313,
   "evidence_summary": {
     "campaign_id": "campaign_22",
     "brief_file": "chagee.md",
@@ -21,6 +21,7 @@
     "valid_source_ids_count": 23,
     "media_gating_reason": "question_visual_or_creative_cue,ab_test_visual_change",
     "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [],
       "min_confirmed_outcomes": null,
@@ -163,17 +164,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:42:57.166213+00:00",
+        "timestamp": "2026-12-12T20:15:44.987105+00:00",
         "case_id": "case_32",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 14023,
-        "output_tokens": 674,
-        "total_tokens": 14697,
+        "input_tokens": 14112,
+        "output_tokens": 657,
+        "total_tokens": 14769,
         "cached_tokens": 1920,
-        "latency_s": 10.407,
-        "estimated_cost_usd": 0.0061116
+        "latency_s": 8.562,
+        "estimated_cost_usd": 0.00612
       },
       "verification": {
         "passed": false,
@@ -216,7 +217,7 @@
               "region",
               "date"
             ],
-            "finding": "Arm 01 (ad_102) had a cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2.0%, meeting the ≤8% guardrail. Arm 02 (ad_101) had a cost_per_outcome of $3.00 with 12 fulfilled orders and a 3.0% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for Arm 01 confirms the single-cup framing lift claim with no confounding factors as caption and spend were fixed.",
+            "finding": "Arm 01 (ad_102) had a confirmed cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2%, meeting the 8% guardrail. Arm 02 (ad_101) had a confirmed cost_per_outcome of $3.00 with 12 fulfilled orders and a 3% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for ad_102 confirms the single-cup framing drove better performance at equal spend of $36. Both arms shared identical captions and spend, differing only in product image and featured flavor.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -229,26 +230,26 @@
         "additional_evidence_refs": [
           {
             "source_id": "ab-test_32",
-            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles on 2026-07-02."
-          },
-          {
-            "source_id": "delivery_517",
-            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2.0% cancellation rate."
-          },
-          {
-            "source_id": "delivery_518",
-            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3.0% cancellation rate."
+            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles with confirmed cost_per_outcome and cancellation rates."
           },
           {
             "source_id": "ad_102",
-            "detail": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea."
+            "detail": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts."
           },
           {
             "source_id": "ad_101",
-            "detail": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts."
+            "detail": "Visual creative comparing two tea'ramisu Matcha Latte variations side-by-side in polaroid frame."
+          },
+          {
+            "source_id": "delivery_517",
+            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2% cancellation rate."
+          },
+          {
+            "source_id": "delivery_518",
+            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3% cancellation rate."
           }
         ],
-        "rationale": "The completed A/B test (ab-test_32) shows ad_102 (single-cup framing) achieved 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2.0% cancellation rate, outperforming ad_101's 12 orders at $3.00 cost and 3.0% cancellation rate, confirming the framing lift claim. The entire $40 budget is allocated to ad_102 per tool recommendations. A follow-up test isolating the framing effect should vary only the product image (single-cup vs two-cup) while holding caption, audience, placement, and spend fixed to validate this effect further."
+        "rationale": "The finished test shows ad_102 (single-cup framing) outperformed ad_101 with 18 vs 12 fulfilled tiramisu drink orders at equal $36 spend, yielding a $2.00 vs $3.00 cost per outcome and both meeting the ≤8% cancellation guardrail. The $40 budget should be allocated fully to ad_102 as recommended by tool math. To isolate the framing claim, a follow-up A/B test varying only the single-cup vs two-cup product image while holding caption and spend fixed is advised."
       }
     },
     {
@@ -256,17 +257,17 @@
       "stage": "verifier_retry",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:43:06.649121+00:00",
+        "timestamp": "2026-12-12T20:15:55.145078+00:00",
         "case_id": "case_32",
         "stage": "verifier_retry",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 14845,
-        "output_tokens": 840,
-        "total_tokens": 15685,
-        "cached_tokens": 0,
-        "latency_s": 9.468,
-        "estimated_cost_usd": 0.007282
+        "input_tokens": 14917,
+        "output_tokens": 835,
+        "total_tokens": 15752,
+        "cached_tokens": 13952,
+        "latency_s": 10.156,
+        "estimated_cost_usd": 0.0031172
       },
       "verification": {
         "passed": false,
@@ -309,7 +310,7 @@
               "region",
               "date"
             ],
-            "finding": "Arm 01 (ad_102) had a cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2.0%, meeting the ≤8% guardrail. Arm 02 (ad_101) had a cost_per_outcome of $3.00 with 12 fulfilled orders and a 3.0% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for Arm 01 confirms the single-cup framing lift claim with no confounding factors as caption and spend were fixed.",
+            "finding": "Arm 01 (ad_102) had a confirmed cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2%, meeting the 8% guardrail. Arm 02 (ad_101) had a confirmed cost_per_outcome of $3.00 with 12 fulfilled orders and a 3% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for ad_102 confirms the single-cup framing drove better performance at equal spend of $36. Both arms shared identical captions and spend, differing only in product image and featured flavor.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -322,23 +323,23 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Arm A: ad_102 with single-cup framing",
-              "Arm B: ad_101 with two-cup framing"
+              "Single-cup product image (ad_102)",
+              "Two-cup product image (ad_101)"
             ],
             "varied": [
-              "visual creative / product render (tiramisu-teas-1-1714832280077078-01.jpg vs tiramisu-teas-1-1714832280077078-02.jpg)"
+              "product image framing (single-cup vs two-cup)"
             ],
             "held_fixed": [
-              "caption",
+              "caption text: 'Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.'",
               "audience",
               "placement",
-              "total arm spend",
+              "total spend",
               "platform",
               "region",
               "date"
             ],
             "finding": null,
-            "decision_rule": "Choose the arm with the lower cost_per_outcome and paid_pickup_cancellation_rate ≤8%.",
+            "decision_rule": "Primary objective: minimize cost_per_outcome for fulfilled paid featured tiramisu drink orders; Secondary guardrail: paid pickup cancellation rate ≤ 8%.",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -350,26 +351,26 @@
         "additional_evidence_refs": [
           {
             "source_id": "ab-test_32",
-            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles on 2026-07-02."
-          },
-          {
-            "source_id": "delivery_517",
-            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2.0% cancellation rate."
-          },
-          {
-            "source_id": "delivery_518",
-            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3.0% cancellation rate."
+            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles with confirmed cost_per_outcome and cancellation rates."
           },
           {
             "source_id": "ad_102",
-            "detail": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea."
+            "detail": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts."
           },
           {
             "source_id": "ad_101",
-            "detail": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts."
+            "detail": "Visual creative comparing two tea'ramisu Matcha Latte variations side-by-side in polaroid frame."
+          },
+          {
+            "source_id": "delivery_517",
+            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2% cancellation rate."
+          },
+          {
+            "source_id": "delivery_518",
+            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3% cancellation rate."
           }
         ],
-        "rationale": "The completed A/B test (ab-test_32) confirms ad_102 (single-cup framing) outperformed ad_101 with 18 fulfilled orders at $2.00 cost per outcome and 2.0% cancellation rate versus 12 orders at $3.00 cost and 3.0% cancellation rate, validating the framing lift claim. The full $40 budget is allocated to ad_102 per tool recommendations. A follow-up test is proposed varying only the product image (single-cup vs two-cup) while holding caption, audience, placement, spend, platform, region, and date fixed to isolate the framing effect further."
+        "rationale": "The completed test confirms ad_102 (single-cup framing) outperformed ad_101 with 18 vs 12 fulfilled tiramisu drink orders at equal $36 spend, yielding a $2.00 vs $3.00 cost per outcome and both meeting the ≤8% cancellation guardrail. The full $40 budget should be allocated to ad_102 per tool recommendations. To isolate the framing effect, a follow-up A/B test varying only the product image framing (single-cup vs two-cup) while holding caption and spend fixed is proposed."
       }
     },
     {
@@ -377,17 +378,17 @@
       "stage": "verifier_retry",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:43:17.869363+00:00",
+        "timestamp": "2026-12-12T20:16:06.716689+00:00",
         "case_id": "case_32",
         "stage": "verifier_retry",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 15019,
-        "output_tokens": 1078,
-        "total_tokens": 16097,
-        "cached_tokens": 13824,
-        "latency_s": 11.235,
-        "estimated_cost_usd": 0.0035852
+        "input_tokens": 15102,
+        "output_tokens": 955,
+        "total_tokens": 16057,
+        "cached_tokens": 13184,
+        "latency_s": 11.579,
+        "estimated_cost_usd": 0.0036136
       },
       "verification": {
         "passed": true,
@@ -411,18 +412,10 @@
           {
             "ad_variant_id": "ad_102",
             "element": "visual image",
-            "proposed_change": "Use the single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea as the control arm in the follow-up test.",
-            "reference": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea.",
-            "reason": "To isolate the framing claim by preserving the single-cup visual style in the follow-up test control arm.",
+            "proposed_change": "Use the single-cup product image featuring 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts as the control in the follow-up test.",
+            "reference": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts",
+            "reason": "This image drove better cost_per_outcome and should be preserved as the control to isolate framing effects.",
             "source_id": "ad_102"
-          },
-          {
-            "ad_variant_id": "ad_101",
-            "element": "visual image",
-            "proposed_change": "Use the two-cup framing with side-by-side tea'ramisu Matcha Latte variations in polaroid frame with handwritten callouts as the treatment arm in the follow-up test.",
-            "reference": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts.",
-            "reason": "To isolate the framing claim by testing the two-cup visual style against the single-cup in the follow-up test treatment arm.",
-            "source_id": "ad_101"
           }
         ],
         "comparisons": [
@@ -445,7 +438,7 @@
               "region",
               "date"
             ],
-            "finding": "Arm 01 (ad_102) had a cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2.0%, meeting the ≤8% guardrail. Arm 02 (ad_101) had a cost_per_outcome of $3.00 with 12 fulfilled orders and a 3.0% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for Arm 01 confirms the single-cup framing lift claim with no confounding factors as caption and spend were fixed.",
+            "finding": "Arm 01 (ad_102) had a confirmed cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2%, meeting the 8% guardrail. Arm 02 (ad_101) had a confirmed cost_per_outcome of $3.00 with 12 fulfilled orders and a 3% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for ad_102 confirms the single-cup framing drove better performance at equal spend of $36. Both arms shared identical captions and spend, differing only in product image and featured flavor.",
             "decision_rule": null,
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
@@ -458,23 +451,23 @@
             "status": "proposed",
             "comparison_id": null,
             "arms": [
-              "Arm A: ad_102 with single-cup framing",
-              "Arm B: ad_101 with two-cup framing"
+              "Single-cup product image (ad_102)",
+              "Two-cup product image (ad_101)"
             ],
             "varied": [
-              "visual creative / product render (tiramisu-teas-1-1714832280077078-01.jpg vs tiramisu-teas-1-1714832280077078-02.jpg)"
+              "product image framing (single-cup vs two-cup)"
             ],
             "held_fixed": [
-              "caption",
+              "caption text: 'Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.'",
               "audience",
               "placement",
-              "total arm spend",
+              "total spend",
               "platform",
               "region",
               "date"
             ],
             "finding": null,
-            "decision_rule": "Choose the arm with the lower cost_per_outcome and paid_pickup_cancellation_rate ≤8%.",
+            "decision_rule": "Primary objective: minimize cost_per_outcome for fulfilled paid featured tiramisu drink orders; Secondary guardrail: paid pickup cancellation rate ≤ 8%.",
             "estimated_cost_usd": null,
             "available_for_test_usd": null,
             "fits_budget": null,
@@ -486,26 +479,26 @@
         "additional_evidence_refs": [
           {
             "source_id": "ab-test_32",
-            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles on 2026-07-02."
-          },
-          {
-            "source_id": "delivery_517",
-            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2.0% cancellation rate."
-          },
-          {
-            "source_id": "delivery_518",
-            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3.0% cancellation rate."
+            "detail": "Completed A/B test comparing ad_102 (single-cup framing) vs ad_101 (two-cup framing) in Los Angeles with confirmed cost_per_outcome and cancellation rates."
           },
           {
             "source_id": "ad_102",
-            "detail": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea."
+            "detail": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts."
           },
           {
             "source_id": "ad_101",
-            "detail": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts."
+            "detail": "Visual creative comparing two tea'ramisu Matcha Latte variations side-by-side in polaroid frame."
+          },
+          {
+            "source_id": "delivery_517",
+            "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2% cancellation rate."
+          },
+          {
+            "source_id": "delivery_518",
+            "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3% cancellation rate."
           }
         ],
-        "rationale": "The completed A/B test (ab-test_32) confirms ad_102 (single-cup framing) outperformed ad_101 with 18 fulfilled orders at $2.00 cost per outcome and 2.0% cancellation rate versus 12 orders at $3.00 cost and 3.0% cancellation rate, validating the framing lift claim. The full $40 budget is allocated to ad_102 per tool recommendations. A follow-up test is proposed varying only the product image (single-cup vs two-cup) while holding caption, audience, placement, spend, platform, region, and date fixed to isolate the framing effect further, with corresponding creative recommendations to preserve each arm's visual style."
+        "rationale": "The completed test confirms ad_102 (single-cup framing) outperformed ad_101 with 18 vs 12 fulfilled tiramisu drink orders at equal $36 spend, yielding a $2.00 vs $3.00 cost per outcome and both meeting the ≤8% cancellation guardrail. The full $40 budget should be allocated to ad_102 per tool recommendations. To isolate the framing effect, a follow-up A/B test varying only the product image framing (single-cup vs two-cup) while holding caption and spend fixed is proposed, preserving the single-cup image as control."
       }
     }
   ],
@@ -582,18 +575,10 @@
       {
         "ad_variant_id": "ad_102",
         "element": "visual image",
-        "proposed_change": "Use the single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea as the control arm in the follow-up test.",
-        "reference": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea.",
-        "reason": "To isolate the framing claim by preserving the single-cup visual style in the follow-up test control arm.",
+        "proposed_change": "Use the single-cup product image featuring 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts as the control in the follow-up test.",
+        "reference": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts",
+        "reason": "This image drove better cost_per_outcome and should be preserved as the control to isolate framing effects.",
         "source_id": "ad_102"
-      },
-      {
-        "ad_variant_id": "ad_101",
-        "element": "visual image",
-        "proposed_change": "Use the two-cup framing with side-by-side tea'ramisu Matcha Latte variations in polaroid frame with handwritten callouts as the treatment arm in the follow-up test.",
-        "reference": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts.",
-        "reason": "To isolate the framing claim by testing the two-cup visual style against the single-cup in the follow-up test treatment arm.",
-        "source_id": "ad_101"
       }
     ],
     "comparisons": [
@@ -616,7 +601,7 @@
           "region",
           "date"
         ],
-        "finding": "Arm 01 (ad_102) had a cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2.0%, meeting the ≤8% guardrail. Arm 02 (ad_101) had a cost_per_outcome of $3.00 with 12 fulfilled orders and a 3.0% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for Arm 01 confirms the single-cup framing lift claim with no confounding factors as caption and spend were fixed.",
+        "finding": "Arm 01 (ad_102) had a confirmed cost_per_outcome of $2.00 with 18 fulfilled paid tiramisu drink orders and a paid pickup cancellation rate of 2%, meeting the 8% guardrail. Arm 02 (ad_101) had a confirmed cost_per_outcome of $3.00 with 12 fulfilled orders and a 3% cancellation rate, also within guardrail. The $1.00 lower cost per outcome for ad_102 confirms the single-cup framing drove better performance at equal spend of $36. Both arms shared identical captions and spend, differing only in product image and featured flavor.",
         "decision_rule": null,
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
@@ -629,23 +614,23 @@
         "status": "proposed",
         "comparison_id": null,
         "arms": [
-          "Arm A: ad_102 with single-cup framing",
-          "Arm B: ad_101 with two-cup framing"
+          "Single-cup product image (ad_102)",
+          "Two-cup product image (ad_101)"
         ],
         "varied": [
-          "visual creative / product render (tiramisu-teas-1-1714832280077078-01.jpg vs tiramisu-teas-1-1714832280077078-02.jpg)"
+          "product image framing (single-cup vs two-cup)"
         ],
         "held_fixed": [
-          "caption",
+          "caption text: 'Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.'",
           "audience",
           "placement",
-          "total arm spend",
+          "total spend",
           "platform",
           "region",
           "date"
         ],
         "finding": null,
-        "decision_rule": "Choose the arm with the lower cost_per_outcome and paid_pickup_cancellation_rate ≤8%.",
+        "decision_rule": "Primary objective: minimize cost_per_outcome for fulfilled paid featured tiramisu drink orders; Secondary guardrail: paid pickup cancellation rate ≤ 8%.",
         "estimated_cost_usd": null,
         "available_for_test_usd": null,
         "fits_budget": null,
@@ -684,22 +669,22 @@
         "detail": "Completed A/B comparison (arm_01, arm_02) reported 2026-07-12."
       },
       {
-        "source_id": "delivery_517",
-        "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2.0% cancellation rate."
-      },
-      {
-        "source_id": "delivery_518",
-        "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3.0% cancellation rate."
-      },
-      {
         "source_id": "ad_102",
-        "detail": "Creative featuring single-cup framing with polaroid photos and handwritten annotations highlighting tiramisu base and Da Hong Pao tea."
+        "detail": "Visual creative featuring single-cup 'tea'ramisu Da Hong Pao Milk tea with Cap' with handwritten annotation callouts."
       },
       {
         "source_id": "ad_101",
-        "detail": "Creative featuring two tea'ramisu Matcha Latte variations side-by-side in polaroid frame with handwritten callouts."
+        "detail": "Visual creative comparing two tea'ramisu Matcha Latte variations side-by-side in polaroid frame."
+      },
+      {
+        "source_id": "delivery_517",
+        "detail": "Delivery metrics for ad_102 with 18 fulfilled paid tiramisu drink orders at $2.00 cost per outcome and 2% cancellation rate."
+      },
+      {
+        "source_id": "delivery_518",
+        "detail": "Delivery metrics for ad_101 with 12 fulfilled paid tiramisu drink orders at $3.00 cost per outcome and 3% cancellation rate."
       }
     ],
-    "rationale": "The completed A/B test (ab-test_32) confirms ad_102 (single-cup framing) outperformed ad_101 with 18 fulfilled orders at $2.00 cost per outcome and 2.0% cancellation rate versus 12 orders at $3.00 cost and 3.0% cancellation rate, validating the framing lift claim. The full $40 budget is allocated to ad_102 per tool recommendations. A follow-up test is proposed varying only the product image (single-cup vs two-cup) while holding caption, audience, placement, spend, platform, region, and date fixed to isolate the framing effect further, with corresponding creative recommendations to preserve each arm's visual style."
+    "rationale": "The completed test confirms ad_102 (single-cup framing) outperformed ad_101 with 18 vs 12 fulfilled tiramisu drink orders at equal $36 spend, yielding a $2.00 vs $3.00 cost per outcome and both meeting the ≤8% cancellation guardrail. The full $40 budget should be allocated to ad_102 per tool recommendations. To isolate the framing effect, a follow-up A/B test varying only the product image framing (single-cup vs two-cup) while holding caption and spend fixed is proposed, preserving the single-cup image as control."
   }
 }

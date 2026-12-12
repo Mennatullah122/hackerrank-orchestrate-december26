@@ -4,8 +4,8 @@
   "as_of": "2026-05-26",
   "question": "Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.",
   "status": "completed",
-  "recorded_at_utc": "2026-12-12T19:42:43.448444+00:00",
-  "duration_s": 23.797,
+  "recorded_at_utc": "2026-12-12T20:15:43.268908+00:00",
+  "duration_s": 6.859,
   "evidence_summary": {
     "campaign_id": "campaign_03",
     "brief_file": "starbucks.md",
@@ -21,6 +21,7 @@
     "valid_source_ids_count": 136,
     "media_gating_reason": "tabular_allocation_only",
     "rule_extraction_triggered": false,
+    "handoff_tiebreak_triggered": false,
     "extracted_rules": {
       "ad_verdicts": [],
       "min_confirmed_outcomes": null,
@@ -156,115 +157,17 @@
       "stage": "case_reasoning",
       "model": "gpt-4.1-mini",
       "usage": {
-        "timestamp": "2026-12-12T19:42:31.829932+00:00",
+        "timestamp": "2026-12-12T20:15:43.265861+00:00",
         "case_id": "case_04",
         "stage": "case_reasoning",
         "provider": "OpenAI (openai)",
         "model": "gpt-4.1-mini",
-        "input_tokens": 36585,
-        "output_tokens": 864,
-        "total_tokens": 37449,
+        "input_tokens": 36674,
+        "output_tokens": 186,
+        "total_tokens": 36860,
         "cached_tokens": 1920,
-        "latency_s": 12.125,
-        "estimated_cost_usd": 0.0154404
-      },
-      "verification": {
-        "passed": false,
-        "hard_errors": [
-          "Proposed comparison tests a copy/creative change, so creative_recommendations_json MUST include the corresponding concrete edit entry."
-        ],
-        "warnings": []
-      },
-      "synthesis_snapshot": {
-        "case_id": "case_04",
-        "allocations": [
-          {
-            "ad_variant_id": "ad_16",
-            "scope": {
-              "scope_id": "scope_69"
-            },
-            "allocation_usd": 81.0
-          }
-        ],
-        "unallocated_budget_usd": 84.0,
-        "decision_metric_overrides": [],
-        "creative_recommendations": [],
-        "comparisons": [
-          {
-            "status": "proposed",
-            "comparison_id": null,
-            "arms": [
-              "Current pickup ad ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%",
-              "Pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-            ],
-            "varied": [
-              "Ad copy: 'Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩' vs 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.'",
-              "Video scenes and on-screen text differences: ad_16 shows app order review and holiday drinks with text 'Order in the app & pay your way' (00:00–00:02.5), 'Pay with cash, card or the app' (00:02.5–00:05.5), 'Whatever you use, earn Rewards...' (00:05.5–00:09.0) vs ad_15 shows scheduled pickup times with text 'Coffee break? We've got you.' (00:00–00:01.5), 'Order ahead in the app' (00:01.5–00:03.5), 'Pick the time that works for you' (00:03.5–00:06.5)"
-            ],
-            "held_fixed": [
-              "Market: US / Seattle / Facebook",
-              "Platform: Facebook",
-              "Device: mobile",
-              "OS: iOS",
-              "Language: English",
-              "Objective: cost_per_outcome",
-              "Secondary guardrail: seven_day_uninstall_rate <= 14%"
-            ],
-            "finding": null,
-            "decision_rule": "Choose the arm with lower cost per first fulfilled attributed app order and seven_day_uninstall_rate <= 14%",
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_46",
-            "detail": "Delivery data for ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%"
-          },
-          {
-            "source_id": "delivery_47",
-            "detail": "Delivery data for pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-          },
-          {
-            "source_id": "video-segment_05",
-            "detail": "Video segment 00:00–00:03.1 for ad_16 showing app order review with text 'Order in the app & pay your way'"
-          },
-          {
-            "source_id": "video-segment_06",
-            "detail": "Video segment 00:03.1–00:06.4 for ad_16 showing holiday drinks and rewards text"
-          },
-          {
-            "source_id": "video-segment_07",
-            "detail": "Video segment 00:00–00:02.0 for ad_15 showing 'Coffee break? We've got you.'"
-          },
-          {
-            "source_id": "video-segment_08",
-            "detail": "Video segment 00:02.0–00:04.0 for ad_15 showing 'Order ahead in the app' and 'Pick the time that works for you'"
-          }
-        ],
-        "rationale": "Only ad_16 in Seattle is eligible for today's allocation with $81 allocated and $84 unallocated due to Boston's zero cap. Ad_16 has a confirmed cost per outcome of $3.94 and a 7-day uninstall rate of 3.33%, both within limits, while the pending variant ad_15 has a higher cost per outcome of $5.85 and a pending uninstall rate. The proposed A/B test compares ad_16's app order and payment flexibility messaging (video segments 00:00–00:06.4) against ad_15's scheduled pickup messaging (video segments 00:00–00:04.0) to determine if the pending variant can beat cost per fulfilled order if uninstall limits are met."
-      }
-    },
-    {
-      "attempt": 2,
-      "stage": "verifier_retry",
-      "model": "gpt-4.1-mini",
-      "usage": {
-        "timestamp": "2026-12-12T19:42:43.444600+00:00",
-        "case_id": "case_04",
-        "stage": "verifier_retry",
-        "provider": "OpenAI (openai)",
-        "model": "gpt-4.1-mini",
-        "input_tokens": 37586,
-        "output_tokens": 968,
-        "total_tokens": 38554,
-        "cached_tokens": 36352,
-        "latency_s": 11.593,
-        "estimated_cost_usd": 0.0056776
+        "latency_s": 6.812,
+        "estimated_cost_usd": 0.0143912
       },
       "verification": {
         "passed": true,
@@ -284,74 +187,10 @@
         ],
         "unallocated_budget_usd": 84.0,
         "decision_metric_overrides": [],
-        "creative_recommendations": [
-          {
-            "ad_variant_id": "ad_15",
-            "element": "Ad copy",
-            "proposed_change": "Test this copy against current: 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.'",
-            "reference": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
-            "reason": "To compare the pending variant ad_15's scheduled pickup messaging against current ad_16's payment flexibility messaging for cost per fulfilled order.",
-            "source_id": "ad_16"
-          }
-        ],
-        "comparisons": [
-          {
-            "status": "proposed",
-            "comparison_id": null,
-            "arms": [
-              "Current pickup ad ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%",
-              "Pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-            ],
-            "varied": [
-              "Ad copy: 'Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩' vs 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.'",
-              "Video scenes and on-screen text differences: ad_16 shows app order review and holiday drinks with text 'Order in the app & pay your way' (00:00–00:02.5), 'Pay with cash, card or the app' (00:02.5–00:05.5), 'Whatever you use, earn Rewards...' (00:05.5–00:09.0) vs ad_15 shows scheduled pickup times with text 'Coffee break? We've got you.' (00:00–00:01.5), 'Order ahead in the app' (00:01.5–00:03.5), 'Pick the time that works for you' (00:03.5–00:06.5)"
-            ],
-            "held_fixed": [
-              "Market: US / Seattle / Facebook",
-              "Platform: Facebook",
-              "Device: mobile",
-              "OS: iOS",
-              "Language: English",
-              "Objective: cost_per_outcome",
-              "Secondary guardrail: seven_day_uninstall_rate <= 14%"
-            ],
-            "finding": null,
-            "decision_rule": "Choose the arm with lower cost per first fulfilled attributed app order and seven_day_uninstall_rate <= 14%",
-            "estimated_cost_usd": null,
-            "available_for_test_usd": null,
-            "fits_budget": null,
-            "fits_deadline": null,
-            "sample_size_note": null,
-            "timing_note": null
-          }
-        ],
-        "additional_evidence_refs": [
-          {
-            "source_id": "delivery_46",
-            "detail": "Delivery data for ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%"
-          },
-          {
-            "source_id": "delivery_47",
-            "detail": "Delivery data for pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-          },
-          {
-            "source_id": "video-segment_05",
-            "detail": "Video segment 00:00–00:03.1 for ad_16 showing app order review with text 'Order in the app & pay your way'"
-          },
-          {
-            "source_id": "video-segment_06",
-            "detail": "Video segment 00:03.1–00:06.4 for ad_16 showing holiday drinks and rewards text"
-          },
-          {
-            "source_id": "video-segment_07",
-            "detail": "Video segment 00:00–00:02.0 for ad_15 showing 'Coffee break? We've got you.'"
-          },
-          {
-            "source_id": "video-segment_08",
-            "detail": "Video segment 00:02.0–00:04.0 for ad_15 showing 'Order ahead in the app' and 'Pick the time that works for you'"
-          }
-        ],
-        "rationale": "Only ad_16 in Seattle is eligible for allocation with $81 allocated and $84 unallocated due to Boston's zero cap. Ad_16 has confirmed cost per outcome $3.94 and 7-day uninstall rate 3.33% within limits, while pending variant ad_15 has higher cost $5.85 and pending uninstall rate. Proposed A/B test compares ad_16's app order and payment flexibility messaging (video segments 00:00–00:06.4) versus ad_15's scheduled pickup messaging (video segments 00:00–00:04.0) to check if ad_15 beats cost per fulfilled order if uninstall limits are met, with corresponding creative recommendation included."
+        "creative_recommendations": [],
+        "comparisons": [],
+        "additional_evidence_refs": [],
+        "rationale": "Only ad_16 in Seattle (scope_69) is eligible and recommended for a $81 allocation with a cost per fulfilled order of $3.94 and a 7-day uninstall rate of 3.33%, well below the 14% limit. Boston is closed with zero max spend, so no allocation there. The pending variant ad_15 in Seattle has a pending uninstall rate and fails guardrails, so it cannot be booked today and no test is proposed. Thus, allocate $81 to ad_16 and leave $84 unallocated."
       }
     }
   ],
@@ -624,47 +463,8 @@
         }
       }
     ],
-    "creative_recommendations": [
-      {
-        "ad_variant_id": "ad_15",
-        "element": "Ad copy",
-        "proposed_change": "Test this copy against current: 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.'",
-        "reference": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
-        "reason": "To compare the pending variant ad_15's scheduled pickup messaging against current ad_16's payment flexibility messaging for cost per fulfilled order.",
-        "source_id": "ad_16"
-      }
-    ],
-    "comparisons": [
-      {
-        "status": "proposed",
-        "comparison_id": null,
-        "arms": [
-          "Current pickup ad ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%",
-          "Pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-        ],
-        "varied": [
-          "Ad copy: 'Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩' vs 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.'",
-          "Video scenes and on-screen text differences: ad_16 shows app order review and holiday drinks with text 'Order in the app & pay your way' (00:00–00:02.5), 'Pay with cash, card or the app' (00:02.5–00:05.5), 'Whatever you use, earn Rewards...' (00:05.5–00:09.0) vs ad_15 shows scheduled pickup times with text 'Coffee break? We've got you.' (00:00–00:01.5), 'Order ahead in the app' (00:01.5–00:03.5), 'Pick the time that works for you' (00:03.5–00:06.5)"
-        ],
-        "held_fixed": [
-          "Market: US / Seattle / Facebook",
-          "Platform: Facebook",
-          "Device: mobile",
-          "OS: iOS",
-          "Language: English",
-          "Objective: cost_per_outcome",
-          "Secondary guardrail: seven_day_uninstall_rate <= 14%"
-        ],
-        "finding": null,
-        "decision_rule": "Choose the arm with lower cost per first fulfilled attributed app order and seven_day_uninstall_rate <= 14%",
-        "estimated_cost_usd": null,
-        "available_for_test_usd": null,
-        "fits_budget": null,
-        "fits_deadline": null,
-        "sample_size_note": null,
-        "timing_note": null
-      }
-    ],
+    "creative_recommendations": [],
+    "comparisons": [],
     "evidence_refs": [
       {
         "source_id": "case_04",
@@ -759,38 +559,18 @@
         "detail": "seven_day_uninstall_rate for ad_16 in Seattle: 1 of 30 over 7 days (3.33%)."
       },
       {
-        "source_id": "delivery_46",
-        "detail": "Delivery data for ad_16 in Seattle with cost per outcome $3.94 and 7-day uninstall rate 3.33%"
-      },
-      {
-        "source_id": "delivery_47",
-        "detail": "Delivery data for pending variant ad_15 in Seattle with cost per outcome $5.85 and pending 7-day uninstall rate"
-      },
-      {
-        "source_id": "video-segment_05",
-        "detail": "Video segment 00:00–00:03.1 for ad_16 showing app order review with text 'Order in the app & pay your way'"
-      },
-      {
-        "source_id": "video-segment_06",
-        "detail": "Video segment 00:03.1–00:06.4 for ad_16 showing holiday drinks and rewards text"
-      },
-      {
-        "source_id": "video-segment_07",
-        "detail": "Video segment 00:00–00:02.0 for ad_15 showing 'Coffee break? We've got you.'"
-      },
-      {
-        "source_id": "video-segment_08",
-        "detail": "Video segment 00:02.0–00:04.0 for ad_15 showing 'Order ahead in the app' and 'Pick the time that works for you'"
-      },
-      {
         "source_id": "delivery_57",
         "detail": "ad_15 ran in scope_103 on 2026-05-13: $78 spend, 5285 impressions, 73 clicks."
       },
       {
-        "source_id": "ad_16",
-        "detail": "Creative reference (Ad copy): Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩"
+        "source_id": "delivery_47",
+        "detail": "ad_15 ran in scope_69 on 2026-05-14: $76 spend, 4659 impressions, 62 clicks."
+      },
+      {
+        "source_id": "delivery_46",
+        "detail": "ad_16 ran in scope_69 on 2026-05-13: $67 spend, 7490 impressions, 133 clicks."
       }
     ],
-    "rationale": "Only ad_16 in Seattle is eligible for allocation with $81 allocated and $84 unallocated due to Boston's zero cap. Ad_16 has confirmed cost per outcome $3.94 and 7-day uninstall rate 3.33% within limits, while pending variant ad_15 has higher cost $5.85 and pending uninstall rate. Proposed A/B test compares ad_16's app order and payment flexibility messaging (video segments 00:00–00:06.4) versus ad_15's scheduled pickup messaging (video segments 00:00–00:04.0) to check if ad_15 beats cost per fulfilled order if uninstall limits are met, with corresponding creative recommendation included."
+    "rationale": "Only ad_16 in Seattle (scope_69) is eligible and recommended for a $81 allocation with a cost per fulfilled order of $3.94 and a 7-day uninstall rate of 3.33%, well below the 14% limit. Boston is closed with zero max spend, so no allocation there. The pending variant ad_15 in Seattle has a pending uninstall rate and fails guardrails, so it cannot be booked today and no test is proposed. Thus, allocate $81 to ad_16 and leave $84 unallocated."
   }
 }

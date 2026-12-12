@@ -1,4 +1,134 @@
 {
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "analysis": {
+      "audio_or_captions": "A female voiceover says: 'With Amazon grocery you can finally spend less on all those vultures who eat your food. Like your kids, and a bunch of other people's kids. No, Coca-Cola? Uh, no. So spend less on your groceries with Amazon.'",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Humorous voiceover and relatable household scenario targeting parents",
+        "Amazon app UI shown with green branding and text 'Low prices, every day.'",
+        "No specific prices or monetary discounts displayed on screen",
+        "Clear final brand payoff with Amazon logo and tagline 'Spend less. Smile more.'"
+      ],
+      "on_screen_text": [
+        "amazon",
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less. Smile more."
+      ],
+      "summary": "An Amazon Grocery video advertisement featuring a woman walking out of her house toward three delivery bags, opening an Amazon app on her smartphone showing grocery deals, feeding a group of kids at a table, and concluding with a paper grocery bag filled with fresh produce and the tagline 'Spend less. Smile more.'",
+      "video_scenes": [
+        {
+          "description": "A woman exits her front door walking past three Amazon grocery bags sitting on the porch mat.",
+          "end_sec": 3.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:03"
+        },
+        {
+          "description": "Close-up of a hand holding a green smartphone showing the Amazon app with grocery bags and a produce graphic.",
+          "end_sec": 5.0,
+          "on_screen_text": "amazon\nLow prices, every day.\namazon grocery",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:05"
+        },
+        {
+          "description": "The woman stands behind a dining room table filled with food, talking and interacting with several kids who are eating.",
+          "end_sec": 11.0,
+          "on_screen_text": null,
+          "start_sec": 5.0,
+          "timestamp_range": "00:05–00:11"
+        },
+        {
+          "description": "A close-up of a brown Amazon grocery bag filled with fresh vegetables, fruit, and bread on a wooden table.",
+          "end_sec": 14.5,
+          "on_screen_text": "Spend less. Smile more.\namazon grocery",
+          "start_sec": 11.0,
+          "timestamp_range": "00:11–00:14.5"
+        }
+      ],
+      "visual_elements": [
+        "1 woman with long brown hair wearing a dark blue buttoned shirt, belt, and dark jeans",
+        "3 brown Amazon Grocery paper delivery bags outside a front door",
+        "1 green smartphone displaying the Amazon app interface",
+        "multiple children sitting around a dining table eating food",
+        "table loaded with food items including sandwiches, fruits (grapes, apples, oranges, strawberries), vegetables (cucumber, carrots)",
+        "1 brown Amazon grocery bag filled with fresh produce (carrots, tomatoes, greens, bread) on a table indoors"
+      ]
+    },
+    "file_size_bytes": 396607,
+    "inspected_at_utc": "2026-12-12T20:14:27.192353+00:00",
+    "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "analysis": {
+      "audio_or_captions": "Voiceover by a woman explaining that with Amazon grocery you can finally spend less on all the people you love, like your husband and his latest health kick, followed by the husband making a comment about a colon cleanse and the woman reacting.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "No specific prices or discount amounts shown on screen.",
+        "Branded Amazon Grocery paper bags used prominently.",
+        "App UI displayed on smartphone featuring green branding."
+      ],
+      "on_screen_text": [
+        "Low prices, every day.",
+        "amazon grocery",
+        "Spend less.",
+        "Spend less. Smile more."
+      ],
+      "summary": "A video advertisement featuring a woman talking about saving money on groceries using Amazon Grocery, featuring her husband drinking a green cleanse juice, and ending with an Amazon Grocery paper bag on a table.",
+      "video_scenes": [
+        {
+          "description": "A woman exits a house front door toward 3 Amazon Grocery paper bags on the porch.",
+          "end_sec": 3.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:03"
+        },
+        {
+          "description": "Close-up of a smartphone screen showing the Amazon app with a grocery bag graphic.",
+          "end_sec": 4.5,
+          "on_screen_text": "Low prices, every day. amazon grocery",
+          "start_sec": 3.0,
+          "timestamp_range": "00:03–00:04.5"
+        },
+        {
+          "description": "The woman leans against a kitchen counter holding a white coffee mug and talking to the camera.",
+          "end_sec": 7.0,
+          "on_screen_text": null,
+          "start_sec": 4.5,
+          "timestamp_range": "00:04.5–00:07"
+        },
+        {
+          "description": "A man in a grey sweatshirt in the kitchen drinking a green juice, talking off-camera, then the woman reacts disgusted holding her mug.",
+          "end_sec": 10.5,
+          "on_screen_text": null,
+          "start_sec": 7.0,
+          "timestamp_range": "00:07–00:10.5"
+        },
+        {
+          "description": "An Amazon Grocery paper bag filled with fresh produce stands on a wooden table in a dimly lit kitchen.",
+          "end_sec": 14.0,
+          "on_screen_text": "Spend less. Smile more. amazon grocery",
+          "start_sec": 10.5,
+          "timestamp_range": "00:10.5–00:14"
+        }
+      ],
+      "visual_elements": [
+        "1 woman with long brown hair wearing a dark blue polo shirt and jeans",
+        "3 Amazon Grocery paper bags on a porch",
+        "1 smartphone displaying the Amazon app interface",
+        "1 white coffee mug",
+        "1 man wearing a grey sweatshirt drinking a green juice",
+        "1 Amazon Grocery paper bag filled with fresh produce (carrots, tomatoes, greens, bread) on a wooden table"
+      ]
+    },
+    "file_size_bytes": 366430,
+    "inspected_at_utc": "2026-12-12T20:14:14.380313+00:00",
+    "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -636,6 +766,145 @@
     "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
     "model": "gemini-3.5-flash"
   },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "analysis": {
+      "audio_or_captions": "A man speaks about the benefits of having multiple agents work on a single prompt, allowing users to review working prototypes and demos quickly.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Talking head interview style setup",
+        "No pricing or discounts shown",
+        "No CTA button present"
+      ],
+      "on_screen_text": [
+        "CURSOR"
+      ],
+      "summary": "A man in a black sweater sitting at a wooden desk with a laptop talks about having multiple agents run on a single prompt, explaining how it improves code generation and review. The video ends with the Cursor logo.",
+      "video_scenes": [
+        {
+          "description": "Medium shot of a man sitting at a desk with a laptop, speaking to the camera.",
+          "end_sec": 3.8,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:03.8"
+        },
+        {
+          "description": "Close-up shot of the man speaking and gesturing with his hands.",
+          "end_sec": 9.9,
+          "on_screen_text": null,
+          "start_sec": 3.8,
+          "timestamp_range": "00:03.8–00:09.9"
+        },
+        {
+          "description": "Medium shot of the man at his desk talking and gesturing.",
+          "end_sec": 15.5,
+          "on_screen_text": null,
+          "start_sec": 9.9,
+          "timestamp_range": "00:09.9–00:15.5"
+        },
+        {
+          "description": "Close-up shot of the man continuing to explain and gesture.",
+          "end_sec": 22.8,
+          "on_screen_text": null,
+          "start_sec": 15.5,
+          "timestamp_range": "00:15.5–00:22.8"
+        },
+        {
+          "description": "Animated geometric logo representing Cursor appearing on a white background, followed by the text 'CURSOR'.",
+          "end_sec": 25.5,
+          "on_screen_text": "CURSOR",
+          "start_sec": 22.8,
+          "timestamp_range": "00:22.8–00:25.5"
+        }
+      ],
+      "visual_elements": [
+        "1 man with dark hair wearing a black sweater over a white t-shirt",
+        "1 dark-colored laptop (MacBook) on a wooden table",
+        "Background office setting with a dark chalkboard showing diagrams",
+        "Framed artwork on the wall",
+        "Small potted plant and lamp"
+      ]
+    },
+    "file_size_bytes": 464381,
+    "inspected_at_utc": "2026-12-12T20:14:09.964190+00:00",
+    "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "analysis": {
+      "audio_or_captions": "Agents can now use a computer. What changes? You do a lot of firing tasks off. Instead of planning the work you're going to do in smaller chunks, you can just do more and you can fire these tasks off. We'll have like four of these running, we'll split it across different models, and when they come back, they're coming back with a demo. So you can actually quickly scan through those demos and see which one got the closest to the idea that you had in your head.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Talking head interview style format",
+        "Features Cursor branding at the end"
+      ],
+      "on_screen_text": [],
+      "summary": "Two men discuss how agents can now use a computer to run multiple tasks simultaneously and compare demos.",
+      "video_scenes": [
+        {
+          "description": "A man in a green sweater sitting at a wooden table in an office setting looking and speaking to the right.",
+          "end_sec": 2.2,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:02.2"
+        },
+        {
+          "description": "Cut to a second man with dark curly hair wearing a dark blue sweater talking directly to the camera.",
+          "end_sec": 7.0,
+          "on_screen_text": null,
+          "start_sec": 2.2,
+          "timestamp_range": "00:02.2–00:07"
+        },
+        {
+          "description": "Camera angle changes slightly to show the man in the dark blue sweater interacting with a laptop on the table.",
+          "end_sec": 10.0,
+          "on_screen_text": null,
+          "start_sec": 7.0,
+          "timestamp_range": "00:07–00:10"
+        },
+        {
+          "description": "Cut back to close-up shot of the man talking to the camera.",
+          "end_sec": 13.0,
+          "on_screen_text": null,
+          "start_sec": 10.0,
+          "timestamp_range": "00:10–00:13"
+        },
+        {
+          "description": "Show the man typing and working on the laptop computer at the wooden table.",
+          "end_sec": 17.0,
+          "on_screen_text": null,
+          "start_sec": 13.0,
+          "timestamp_range": "00:13–00:17"
+        },
+        {
+          "description": "Close-up shot of the man talking and gesturing while seated at the table.",
+          "end_sec": 24.5,
+          "on_screen_text": null,
+          "start_sec": 17.0,
+          "timestamp_range": "00:17–00:24.5"
+        },
+        {
+          "description": "White background ending slate displaying the Cursor logo.",
+          "end_sec": 28.0,
+          "on_screen_text": "CURSOR",
+          "start_sec": 24.5,
+          "timestamp_range": "00:24.5–00:28"
+        }
+      ],
+      "visual_elements": [
+        "2 men in a casual office setting",
+        "1 laptop computer",
+        "1 wooden table",
+        "framed artwork on wall",
+        "whiteboard with diagrams in background"
+      ]
+    },
+    "file_size_bytes": 705324,
+    "inspected_at_utc": "2026-12-12T20:14:24.105093+00:00",
+    "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -741,6 +1010,127 @@
     "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
     "model": "gemini-3.5-flash"
   },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "analysis": {
+      "audio_or_captions": "Upbeat energetic background music with a rhythm matching the cuts and dancing.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Fast-paced editing synchronized with music",
+        "Features Hershey's Salted Caramel and Affogato Creme Bars",
+        "No pricing or promotional offers shown on screen"
+      ],
+      "on_screen_text": [
+        "NEW HERSHEY'S Creme Bars"
+      ],
+      "summary": "A 15-second energy-driven Hershey's commercial featuring multiple people in a subway car and subway station enjoying and dancing with Hershey's Creme Bars, highlighting New Hershey's Creme Bars.",
+      "video_scenes": [
+        {
+          "description": "Blonde woman with glasses in a yellow top holding and biting into a Hershey's bar inside a moving subway car.",
+          "end_sec": 2.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:02"
+        },
+        {
+          "description": "Brunette woman with straight bangs and black leather jacket dancing joyfully inside the subway car.",
+          "end_sec": 4.0,
+          "on_screen_text": null,
+          "start_sec": 2.0,
+          "timestamp_range": "00:02–00:04"
+        },
+        {
+          "description": "Close up of the brunette woman dancing, then cuts to a man and woman sitting together on the subway train holding a Hershey's bar.",
+          "end_sec": 6.0,
+          "on_screen_text": null,
+          "start_sec": 4.0,
+          "timestamp_range": "00:04–00:06"
+        },
+        {
+          "description": "Bald man with glasses pointing upwards while holding a Hershey's chocolate bar.",
+          "end_sec": 8.0,
+          "on_screen_text": null,
+          "start_sec": 6.0,
+          "timestamp_range": "00:06–00:08"
+        },
+        {
+          "description": "Woman with long dark wavy hair, leather jacket, and blue top posing and flipping her hair on a subway platform.",
+          "end_sec": 11.5,
+          "on_screen_text": null,
+          "start_sec": 8.0,
+          "timestamp_range": "00:08–00:11.5"
+        },
+        {
+          "description": "Two hands holding up two different Hershey's Creme Bars in front of a blurred subway background.",
+          "end_sec": 14.3,
+          "on_screen_text": "NEW HERSHEY'S Creme Bars",
+          "start_sec": 11.5,
+          "timestamp_range": "00:11.5–00:14.3"
+        }
+      ],
+      "visual_elements": [
+        "1 blonde woman with glasses wearing a yellow top eating a Hershey's bar in a subway car",
+        "1 brunette woman with bangs dancing in a subway car wearing a white top and black leather jacket",
+        "1 man with glasses and a bald head holding a Hershey's bar in a subway car",
+        "1 woman with long black wavy hair and a blue top posing on a subway platform",
+        "2 hands holding up New Hershey's Creme Bars at the end"
+      ]
+    },
+    "file_size_bytes": 776461,
+    "inspected_at_utc": "2026-12-12T20:14:18.343834+00:00",
+    "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "analysis": {
+      "audio_or_captions": "Voiceover introduces new Hershey's Salted Caramel and Affogato creme bars, followed by upbeat music and singing.",
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Features two new king size product variants: Salted Caramel Creme and Affogato",
+        "No pricing displayed on screen",
+        "Urban transit setting with dynamic choreography"
+      ],
+      "on_screen_text": [
+        "NEW HERSHEY'S Creme Bars"
+      ],
+      "summary": "A 6-second video ad introducing new Hershey's Salted Caramel Creme and Affogato Creme King Size bars, featuring a hand holding the candy bars on a subway train with a group of women dancing.",
+      "video_scenes": [
+        {
+          "description": "Close-up of a manicured hand holding a Hershey's Salted Caramel Creme king size bar inside a subway train.",
+          "end_sec": 1.0,
+          "on_screen_text": null,
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01"
+        },
+        {
+          "description": "The hand flips the bar to show the new Hershey's Affogato king size bar.",
+          "end_sec": 2.5,
+          "on_screen_text": null,
+          "start_sec": 1.0,
+          "timestamp_range": "00:01–00:02.5"
+        },
+        {
+          "description": "Three women dancing and celebrating inside a subway car while text appears on screen.",
+          "end_sec": 6.0,
+          "on_screen_text": "NEW HERSHEY'S Creme Bars",
+          "start_sec": 2.5,
+          "timestamp_range": "00:02.5–00:06"
+        }
+      ],
+      "visual_elements": [
+        "1 Hershey's Salted Caramel Creme King Size bar with white and gold packaging",
+        "1 Hershey's Affogato King Size bar with purple packaging",
+        "A hand with decorated long artificial nails holding the chocolate bars",
+        "3 women dancing inside a moving subway train",
+        "Subway train interior with metallic handrails and windows"
+      ]
+    },
+    "file_size_bytes": 380378,
+    "inspected_at_utc": "2026-12-12T20:14:31.353854+00:00",
+    "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "model": "gemini-3.5-flash-lite"
+  },
   "media/ikea/free-kit-family-context-1336231831609815.jpg": {
     "analysis": {
       "audio_or_captions": null,
@@ -794,6 +1184,76 @@
     "file_size_bytes": 23759,
     "inspected_at_utc": "2026-12-12T19:40:34.010118+00:00",
     "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": null,
+      "media_type": "video",
+      "notable_creative_details": [
+        "Problem-solution format demonstrating AI prompt-to-app workflow",
+        "Clean SaaS dashboard UI mockups",
+        "No pricing displayed on screen"
+      ],
+      "on_screen_text": [
+        "Still sorting shifts in the group chat?",
+        "Anyone take my Thu close?",
+        "Running 10 late",
+        "Off Fri-Mon?",
+        "Create a shared shift schedule with attendance and leave",
+        "One schedule the whole team can see",
+        "Build what you need with Lovable"
+      ],
+      "summary": "An ad for Lovable demonstrating how a team shifts schedule app can be created via AI prompt, showing group chat shift sorting transforming into an organized shift schedule dashboard.",
+      "video_scenes": [
+        {
+          "description": "Text overlay appears at top while a group chat window shows shift messages from team members.",
+          "end_sec": 1.0,
+          "on_screen_text": "Still sorting shifts in the group chat?",
+          "start_sec": 0.0,
+          "timestamp_range": "00:00–00:01"
+        },
+        {
+          "description": "An AI text prompt is typed into an input box: 'Create a shared shift schedule with attendance and leave', then submitted with a cursor click.",
+          "end_sec": 6.0,
+          "on_screen_text": "Create a shared shift schedule with attendance and leave",
+          "start_sec": 1.0,
+          "timestamp_range": "00:01–00:06"
+        },
+        {
+          "description": "A fully functional schedule dashboard appears, showing team shifts for the week, attendance tracker, and time-off request approvals.",
+          "end_sec": 10.0,
+          "on_screen_text": null,
+          "start_sec": 6.0,
+          "timestamp_range": "00:06–00:10"
+        },
+        {
+          "description": "Screen transitions to display a marketing headline centered on screen.",
+          "end_sec": 12.0,
+          "on_screen_text": "One schedule the whole team can see",
+          "start_sec": 10.0,
+          "timestamp_range": "00:10–00:12"
+        },
+        {
+          "description": "Final branding screen showing the Lovable company logo and tagline.",
+          "end_sec": 15.0,
+          "on_screen_text": "Build what you need with Lovable",
+          "start_sec": 12.0,
+          "timestamp_range": "00:12–00:15"
+        }
+      ],
+      "visual_elements": [
+        "Gradient background transitioning between dark and light colors",
+        "Simulated chat interface UI",
+        "AI prompt text input box",
+        "Team scheduling dashboard UI with staff names, shifts, attendance, and time-off requests",
+        "Lovable heart logo"
+      ]
+    },
+    "file_size_bytes": 253247,
+    "inspected_at_utc": "2026-12-12T20:14:06.382451+00:00",
+    "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
     "model": "gemini-3.5-flash-lite"
   },
   "media/meesho/first-order-offer-953573607005202.jpg": {
@@ -898,6 +1358,69 @@
     "file_size_bytes": 17124,
     "inspected_at_utc": "2026-12-12T19:40:34.653063+00:00",
     "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": "Read the guide",
+      "media_type": "image",
+      "notable_creative_details": [
+        "No prices shown",
+        "Features a 3D-style rendered book cover graphic showing financial services icons",
+        "Prominent orange CTA button placed bottom-left"
+      ],
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+      ],
+      "summary": "An ad image for Postman promoting a guide titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default', featuring bold typography, the Postman logo, and an orange gradient background.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 Postman logo (orange circle with white icon)",
+        "1 guide book graphic showing financial services illustration with bank building, hexagons, coins, and network lines",
+        "1 orange CTA button",
+        "orange-to-white gradient background"
+      ]
+    },
+    "file_size_bytes": 42200,
+    "inspected_at_utc": "2026-12-12T20:14:39.064887+00:00",
+    "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "analysis": {
+      "audio_or_captions": null,
+      "cta_visual": "Read the guide",
+      "media_type": "image",
+      "notable_creative_details": [
+        "No prices or dollar amounts are shown on screen.",
+        "Features a clear lead-magnet ebook mock-up visual to drive engagement.",
+        "Brand colors are strictly maintained with orange and black on a gradient backdrop."
+      ],
+      "on_screen_text": [
+        "POSTMAN",
+        "A faster way to tame API sprawl.",
+        "Platform engineering tips for a growing API footprint.",
+        "Read the guide",
+        "API Platform Engineering: From API Sprawl to Governed by Default"
+      ],
+      "summary": "Postman marketing ad promoting a guide titled 'API Platform Engineering: From API Sprawl to Governed by Default', featuring a clean orange-to-white gradient background, headline text about taming API sprawl, and a prominent 'Read the guide' CTA button.",
+      "video_scenes": [],
+      "visual_elements": [
+        "1 Postman logo (orange circle with white astronaut-like figure)",
+        "1 guide/ebook cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' with isometric illustrations (bank/building UI, hexagon UI, currency coin, control buttons)",
+        "1 orange rectangular CTA button with rounded corners",
+        "Background color gradient transitioning from peach/orange at the bottom-left to white/pale orange at the top-right",
+        "Black sans-serif typography"
+      ]
+    },
+    "file_size_bytes": 41351,
+    "inspected_at_utc": "2026-12-12T20:14:42.991487+00:00",
+    "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
     "model": "gemini-3.5-flash-lite"
   },
   "media/samsung/fold8-quick-share-2640137879781161.mp4": {
